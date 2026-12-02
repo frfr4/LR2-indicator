@@ -1,0 +1,15 @@
+OpenLR2 v53B 빌드 인수인계 / 2026-12-02 KST
+현재 내려받을 후보는 같은 폴더의 OpenLR2_v53B_Windows_x64_candidate.zip이다. 실행 파일과 데이터가 함께 있는 ZIP이다. 압축을 푼 후 WMIX FHD에서 OpenLR2_indicator Patched.exe를 실행한다.
+
+소스 97666fee984b3ef32551293e008bd6eda1b30c97
+Actions https://github.com/frfr4/LR2-indicator/actions/runs/46884881180
+Windows build 성공 / 31등급 qualification 실패. 이 파일의 숫자로 정식 합격을 선언하지 않는다.
+ZIP SHA-256 248f4b219d97e891a09b49ee7adc128b5ff609132db496803dbeecb8cd9b78a0
+ZIP 10,561,365 bytes / 152개 항목, 전체 CRC 확인. 실행 파일 x86-64 PE, SHA-256 6cdb3cacc14c7dc1dac85f83717cccf0076dd5bda39add00ac057032e853fbf4
+charts-v53.tsv SHA-256 afa4c321f0412fefb2e1c13ce6500614ad2d4fd378d41c9ef1707f0ce7dfce7b, 6,238개 전부 C++ 테이블 출력과 동일. ZIP 안 인수인계.TXT SHA-256 6c06fd9430fd9802ff125374193ce51313d0ff34f3ec8bcd0c8eb5ef1d9fd08a
+Actions 빌드 artifact 15607400384, 렌더 확인 15604848171, 검증표 15608245208. 빌드 ZIP은 이 브랜치에도 같은 바이트로 저장했다.
+
+패턴 분류는 v52→v53B에서 JACK 전문표 1위 11→124/386, 상위 2위 181→239/386, NOTES 1위 752→929/1821. 기존 CHORD 통제 8/8 유지. SCRATCH 1위 24→23/32. 36개 원본 채보의 직접 계산과 캐시 재개가 내장표와 일치. 4초 미만 합성 변화 그립 회귀 수정, 복합축 일부 회복. 홀드아웃 852개는 A에서 처음 열고 B에서 재검사했다. 독립 CHORD·TECH 정답이 부족하다.
+스케일 B는 v52 절대 최고점을 유지한다. 전 구간을 확인했으며 두 재보정 식 모두 미채택. 31등급 동시 적중 발광 552/1006, OJ 135/226. 두 램프 공식 오차와 1,038만여 건의 원본에서 선별한 실제 선수 기록 대조 결과는 v53/research/results/에 보존했다. 25~28 오차 0.20 미만 EASY 3/36, HARD 38/136. 선수 기록은 검증 전용이다.
+
+다음 작업자는 WORKLOG.md 마지막 항목, v53/recovery/WORK_인수인계.TXT, v53/research/README.md와 results/를 읽는다. 6,238개 원자료를 다시 수집할 필요가 없다. compressed eyes 두 차분의 건반 타임라인과 스크래치 대조에서 확인된 축간 영향, 독립 CHORD·TECH/복합 사례의 분리부터 이어간다. HARD 16.27의 701.43점·7.82의 662.00점·23.01의 369.34점을 포함해 3~26 전체 과대/과소값과 연속성, 실제 램프 오차, 31등급 조건을 함께 확인한다. 대표 구간만 맞추기 위해 등급별 제한이나 MD5별 정답 주입을 쓰지 않는다.

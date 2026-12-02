@@ -1,0 +1,23 @@
+{
+  "archive_rows": 10383721,
+  "archive_players": 73920,
+  "joined_rows": 8006841,
+  "gauges": {
+    "easy": {
+      "records": 7900086,
+      "players": 36980,
+      "charts": 1249,
+      "observed_successes": 6270325,
+      "chart_brier": 0.087071,
+      "official_brier": 0.077939
+    },
+    "hard": {
+      "records": 7890756,
+      "players": 36929,
+      "charts": 1236,
+      "observed_successes": 4634916,
+      "chart_brier": 0.079642,
+      "official_brier": 0.069947
+    }
+  }
+}

@@ -1,0 +1,7 @@
+sample,model,n,rank_correlation,median_abs_radar_residual,mean_abs_radar_residual,p90_abs_radar_residual,hits_3_to_5,n_3_to_5,ge600_15_to_16,n_15_to_16,hits_23_to_24,n_23_to_24
+all,v53B,1176,0.97535,18.53,29.99,71.46,49,49,0,38,45,50
+all,scale trial,1176,0.97611,20.51,29.22,62.84,20,49,0,38,40,50
+previously held-out,v53B,223,0.96956,22.11,33.27,75.88,0,0,0,7,8,10
+previously held-out,scale trial,223,0.96548,23.1,33.24,72.04,0,0,0,7,7,10
+fit,v53B,944,0.9765,18.25,29.12,69.03,49,49,0,31,37,40
+fit,scale trial,944,0.97748,20.0,28.17,60.34,20,49,0,31,33,40
