@@ -1,6 +1,8 @@
 """Explain per-action pressure at a selected skill using the committed reference table."""
 import argparse
 import csv
+import gzip
+import io
 import hashlib
 import subprocess
 import tempfile
@@ -64,11 +66,41 @@ def new_chart(path, exporter):
     return [md], motion
 
 
-def explain(ids, motion, reference_path, skill, gauge, scenario, output):
+def fixed_hands(rows, peaks, wanted):
+    for row in rows:
+        if row["md5"] not in wanted or row["window_s"] != "4" or row["measure"] != "key_heads":
+            continue
+        layouts = peaks.setdefault(row["md5"], {})
+        center, count = row["center_key_hand"], int(row["count"])
+        if center not in layouts or count > layouts[center][0]:
+            layouts[center] = (count,row["observed_hand"],row["start_s"])
+
+
+def hand_context(ids, path=None, exe=None):
+    peaks = {}
+    wanted = set(ids)
+    if exe:
+        with tempfile.TemporaryDirectory() as work:
+            copy = Path(work)/(ids[0]+".bms")
+            copy.write_bytes(path.read_bytes())
+            result = subprocess.run([str(exe.resolve()),str(copy)],capture_output=True,text=True,check=True)
+            fixed_hands(csv.DictReader(io.StringIO(result.stdout),delimiter="\t"),peaks,wanted)
+    else:
+        for name in ("archived-hand-windows.tsv.gz","extra-hand-windows.tsv.gz"):
+            with gzip.open(HERE/"results"/name,"rt",encoding="utf8") as data:
+                fixed_hands(csv.DictReader(data,delimiter="\t"),peaks,wanted)
+    if any(set(layouts)!={"left","right"} for layouts in peaks.values()):
+        raise ValueError("incomplete fixed-hand measurements")
+    return peaks
+
+
+def explain(ids, motion, reference_path, skill, gauge, scenario, output, fixed=None):
     features, groups, keyboard, platter = actions(motion)
     writer = csv.writer(output, delimiter="\t", lineterminator="\n")
     writer.writerow(["md5","lamp","scenario","reference_skill","axis","pressure","limiting_action",
-                     "measured","reference","action_busiest_4s_start_from_first_onset_s","action_busiest_4s_end_s"])
+                     "measured","reference","action_busiest_4s_start_from_first_onset_s","action_busiest_4s_end_s",
+                     "center_left_peak_hand_keys_4s","center_left_hand","center_left_4s_start_s",
+                     "center_right_peak_hand_keys_4s","center_right_hand","center_right_4s_start_s"])
     for device, raw in (("keyboard",keyboard),("platter",platter)):
         if scenario != "both" and device != scenario:
             continue
@@ -82,7 +114,8 @@ def explain(ids, motion, reference_path, skill, gauge, scenario, output):
                     start, end = interval(features[j], motion[i], device)
                     evidence = [features[j], format(raw[i,j],".8g"), format(ref[j],".8g"),start,end]
                 writer.writerow([md,gauge,device,skill,group,format(v,".6g") if np.isfinite(v) else "",
-                                 *evidence])
+                                 *evidence, *([*fixed[md]["left"],*fixed[md]["right"]]
+                                    if group=="hand" and fixed and md in fixed else [""]*6)])
 
 
 if __name__ == "__main__":
@@ -95,8 +128,12 @@ if __name__ == "__main__":
     source.add_argument("--md5", help="show one preserved chart; omit to export the full corpus")
     source.add_argument("--bms", type=Path, help="measure a supplied 7-key BMS")
     p.add_argument("--exporter", type=Path, help="native v53/export53.cpp executable for --bms")
+    p.add_argument("--hand-extractor",type=Path,help="measure fixed-hand peaks directly on a new --bms")
     args = p.parse_args()
+    if args.hand_extractor and not args.bms:
+        p.error("--hand-extractor needs a source --bms")
     if bool(args.bms) != bool(args.exporter):
         p.error("--bms and --exporter are used together")
     ids, motion = new_chart(args.bms, args.exporter) if args.bms else lookup_motions(Cohort(), args.md5)
-    explain(ids, motion, args.reference, args.skill, args.lamp, args.scenario, sys.stdout)
+    explain(ids, motion, args.reference, args.skill, args.lamp, args.scenario, sys.stdout,
+            hand_context(ids,args.bms,args.hand_extractor))

@@ -37,3 +37,16 @@ python v53/human/profile.py --bms chart.bms --exporter ./export53 --skill 26 --l
 | results/validation.json, outcome-profiles.tsv.gz | 첫 실험에서 단일 램프의 오차가 가장 작아지도록 동작 가중치를 학습했을 때의 결과. NOTES와 DELAY 분류 실패를 보존했다. |
 
 게임에 들어간 후보와 실행 파일은 `v53/builds`에 있다. 동작별 부담 배율과 최고 램프 도달 지력은 서로 다른 값이다. 고지력 차분에서 예측 범위를 넘어가면 별도 상태로 표시하며, 게임 레이더의 최고점을 자르는 용도로 사용하지 않는다.
+
+## 손배치와 실제 복귀 시간
+
+같은 손에 몇 타가 연속으로 몰렸는지 확인하려면 가운데 키를 왼손 또는 오른손에 고정한 두 경우를 본다. 원본을 확인한 220차분은 기본 조회의 hand 행에 양쪽 배정의 4초 최대 타수, 그 손, 시작 시각이 함께 표시된다. 각 배정에서 양손의 최댓값이 같으면 먼저 조사한 왼손 구간을 표시한다. 나머지 차분의 이 열은 비어 있다. 새 채보는 다음처럼 네이티브로 두 손배치를 직접 계산할 수 있다.
+
+```sh
+c++ -O2 -std=c++17 -Irestore/native/LR2/chart_radar v53/human/hand_windows.cpp -o hand_windows
+python v53/human/profile.py --bms chart.bms --exporter ./export53 --hand-extractor ./hand_windows --skill 15 --lamp hard
+```
+
+원본 직접 측정 표는 results/archived-hand-windows.tsv.gz의 208개와 extra-hand-windows.tsv.gz의 추가 12개다. 1·4·12초마다 한 손의 건반 입력, 다른 손가락이 홀드 중인 입력, 변화 그립, 같은 시점의 스크래치와 건반, 스크래치 홀드 중 건반이 각각 가장 많은 창을 제공한다. 창 속 재타는 해당 노트와 직전 같은 키 노트의 간격이다. 롱노트의 끝이 주어진 경우 실제 해제부터 같은 키의 다음 입력까지도 표시한다. 일반 단타에서 손가락을 뗀 시각은 알 수 없으므로 공란으로 둔다.
+
+results/hand-estimates.tsv.gz에는 기존 요약열만 사용할 때의 손부담 추정치와 직접 측정치를 구별해 보존했다. 실제 시험 차분에서 평균 오차는 작았지만 동일 타속의 한 손 40타와 양손 각각 20타 대조에서 두 채보의 순서를 뒤집었다. 기본 조회는 원본에서 확인된 손별 타수만 제공한다.

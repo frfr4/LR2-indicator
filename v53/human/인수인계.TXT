@@ -20,3 +20,15 @@ python v53/human/reference_checks.py <헤더 디렉터리> <exporter> out/motion
 동작 기준을 고정한 커밋 aa4bf586. 실제 선수 최고 램프에 대한 곡선은 다음으로 재현한다.
 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python v53/human/skill_curve.py <entries.json> <mapping.json> <observations.zip> v53/human/results/motion-reference.csv out
 입력 6,238개와 두 램프·두 장비의 50% 도달 지력은 results/skill-estimates.tsv.gz, 24개 지력 검증은 skill-curve-bands.csv, 공식 램프 정밀도는 skill-curve-official.csv이다. below_3, above_26, gauge_impossible은 구간 안의 추정치가 없으므로 숫자를 비워 뒀다. EASY에서 선수 기록의 예측이 개선되어도 공식 EASY/HARD 정밀도에는 미달했다. 게임 후보 B는 별도로 유지한다. 분류에 적용할 전 구간 부담 혼합 시험은 pattern_trial.py로 고정해 뒀다.
+
+4차 고정 손배치 네이티브 빌드, 2026-12-02 22:49 KST
+기준 커밋 4c69cf14의 pattern_trial.py는 0을 선택했다. 공통 혼합은 JACK과 SCRATCH 일부에 유리하나 DELAY에 불리했다. results/pattern-trial.json에 개발군에서 중단한 근거가 있다. 현재 Windows 후보는 여전히 v53/builds의 v53B이다.
+작업한 게임 직접 헤더/v52 진단 헤더 모두 hand_windows를 컴파일할 수 있다.
+c++ -O2 -std=c++17 -I<복구 헤더> v53/human/hand_windows.cpp -o hand_windows
+python v53/human/hand_windows_check.py ./hand_windows out/hand-controls.json
+python v53/human/archived_hands.py ./hand_windows <임시 디렉터리> out/archived-hands.tsv
+./hand_windows <내용 MD5로 이름 붙인 원본 36개.bms> > out/hand-windows.tsv
+보존된 results/archived-hand-windows.tsv.gz와 extra-hand-windows.tsv.gz를 사용하면 아카이브가 만료되어도 추정시험을 재실행할 수 있다.
+OPENBLAS_NUM_THREADS=1 python v53/human/hand_estimate.py v53/human/results/archived-hand-windows.tsv.gz out --extra-trace v53/human/results/extra-hand-windows.tsv.gz --exporter ./export53
+8개 합성 차분의 10개 대조, 실곡 220개의 13,200행 직접실측, 고정 손배치 6,238개 추정 실험을 구별한다. 추정기는 실곡 평균은 개선하나 1손 40타/양손 각 20타의 순서를 뒤집어 통과하지 못했다. 실제 원본에는 hand_windows를 사용한다. profile.py의 hand 행에서 직접 확인한 데이터만 제공한다. 미측정 실곡의 손부담을 실측 220개와 섞어 평균내지 말 것.
+다음에는 정확한 손별 창에 있는 입력을 바탕으로 동일 타속의 몰림·분산, 분리 타이밍과 다른 축의 공존을 평가할 것. DELAY가 후퇴한 공통 가중치 실험을 반복하지 말고, 원본의 같은 시점에서 독립적인 시간 여유와 동시 부담을 측정한다. 리커맨드 전 구간 표시점 보정과 램프 소수점 오차는 아직 합격 전이다.

@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "four_seconds_same_total_heads": true,
+    "same_lane_reuse_schedule": true,
+    "four_seconds_fixed_hand_peak": true,
+    "mirror_fixed_layout_swaps_hands": true,
+    "changing_grip": true,
+    "held_fingers_concurrent_with_other_keys": true,
+    "known_release_to_same_lane_is_100_ms": true,
+    "normal_notes_leave_release_unknown": true,
+    "scratch_hold_with_other_notes": true,
+    "scratch_head_with_keys": true
+  },
+  "same_total_4s": 40,
+  "one_hand_4s": 40,
+  "alternating_per_hand_4s": 20,
+  "known_release_ms": 100.0
+}

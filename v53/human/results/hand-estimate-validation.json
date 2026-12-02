@@ -1,0 +1,214 @@
+{
+  "development": {
+    "families": 142,
+    "estimated": {
+      "charts": 150,
+      "mae": [
+        0.4292,
+        0.4797
+      ],
+      "median_abs": [
+        0.2866,
+        0.3302
+      ],
+      "p90_abs": [
+        0.8548,
+        0.9725
+      ]
+    },
+    "half_key_heads": {
+      "charts": 150,
+      "mae": [
+        2.6825,
+        3.4425
+      ],
+      "median_abs": [
+        2.5,
+        3.125
+      ],
+      "p90_abs": [
+        3.8875,
+        4.6375
+      ]
+    },
+    "sum_of_busier_hand_at_each_onset": {
+      "charts": 150,
+      "mae": [
+        5.58,
+        4.8217
+      ],
+      "median_abs": [
+        4.4375,
+        3.875
+      ],
+      "p90_abs": [
+        9.425,
+        8.625
+      ]
+    }
+  },
+  "holdout": {
+    "families": 29,
+    "estimated": {
+      "charts": 31,
+      "mae": [
+        0.5006,
+        0.5013
+      ],
+      "median_abs": [
+        0.4019,
+        0.2184
+      ],
+      "p90_abs": [
+        0.7775,
+        0.9569
+      ]
+    },
+    "half_key_heads": {
+      "charts": 31,
+      "mae": [
+        2.9839,
+        3.75
+      ],
+      "median_abs": [
+        2.875,
+        3.25
+      ],
+      "p90_abs": [
+        3.875,
+        4.5
+      ]
+    },
+    "sum_of_busier_hand_at_each_onset": {
+      "charts": 31,
+      "mae": [
+        5.8952,
+        5.1774
+      ],
+      "median_abs": [
+        4.5,
+        3.875
+      ],
+      "p90_abs": [
+        6.875,
+        6.375
+      ]
+    }
+  },
+  "reserved": {
+    "families": 26,
+    "estimated": {
+      "charts": 27,
+      "mae": [
+        0.5112,
+        0.7575
+      ],
+      "median_abs": [
+        0.4378,
+        0.404
+      ],
+      "p90_abs": [
+        1.0727,
+        1.6728
+      ]
+    },
+    "half_key_heads": {
+      "charts": 27,
+      "mae": [
+        2.7963,
+        3.7407
+      ],
+      "median_abs": [
+        2.75,
+        3.375
+      ],
+      "p90_abs": [
+        4.0,
+        5.175
+      ]
+    },
+    "sum_of_busier_hand_at_each_onset": {
+      "charts": 27,
+      "mae": [
+        3.9537,
+        3.0556
+      ],
+      "median_abs": [
+        3.125,
+        2.5
+      ],
+      "p90_abs": [
+        6.45,
+        6.1
+      ]
+    }
+  },
+  "extra_uncached_families": {
+    "estimated": {
+      "charts": 12,
+      "mae": [
+        0.361,
+        0.4915
+      ],
+      "median_abs": [
+        0.3192,
+        0.4679
+      ],
+      "p90_abs": [
+        0.6119,
+        1.0525
+      ]
+    },
+    "half_key_heads": {
+      "charts": 12,
+      "mae": [
+        2.6042,
+        3.3333
+      ],
+      "median_abs": [
+        2.875,
+        3.4375
+      ],
+      "p90_abs": [
+        3.475,
+        3.875
+      ]
+    },
+    "sum_of_busier_hand_at_each_onset": {
+      "charts": 12,
+      "mae": [
+        3.8438,
+        3.1146
+      ],
+      "median_abs": [
+        3.5625,
+        2.8125
+      ],
+      "p90_abs": [
+        5.35,
+        4.325
+      ]
+    }
+  },
+  "matched_synthetic": {
+    "one_hand": {
+      "measured_per_s": 10.0,
+      "estimated_per_s": [
+        6.0138,
+        6.4397
+      ]
+    },
+    "alternating": {
+      "measured_per_s": 5.0,
+      "estimated_per_s": [
+        6.4328,
+        6.9938
+      ]
+    }
+  },
+  "channel_units": "key heads per second in the busiest four-second window",
+  "target_order": [
+    "lower_across_two_fixed_centre_assignments",
+    "upper_across_two_fixed_centre_assignments"
+  ]
+}
