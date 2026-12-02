@@ -27,7 +27,9 @@ int main(int argc,char** argv) try {
         for(double v:{m.pattern.distributed,m.pattern.repeated,m.pattern.coordinated,m.heads,m.duration})out<<'\t'<<v;
         for(const auto& a:hand.signal)for(double v:a)out<<'\t'<<v;
         for(double v:hand.fourStart)out<<'\t'<<v;
-        out<<'\t'<<hand.unclassified<<'\n';
+        out<<'\t'<<hand.unclassified;
+        for(double v:v47::miniJacks(frames))out<<'\t'<<v;
+        out<<'\n';
     }
     return out.good()?0:2;
 } catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 3;}

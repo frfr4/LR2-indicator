@@ -65,7 +65,7 @@ jobs:
       - run: python v53/motion_batch.py ${{ matrix.group }} ${{ matrix.shard }}
       - uses: actions/upload-artifact@v4
         with:
-          name: v53-evidence-${{ matrix.group }}-${{ matrix.shard }}
+          name: v53-final-input-${{ matrix.group }}-${{ matrix.shard }}
           retention-days: 2
           path: |
             unavailable.tsv
