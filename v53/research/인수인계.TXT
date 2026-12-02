@@ -1,0 +1,6 @@
+2026-12-02 — v53 패턴 후보 A / 연구용 C++17
+기준 커밋 c82639e6ddea6c814284e454a55b2c1c0dfc538b. 데이터와 곡군 분할은 v53/research/cohort.py로 검증한다.
+개발군과 기존 8개 CHORD 회귀 사례로 후보식을 정했다. 신규 홀드아웃 결과를 보기 전 pattern53.hpp를 고정한다. 기존 v52의 6주축 최고점을 유지하고 그 안에서만 부담을 재배분한다. 이 단계에서 EASY/HARD·STAMINA·SOF-LAN과 절대 눈금은 기존 값이다. 후보는 게임에 설치하지 않았다.
+빌드: c++ -O2 -std=c++17 v53/research/replay_table.cpp -o /tmp/replay53
+입력: 행마다 MD5, 기존 detailOrder 8개 점수, 같은 MD5의 motions.tsv 수치 365개. 출력: MD5·새 8축.
+다음은 고정 후보의 신규 홀드아웃, 합성·실제 BMS 직계산, 복합축 및 스케일 전체의 독립 점검이다. 순위는 전문표 약한 양성 기준이다. 상세 실패 및 후속 상태는 WORKLOG.md를 확인한다.
