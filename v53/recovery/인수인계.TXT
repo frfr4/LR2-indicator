@@ -1,0 +1,14 @@
+OpenLR2 v53 복구 체크포인트 / 2026-12-02 KST
+새 Windows v53 배포가 아니다. 기존 v51 성공 빌드, v52 시험 빌드, v53 전수 측정 및 검증 연구를 복구한 지점이다.
+원본 브랜치 main 및 다른 브랜치는 변경하지 않았다.
+v48: 9fd257037c6ca84e89e8043743f8c3beabf51725 / 사용자 ZIP SHA256 b7488df4501e177dec9aa391d18bc93bc8e16d2b5e2d19556be537c1263be2cd
+v49: ed1d8514cca9cd0d771acf859e94f6a1faba53b5
+v50: 16eed9bc436025cd9d7e0f1aa8f53451c2fd641b
+v51: d2b6f2462cdd4fdee7cf23b4698c7b0a067a988d / run 46112840428 artifact 15250122391 (성공 빌드)
+v52: ffbb09c0773a6a8c4cd2bdf2dc37091a458d31a2 / run 46120545009 artifact 15254016736 (candidate), 15253583001 (validation). 시험 빌드: 발광 552/1006, Overjoy 135/226 동시 적중, 미사용 곡군 99/200, 17/34. 공식 HARD 3~5의 49차분 최고점 100~200, 24~25의 99차분 700~800. 종전 채팅에서 제시한 23~24 구간과 최신 인수인계의 24~25 기준은 차이가 있으므로 숨기지 말 것. 런타임은 원본 7키 BMS만 사용. 공개 기록은 개발/검증에만 사용.
+최신 연구: radar-v52-agreement의 280c48524b6512058c568a792d2f4fa77b6fdf5f. radar-v53-hand-demand 브랜치 이름만 보고 최신이라고 오판하지 말 것.
+v53/hand53.hpp, motion_batch.py, export53.cpp, specialists.py, restore.py, inspect_family.cpp 및 관련 workflow를 유지.
+전수 측정: 6238/6238 MD5 정확 일치, 중복/누락 0. 각 차분 365 수치, 12개 physical shard(run 46830327788), 12개 title shard(run 46832017010), 전문 패턴표(run 46828006766), source(run 46822610397), family(run 46822976466). physical/title은 12월 4일 UTC 만료 예정이므로 별도 ZIP 백업 필수.
+새 검증: 6개 패턴 축 NOTES/TECH/DELAY/JACK/CHORD/SCRATCH 순위(스태미나·소프란 제외). 전문표 일치 2740차분, 중복 라벨 97. NOTES 752/1821 1위, 1229/1821 2위 이내; DELAY 448/591, 540/591; JACK 11/386, 181/386; SCRATCH 24/32, 28/32; CHORD는 기존 8 통제차분 8/8. 전문표 회원은 약한 양성 라벨이지 단일 패턴 정답이 아님. 독립 TECH 정답 없음. TECH에 sqrt(residualTechnical) 곱한 민감도 시험은 TECH 주축 286->49, JACK 1위 11->11; 배포하지 않음. 852개 양성 라벨이 3위 이하. 모든 원본 측정 결과 및 미스 목록은 로컬 복구 ZIP에 포함.
+다음: 실제 재타/변화하는 동시치기 동작 구분, NOTES 밀도와 독립 분리, SCRATCH 기기 부하와 원래 시간축 유지한 scratch ablation, DELAY split 검증, TECH는 독립 패턴으로 설명하지 못하는 부담만. 2~5개 복합 주축 허용, STAMINA/SOF-LAN 별도. 곡명 계열 분리한 미사용 표본으로 검증, 공개 EASY/HARD 및 선수 기록은 평가에만 사용. 등급/곡명/공개 기록을 런타임 입력으로 넣지 말 것. 31등급 기준 및 WMIX/후살/오버조이/합성 패턴 기존 회귀 테스트 유지. 숫자만 강제로 맞추지 말 것.
+빌드마다 별도 커밋 및 인수인계.TXT, 원본/실측/검증/실행 ZIP SHA256, 미통과 사유 기록. 합격 전 candidate 표시. 지금 새 Windows v53 빌드는 하지 않았다.
