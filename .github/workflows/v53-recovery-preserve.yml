@@ -1,0 +1,98 @@
+name: Preserve v53 recovery measurements
+on:
+  push:
+    branches: [radar-v53-recovery-20261202]
+    paths: [.github/workflows/v53-recovery-preserve.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: v53-recovery-preservation
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - name: Download pinned data and validate SHA-256 and full coverage
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, subprocess, zipfile, gzip
+          from pathlib import Path
+          base=Path('v53/recovery')
+          root=Path('/tmp/v53-recovery')
+          root.mkdir(exist_ok=True)
+          archive=base/'data'
+          archive.mkdir(exist_ok=True)
+          manifest=json.loads((base/'manifest.json').read_text())
+          motions={}; titles={}
+          def add_rows(d,b,fields=None):
+              for row in b.decode('utf-8-sig').splitlines():
+                  if not row: continue
+                  parts=row.split('\t')
+                  assert len(parts[0])==32 and parts[0] not in d,parts[0]
+                  if fields: assert len(parts)==fields,len(parts)
+                  d[parts[0]]=row
+          def write(path, data):
+              path.parent.mkdir(parents=True,exist_ok=True)
+              path.write_bytes(data)
+          for item in manifest['artifacts']:
+              name=item['name']; id=item['id']
+              if not (name.startswith(('v53-physical-','v53-titles-')) or id in (15579390033,15576685952,15576352078,15253583001)): continue
+              p=root/(str(id)+'.zip')
+              subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','3','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],'-H','Accept: application/vnd.github+json','-o',str(p),f'https://api.github.com/repos/frfr4/LR2-indicator/actions/artifacts/{id}/zip'],check=True)
+              assert 'sha256:'+hashlib.sha256(p.read_bytes()).hexdigest()==item['digest'],name
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None,name
+                  if name.startswith('v53-physical-'):
+                      assert not z.read('unavailable.tsv').strip()
+                      add_rows(motions,z.read('motions.tsv'),366)
+                  elif name.startswith('v53-titles-'):
+                      add_rows(titles,z.read('original-titles.tsv'))
+                  elif id==15576685952:
+                      for n in ('v52/charts-v52.tsv','v51/screens.tsv','v51/st12.tsv','v52/validation.tsv'):
+                          write(root/'radar-v53-source'/n,z.read(n))
+                  elif id==15579390033:
+                      for n in ('primary.tsv','scramble.tsv'):
+                          write(root/'v53-primary-membership'/n,z.read(n))
+                  elif id==15576352078:
+                      for n in ('family-bins.tsv','family-difference.tsv'):
+                          write(root/'family'/n,z.read(n))
+                  elif id==15253583001:
+                      for n in ('charts.csv','direct.csv','grades.csv'):
+                          write(root/'validation'/n,z.read(n))
+          catalog={l.split('\t')[0] for l in (root/'radar-v53-source/v52/charts-v52.tsv').read_text().splitlines() if l}
+          assert len(catalog)==6238 and catalog==motions.keys()==titles.keys()
+          for n,rows in [('motions.tsv',motions),('original-titles.tsv',titles)]:
+              write(root/n,(''.join(rows[k]+'\n' for k in sorted(rows))).encode())
+          subprocess.run(['python',str(base/'audit.py'),str(root)],check=True)
+          checks=[]
+          for n in ['motions.tsv','original-titles.tsv','v53-primary-membership/primary.tsv','v53-primary-membership/scramble.tsv','radar-v53-source/v52/charts-v52.tsv','radar-v53-source/v51/screens.tsv','radar-v53-source/v51/st12.tsv','radar-v53-source/v52/validation.tsv','family/family-bins.tsv','family/family-difference.tsv','validation/charts.csv','validation/direct.csv','validation/grades.csv','audit/all_6238.csv','audit/specialist_misses.csv','audit/summary.json']:
+              data=(root/n).read_bytes()
+              target=archive/(n+'.gz')
+              write(target,gzip.compress(data,compresslevel=6,mtime=0))
+              checks.append(hashlib.sha256(target.read_bytes()).hexdigest()+'  '+str(target.relative_to(archive)))
+          write(archive/'SHA256SUMS.txt',('\n'.join(checks)+'\n').encode())
+          print('Preserved 6238 charts, 365 measured features, verified source digests, no original BMS/replay files.')
+          PY
+      - name: Commit derived data to recovery branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v53/recovery/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Preserve verified v53 full-catalog measurements and audit outputs"
+          git push origin HEAD:radar-v53-recovery-20261202
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v53-recovery-derived-data
+          path: v53/recovery/data/
+          retention-days: 90
