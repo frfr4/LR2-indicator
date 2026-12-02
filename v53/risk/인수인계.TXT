@@ -14,3 +14,4 @@ Windows PowerShell에서 다음 명령으로 원하는 7키 BMS를 측정한다.
 .\Measure-HandRisk.ps1 -Chart "C:\BMS\sample.bms" -Output "sample.hand-risk.tsv"
 center_hand, scratch_hand는 0=왼손, 1=오른손. local_easy_end, local_hard_min은 가장 바쁜 손 구간에서 최대 여덟 개 노트를 POOR로 하고 나머지를 GREAT로 했을 때의 EASY 종료, HARD 최저 잔량이다. default_local_*은 같은 배열의 기본 TOTAL 결과다. *_capacity는 같은 실수분포를 공유하는 3개 시나리오에서 필요한 동작 여유의 중앙값이다. Walkure 별 단위와 구별한다.
 패키지 입력 내장표 SHA-256 b2212d4ed64677b62e97149b1531d64447c6ffcf78e3e4a57a6a350afbffd8bd. 6,238개에서 Python과 C++ 비교 최대 차이 0.00, 원본 325개에서 직접·SQLite·내장표 8축/EASY/HARD 차이 0.00. Windows 빌드 및 아카이브 검증 결과는 WORKLOG.md 최신 항목과 v53/builds의 최종 인수인계에서 확인한다.
+Windows 재빌드: run 46907011127의 패치 문맥 오류를 고쳐 Windows 줄바꿈에서도 표준입력으로 동일한 patch를 적용한다. 실선수 동일인 짝 비교 결과와 재현 명령은 matched_players.py 및 results/matched-players.json에 있다.

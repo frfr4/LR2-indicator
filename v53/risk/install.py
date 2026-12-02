@@ -9,4 +9,5 @@ root=Path(sys.argv[1]).resolve()
 subprocess.run([sys.executable,str(here.parent/"research/install.py"),str(root)],check=True)
 for name in ("patternC.hpp","pattern_weights.hpp"):
     shutil.copyfile(here/name,root/"LR2/chart_radar"/name)
-subprocess.run(["git","apply","--ignore-space-change",str(here/"native.patch")],cwd=root,check=True)
+patch=(here/"native.patch").read_text(encoding="utf8").encode("utf8")
+subprocess.run(["git","apply","--ignore-space-change","-"],input=patch,cwd=root,check=True)

@@ -1,0 +1,98 @@
+{
+  "hard/1000_players_each/1.5": {
+    "eligible_costly": 5,
+    "matched_pairs": 5,
+    "both_have_stars": 5,
+    "shared_player_pairs": 29240,
+    "costly_only_clear": 223,
+    "comparison_only_clear": 9277,
+    "near_default_minus_costly_clear_fraction": 0.309644,
+    "pair_equal_difference": 0.397501,
+    "pairs_with_lower_clear_on_costly": 5,
+    "median_official_costly_minus_comparison": 8.04
+  },
+  "hard/1000_players_each/2.0": {
+    "eligible_costly": 2,
+    "matched_pairs": 2,
+    "both_have_stars": 2,
+    "shared_player_pairs": 11627,
+    "costly_only_clear": 47,
+    "comparison_only_clear": 4704,
+    "near_default_minus_costly_clear_fraction": 0.400533,
+    "pair_equal_difference": 0.581941,
+    "pairs_with_lower_clear_on_costly": 2,
+    "median_official_costly_minus_comparison": 8.25
+  },
+  "hard/100_players_each/1.5": {
+    "eligible_costly": 9,
+    "matched_pairs": 8,
+    "both_have_stars": 6,
+    "shared_player_pairs": 29991,
+    "costly_only_clear": 230,
+    "comparison_only_clear": 9701,
+    "near_default_minus_costly_clear_fraction": 0.315795,
+    "pair_equal_difference": 0.409642,
+    "pairs_with_lower_clear_on_costly": 8,
+    "median_official_costly_minus_comparison": 7.625
+  },
+  "hard/100_players_each/2.0": {
+    "eligible_costly": 4,
+    "matched_pairs": 4,
+    "both_have_stars": 2,
+    "shared_player_pairs": 11854,
+    "costly_only_clear": 54,
+    "comparison_only_clear": 4768,
+    "near_default_minus_costly_clear_fraction": 0.397672,
+    "pair_equal_difference": 0.441623,
+    "pairs_with_lower_clear_on_costly": 4,
+    "median_official_costly_minus_comparison": 8.25
+  },
+  "easy/1000_players_each/1.5": {
+    "eligible_costly": 140,
+    "matched_pairs": 95,
+    "both_have_stars": 53,
+    "shared_player_pairs": 309197,
+    "costly_only_clear": 10816,
+    "comparison_only_clear": 34357,
+    "near_default_minus_costly_clear_fraction": 0.076136,
+    "pair_equal_difference": 0.081087,
+    "pairs_with_lower_clear_on_costly": 71,
+    "median_official_costly_minus_comparison": 1.59
+  },
+  "easy/1000_players_each/2.0": {
+    "eligible_costly": 18,
+    "matched_pairs": 12,
+    "both_have_stars": 7,
+    "shared_player_pairs": 47495,
+    "costly_only_clear": 911,
+    "comparison_only_clear": 7249,
+    "near_default_minus_costly_clear_fraction": 0.133446,
+    "pair_equal_difference": 0.170011,
+    "pairs_with_lower_clear_on_costly": 12,
+    "median_official_costly_minus_comparison": 5.18
+  },
+  "easy/100_players_each/1.5": {
+    "eligible_costly": 241,
+    "matched_pairs": 188,
+    "both_have_stars": 39,
+    "shared_player_pairs": 262020,
+    "costly_only_clear": 8180,
+    "comparison_only_clear": 31639,
+    "near_default_minus_costly_clear_fraction": 0.089531,
+    "pair_equal_difference": 0.092899,
+    "pairs_with_lower_clear_on_costly": 142,
+    "median_official_costly_minus_comparison": 1.89
+  },
+  "easy/100_players_each/2.0": {
+    "eligible_costly": 29,
+    "matched_pairs": 18,
+    "both_have_stars": 8,
+    "shared_player_pairs": 47941,
+    "costly_only_clear": 948,
+    "comparison_only_clear": 7581,
+    "near_default_minus_costly_clear_fraction": 0.138358,
+    "pair_equal_difference": 0.213762,
+    "pairs_with_lower_clear_on_costly": 17,
+    "median_official_costly_minus_comparison": 3.935
+  }
+}
