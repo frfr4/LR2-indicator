@@ -57,6 +57,18 @@ def main(group,shard):
         controls.update(('0629bc4e0f848082baa117a2e41bac5c','aa5641e22516f7ce27eaf3c346f086b3'))
         for k in rows:
             if k in controls or int(k[:8],16)%43==shard:z.write(charts/(k+'.bms'),k+'.bms')
+    titles=[]
+    for k in rows:
+        data=(charts/(k+'.bms')).read_bytes()
+        try: body=data.decode('utf-8-sig')
+        except UnicodeDecodeError: body=data.decode('cp932',errors='replace')
+        title=''
+        for line in body.splitlines():
+            parts=line.strip().split(None,1)
+            if len(parts)==2 and parts[0].upper()=='#TITLE':
+                title=' '.join(parts[1].split());break
+        titles.append(k+'\t'+title+'\n')
+    Path('original-titles.tsv').write_text(''.join(titles),encoding='utf-8')
     Path('wanted.txt').write_text('\n'.join(rows)+'\n')
     subprocess.run(['./motion','wanted.txt',str(charts),'motions.tsv'],check=True)
     assert len(Path('motions.tsv').read_text().splitlines())==len(rows)
