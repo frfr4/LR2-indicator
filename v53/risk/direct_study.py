@@ -25,12 +25,13 @@ def run(path,out):
     mds=sorted(native);idx=np.array([lookup[md] for md in mds])
     observed=d.s("observed_players")[idx];info={};output=[]
     views={}
+    header_fields={k:d.g(k) for k in ("heads","total","default_total")}
     for device in ("keyboard","platter"):
         arr=[]
         for md,i in zip(mds,idx):
             subset=[r for r in native[md] if r["device"]==device]
             assert len(subset)==4 and len({(r["center_hand"],r["scratch_hand"]) for r in subset})==4
-            assert all(round(float(subset[0][k]))==round(d.g(k)[i]) for k in ("heads","total","default_total"))
+            assert all(round(float(subset[0][k]))==round(values[i]) for k,values in header_fields.items())
             arr.append([[float(r[k]) for k in names] for r in subset])
         views[device]=np.array(arr)
     for device,a in views.items():

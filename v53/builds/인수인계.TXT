@@ -1,3 +1,23 @@
+OpenLR2 v53C Windows x64 빌드 인수인계 / 2026-12-03 KST
+
+현재 후보 파일은 같은 폴더의 OpenLR2_v53C_Windows_x64_candidate.zip이다. WMIX FHD 설치 폴더에 압축을 풀고 OpenLR2_indicator Patched.exe를 실행한다. 설치 전 기존 파일은 보관한다. 합성 BMS로 검사한 운지·장비별 실수 비용 측정기는 Measure-HandRisk.ps1과 OpenLR2HandRisk.exe이다. ZIP 안 인수인계.TXT에 입력 및 출력 예시가 있다.
+
+빌드 소스 c765f8d55454e186ba86c4d0abe2afc38c1b46b4
+Actions https://github.com/frfr4/LR2-indicator/actions/runs/46908078132
+Windows build 성공. 원본 채보의 HARD/최고점을 함께 맞히는 31등급 목표는 미달(발광 552/1,006, 오버조이 135/226).
+Windows ZIP 11,154,700 bytes, 154개 항목, CRC 전수 정상. 실행 파일 두 개 x86-64 PE.
+ZIP SHA-256 ee23a5795672065044c3ca97e088fb8475810bdd8e405cb7ca35da04fe44bc88
+게임 SHA-256 5e3ab9731688145463a8fbeb353fc1dc9898af1c1f03468ef3760d5ea3b0d872
+손·게이지 측정기 SHA-256 e62ac2d1d66624fd2cc96e38e2b31233416dee544aa0da3617869b6af0d57b88
+내장 charts-v53.tsv SHA-256 b2212d4ed64677b62e97149b1531d64447c6ffcf78e3e4a57a6a350afbffd8bd, 6,238행 실험 출력과 바이트 일치.
+ZIP 내 인수인계.TXT SHA-256 dc9be2c625d42f1956315ac72bb4da19caf8ec0db819d9c382dc955c2d03415c. 저장소의 v53/risk/인수인계.TXT와 내용 일치.
+Actions artifacts: Windows 15616899969, 렌더 15619685130(DX11·소프트웨어 72 PNG), 등급 검증 15617359630(등급·직접·차분표).
+렌더 ZIP SHA-256 4604f27f9ee4df30a887cd6b7963aaec9ab277ef15d928afc6367d134e0cd595
+검증 ZIP SHA-256 50cfe1635c15c6e499357b9c6b253680413d087ce928f87b655149825c17249f
+
+게임에 반영한 동작 분류의 전문표 1위 적중은 NOTES 1,032/1,821, JACK 164/386, DELAY 495/591, SCRATCH 28/32, CHORD 기존 대조 8/8이다. 정확히 두 전문표에 등록된 96개에서 양쪽 모두 상위 두 축에 든 23개를 확인했다. 다수 선수의 큰 이탈은 미해결이다. 손동작과 실수 비용을 결합한 추가 최고점·램프 보정은 연구 결과로 보존한다.
+다음 작업은 v53/recovery/WORK_인수인계.TXT 11번, WORKLOG.md 끝, v53/risk/README.md 및 results/SHA256SUMS.txt에서 이어간다. 1천 명 이상 JACK 실패 및 고정 손배치별 부담 차이를 먼저 본다. 이전 B 기록은 아래에 보존한다.
+
 OpenLR2 v53B 빌드 인수인계 / 2026-12-02 KST
 현재 내려받을 후보는 같은 폴더의 OpenLR2_v53B_Windows_x64_candidate.zip이다. 실행 파일과 데이터가 함께 있는 ZIP이다. 압축을 푼 후 WMIX FHD에서 OpenLR2_indicator Patched.exe를 실행한다.
 

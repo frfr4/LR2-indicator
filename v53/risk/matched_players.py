@@ -28,7 +28,9 @@ def compare(d,archive,out):
           "costly_nominal_capacity","comparison_nominal_capacity","costly_total","comparison_total","costly_heads","comparison_heads",
           "costly_walkure","comparison_walkure"]
     rows=[];summary={}
+    window=d.g("great_ms")
     for g,threshold in (("hard",4),("easy",2)):
+        stars=d.s("walkure_"+g)
         allowed=np.ones(len(n),bool)
         if g=="easy":
             rule=flags();allowed=np.array([not(rule.get(k,0)&8) for k in c.keys])
@@ -46,7 +48,7 @@ def compare(d,archive,out):
                 candidates={}
                 for i in treated:
                     dist=abs(descriptors-descriptors[i])/tolerance
-                    possible=np.flatnonzero(untreated&(c.family!=c.family[i])&(d.g("great_ms")==d.g("great_ms")[i])&(dist.max(1)<=1.))
+                    possible=np.flatnonzero(untreated&(c.family!=c.family[i])&(window==window[i])&(dist.max(1)<=1.))
                     candidates[i]=possible[np.argsort((dist[possible]**2).sum(1),kind="stable")]
                 used=set();pairs=[];observed_star=[];common_diffs=[]
                 for i in sorted(treated,key=lambda i:(len(candidates[i]),c.keys[i])):
@@ -59,7 +61,7 @@ def compare(d,archive,out):
                         ca=lamps[a][ia]>=threshold;cb=lamps[b][ib]>=threshold
                         l=int((ca&~cb).sum());r=int((~ca&cb).sum())
                         cc=int((ca&cb).sum());ff=int((~ca&~cb).sum())
-                        st=d.s("walkure_"+g)[[i,k]]
+                        st=stars[[i,k]]
                         rows.append([g,label,factor,c.keys[i],c.keys[k],len(ia),l,r,cc,ff,
                             *np.round([ratio[i],ratio[k],nominal[i],nominal[k],t[i],t[k],n[i],n[k]],4),
                             *[float(v) if np.isfinite(v) else "" for v in st]])

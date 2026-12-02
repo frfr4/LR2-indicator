@@ -52,6 +52,7 @@ def summary(mask,error):
 
 
 def run(out):
+    out.mkdir(parents=True,exist_ok=True)
     d=Data();c=d.c
     pub=d.s("public_players")>=1000
     oj=d.s("oj")
