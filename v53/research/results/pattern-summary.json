@@ -1,0 +1,468 @@
+{
+  "all": {
+    "v52": {
+      "n": 6238,
+      "specialist": {
+        "NOTES": [
+          1821,
+          752,
+          1229
+        ],
+        "DELAY": [
+          591,
+          448,
+          540
+        ],
+        "JACK": [
+          386,
+          11,
+          181
+        ],
+        "CHORD": [
+          8,
+          8,
+          8
+        ],
+        "SCRATCH": [
+          32,
+          24,
+          28
+        ]
+      },
+      "winners": {
+        "CHORD": 2121,
+        "DELAY": 1649,
+        "JACK": 299,
+        "NOTES": 1783,
+        "SCRATCH": 100,
+        "TECH": 286
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 2,
+        "DELAY": 172,
+        "JACK": 2,
+        "CHORD": 9,
+        "SCRATCH": 65
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 3411,
+        "2": 2207,
+        "3": 535,
+        "4": 77,
+        "5": 7,
+        "6": 1
+      },
+      "multi_label_n": 97,
+      "multi_label_all_top2": 17
+    },
+    "candidate": {
+      "n": 6238,
+      "specialist": {
+        "NOTES": [
+          1821,
+          929,
+          1270
+        ],
+        "DELAY": [
+          591,
+          475,
+          545
+        ],
+        "JACK": [
+          386,
+          124,
+          247
+        ],
+        "CHORD": [
+          8,
+          8,
+          8
+        ],
+        "SCRATCH": [
+          32,
+          23,
+          29
+        ]
+      },
+      "winners": {
+        "CHORD": 1439,
+        "DELAY": 1635,
+        "JACK": 672,
+        "NOTES": 2289,
+        "SCRATCH": 178,
+        "TECH": 25
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 2,
+        "DELAY": 172,
+        "JACK": 2,
+        "CHORD": 9,
+        "SCRATCH": 65
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 4142,
+        "2": 1689,
+        "3": 355,
+        "4": 50,
+        "5": 2
+      },
+      "multi_label_n": 97,
+      "multi_label_all_top2": 21
+    }
+  },
+  "development": {
+    "v52": {
+      "n": 4939,
+      "specialist": {
+        "NOTES": [
+          1446,
+          600,
+          987
+        ],
+        "DELAY": [
+          460,
+          347,
+          414
+        ],
+        "JACK": [
+          314,
+          10,
+          149
+        ],
+        "CHORD": [
+          0,
+          0,
+          0
+        ],
+        "SCRATCH": [
+          25,
+          18,
+          22
+        ]
+      },
+      "winners": {
+        "CHORD": 1664,
+        "DELAY": 1302,
+        "JACK": 241,
+        "NOTES": 1432,
+        "SCRATCH": 82,
+        "TECH": 218
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 2,
+        "DELAY": 120,
+        "JACK": 2,
+        "CHORD": 8,
+        "SCRATCH": 50
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 2729,
+        "2": 1725,
+        "3": 420,
+        "4": 60,
+        "5": 5
+      },
+      "multi_label_n": 81,
+      "multi_label_all_top2": 12
+    },
+    "candidate": {
+      "n": 4939,
+      "specialist": {
+        "NOTES": [
+          1446,
+          744,
+          1012
+        ],
+        "DELAY": [
+          460,
+          362,
+          420
+        ],
+        "JACK": [
+          314,
+          101,
+          197
+        ],
+        "CHORD": [
+          0,
+          0,
+          0
+        ],
+        "SCRATCH": [
+          25,
+          18,
+          23
+        ]
+      },
+      "winners": {
+        "CHORD": 1135,
+        "DELAY": 1276,
+        "JACK": 525,
+        "NOTES": 1831,
+        "SCRATCH": 151,
+        "TECH": 21
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 2,
+        "DELAY": 120,
+        "JACK": 2,
+        "CHORD": 8,
+        "SCRATCH": 50
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 3301,
+        "2": 1326,
+        "3": 271,
+        "4": 39,
+        "5": 2
+      },
+      "multi_label_n": 81,
+      "multi_label_all_top2": 16
+    }
+  },
+  "reserved": {
+    "v52": {
+      "n": 447,
+      "specialist": {
+        "NOTES": [
+          115,
+          57,
+          83
+        ],
+        "DELAY": [
+          51,
+          39,
+          49
+        ],
+        "JACK": [
+          16,
+          0,
+          8
+        ],
+        "CHORD": [
+          8,
+          8,
+          8
+        ],
+        "SCRATCH": [
+          3,
+          3,
+          3
+        ]
+      },
+      "winners": {
+        "CHORD": 120,
+        "DELAY": 121,
+        "JACK": 29,
+        "NOTES": 146,
+        "SCRATCH": 8,
+        "TECH": 23
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 0,
+        "DELAY": 20,
+        "JACK": 0,
+        "CHORD": 0,
+        "SCRATCH": 4
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 256,
+        "2": 153,
+        "3": 33,
+        "4": 5
+      },
+      "multi_label_n": 5,
+      "multi_label_all_top2": 3
+    },
+    "candidate": {
+      "n": 447,
+      "specialist": {
+        "NOTES": [
+          115,
+          66,
+          91
+        ],
+        "DELAY": [
+          51,
+          45,
+          50
+        ],
+        "JACK": [
+          16,
+          4,
+          12
+        ],
+        "CHORD": [
+          8,
+          8,
+          8
+        ],
+        "SCRATCH": [
+          3,
+          2,
+          3
+        ]
+      },
+      "winners": {
+        "CHORD": 75,
+        "DELAY": 124,
+        "JACK": 52,
+        "NOTES": 187,
+        "SCRATCH": 8,
+        "TECH": 1
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 0,
+        "DELAY": 20,
+        "JACK": 0,
+        "CHORD": 0,
+        "SCRATCH": 4
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 310,
+        "2": 100,
+        "3": 33,
+        "4": 4
+      },
+      "multi_label_n": 5,
+      "multi_label_all_top2": 3
+    }
+  },
+  "holdout": {
+    "v52": {
+      "n": 852,
+      "specialist": {
+        "NOTES": [
+          260,
+          95,
+          159
+        ],
+        "DELAY": [
+          80,
+          62,
+          77
+        ],
+        "JACK": [
+          56,
+          1,
+          24
+        ],
+        "CHORD": [
+          0,
+          0,
+          0
+        ],
+        "SCRATCH": [
+          4,
+          3,
+          3
+        ]
+      },
+      "winners": {
+        "CHORD": 337,
+        "DELAY": 226,
+        "JACK": 29,
+        "NOTES": 205,
+        "SCRATCH": 10,
+        "TECH": 45
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 0,
+        "DELAY": 32,
+        "JACK": 0,
+        "CHORD": 1,
+        "SCRATCH": 11
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 426,
+        "2": 329,
+        "3": 82,
+        "4": 12,
+        "5": 2,
+        "6": 1
+      },
+      "multi_label_n": 11,
+      "multi_label_all_top2": 2
+    },
+    "candidate": {
+      "n": 852,
+      "specialist": {
+        "NOTES": [
+          260,
+          119,
+          167
+        ],
+        "DELAY": [
+          80,
+          68,
+          75
+        ],
+        "JACK": [
+          56,
+          19,
+          38
+        ],
+        "CHORD": [
+          0,
+          0,
+          0
+        ],
+        "SCRATCH": [
+          4,
+          3,
+          3
+        ]
+      },
+      "winners": {
+        "CHORD": 229,
+        "DELAY": 235,
+        "JACK": 95,
+        "NOTES": 271,
+        "SCRATCH": 19,
+        "TECH": 3
+      },
+      "zeros": {
+        "NOTES": 0,
+        "TECH": 0,
+        "DELAY": 32,
+        "JACK": 0,
+        "CHORD": 1,
+        "SCRATCH": 11
+      },
+      "axes_within_80_percent_of_primary_peak": {
+        "1": 531,
+        "2": 263,
+        "3": 51,
+        "4": 7
+      },
+      "multi_label_n": 11,
+      "multi_label_all_top2": 2
+    }
+  },
+  "jack_only_registration": {
+    "v52": {
+      "CHORD": 244,
+      "DELAY": 44,
+      "JACK": 10,
+      "NOTES": 30,
+      "SCRATCH": 2,
+      "TECH": 20
+    },
+    "candidate": {
+      "CHORD": 125,
+      "DELAY": 60,
+      "JACK": 118,
+      "NOTES": 38,
+      "SCRATCH": 7,
+      "TECH": 2
+    }
+  },
+  "catalog_sha256": "758f90ba50044744d5d4ee0613125385b2b029119f57883176adb0f22f19a429"
+}
