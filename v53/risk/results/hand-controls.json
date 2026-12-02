@@ -1,0 +1,14 @@
+{
+  "same_count_same_timing": true,
+  "one_hand_more_work": true,
+  "sustained_reuse_more_work": true,
+  "shorter_release_higher_work": true,
+  "total_preserves_physical_work": true,
+  "total_preserves_default_simulation": true,
+  "low_total_increases_easy_required_capacity": true,
+  "low_total_increases_hard_required_capacity": true,
+  "same_misses_late_cost_more_easy": true,
+  "platter_outer_keys_add_work": true,
+  "mirror_swap_hands": true,
+  "no_scratch_device_invariant": true
+}

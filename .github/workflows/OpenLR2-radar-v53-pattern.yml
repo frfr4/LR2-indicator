@@ -1,8 +1,8 @@
-name: OpenLR2 v53 pattern candidate B for Windows and qualification
+name: OpenLR2 v53C hand pattern candidate for Windows and qualification
 on:
   push:
     branches: [radar-v53-recovery-20261202]
-    paths: ['.github/workflows/OpenLR2-radar-v53-pattern.yml', 'v53/research/native.patch', 'v53/research/*53.hpp', 'v53/research/install.py', 'v53/research/results/charts-v53.tsv.gz', 'v53/hand53.hpp']
+    paths: ['.github/workflows/OpenLR2-radar-v53-pattern.yml', 'v53/research/native.patch', 'v53/research/*53.hpp', 'v53/research/install.py', 'v53/hand53.hpp', 'v53/risk/native.patch', 'v53/risk/install.py', 'v53/risk/pattern*.hpp', 'v53/risk/hand_replay.cpp', 'v53/risk/Measure-HandRisk.ps1', 'v53/risk/results/charts-v53.tsv.gz']
   workflow_dispatch:
     inputs:
       revision:
@@ -265,7 +265,14 @@ jobs:
           python radar-payload/v52/install.py
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
       - name: Install the v53 chart-only pattern candidate
-        run: python pattern/v53/research/install.py .
+        shell: pwsh
+        run: |
+          python pattern/v53/risk/install.py .
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Add-Content CMakeLists.txt 'add_executable(OpenLR2HandRisk EXCLUDE_FROM_ALL pattern/v53/risk/hand_replay.cpp)'
+          Add-Content CMakeLists.txt 'target_compile_features(OpenLR2HandRisk PRIVATE cxx_std_17)'
+          Add-Content CMakeLists.txt 'target_compile_definitions(OpenLR2HandRisk PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)'
+          Add-Content CMakeLists.txt 'target_include_directories(OpenLR2HandRisk PRIVATE LR2/chart_radar)'
       - name: Verify reported chords, Stella and Walkure
         run: python radar-payload/v51/verify.py
       - name: Verify eight-axis maximum against Walkure anchors
@@ -320,9 +327,15 @@ jobs:
           Copy-Item radar-payload/v50/charts-v50.tsv stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/
           Copy-Item radar-payload/v51/charts-v51.tsv stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/
           Copy-Item radar-payload/v52/charts-v52.tsv stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/
-          python -c "import gzip,pathlib; p=pathlib.Path('pattern/v53/research/results/charts-v53.tsv.gz'); pathlib.Path('stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/charts-v53.tsv').write_bytes(gzip.decompress(p.read_bytes()))"
+          python -c "import gzip,pathlib; p=pathlib.Path('pattern/v53/risk/results/charts-v53.tsv.gz'); pathlib.Path('stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/charts-v53.tsv').write_bytes(gzip.decompress(p.read_bytes()))"
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          Copy-Item -LiteralPath pattern/v53/research/인수인계.TXT -Destination stage/인수인계.TXT -Force
+          cmake --build --preset windows-vs-x64-relwithdebinfo --target OpenLR2HandRisk
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Copy-Item ./out/windows-vs-x64/RelWithDebInfo/OpenLR2HandRisk.exe stage/
+          Copy-Item pattern/v53/risk/Measure-HandRisk.ps1 stage/
+          & ./stage/Measure-HandRisk.ps1 -Chart v40-source/tests/fixture.bms -Output hand-fixture.tsv
+          if ((Get-Content hand-fixture.tsv).Count -ne 9) { throw "hand replay scenario count" }
+          Copy-Item -LiteralPath pattern/v53/risk/인수인계.TXT -Destination stage/인수인계.TXT -Force
       - name: Verify actual v53 profiles and report every grade
         run: python radar-payload/v52/verify.py --charts stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/charts-v53.tsv --out v53-validation
       - name: Verify historical catalog compatibility
@@ -380,7 +393,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: OpenLR2_v53B_RenderChecks
+          name: OpenLR2_v53C_RenderChecks
           path: |
             native-frames/*.png
             native-frames/Log.txt
@@ -395,17 +408,17 @@ jobs:
           foreach ($name in @('charts-v47.tsv','selection-v47.tsv','clear-v43.tsv')) {
             if ((Get-Content "$radar/$name").Count -ne 6226) { throw "catalog count $name" }
           }
-          if ((Get-FileHash "$radar/charts-v53.tsv").Hash.ToLower() -ne "afa4c321f0412fefb2e1c13ce6500614ad2d4fd378d41c9ef1707f0ce7dfce7b") { throw "candidate catalog mismatch" }
+          if ((Get-FileHash "$radar/charts-v53.tsv").Hash.ToLower() -ne "b2212d4ed64677b62e97149b1531d64447c6ffcf78e3e4a57a6a350afbffd8bd") { throw "candidate catalog mismatch" }
           if (!(Test-Path 'stage/인수인계.TXT')) { throw "handoff missing" }
           if (!(Test-Path 'stage/OpenLR2_indicator Patched.exe')) { throw 'missing executable' }
       - uses: actions/upload-artifact@v4
         with:
-          name: OpenLR2_v53B_Windows_x64_candidate
+          name: OpenLR2_v53C_Windows_x64_candidate
           path: stage/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
-          name: OpenLR2_v53B_Validation
+          name: OpenLR2_v53C_Validation
           path: v53-validation/
           if-no-files-found: error
 
@@ -424,5 +437,5 @@ jobs:
           persist-credentials: false
       - name: Enforce original 31 per-grade targets on the candidate
         run: |
-          gzip -dc v53/research/results/charts-v53.tsv.gz > charts-v53.tsv
+          gzip -dc v53/risk/results/charts-v53.tsv.gz > charts-v53.tsv
           python baseline/v52/verify.py --charts charts-v53.tsv --qualify

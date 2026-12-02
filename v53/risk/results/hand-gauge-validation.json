@@ -1,0 +1,148 @@
+{
+  "keyboard": {
+    "counterfactuals": {
+      "all": {
+        "charts": 325,
+        "actual_easy_end_worse_1pp": 52,
+        "actual_hard_min_worse_1pp": 4,
+        "actual_hard_failed_default_survived": 2,
+        "actual_easy_failed_default_passed": 3
+      },
+      "outliers": {
+        "charts": 56,
+        "actual_easy_end_worse_1pp": 13,
+        "actual_hard_min_worse_1pp": 3,
+        "actual_hard_failed_default_survived": 2,
+        "actual_easy_failed_default_passed": 2
+      },
+      "controls": {
+        "charts": 56,
+        "actual_easy_end_worse_1pp": 8,
+        "actual_hard_min_worse_1pp": 0,
+        "actual_hard_failed_default_survived": 0,
+        "actual_easy_failed_default_passed": 1
+      }
+    },
+    "heldout": {
+      "easy": {
+        "training": 114,
+        "metrics": {
+          "baseline": {
+            "n": 32,
+            "mean_abs": 1.6634,
+            "median_abs": 1.3,
+            "p90_abs": 2.85
+          },
+          "fixed_hand": {
+            "n": 32,
+            "mean_abs": 1.6331,
+            "median_abs": 1.1926,
+            "p90_abs": 2.9006
+          },
+          "fixed_hand_plus_gauge": {
+            "n": 32,
+            "mean_abs": 1.6282,
+            "median_abs": 1.1736,
+            "p90_abs": 2.9499
+          }
+        }
+      },
+      "hard": {
+        "training": 123,
+        "metrics": {
+          "baseline": {
+            "n": 31,
+            "mean_abs": 1.6465,
+            "median_abs": 1.22,
+            "p90_abs": 2.7
+          },
+          "fixed_hand": {
+            "n": 31,
+            "mean_abs": 1.6497,
+            "median_abs": 1.2332,
+            "p90_abs": 2.9612
+          },
+          "fixed_hand_plus_gauge": {
+            "n": 31,
+            "mean_abs": 1.6513,
+            "median_abs": 1.2075,
+            "p90_abs": 2.914
+          }
+        }
+      }
+    }
+  },
+  "platter": {
+    "counterfactuals": {
+      "all": {
+        "charts": 325,
+        "actual_easy_end_worse_1pp": 48,
+        "actual_hard_min_worse_1pp": 4,
+        "actual_hard_failed_default_survived": 2,
+        "actual_easy_failed_default_passed": 7
+      },
+      "outliers": {
+        "charts": 56,
+        "actual_easy_end_worse_1pp": 12,
+        "actual_hard_min_worse_1pp": 3,
+        "actual_hard_failed_default_survived": 2,
+        "actual_easy_failed_default_passed": 2
+      },
+      "controls": {
+        "charts": 56,
+        "actual_easy_end_worse_1pp": 9,
+        "actual_hard_min_worse_1pp": 0,
+        "actual_hard_failed_default_survived": 0,
+        "actual_easy_failed_default_passed": 2
+      }
+    },
+    "heldout": {
+      "easy": {
+        "training": 114,
+        "metrics": {
+          "baseline": {
+            "n": 32,
+            "mean_abs": 1.6634,
+            "median_abs": 1.3,
+            "p90_abs": 2.85
+          },
+          "fixed_hand": {
+            "n": 32,
+            "mean_abs": 1.6497,
+            "median_abs": 1.1862,
+            "p90_abs": 2.9174
+          },
+          "fixed_hand_plus_gauge": {
+            "n": 32,
+            "mean_abs": 1.6437,
+            "median_abs": 1.1588,
+            "p90_abs": 2.9513
+          }
+        }
+      },
+      "hard": {
+        "training": 123,
+        "metrics": {
+          "baseline": {
+            "n": 31,
+            "mean_abs": 1.6465,
+            "median_abs": 1.22,
+            "p90_abs": 2.7
+          },
+          "fixed_hand": {
+            "n": 31,
+            "mean_abs": 1.6413,
+            "median_abs": 1.1775,
+            "p90_abs": 2.9521
+          },
+          "fixed_hand_plus_gauge": {
+            "n": 31,
+            "mean_abs": 1.6391,
+            "median_abs": 1.1392,
+            "p90_abs": 2.9246
+          }
+        }
+      }
+    }
+  }
+}
