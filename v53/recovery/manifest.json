@@ -1,0 +1,256 @@
+{
+  "source_commit": "280c48524b6512058c568a792d2f4fa77b6fdf5f",
+  "windows_candidate_commit": "ffbb09c0773a6a8c4cd2bdf2dc37091a458d31a2",
+  "charts": 6238,
+  "features": 365,
+  "missing": 0,
+  "recovery_zip": {
+    "name": "OpenLR2_v53_Recovery_20261202.zip",
+    "sha256": "1f6aff0e3b38174910ae8d8a04a4fd6654e9ec451a1869b7513db15a3d54f315",
+    "bytes": 66871579,
+    "entries": 159,
+    "local_download_only": true
+  },
+  "artifacts": [
+    {
+      "run_id": 46112840428,
+      "id": 15250122391,
+      "name": "OpenLR2_v51_Windows_x64",
+      "digest": "sha256:d7857c5d1f7ccf9c387d1ef552da449129192b141490580bdefd10d24e340efa",
+      "expires_at": "2027-02-26T05:36:03Z",
+      "size_in_bytes": 9385974
+    },
+    {
+      "run_id": 46120545009,
+      "id": 15254016736,
+      "name": "OpenLR2_v52_Windows_x64_candidate",
+      "digest": "sha256:0dacf33ccf12021e33063cdc8631668287ef596388b4620266e089ad9f93ea8e",
+      "expires_at": "2027-02-26T07:17:52Z",
+      "size_in_bytes": 10254183
+    },
+    {
+      "run_id": 46120545009,
+      "id": 15253583001,
+      "name": "OpenLR2_v52_Validation",
+      "digest": "sha256:63913aeb22d1b623fbd678d92f6ed527c1e6d336e59ddf1ac178cff21817b3e7",
+      "expires_at": "2027-02-26T07:17:52Z",
+      "size_in_bytes": 71750
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15580375158,
+      "name": "v53-physical-training-0",
+      "digest": "sha256:f21ff38a5330ad50f332beb7f9b67b990670c691ea00e0fe20f4dbc20a556717",
+      "expires_at": "2026-12-04T07:09:35Z",
+      "size_in_bytes": 1314373
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15580360183,
+      "name": "v53-physical-training-6",
+      "digest": "sha256:9c34d5e434564152c174b2dbda830dab86014fa587fb6c5a45fa06f36761d889",
+      "expires_at": "2026-12-04T07:09:43Z",
+      "size_in_bytes": 1302403
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15579995151,
+      "name": "v53-physical-training-2",
+      "digest": "sha256:25b3ec1d96c9df918f157bb2855c43f29b3ff0bafc6ed6bc5924ae408f0a5686",
+      "expires_at": "2026-12-04T07:09:32Z",
+      "size_in_bytes": 1195623
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15579976306,
+      "name": "v53-physical-measure-1",
+      "digest": "sha256:3f384bd6f0dcac57ce1208099009aaff8099230d5edd42054e8486bd9340adce",
+      "expires_at": "2026-12-04T07:09:36Z",
+      "size_in_bytes": 1173059
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15579766294,
+      "name": "v53-physical-training-7",
+      "digest": "sha256:d10dabbd9845771cb84f730a944136642de9bf988a6a4cc0dc646c387e578bff",
+      "expires_at": "2026-12-04T07:09:36Z",
+      "size_in_bytes": 1288705
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15579743252,
+      "name": "v53-physical-training-5",
+      "digest": "sha256:de046ffc9d4e97cffc01e4a92b376447d212f7a1381579eff1ceb17a88e8118f",
+      "expires_at": "2026-12-04T07:09:35Z",
+      "size_in_bytes": 1187446
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15579731539,
+      "name": "v53-physical-training-1",
+      "digest": "sha256:a3402e1f663a309c49ed4242fd241acc3de32c3a803cf7f79cdefe4601e638b0",
+      "expires_at": "2026-12-04T07:09:46Z",
+      "size_in_bytes": 1336572
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15579663731,
+      "name": "v53-physical-measure-0",
+      "digest": "sha256:eed480c04b7a1ff4c7c381265968a73cb05758718bfd0b419fb67255cc5fea62",
+      "expires_at": "2026-12-04T07:10:06Z",
+      "size_in_bytes": 1217311
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15579092769,
+      "name": "v53-physical-training-3",
+      "digest": "sha256:2c8489fe87abf595fa759a43e6f1a6b61573248f89599a0518f1dc089c9a404c",
+      "expires_at": "2026-12-04T07:09:37Z",
+      "size_in_bytes": 1215539
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15578978466,
+      "name": "v53-physical-training-4",
+      "digest": "sha256:540a5dc4ad5c1885e9c4e6a57f6dc70d68ca345903c42c938a45cae8bb71c717",
+      "expires_at": "2026-12-04T07:09:36Z",
+      "size_in_bytes": 1392934
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15578628493,
+      "name": "v53-physical-measure-2",
+      "digest": "sha256:20bed460a52e94e2358187a2bba432fa55c86758dda58e2060157d6cf8e7c473",
+      "expires_at": "2026-12-04T07:09:43Z",
+      "size_in_bytes": 1228129
+    },
+    {
+      "run_id": 46830327788,
+      "id": 15578574550,
+      "name": "v53-physical-measure-3",
+      "digest": "sha256:7566f3d4907f00b036581a2467b68878ea9413436595a4389bf1099f5f35894d",
+      "expires_at": "2026-12-04T07:09:36Z",
+      "size_in_bytes": 1283005
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15581170059,
+      "name": "v53-titles-training-2",
+      "digest": "sha256:3f923c99b76930c6a9b3c35bbaf484743c026eb35fa18392726a872473435a8a",
+      "expires_at": "2026-12-04T07:22:05Z",
+      "size_in_bytes": 19742
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15581130466,
+      "name": "v53-titles-training-4",
+      "digest": "sha256:a7385a9bd4372c424171f3e00158800ccf251992f8c0f91c64fbdcf2b0780ddf",
+      "expires_at": "2026-12-04T07:22:07Z",
+      "size_in_bytes": 21828
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15581020923,
+      "name": "v53-titles-measure-0",
+      "digest": "sha256:d31d8673378bfa205b096c805c8c56b1d72c6dbbf94fd2c8cebd271c593016ef",
+      "expires_at": "2026-12-04T07:22:29Z",
+      "size_in_bytes": 17204
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15580812414,
+      "name": "v53-titles-measure-2",
+      "digest": "sha256:bb028c0d4719578093084c6ddd9aa8e1d7b99c443c0db0e4dfa5d31bbc23f938",
+      "expires_at": "2026-12-04T07:22:09Z",
+      "size_in_bytes": 16754
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15580807284,
+      "name": "v53-titles-training-6",
+      "digest": "sha256:db616077891625e34a9d83ab57f66c4ca5cbcd54be439c4756f3169c1d7d4cef",
+      "expires_at": "2026-12-04T07:22:15Z",
+      "size_in_bytes": 19248
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15580601378,
+      "name": "v53-titles-training-5",
+      "digest": "sha256:3a53e0ea85cfc2c0d7b9f1da8753205ac80adb38f1b9dfd2a9e8f8e84c8aeb5b",
+      "expires_at": "2026-12-04T07:22:13Z",
+      "size_in_bytes": 19641
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15580386618,
+      "name": "v53-titles-training-3",
+      "digest": "sha256:f2188dc672a346548853c4b424e2e61f7d5110ad32cff79667179e778b63d78d",
+      "expires_at": "2026-12-04T07:22:08Z",
+      "size_in_bytes": 20896
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15579902395,
+      "name": "v53-titles-measure-1",
+      "digest": "sha256:a846e97290f2f9b68eed9ff99b5d892ec886ece7326a392dfd342adf11afd14d",
+      "expires_at": "2026-12-04T07:22:14Z",
+      "size_in_bytes": 15941
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15579683343,
+      "name": "v53-titles-training-1",
+      "digest": "sha256:4242a7dd14cd98d991599654ada2d5699ba9f87bc716fe1711b58a7d63d09d5e",
+      "expires_at": "2026-12-04T07:22:03Z",
+      "size_in_bytes": 22463
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15579653509,
+      "name": "v53-titles-training-7",
+      "digest": "sha256:9f07103f2f54ee29afd06f6183450bb75b4fa0e55e39df6e0635e2fe189bfcc5",
+      "expires_at": "2026-12-04T07:22:05Z",
+      "size_in_bytes": 21042
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15579409095,
+      "name": "v53-titles-measure-3",
+      "digest": "sha256:e53b33612689fcbdf2adc83dc8c29ba64cddcb01b02e316d0cad9c404447b271",
+      "expires_at": "2026-12-04T07:22:11Z",
+      "size_in_bytes": 15721
+    },
+    {
+      "run_id": 46832017010,
+      "id": 15579104285,
+      "name": "v53-titles-training-0",
+      "digest": "sha256:79282dfbbdbd75558436398863e84c0a02c015ce10768ce1aced27102d332271",
+      "expires_at": "2026-12-04T07:22:02Z",
+      "size_in_bytes": 21396
+    },
+    {
+      "run_id": 46828006766,
+      "id": 15579390033,
+      "name": "v53-primary-membership",
+      "digest": "sha256:a5bf2396dc82b343178d034e6ef75468579a327def643bdf66ee8a2e57c91578",
+      "expires_at": "2027-03-02T06:52:04Z",
+      "size_in_bytes": 126761
+    },
+    {
+      "run_id": 46822610397,
+      "id": 15576685952,
+      "name": "radar-v53-source",
+      "digest": "sha256:5f5071e296ab6298787920a3fa6183d7b48bd5f32615f47ce918755ad231af25",
+      "expires_at": "2026-12-05T06:10:54Z",
+      "size_in_bytes": 3177637
+    },
+    {
+      "run_id": 46822976466,
+      "id": 15576352078,
+      "name": "family-difference",
+      "digest": "sha256:8b62bf81efa36ed90ffa3e91e22c62e2eebadbb076b44ce893c60fb0d4f42103",
+      "expires_at": "2027-03-02T06:13:32Z",
+      "size_in_bytes": 1581
+    }
+  ]
+}
