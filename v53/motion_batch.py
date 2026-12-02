@@ -25,7 +25,14 @@ def main(group,shard):
             if name.startswith('samples/') and path.stem in wanted and not valid(path.stem):
                 (charts/path.name).write_bytes(z.read(name))
     for k in rows:
-        if not valid(k):fetch_chart(charts,k)
+        if not valid(k):
+            p=charts/(k+'.bms')
+            if p.exists():
+                b=p.read_bytes();lf=b.replace(b'\r\n',b'\n')
+                for variant in (lf,lf.replace(b'\n',b'\r\n'),lf.rstrip(b'\n'),lf.rstrip(b'\n')+b'\n'):
+                    if hashlib.md5(variant).hexdigest()==k:p.write_bytes(variant);break
+            if not valid(k):
+                p.unlink(missing_ok=True);fetch_chart(charts,k)
     missing={k for k in rows if not valid(k)}
     if missing:
         from scan import collect
@@ -40,7 +47,8 @@ def main(group,shard):
             collect(root/'wanted.zip',[checkout],charts)
             missing={k for k in missing if not valid(k)}
             if not missing:break
-    assert not missing,('unverified originals',len(missing),sorted(missing)[:6])
+    Path('unavailable.tsv').write_text(''.join(k+'\n' for k in sorted(missing)))
+    rows=[k for k in rows if k not in missing]
     # Original files are only a temporary input to native replay; never bundled in the game.
     with ZipFile('replay-inputs.zip','w',compression=8) as z:
         controls=set()

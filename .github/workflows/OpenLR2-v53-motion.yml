@@ -68,5 +68,6 @@ jobs:
           name: v53-evidence-${{ matrix.group }}-${{ matrix.shard }}
           retention-days: 2
           path: |
+            unavailable.tsv
             motions.tsv
             replay-inputs.zip
