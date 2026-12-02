@@ -1,0 +1,38 @@
+name: Export pinned radar sources and chart calibration references
+on:
+  push:
+    branches: [radar-v52-agreement]
+    paths: ['.github/workflows/OpenLR2-v53-source.yml','v53/restore.py']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ffbb09c0773a6a8c4cd2bdf2dc37091a458d31a2
+          path: candidate
+          sparse-checkout: v52
+          persist-credentials: false
+      - name: Stage native headers and labeled cohort
+        shell: python
+        run: |
+          import sys,shutil
+          from pathlib import Path
+          sys.path.insert(0,'v53')
+          from restore import restore
+          hdr=restore()
+          out=Path('bundle');out.mkdir()
+          shutil.copytree(hdr,out/'native')
+          for location in ['RadarV40.zip','v51/screens.tsv','v51/st12.tsv','v50/controls.tsv','v43/clear-v43.tsv']:
+              dest=out/location;dest.parent.mkdir(exist_ok=True);shutil.copyfile(location,dest)
+          shutil.copytree('candidate/v52',out/'v52')
+      - uses: actions/upload-artifact@v4
+        with:
+          name: radar-v53-source
+          path: bundle/
+          retention-days: 3
