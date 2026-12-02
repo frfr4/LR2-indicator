@@ -1,4 +1,5 @@
 #pragma once
+#include "pattern50.hpp"
 #include <algorithm>
 #include <array>
 #include <cmath>
@@ -16,7 +17,7 @@ enum Summary { Max1, Max4, Max12, Top10, Dose, Q95, Summaries };
 struct Motion {
     std::array<std::array<double,Summaries>,Channels> signal{};
     std::array<double,Channels> fourStart{};
-    double length=0.;
+    double length=0.,unclassified=0.;
 };
 inline int countKeys(unsigned mask) {
     int n=0;
@@ -55,6 +56,48 @@ inline void summarizeMotion(const std::vector<MotionRow>& bins,Motion& out) {
             out.signal[j][Q95]=v[size_t(.95*(v.size()-1))];
         }
     }
+}
+// Irregular onsets compete for TECH only after the identifiable key demand
+// has been accounted for. Evaluate the evidence at the same onset, so a jack
+// section cannot suppress genuine unresolved coordination in a later section.
+template<class Frames> double residualTechnical(const Frames& frames) {
+    std::vector<v50::Hit> hits;
+    for(const auto& f:frames)if(f.keys)
+        hits.push_back({f.t,f.beat,hits.empty()?1.:std::max(.001,f.t-hits.back().t),
+                        unsigned(f.keys)&127u,unsigned(f.holds)&127u});
+    if(hits.size()<3)return 0.;
+    const auto learned=v50::repeatedMotifs(hits);
+    std::vector<v47::PressureRow> bins(size_t(hits.back().t/v47::motorStep)+1);
+    v51::GripLine grips;
+    std::array<double,7> last,previous;last.fill(-100.);previous.fill(-200.);
+    for(size_t i=0;i<hits.size();++i) {
+        const auto& h=hits[i];const auto contact=grips.strike({h.t,h.keys});
+        const double candidate=v50::technicalEffort(hits,i,learned[i]);
+        double repeated=0.;
+        for(int k=0;k<7;++k)if(h.keys&(1u<<k)) {
+            const double gap=h.t-last[k],old=last[k]-previous[k];
+            const double regular=v47::ramp(1.-std::abs(std::log2(std::max(.001,old)/std::max(.001,gap)))/.85);
+            repeated+=v47::ramp(v50::rehit(gap))*(.4+.6*regular*v47::urgency(old,.27,.12));
+            previous[k]=last[k];last[k]=h.t;
+        }
+        if(candidate<=0.)continue;
+        const double width=countKeys(h.keys);
+        const double grip=1.-std::exp(-1.4*contact.pressure);
+        const double split=v47::ramp(v50::splitEffort(hits,i));
+        const auto& b=hits[i-1];const auto& a=hits[i-2];
+        const bool allSingle=(countKeys(a.keys)+countKeys(b.keys)+width)==3.;
+        const bool samePulse=std::abs(std::log2(h.gap/b.gap))<.18;
+        const double stream=allSingle && samePulse && !(h.keys&b.keys) ? 1.:0.;
+        const double explained=std::max({grip,split,repeated/width,stream});
+        auto& bin=bins[size_t(h.t/v47::motorStep)];
+        bin[0]+=candidate;bin[1]+=candidate*(1.-explained);
+    }
+    const auto dose=[&](int axis) {
+        const auto a=v47::summarizeMotor(bins,axis);
+        return .18*a[0]+.5*a[1]+.32*a[2];
+    };
+    const double total=dose(0);
+    return total>0.?std::clamp(dose(1)/total,0.,1.):0.;
 }
 template<class Frames,class Notes>
 Motion measureMotion(const Frames& frames,const Notes& notes) {
@@ -126,6 +169,6 @@ Motion measureMotion(const Frames& frames,const Notes& notes) {
         for(auto f=first;f!=frames.end() && f->t<=end;++f)
             bins[std::min(bins.size()-1,size_t(f->t/binSeconds))][ScratchHold]+=countKeys(f->keys);
     }
-    summarizeMotion(bins,out);return out;
+    summarizeMotion(bins,out);out.unclassified=residualTechnical(frames);return out;
 }
 }
