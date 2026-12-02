@@ -32,6 +32,8 @@ python v53/risk/install.py restore/native
 c++ -std=c++17 -O2 -Irestore/native/LR2/chart_radar v53/risk/hand_replay.cpp -o hand_replay
 ./hand_replay inputs/*.bms > out/hand-layouts.tsv
 python v53/risk/controls.py ./hand_replay out
+c++ -std=c++17 -O2 -Irestore/native/LR2/chart_radar v53/human/hand_windows.cpp -o hand_windows
+python v53/risk/preserve_windows.py ./hand_windows inputs
 python v53/risk/direct_study.py out/hand-layouts.tsv out
 c++ -std=c++17 -O2 -Irestore/native/LR2/chart_radar v52/replay_one.cpp -lsqlite3 -o game_replay
 python v53/risk/game_controls.py ./game_replay out

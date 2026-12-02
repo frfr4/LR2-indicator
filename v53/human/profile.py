@@ -86,7 +86,7 @@ def hand_context(ids, path=None, exe=None):
             result = subprocess.run([str(exe.resolve()),str(copy)],capture_output=True,text=True,check=True)
             fixed_hands(csv.DictReader(io.StringIO(result.stdout),delimiter="\t"),peaks,wanted)
     else:
-        for name in ("archived-hand-windows.tsv.gz","extra-hand-windows.tsv.gz"):
+        for name in ("archived-hand-windows.tsv.gz","extra-hand-windows.tsv.gz","risk-hand-windows.tsv.gz"):
             with gzip.open(HERE/"results"/name,"rt",encoding="utf8") as data:
                 fixed_hands(csv.DictReader(data,delimiter="\t"),peaks,wanted)
     if any(set(layouts)!={"left","right"} for layouts in peaks.values()):
