@@ -1,0 +1,60 @@
+{
+  "oj5_hard_p90": 27.448999999999998,
+  "observed_1000_all": 1888,
+  "observed_1000_official": 1112,
+  "public_1000_all": 1110,
+  "observed_1000_missing_official": 776,
+  "source_scope": "Archived distinct players. Public scores are a separate dated snapshot.",
+  "populations": {
+    "observed_1000": {
+      "n": 1090,
+      "median_absolute": 19.57,
+      "p90_absolute": 73.3,
+      "beyond_50": 230,
+      "beyond_100": 56,
+      "over_100": 16,
+      "under_100": 40
+    },
+    "public_1000": {
+      "n": 1043,
+      "median_absolute": 19.8,
+      "p90_absolute": 73.47,
+      "beyond_50": 223,
+      "beyond_100": 54,
+      "over_100": 15,
+      "under_100": 39
+    },
+    "both_1000": {
+      "n": 1043,
+      "median_absolute": 19.8,
+      "p90_absolute": 73.47,
+      "beyond_50": 223,
+      "beyond_100": 54,
+      "over_100": 15,
+      "under_100": 39
+    },
+    "all_3_26": {
+      "n": 1176,
+      "median_absolute": 18.53,
+      "p90_absolute": 71.46,
+      "beyond_50": 233,
+      "beyond_100": 56,
+      "over_100": 16,
+      "under_100": 40
+    },
+    "qualified_legacy_holdout": {
+      "n": 210,
+      "median_absolute": 23.05,
+      "p90_absolute": 76.38,
+      "beyond_50": 58,
+      "beyond_100": 12,
+      "over_100": 4,
+      "under_100": 8
+    }
+  },
+  "outside_index": {
+    "cautious_with_official": 14,
+    "cautious_without_official": 10,
+    "unranked_oj5": 2
+  }
+}

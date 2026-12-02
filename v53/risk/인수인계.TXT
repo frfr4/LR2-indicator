@@ -1,0 +1,6 @@
+리커맨드 고표본 이탈 및 손 실수/TOTAL 연구, 2026-12-02 23:17 KST
+현 Windows 기준은 v53/builds의 v53B. 앞서 저장한 v53/human의 220개 고정손 자료와 6,238개 동작 실측을 우선 사용한다.
+v53/risk/results/source-artifacts.json에 12개 gauge 측정 원본 artifact ID, run 및 sha256을 보존했다. 각 ZIP의 features.tsv를 <name>.tsv로 두면 input_tables.py로 준비할 수 있다. 마지막 phase는 WORKLOG.md에 추가한다.
+python v53/risk/input_tables.py <기존 v52 측정 폴더> <ranking_bms.csv> <observations.zip> <walkure-entries.json> v53/risk/results
+python v53/risk/audit.py v53/risk/results
+results/chart-inputs.tsv.gz와 chart-support.tsv.gz가 있으므로 이후 원본 재수집은 필요 없다. audit-6238.tsv.gz는 전수, high-support-outliers.tsv는 실제 1천명 이상이며 기준 이탈 100점 초과인 56개다. 양성/음성·보류 조건을 audit.json과 같이 본다.

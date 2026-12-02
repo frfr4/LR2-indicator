@@ -1,0 +1,74 @@
+[
+  {
+    "name": "v52-measure-0",
+    "id": 15252621021,
+    "digest": "sha256:87961afb38e435453e80a90dc4c787ef24db21289a58585b1339ab75a3e09db6",
+    "run": 46117599981
+  },
+  {
+    "name": "v52-measure-1",
+    "id": 15252625836,
+    "digest": "sha256:a14e7b3930b6484d48a95a4a8a9efa618761d3a45be4617acc60780f1ed7e6d5",
+    "run": 46117599981
+  },
+  {
+    "name": "v52-measure-2",
+    "id": 15251932798,
+    "digest": "sha256:e4547c9366f523a5f1f0305481de86b17f46545d7347a17b9700f52bd224872c",
+    "run": 46117599981
+  },
+  {
+    "name": "v52-measure-3",
+    "id": 15252233473,
+    "digest": "sha256:f63a3efb4400d30fb1df73fa7997ee003fc96c0c79e7956a696bbcd11935faab",
+    "run": 46117599981
+  },
+  {
+    "name": "v52-training-0",
+    "id": 15252147968,
+    "digest": "sha256:53de1572a0eb83e107b874d91af2e8e303ba36c8cc3a0c1215facb8603f10ddb",
+    "run": 46117600041
+  },
+  {
+    "name": "v52-training-1",
+    "id": 15252357577,
+    "digest": "sha256:3cca7159a86f6c904bfe3114324133f171269d5b34834fe9528fb9872799af48",
+    "run": 46117600041
+  },
+  {
+    "name": "v52-training-2",
+    "id": 15252965262,
+    "digest": "sha256:ca823361964524bcd4f54bea2cba190b1116ae249426a25ef73984f531e95bc6",
+    "run": 46117600041
+  },
+  {
+    "name": "v52-training-3",
+    "id": 15252572035,
+    "digest": "sha256:5310bf0e18e41e5f77ad1815b462edf5b8e2d41efdbe36fa94444bd2638a35c3",
+    "run": 46117600041
+  },
+  {
+    "name": "v52-training-4",
+    "id": 15252088363,
+    "digest": "sha256:31ae901e791bc531c240a260e1f556511f0a0517b1d703104bb1af8d7c8eec78",
+    "run": 46117600041
+  },
+  {
+    "name": "v52-training-5",
+    "id": 15251903523,
+    "digest": "sha256:cbf3913b4476a9a321b92af3ff3ef902c6b528a0232a808c77c29ee9104b05f9",
+    "run": 46117600041
+  },
+  {
+    "name": "v52-training-6",
+    "id": 15251823607,
+    "digest": "sha256:86dff98597f54a3e683b06c40fc49cb52ff0a9477e7499ce33c08f4048ee734a",
+    "run": 46117600041
+  },
+  {
+    "name": "v52-training-7",
+    "id": 15252945421,
+    "digest": "sha256:15c591e5f24e547074c9609713b574bfd9a9105e9298bb1055d6419322ff2324",
+    "run": 46117600041
+  }
+]
