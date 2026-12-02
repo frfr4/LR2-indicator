@@ -1,12 +1,11 @@
-2026-12-02 — v53 패턴 후보 A / 연구용 C++17
-기준 커밋 c82639e6ddea6c814284e454a55b2c1c0dfc538b. 데이터와 곡군 분할은 v53/research/cohort.py로 검증한다.
-개발군과 기존 8개 CHORD 회귀 사례로 후보식을 정했다. 신규 홀드아웃 결과를 보기 전 pattern53.hpp를 고정한다. 기존 v52의 6주축 최고점을 유지하고 그 안에서만 부담을 재배분한다. 이 단계에서 EASY/HARD·STAMINA·SOF-LAN과 절대 눈금은 기존 값이다. 후보는 게임에 설치하지 않았다.
-빌드: c++ -O2 -std=c++17 v53/research/replay_table.cpp -o /tmp/replay53
-입력: 행마다 MD5, 기존 detailOrder 8개 점수, 같은 MD5의 motions.tsv 수치 365개. 출력: MD5·새 8축.
-다음은 고정 후보의 신규 홀드아웃, 합성·실제 BMS 직계산, 복합축 및 스케일 전체의 독립 점검이다. 순위는 전문표 약한 양성 기준이다. 상세 실패 및 후속 상태는 WORKLOG.md를 확인한다.
+OpenLR2 v53B / Windows x64 패턴 분류 시험 후보 / 2026-12-02
+이 빌드는 NOTES·JACK·CHORD·DELAY·SCRATCH 구분을 점검하는 후보이다. 31등급 절대 난이도 합격과 EASY/HARD 허용 오차 달성은 미완료다. Windows 산출물 생성 여부와 전체 검증 결과는 같은 브랜치 WORKLOG.md 최신 항목에서 확인한다.
 
-Windows x64 후보 A 빌드용 인수인계
-목적은 패턴 점검이다. 공개 배포 승인은 보류 중이며 전체 31등급 합격 기준에 미달한다. 기존 게임을 종료한 후 후보 패키지를 사용하는 경우 ZIP의 상대 경로를 유지한다. WMIX 축/격자 및 게이지 표시 소스는 v52 기준이다.
-후보식 고정 커밋 1f1b136f44557804e9b0a0271e5c0e774034ef20. 내장 charts-v53.tsv SHA-256 758f90ba50044744d5d4ee0613125385b2b029119f57883176adb0f22f19a429. 7키 재계산과 캐시용 radar_v53a_chart 사용. 다른 키 모드의 v52 캐시를 읽는다.
-새 곡군 852차분의 JACK 등록 56개 중 1위 1→19, 상위 2위 24→38. NOTES 1위 95→119, DELAY 1위 62→68이나 DELAY 상위 2위는 77→75다. SCRATCH 신규 검증은 4개, CHORD 독립 라벨은 0개다. 여러 축이 근접한 차분도 줄어 후보로만 평가한다. 공개 원본 BMS 36개에서 직접 C++ 계산, SQLite 재개 및 전수표 대조를 완료했다. 각 축과 EASY/HARD의 최대 차이는 0.00이다.
-연구 재현: python v53/research/evaluate.py <출력 디렉터리>. 원본 36개 입력 목록 및 측정은 results/native-cases.tsv, 분류 결과는 results/pattern-summary.json. 고정 v52 verify.py --charts <출력>/charts-v53.tsv --qualify 결과 발광 552/1006, Overjoy 135/226. 전체 3~26 절대 눈금 재보정과 램프 허용 오차 달성은 미완료다. 최신 실험과 Windows 빌드/검사 결과는 브랜치 WORKLOG.md의 마지막 항목에 누적한다.
+Windows ZIP의 폴더 구조를 유지해 기존 OpenLR2 폴더에 풀고 OpenLR2_indicator Patched.exe로 실행한다. 선곡 화면의 WMIX FHD 디자인은 v52 기준이다. MD5 내장표와 미등록 7키 채보의 C++ 계산은 같은 식이다. 로컬 7키 캐시는 radar_v53b_chart를 사용한다. 이전 버전의 다른 키 모드 캐시는 유지한다.
+
+복구 브랜치 radar-v53-recovery-20261202의 6,238 × 365 자료에서 이어갔다. SHA-256 목록은 v53/recovery/data/SHA256SUMS.txt. 이전 후보 A 고정 1f1b136f, 검증 81279332. A는 미사용 852차분에서 JACK 등록 56개의 1위 1→19, 상위 2위 24→38이었으나 4행짜리 변화 그립에서 속도가 오를 때 CHORD가 떨어졌다. B는 4초 창의 실제 관측 길이로 보간하고, 확인된 보조 축 부담을 일부 유지한다. 문제가 된 CHORD는 3단계 타속에서 73.72→99.63→107.05로 증가했다. B의 852차분 숫자는 이미 열어 본 집단에서의 재검사다.
+
+B에서 전문표 JACK 386개의 1위 11→124, 상위 2위 181→239. NOTES 1위 752→929, DELAY 448→475, SCRATCH 24→23. 기존 CHORD 8개에서 8/8 유지. 별도 CHORD 정답은 없다. 다중 라벨 두 축이 상위 2위인 경우 17/97→20/97. 6주축 최고점의 80% 이상인 축이 2개 이상인 차분은 v52 2,827개, A 2,096개, B 2,344개. TECH에 독립 정답이 없어 1위 286→25의 정확도는 확정할 수 없다.
+STAMINA, SOF-LAN, 여섯 주축·여덟 축 최고점, EASY/HARD는 6,238개에서 기존 값이다. OJ7/8 회귀 기준과 기존 CHORD·st12 회귀 검사를 통과했으나 31등급 예측 동시 적중은 발광 552/1006, OJ 135/226이다. 실제 BMS 36개에서 C++ 계산과 SQLite 재개·내장표 대조, 8축 및 램프 최대 차이 0.00이다.
+내장 charts-v53.tsv SHA-256 afa4c321f0412fefb2e1c13ce6500614ad2d4fd378d41c9ef1707f0ce7dfce7b. 원본 36개 ID와 결과는 v53/research/results/native-cases.tsv(열 순서 MD5, 8축, EASY, HARD, 평균밀도, 표시 최대밀도, 실측 1초 건반, 실측 1초 전체). 전수 결과 재현: python v53/research/evaluate.py <출력 디렉터리>. 고정 v52 소스 ffbb09c0773a6a8c4cd2bdf2dc37091a458d31a2에 v53/research/install.py를 적용한다. Windows 및 패키지 검사는 .github/workflows/OpenLR2-radar-v53-pattern.yml 참조.
+주요 다음 작업은 리커맨드 3~26 전체의 연속 스케일과 채보별 오차다. 구간별 공식 램프 난도, 채보 추정 램프, 등록 등급, 실제 기록을 분리해 해석한다. 절대 목표 숫자가 없는 구간에는 임의 합격선을 주지 않는다. 실험과 미해결은 WORKLOG.md 및 v53/research/results/에 누적한다.

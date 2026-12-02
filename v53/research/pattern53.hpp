@@ -12,7 +12,7 @@ constexpr std::array<int,6> primary{Notes,Tech,Delay,Jack,Chord,Scratch};
 
 struct Evidence {
     double keys, fresh, changes, scratch, scratchRepeat, platterTogether, scratchHold;
-    double mini, coupled, residual, split, distributed, repeated;
+    double mini, coupled, residual, split, distributed, repeated, keySpan;
 };
 
 inline double sustainedRate(double four, double upperTenth, double twelve) {
@@ -46,9 +46,25 @@ inline Axes attribute(const Axes& original, const Evidence& e) {
         before = std::max(before, original[axis]);
         after = std::max(after, scores[axis]);
     }
-    if (after > 0.)
-        for (int axis : primary)
-            scores[axis] = std::round(100.*(scores[axis]/after)*before)/100.;
+    // A four-second motion summary needs a full window for full influence.
+    // A verified secondary demand can keep part of its previous magnitude
+    // when normalization around a new winner would otherwise erase it.
+    const double window = std::clamp(e.keySpan/4., 0., 1.);
+    const double support = window*window*(3.-2.*window);
+    const std::array<double,8> secondary{fresh, 0., splitFraction, mini/(mini+.23),
+        confirmed/(confirmed+.55*.55), 0., platter/(platter+.32), 0.};
+    if (after > 0.) {
+        for (int axis : primary) {
+            const double candidate = (scores[axis]/after)*before;
+            const double retained = .65*secondary[axis]*std::max(0.,original[axis]-candidate);
+            scores[axis] = original[axis] + support*(candidate+retained-original[axis]);
+        }
+        // Blending an incomplete window can temporarily lower both winners.
+        // Preserve the original unit for this classification-only experiment.
+        double peak = 0.;
+        for (int axis : primary) peak=std::max(peak,scores[axis]);
+        for (int axis : primary) scores[axis]=std::round(100.*(scores[axis]/peak)*before)/100.;
+    }
     return scores;
 }
 }

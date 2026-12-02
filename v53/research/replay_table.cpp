@@ -19,7 +19,7 @@ int main() {
             return sustainedRate(m[at+1], m[at+3], m[at+2]);
         };
         const Evidence e{rate(0), rate(4), rate(3), rate(6), rate(7), rate(9), rate(11),
-            .50*m[107]+.35*m[110]+.15*m[108], m[116], m[105], m[10], m[16], m[17]};
+            .50*m[107]+.35*m[110]+.15*m[108], m[116], m[105], m[10], m[16], m[17], m[20]};
         std::cout << key;
         for (double s : attribute(original,e)) std::cout << '\t' << s;
         std::cout << '\n';
