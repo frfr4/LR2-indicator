@@ -17,7 +17,7 @@ enum Summary { Max1, Max4, Max12, Top10, Dose, Q95, Summaries };
 struct Motion {
     std::array<std::array<double,Summaries>,Channels> signal{};
     std::array<double,Channels> fourStart{};
-    double length=0.,unclassified=0.;
+    double length=0.,unclassified=0.,coupled=0.;
 };
 inline int countKeys(unsigned mask) {
     int n=0;
@@ -60,7 +60,7 @@ inline void summarizeMotion(const std::vector<MotionRow>& bins,Motion& out) {
 // Irregular onsets compete for TECH only after the identifiable key demand
 // has been accounted for. Evaluate the evidence at the same onset, so a jack
 // section cannot suppress genuine unresolved coordination in a later section.
-template<class Frames> double residualTechnical(const Frames& frames) {
+template<class Frames> double residualTechnical(const Frames& frames,double& coupled) {
     std::vector<v50::Hit> hits;
     for(const auto& f:frames)if(f.keys)
         hits.push_back({f.t,f.beat,hits.empty()?1.:std::max(.001,f.t-hits.back().t),
@@ -80,6 +80,12 @@ template<class Frames> double residualTechnical(const Frames& frames) {
             repeated+=v47::ramp(v50::rehit(gap))*(.4+.6*regular*v47::urgency(old,.27,.12));
             previous[k]=last[k];last[k]=h.t;
         }
+        if(contact.pressure>0. && repeated>0.) {
+            auto& bin=bins[size_t(h.t/v47::motorStep)];
+            // Credit a shared finger only when the grip detector independently
+            // observed a returning, changing grip at precisely the same onset.
+            bin[2]+=std::sqrt(contact.pressure*repeated);
+        }
         if(candidate<=0.)continue;
         const double width=countKeys(h.keys);
         const double grip=1.-std::exp(-1.4*contact.pressure);
@@ -96,6 +102,7 @@ template<class Frames> double residualTechnical(const Frames& frames) {
         const auto a=v47::summarizeMotor(bins,axis);
         return .18*a[0]+.5*a[1]+.32*a[2];
     };
+    coupled=dose(2);
     const double total=dose(0);
     return total>0.?std::clamp(dose(1)/total,0.,1.):0.;
 }
@@ -169,6 +176,6 @@ Motion measureMotion(const Frames& frames,const Notes& notes) {
         for(auto f=first;f!=frames.end() && f->t<=end;++f)
             bins[std::min(bins.size()-1,size_t(f->t/binSeconds))][ScratchHold]+=countKeys(f->keys);
     }
-    summarizeMotion(bins,out);out.unclassified=residualTechnical(frames);return out;
+    summarizeMotion(bins,out);out.unclassified=residualTechnical(frames,out.coupled);return out;
 }
 }

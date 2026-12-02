@@ -29,6 +29,9 @@ int main(int argc,char** argv) try {
         for(double v:hand.fourStart)out<<'\t'<<v;
         out<<'\t'<<hand.unclassified;
         for(double v:v47::miniJacks(frames))out<<'\t'<<v;
+        out<<'\t'<<hand.coupled;
+        const auto physical=v47::physicalAxes(m.human,m,m.scratch,m.stagger);
+        for(double v:v52::physicalInputs(m,physical,raw))out<<'\t'<<v;
         out<<'\n';
     }
     return out.good()?0:2;
