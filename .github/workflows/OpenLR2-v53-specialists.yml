@@ -1,0 +1,19 @@
+name: Cross-check specialist public chart table
+on:
+  push:
+    branches: [radar-v52-agreement]
+    paths: ['.github/workflows/OpenLR2-v53-specialists.yml','v53/specialists.py']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python v53/specialists.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v53-scramble-membership
+          path: scramble.tsv
