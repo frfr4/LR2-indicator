@@ -1,0 +1,42 @@
+name: Compare original compressed eyes sibling passages
+on:
+  push:
+    branches: [radar-v52-agreement]
+    paths: ['.github/workflows/OpenLR2-v53-family.yml','v53/inspect_family.cpp']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ffbb09c0773a6a8c4cd2bdf2dc37091a458d31a2
+          path: candidate
+          sparse-checkout: v52
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: inputs/
+          key: v52-physical-inputs-1-2
+      - shell: python
+        run: |
+          import hashlib,subprocess,sys
+          from pathlib import Path
+          sys.path[:0]=['v53','v50']
+          from collect import fetch_chart
+          from restore import restore
+          d=Path('inputs');d.mkdir(exist_ok=True)
+          for h in ['aa5641e22516f7ce27eaf3c346f086b3','0629bc4e0f848082baa117a2e41bac5c']:
+            fetch_chart(d,h)
+            assert hashlib.md5((d/(h+'.bms')).read_bytes()).hexdigest()==h
+          h=restore()
+          subprocess.run(['g++','-O2','-std=c++17','-I'+str(h),'v53/inspect_family.cpp','-o','measure'],check=True)
+          subprocess.run(['./measure'],check=True)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: family-difference
+          path: family-*.tsv
