@@ -15,3 +15,8 @@ python v53/human/profile.py --skill 15 --lamp hard --md5 <6238개 중 MD5>
 python v53/human/profile.py --skill 15 --lamp hard --bms <7키.bms> --exporter <exporter>
 python v53/human/reference_checks.py <헤더 디렉터리> <exporter> out/motion-reference.csv out/reference-controls.json <36개.bms>
 원본 파일은 v53/research/results/native-cases.tsv의 MD5와 일치한다. reference-controls.json, reference-validation.json, matched-cells.csv.gz, skill-support.csv가 검사 결과다. 표의 공란은 자료 부족, 0은 동작이 없음을 뜻한다. profile 출력의 4초 위치는 첫 노트 기준으로 해당 동작이 가장 몰린 창이다. 최고 램프는 시도당 성공 확률과 구별한다. 자주 선택한 차분·선수가 과대표집될 수 있다. TECH 및 SOF-LAN 검증 미달과 B보다 낮은 CHORD/DELAY 검증 결과를 함께 보고한다.
+
+3차 지력·램프 계산, 2026-12-02 22:37 KST
+동작 기준을 고정한 커밋 aa4bf586. 실제 선수 최고 램프에 대한 곡선은 다음으로 재현한다.
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python v53/human/skill_curve.py <entries.json> <mapping.json> <observations.zip> v53/human/results/motion-reference.csv out
+입력 6,238개와 두 램프·두 장비의 50% 도달 지력은 results/skill-estimates.tsv.gz, 24개 지력 검증은 skill-curve-bands.csv, 공식 램프 정밀도는 skill-curve-official.csv이다. below_3, above_26, gauge_impossible은 구간 안의 추정치가 없으므로 숫자를 비워 뒀다. EASY에서 선수 기록의 예측이 개선되어도 공식 EASY/HARD 정밀도에는 미달했다. 게임 후보 B는 별도로 유지한다. 분류에 적용할 전 구간 부담 혼합 시험은 pattern_trial.py로 고정해 뒀다.

@@ -1,0 +1,54 @@
+{
+  "hard": {
+    "keyboard": {
+      "records": 72016,
+      "charts": 843,
+      "record_brier": 0.12085,
+      "chart_brier": 0.136901
+    },
+    "platter": {
+      "records": 72016,
+      "charts": 843,
+      "record_brier": 0.120887,
+      "chart_brier": 0.136931
+    },
+    "v53B_chart_lamp": {
+      "records": 72016,
+      "charts": 843,
+      "record_brier": 0.116094,
+      "chart_brier": 0.136768
+    },
+    "only_skill_and_four_second_density": {
+      "records": 72016,
+      "charts": 843,
+      "record_brier": 0.133116,
+      "chart_brier": 0.153761
+    }
+  },
+  "easy": {
+    "keyboard": {
+      "records": 75189,
+      "charts": 845,
+      "record_brier": 0.093207,
+      "chart_brier": 0.114215
+    },
+    "platter": {
+      "records": 75189,
+      "charts": 845,
+      "record_brier": 0.093212,
+      "chart_brier": 0.114222
+    },
+    "v53B_chart_lamp": {
+      "records": 75189,
+      "charts": 845,
+      "record_brier": 0.098966,
+      "chart_brier": 0.1261
+    },
+    "only_skill_and_four_second_density": {
+      "records": 75189,
+      "charts": 845,
+      "record_brier": 0.096677,
+      "chart_brier": 0.119804
+    }
+  }
+}
