@@ -1,0 +1,48 @@
+{
+  "mechanical_controls": {
+    "same_input_rate": true,
+    "same_finger_reuse": true,
+    "faster_repeat": true,
+    "fixed_vs_changing_grip": true,
+    "stagger_vs_stream": true,
+    "break_allows_recovery": true,
+    "mirrored_grip_measure": true,
+    "device_invariant_without_scratch": true,
+    "device_difference_with_scratch": true,
+    "keyboard_motion_preserved_when_scratch_added": true
+  },
+  "fitted_controls": {
+    "hard_keyboard": {
+      "jack_vs_stream": true,
+      "changing_vs_fixed": true,
+      "precise_timing": false,
+      "continuous_vs_break": true,
+      "faster_jack_harder": true,
+      "scratch_adds_demand": true
+    },
+    "hard_platter": {
+      "jack_vs_stream": true,
+      "changing_vs_fixed": true,
+      "precise_timing": false,
+      "continuous_vs_break": true,
+      "faster_jack_harder": true,
+      "scratch_adds_demand": true
+    },
+    "easy_keyboard": {
+      "jack_vs_stream": true,
+      "changing_vs_fixed": true,
+      "precise_timing": false,
+      "continuous_vs_break": false,
+      "faster_jack_harder": true,
+      "scratch_adds_demand": true
+    },
+    "easy_platter": {
+      "jack_vs_stream": true,
+      "changing_vs_fixed": true,
+      "precise_timing": false,
+      "continuous_vs_break": false,
+      "faster_jack_harder": true,
+      "scratch_adds_demand": true
+    }
+  }
+}

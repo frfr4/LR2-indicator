@@ -1,0 +1,196 @@
+{
+  "hard": {
+    "anchor_charts": 323,
+    "anchor_families": 227,
+    "anchor_records": 1983038,
+    "qualified_players": 26252,
+    "ability_grid_step": 0.1,
+    "theta_clipped_records": 0,
+    "train_charts": 3830,
+    "training_players_with_records": 20837,
+    "heldout_charts": 845,
+    "heldout_players_with_records": 2285,
+    "heldout_observations": 77518,
+    "heldout_charts_with_threshold": 511,
+    "validation": {
+      "throughput_only": {
+        "player_weighted_brier": 0.136297,
+        "chart_weighted_brier": 0.175262,
+        "spearman_vs_heldout_player_threshold": 0.95107,
+        "median_abs_threshold_error": 0.35934
+      },
+      "keyboard": {
+        "player_weighted_brier": 0.136213,
+        "chart_weighted_brier": 0.149197,
+        "spearman_vs_heldout_player_threshold": 0.94337,
+        "median_abs_threshold_error": 0.36685
+      },
+      "platter": {
+        "player_weighted_brier": 0.136105,
+        "chart_weighted_brier": 0.148999,
+        "spearman_vs_heldout_player_threshold": 0.94368,
+        "median_abs_threshold_error": 0.36685
+      },
+      "v53B_lamp": {
+        "player_weighted_brier": 0.114653,
+        "chart_weighted_brier": 0.131803,
+        "spearman_vs_heldout_player_threshold": 0.97737,
+        "median_abs_threshold_error": 0.27532
+      }
+    },
+    "keyboard_specialists_n_top1_top2": {
+      "NOTES": [
+        1821,
+        0,
+        0
+      ],
+      "JACK": [
+        386,
+        386,
+        386
+      ],
+      "CHORD": [
+        8,
+        0,
+        7
+      ],
+      "DELAY": [
+        591,
+        0,
+        286
+      ],
+      "SCRATCH": [
+        32,
+        25,
+        32
+      ]
+    },
+    "keyboard_inactive_actions": [],
+    "platter_specialists_n_top1_top2": {
+      "NOTES": [
+        1821,
+        0,
+        0
+      ],
+      "JACK": [
+        386,
+        386,
+        386
+      ],
+      "CHORD": [
+        8,
+        0,
+        6
+      ],
+      "DELAY": [
+        591,
+        0,
+        251
+      ],
+      "SCRATCH": [
+        32,
+        26,
+        32
+      ]
+    },
+    "platter_inactive_actions": [],
+    "device_difference_charts": 6156
+  },
+  "easy": {
+    "anchor_charts": 329,
+    "anchor_families": 230,
+    "anchor_records": 1986732,
+    "qualified_players": 26269,
+    "ability_grid_step": 0.1,
+    "theta_clipped_records": 0,
+    "train_charts": 3710,
+    "training_players_with_records": 20850,
+    "heldout_charts": 845,
+    "heldout_players_with_records": 2285,
+    "heldout_observations": 77518,
+    "heldout_charts_with_threshold": 488,
+    "validation": {
+      "throughput_only": {
+        "player_weighted_brier": 0.112214,
+        "chart_weighted_brier": 0.140633,
+        "spearman_vs_heldout_player_threshold": 0.94397,
+        "median_abs_threshold_error": 0.33207
+      },
+      "keyboard": {
+        "player_weighted_brier": 0.120385,
+        "chart_weighted_brier": 0.141943,
+        "spearman_vs_heldout_player_threshold": 0.93705,
+        "median_abs_threshold_error": 0.39659
+      },
+      "platter": {
+        "player_weighted_brier": 0.120324,
+        "chart_weighted_brier": 0.141839,
+        "spearman_vs_heldout_player_threshold": 0.93763,
+        "median_abs_threshold_error": 0.3941
+      },
+      "v53B_lamp": {
+        "player_weighted_brier": 0.101865,
+        "chart_weighted_brier": 0.127797,
+        "spearman_vs_heldout_player_threshold": 0.97059,
+        "median_abs_threshold_error": 0.30229
+      }
+    },
+    "keyboard_specialists_n_top1_top2": {
+      "NOTES": [
+        1821,
+        0,
+        0
+      ],
+      "JACK": [
+        386,
+        386,
+        386
+      ],
+      "CHORD": [
+        8,
+        0,
+        8
+      ],
+      "DELAY": [
+        591,
+        0,
+        179
+      ],
+      "SCRATCH": [
+        32,
+        25,
+        32
+      ]
+    },
+    "keyboard_inactive_actions": [],
+    "platter_specialists_n_top1_top2": {
+      "NOTES": [
+        1821,
+        0,
+        0
+      ],
+      "JACK": [
+        386,
+        386,
+        386
+      ],
+      "CHORD": [
+        8,
+        0,
+        7
+      ],
+      "DELAY": [
+        591,
+        0,
+        166
+      ],
+      "SCRATCH": [
+        32,
+        26,
+        32
+      ]
+    },
+    "platter_inactive_actions": [],
+    "device_difference_charts": 2759
+  }
+}

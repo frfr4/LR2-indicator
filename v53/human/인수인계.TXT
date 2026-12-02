@@ -1,0 +1,7 @@
+OpenLR2 v53 인간 동작 기준 연구 — 2026-12-02, 1차 네이티브 검증 빌드
+재개 파일은 WORKLOG.md 끝과 이 폴더다. 게임 후보 B의 실행 파일 및 빌드 인수인계는 v53/builds에 있다.
+1. 전체 6,238차분 실측을 재사용했다. 원본 복구/공식 파일/익명 선수 입력의 체크섬과 출처는 v53/research/README.md 및 player_check.py에 있다. Cohort가 작업 디렉터리와 관계없이 보존된 gzip을 읽는다.
+2. OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python v53/human/study.py <walkure-entries.json> <walkure-mapping.json> <observations.zip> <출력폴더>
+3. python v53/human/controls.py <복원한 native/LR2/chart_radar 디렉터리> <출력폴더>/model.json <출력폴더>/controls.tsv
+4. 결과는 results/에 보존했다. outcome-profiles.tsv.gz은 원본 profiles.tsv의 gzip -n -9 결과다. controls.json은 측정 대조와 모델 대조를 분리한다. 임시 C++ 소스를 헤더 트리 외부에 복사해 동일 헤더가 두 번 포함되는 컴파일 오류를 해소했다.
+5. 전체 동작 채널을 단일 램프 예측 오차로 가중하면 어려운 채보와 상관이 높은 재타가 다른 유형을 덮는다. HARD에서 총량 기준선보다 개선되었지만 EASY 및 기존 v53B에 대한 개선은 검증되지 않았다. 이 수치로 게임 레이더를 교체하지 않는다.
