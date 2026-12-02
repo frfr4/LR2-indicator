@@ -31,12 +31,15 @@ def scores(threshold,slope,count,success):
                 chart_weighted_brier=round(float((sq[mask]/n[mask]).mean()),6))
 
 
-def rank_test(c,axis):
+def rank_test(c,axis,eligible=None):
     order=[GROUPS.index(AXES[a]) for a in PRIMARY];s=axis[:,order]
     result={}
     for name in ("NOTES","JACK","CHORD","DELAY","SCRATCH"):
         j=order.index(GROUPS.index(name))
-        mask=np.array([name in v for v in c.labels]); values=s[mask]; ref=values[:,j,None]
+        mask=np.array([name in v for v in c.labels])
+        if eligible is not None:
+            mask &= eligible
+        values=s[mask]; ref=values[:,j,None]
         # A tied/zero action cannot earn credit by simply turning other axes off.
         top=(values>ref).sum(1)+(values==ref).sum(1)
         result[name]=[int(mask.sum()),int(np.sum((top<=1)&(ref[:,0]>0.))),int(np.sum((top<=2)&(ref[:,0]>0.)))]

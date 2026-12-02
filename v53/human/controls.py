@@ -34,14 +34,14 @@ def body(masks,gaps,n=320,rest=False,reverse=False):
     return ("\n".join([*header,*[f"#{bar:03}{channel}:"+''.join(row) for (bar,channel),row in sorted(events.items())]])+"\n").encode()
 
 
-def run(headers,model_path,out):
+def measured_cases(headers):
     stream=[1,2,4,8,16,32,64]
     cases={"stream":body(stream,[12]),"jack":body([1],[12]),"fixed":body([3],[12]),
            "changing":body([3,5,3,9],[12]),"fast_jack":body([1],[8]),
            "stagger":body(stream,[4,20]),"rested":body(stream,[12],rest=True),
            "scratch":body([v|128 for v in stream],[12]),
            "mirror":body([3,5,3,9],[12],reverse=True)}
-    artifacts=json.loads(model_path.read_text()); names=list(cases)
+    names=list(cases)
     with tempfile.TemporaryDirectory() as d:
         temp=Path(d); ids=[]
         for data in cases.values():
@@ -51,7 +51,12 @@ def run(headers,model_path,out):
         subprocess.run(["c++","-O2","-std=c++17","-I"+str(headers),str(temp/"export.cpp"),"-o",str(temp/"export")],check=True)
         subprocess.run([str(temp/"export"),str(temp/"keys"),str(temp),str(temp/"results")],check=True)
         rows=keyed((temp/"results").read_text().splitlines())
-    m=np.array([rows[k] for k in ids],float)
+    return names,np.array([rows[k] for k in ids],float)
+
+
+def run(headers,model_path,out):
+    names,m=measured_cases(headers)
+    artifacts=json.loads(model_path.read_text())
     labels,groups,kb,deck=actions(m)
     assert labels==artifacts["features"]
     by={n:i for i,n in enumerate(names)}

@@ -1,0 +1,478 @@
+{
+  "hard": {
+    "reference_anchors": {
+      "anchor_charts": 323,
+      "anchor_families": 227,
+      "anchor_records": 1983038,
+      "qualified_players": 26252,
+      "ability_grid_step": 0.1,
+      "theta_clipped_records": 0
+    },
+    "development_reliable": 3830,
+    "heldout_players": 2285,
+    "heldout_charts": 845,
+    "heldout_records": 77518,
+    "four_second_density_cuts": [
+      22.75,
+      27.5,
+      32.5,
+      37.0
+    ],
+    "scenarios": {
+      "keyboard": {
+        "matched_shortfall": {
+          "all": {
+            "cells": 103,
+            "low_records": 22068,
+            "high_records": 16279,
+            "low_shortfall": 0.240892,
+            "high_shortfall": 0.429623,
+            "difference": 0.188731
+          },
+          "hand": {
+            "cells": 100,
+            "low_records": 21351,
+            "high_records": 18213,
+            "low_shortfall": 0.263651,
+            "high_shortfall": 0.429815,
+            "difference": 0.166164
+          },
+          "NOTES": {
+            "cells": 100,
+            "low_records": 17817,
+            "high_records": 18990,
+            "low_shortfall": 0.296175,
+            "high_shortfall": 0.377038,
+            "difference": 0.080863
+          },
+          "JACK": {
+            "cells": 97,
+            "low_records": 19606,
+            "high_records": 16427,
+            "low_shortfall": 0.221229,
+            "high_shortfall": 0.445212,
+            "difference": 0.223983
+          },
+          "CHORD": {
+            "cells": 98,
+            "low_records": 17531,
+            "high_records": 17941,
+            "low_shortfall": 0.269944,
+            "high_shortfall": 0.382206,
+            "difference": 0.112262
+          },
+          "DELAY": {
+            "cells": 103,
+            "low_records": 19607,
+            "high_records": 19331,
+            "low_shortfall": 0.313341,
+            "high_shortfall": 0.3907,
+            "difference": 0.077359
+          },
+          "SCRATCH": {
+            "cells": 103,
+            "low_records": 18604,
+            "high_records": 16213,
+            "low_shortfall": 0.303416,
+            "high_shortfall": 0.423387,
+            "difference": 0.11997
+          },
+          "TECH": {
+            "cells": 103,
+            "low_records": 18215,
+            "high_records": 21590,
+            "low_shortfall": 0.352312,
+            "high_shortfall": 0.33969,
+            "difference": -0.012621
+          },
+          "STAMINA": {
+            "cells": 95,
+            "low_records": 18858,
+            "high_records": 17989,
+            "low_shortfall": 0.2299,
+            "high_shortfall": 0.393744,
+            "difference": 0.163844
+          },
+          "SOF-LAN": {
+            "cells": 0,
+            "low_records": 0,
+            "high_records": 0
+          }
+        },
+        "specialist_at_fixed_skill_15_n_top1_top2": {
+          "NOTES": [
+            1821,
+            547,
+            1060
+          ],
+          "JACK": [
+            386,
+            323,
+            355
+          ],
+          "CHORD": [
+            8,
+            2,
+            7
+          ],
+          "DELAY": [
+            591,
+            236,
+            378
+          ],
+          "SCRATCH": [
+            32,
+            32,
+            32
+          ]
+        }
+      },
+      "platter": {
+        "matched_shortfall": {
+          "all": {
+            "cells": 103,
+            "low_records": 21990,
+            "high_records": 16267,
+            "low_shortfall": 0.240481,
+            "high_shortfall": 0.429265,
+            "difference": 0.188785
+          },
+          "hand": {
+            "cells": 100,
+            "low_records": 21351,
+            "high_records": 18213,
+            "low_shortfall": 0.263651,
+            "high_shortfall": 0.429815,
+            "difference": 0.166164
+          },
+          "NOTES": {
+            "cells": 100,
+            "low_records": 17817,
+            "high_records": 18990,
+            "low_shortfall": 0.296175,
+            "high_shortfall": 0.377038,
+            "difference": 0.080863
+          },
+          "JACK": {
+            "cells": 97,
+            "low_records": 19606,
+            "high_records": 16427,
+            "low_shortfall": 0.221229,
+            "high_shortfall": 0.445212,
+            "difference": 0.223983
+          },
+          "CHORD": {
+            "cells": 98,
+            "low_records": 17531,
+            "high_records": 17941,
+            "low_shortfall": 0.269944,
+            "high_shortfall": 0.382206,
+            "difference": 0.112262
+          },
+          "DELAY": {
+            "cells": 103,
+            "low_records": 19607,
+            "high_records": 19331,
+            "low_shortfall": 0.313341,
+            "high_shortfall": 0.3907,
+            "difference": 0.077359
+          },
+          "SCRATCH": {
+            "cells": 103,
+            "low_records": 18368,
+            "high_records": 16113,
+            "low_shortfall": 0.3052,
+            "high_shortfall": 0.423319,
+            "difference": 0.118119
+          },
+          "TECH": {
+            "cells": 103,
+            "low_records": 18215,
+            "high_records": 21590,
+            "low_shortfall": 0.352312,
+            "high_shortfall": 0.33969,
+            "difference": -0.012621
+          },
+          "STAMINA": {
+            "cells": 95,
+            "low_records": 18858,
+            "high_records": 17989,
+            "low_shortfall": 0.2299,
+            "high_shortfall": 0.393744,
+            "difference": 0.163844
+          },
+          "SOF-LAN": {
+            "cells": 0,
+            "low_records": 0,
+            "high_records": 0
+          }
+        },
+        "specialist_at_fixed_skill_15_n_top1_top2": {
+          "NOTES": [
+            1821,
+            547,
+            1060
+          ],
+          "JACK": [
+            386,
+            323,
+            355
+          ],
+          "CHORD": [
+            8,
+            2,
+            7
+          ],
+          "DELAY": [
+            591,
+            236,
+            378
+          ],
+          "SCRATCH": [
+            32,
+            32,
+            32
+          ]
+        }
+      }
+    }
+  },
+  "easy": {
+    "reference_anchors": {
+      "anchor_charts": 329,
+      "anchor_families": 230,
+      "anchor_records": 1986732,
+      "qualified_players": 26269,
+      "ability_grid_step": 0.1,
+      "theta_clipped_records": 0
+    },
+    "development_reliable": 3710,
+    "heldout_players": 2285,
+    "heldout_charts": 845,
+    "heldout_records": 77518,
+    "four_second_density_cuts": [
+      23.5,
+      28.25,
+      33.0,
+      37.5
+    ],
+    "scenarios": {
+      "keyboard": {
+        "matched_shortfall": {
+          "all": {
+            "cells": 94,
+            "low_records": 20720,
+            "high_records": 17894,
+            "low_shortfall": 0.102905,
+            "high_shortfall": 0.208413,
+            "difference": 0.105508
+          },
+          "hand": {
+            "cells": 94,
+            "low_records": 19074,
+            "high_records": 17359,
+            "low_shortfall": 0.098887,
+            "high_shortfall": 0.193988,
+            "difference": 0.095101
+          },
+          "NOTES": {
+            "cells": 95,
+            "low_records": 17854,
+            "high_records": 21227,
+            "low_shortfall": 0.130702,
+            "high_shortfall": 0.161536,
+            "difference": 0.030834
+          },
+          "JACK": {
+            "cells": 94,
+            "low_records": 21825,
+            "high_records": 15917,
+            "low_shortfall": 0.087175,
+            "high_shortfall": 0.211647,
+            "difference": 0.124472
+          },
+          "CHORD": {
+            "cells": 89,
+            "low_records": 17163,
+            "high_records": 18681,
+            "low_shortfall": 0.10649,
+            "high_shortfall": 0.172469,
+            "difference": 0.065979
+          },
+          "DELAY": {
+            "cells": 97,
+            "low_records": 20548,
+            "high_records": 18851,
+            "low_shortfall": 0.136785,
+            "high_shortfall": 0.168738,
+            "difference": 0.031952
+          },
+          "SCRATCH": {
+            "cells": 96,
+            "low_records": 19253,
+            "high_records": 16801,
+            "low_shortfall": 0.125299,
+            "high_shortfall": 0.19473,
+            "difference": 0.069431
+          },
+          "TECH": {
+            "cells": 98,
+            "low_records": 18508,
+            "high_records": 21835,
+            "low_shortfall": 0.161804,
+            "high_shortfall": 0.141083,
+            "difference": -0.020721
+          },
+          "STAMINA": {
+            "cells": 94,
+            "low_records": 18723,
+            "high_records": 19888,
+            "low_shortfall": 0.101932,
+            "high_shortfall": 0.176447,
+            "difference": 0.074515
+          },
+          "SOF-LAN": {
+            "cells": 0,
+            "low_records": 0,
+            "high_records": 0
+          }
+        },
+        "specialist_at_fixed_skill_15_n_top1_top2": {
+          "NOTES": [
+            1821,
+            756,
+            1312
+          ],
+          "JACK": [
+            386,
+            268,
+            329
+          ],
+          "CHORD": [
+            8,
+            4,
+            7
+          ],
+          "DELAY": [
+            591,
+            224,
+            339
+          ],
+          "SCRATCH": [
+            32,
+            32,
+            32
+          ]
+        }
+      },
+      "platter": {
+        "matched_shortfall": {
+          "all": {
+            "cells": 94,
+            "low_records": 20700,
+            "high_records": 17863,
+            "low_shortfall": 0.101842,
+            "high_shortfall": 0.207671,
+            "difference": 0.105828
+          },
+          "hand": {
+            "cells": 94,
+            "low_records": 19074,
+            "high_records": 17359,
+            "low_shortfall": 0.098887,
+            "high_shortfall": 0.193988,
+            "difference": 0.095101
+          },
+          "NOTES": {
+            "cells": 95,
+            "low_records": 17854,
+            "high_records": 21227,
+            "low_shortfall": 0.130702,
+            "high_shortfall": 0.161536,
+            "difference": 0.030834
+          },
+          "JACK": {
+            "cells": 94,
+            "low_records": 21825,
+            "high_records": 15917,
+            "low_shortfall": 0.087175,
+            "high_shortfall": 0.211647,
+            "difference": 0.124472
+          },
+          "CHORD": {
+            "cells": 89,
+            "low_records": 17163,
+            "high_records": 18681,
+            "low_shortfall": 0.10649,
+            "high_shortfall": 0.172469,
+            "difference": 0.065979
+          },
+          "DELAY": {
+            "cells": 97,
+            "low_records": 20548,
+            "high_records": 18851,
+            "low_shortfall": 0.136785,
+            "high_shortfall": 0.168738,
+            "difference": 0.031952
+          },
+          "SCRATCH": {
+            "cells": 95,
+            "low_records": 19157,
+            "high_records": 16853,
+            "low_shortfall": 0.12531,
+            "high_shortfall": 0.193114,
+            "difference": 0.067804
+          },
+          "TECH": {
+            "cells": 98,
+            "low_records": 18508,
+            "high_records": 21835,
+            "low_shortfall": 0.161804,
+            "high_shortfall": 0.141083,
+            "difference": -0.020721
+          },
+          "STAMINA": {
+            "cells": 94,
+            "low_records": 18723,
+            "high_records": 19888,
+            "low_shortfall": 0.101932,
+            "high_shortfall": 0.176447,
+            "difference": 0.074515
+          },
+          "SOF-LAN": {
+            "cells": 0,
+            "low_records": 0,
+            "high_records": 0
+          }
+        },
+        "specialist_at_fixed_skill_15_n_top1_top2": {
+          "NOTES": [
+            1821,
+            750,
+            1309
+          ],
+          "JACK": [
+            386,
+            269,
+            328
+          ],
+          "CHORD": [
+            8,
+            4,
+            7
+          ],
+          "DELAY": [
+            591,
+            224,
+            339
+          ],
+          "SCRATCH": [
+            32,
+            32,
+            32
+          ]
+        }
+      }
+    }
+  }
+}

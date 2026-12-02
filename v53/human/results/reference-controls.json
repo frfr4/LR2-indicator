@@ -1,0 +1,230 @@
+{
+  "real_charts_checked": [
+    "000ea160740d2bb27d0c0f5a14159f4f",
+    "0030e052e7271ff136d9d6ccaebd3659",
+    "003cdfadaf22dade9cccd3ae0d814317",
+    "00588837727ea921196cc0062180aa44",
+    "01109ff8ec2f7ed0192697737dad3e11",
+    "019ac1a99cd2e4e1d971e85089ec474a",
+    "01a33369a9994a6f459e18266fd18a7f",
+    "0216b6514a1648c25f0cfc5eb8f83974",
+    "024b0d175e8efc4e1a0b3bb7e35a3a3a",
+    "02982672dc0c32365ee7eb3624f949f5",
+    "033bda67f95ac2c0ab40dd0cc67df4ca",
+    "0629bc4e0f848082baa117a2e41bac5c",
+    "09ed1d6bd689dee2b8ffea8e63aab5f1",
+    "0a8b76ca18155d81d39e2da89194d91c",
+    "13267196b043a97810aff90dc9b4f44c",
+    "17ee7a35750c8e1b1bdfe3a7ca3a3119",
+    "2506c4574dce15b583e2ef7355b98de0",
+    "38616b85332037cc12924f2ae2840262",
+    "3dc2a8614c4ab1dad9ec9db83a9c9576",
+    "517791cedc3793c7475014dfbbf47a05",
+    "51e0a29d5c7fc9cdf5e5e8eee1ad1124",
+    "551e987216a571bb5e6e99fa27ec1f1d",
+    "556ed0c159434dd1e7a252086482cfd2",
+    "709d2c361f5581026eeac9d92ce96da4",
+    "799e7598d530456cb394c663dd88f590",
+    "8269c811d5fe331566baaa93c1f43baf",
+    "8bd56cf7937a7d812d1f8428e40eed13",
+    "8f2a82e4f1f3e299c5d761a4c673b9ae",
+    "aa5641e22516f7ce27eaf3c346f086b3",
+    "b3b6c1bbdf05177256cf5e429b1c1fc4",
+    "be057d989e0b40b76254133e7df3c6ac",
+    "dd6a670c77100e514c8d159182cfe587",
+    "e27f3374832a4df86582520183342245",
+    "ec1598e752ce393aa8dced158bf6e39c",
+    "ee67facb8fadc96e9383a1a530f1fe54",
+    "fed59d3b700499c9207c4995d160cc9a"
+  ],
+  "controls": {
+    "hard_keyboard": {
+      "alternation_increases_distributed_NOTES": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "same_key_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "faster_jack_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "grip_change_increases_CHORD": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "stagger_increases_DELAY": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "rest_reduces_STAMINA": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_increases_SCRATCH": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_preserves_key_axes": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "mirror_preserves_demands": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      }
+    },
+    "hard_platter": {
+      "alternation_increases_distributed_NOTES": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "same_key_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "faster_jack_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "grip_change_increases_CHORD": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "stagger_increases_DELAY": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "rest_reduces_STAMINA": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_increases_SCRATCH": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_preserves_key_axes": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "mirror_preserves_demands": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      }
+    },
+    "easy_keyboard": {
+      "alternation_increases_distributed_NOTES": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "same_key_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "faster_jack_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "grip_change_increases_CHORD": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "stagger_increases_DELAY": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "rest_reduces_STAMINA": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_increases_SCRATCH": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_preserves_key_axes": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "mirror_preserves_demands": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      }
+    },
+    "easy_platter": {
+      "alternation_increases_distributed_NOTES": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "same_key_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "faster_jack_increases_JACK": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "grip_change_increases_CHORD": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "stagger_increases_DELAY": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "rest_reduces_STAMINA": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_increases_SCRATCH": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "scratch_preserves_key_axes": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      },
+      "mirror_preserves_demands": {
+        "passed": 24,
+        "tested": 24,
+        "failed_grades": []
+      }
+    }
+  }
+}

@@ -5,3 +5,13 @@ OpenLR2 v53 인간 동작 기준 연구 — 2026-12-02, 1차 네이티브 검증
 3. python v53/human/controls.py <복원한 native/LR2/chart_radar 디렉터리> <출력폴더>/model.json <출력폴더>/controls.tsv
 4. 결과는 results/에 보존했다. outcome-profiles.tsv.gz은 원본 profiles.tsv의 gzip -n -9 결과다. controls.json은 측정 대조와 모델 대조를 분리한다. 임시 C++ 소스를 헤더 트리 외부에 복사해 동일 헤더가 두 번 포함되는 컴파일 오류를 해소했다.
 5. 전체 동작 채널을 단일 램프 예측 오차로 가중하면 어려운 채보와 상관이 높은 재타가 다른 유형을 덮는다. HARD에서 총량 기준선보다 개선되었지만 EASY 및 기존 v53B에 대한 개선은 검증되지 않았다. 이 수치로 게임 레이더를 교체하지 않는다.
+
+2차 네이티브 동작 기준 빌드, 2026-12-02 22:28 KST
+이전 단계 커밋 f992c547. v53/human/results/motion-reference.csv에 지력 24개 × 램프 2종 × 장비 2가정 × 47개 동작의 기준 및 유효 표본수가 있다. 원본 재수집은 필요 없다. 키보드 스크래치는 전용 손가락 사용 가능, 비트콘은 외곽 건반과 턴테이블 복귀가 겹칠 수 있다는 시나리오다. 선수 실제 장비와 손배치는 기록에 없다. 배율 1은 같은 지력 근처의 클리어와 미달이 모두 관측된 개발 채보 중 그 동작이 있는 채보의 가중 상위 90% 기준이다. 개인 신체 한계나 표시 점수와는 단위가 다르다. 그룹 안에서 가장 큰 배율을 보존하므로 채널 수가 다른 축의 1위 비교에는 편향이 생길 수 있다.
+재현 명령(저장소 루트, BLAS/OMP 스레드 수 1)
+python v53/human/reference_study.py <entries.json> <mapping.json> <observations.zip> out
+python v53/human/profile.py --skill 15 --lamp hard --md5 <6238개 중 MD5>
+원본 7키 BMS의 경우 v53/restore.py가 복원한 v52 헤더로 컴파일한다. 헤더 디렉터리에 v53/hand53.hpp를 복사하고, 임시 디렉터리에 v53/export53.cpp를 복사한 뒤 c++ -O2 -std=c++17 -I<헤더 디렉터리> <임시 경로>/export53.cpp -o <exporter>. 후보 B 패치가 적용된 헤더는 원래 365열의 표시점 검사용으로 사용하지 않는다.
+python v53/human/profile.py --skill 15 --lamp hard --bms <7키.bms> --exporter <exporter>
+python v53/human/reference_checks.py <헤더 디렉터리> <exporter> out/motion-reference.csv out/reference-controls.json <36개.bms>
+원본 파일은 v53/research/results/native-cases.tsv의 MD5와 일치한다. reference-controls.json, reference-validation.json, matched-cells.csv.gz, skill-support.csv가 검사 결과다. 표의 공란은 자료 부족, 0은 동작이 없음을 뜻한다. profile 출력의 4초 위치는 첫 노트 기준으로 해당 동작이 가장 몰린 창이다. 최고 램프는 시도당 성공 확률과 구별한다. 자주 선택한 차분·선수가 과대표집될 수 있다. TECH 및 SOF-LAN 검증 미달과 B보다 낮은 CHORD/DELAY 검증 결과를 함께 보고한다.
