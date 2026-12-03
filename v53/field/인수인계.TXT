@@ -1,0 +1,7 @@
+v53L 연구 중간 인수인계 · 2026-12-03 KST
+
+브랜치 radar-v53-recovery-20261202의 WORKLOG.md 끝과 v53/articulation/인수인계.TXT를 이어 읽는다. 최종 검증된 부모는 f740637c K.1이다. 연구 도중에도 GitHub에 체크포인트를 커밋하고 실패와 검증을 기록한다. 빌드마다 이 파일을 갱신한다. 6,238행 보존, Windows 배포 C 유지, 원본 BMS와 개인별 플레이는 올리지 않는다.
+
+이번 목표는 사용자가 집어주지 않은 곡군의 주축이다. Etterna식 NOTES는 jumpstream·handstream, DELAY는 쪼갠 stream, JACK은 단독 재타와 jackspeed, CHORD는 chordjack이다. TECH·SCRATCH와 복합도 본다. 시간으로 유형을 잘라내지 않는다. 키보드와 비트콘의 손 분리, 약지와 이웃 손가락, 연타 길이가 변하는 전환, TOTAL의 실수 비용 및 리커맨드 HARD 3~26을 유지한다. 곡별 보정과 축 간 감점은 금지한다.
+
+python v53/field/cohort_l.py 로 추가 복원 대상을 재현한다. 개발군만 보고 식을 선택한다. blind(d)와 select(d)의 교집합 485개를 최종 확인용으로 분리했다. 전문표는 경향에 대한 증거이며 새 사용자 정답이 아니다. 腕ガチ는 JACK 또는 CHORD로만 대조한다. 아직 새 식과 결과를 확정하지 않았다.
