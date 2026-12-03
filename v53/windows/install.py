@@ -41,6 +41,23 @@ def install(root):
     if "const double near=" not in code:
         raise RuntimeError("inspect Windows SDK near macro workaround")
     path.write_text(re.sub(r"\bnear\b", "recentHit", code), encoding="utf8")
+    # v43 expected the same multi-key grip repeated at 75 ms to be
+    # JACK-only. Use the fixed chordjack contract in separation_check.cpp.
+    # Keep the legacy raw v47 measurements and the six real-chart checks.
+    test = headers / "tests/tech_check.cpp"
+    body = test.read_text(encoding="utf8")
+    for old, new in (
+        ("cc[chart_radar::Chord]!=0. || cc[Jack]<=0.",
+         "cc[chart_radar::Chord]<=0. || cc[Jack]!=0. || jc[chart_radar::Chord]!=0."),
+        ("v44::scores(chord)[Jack]<=v44::scores(chord)[Density]",
+         "v44::scores(chord)[chart_radar::Chord]<=v44::scores(chord)[Density]"),
+        ("onlyChord[chart_radar::Chord]!=0. || onlyChord[Jack]<=0.",
+         "onlyChord[chart_radar::Chord]!=*std::max_element(onlyChord.begin(),onlyChord.end()) || onlyChord[Jack]!=0.")
+    ):
+        if body.count(old) != 1:
+            raise RuntimeError("unexpected v43 pattern control: " + old)
+        body = body.replace(old, new)
+    test.write_text(body, encoding="utf8")
     print("Ready:", CACHE)
 
 
