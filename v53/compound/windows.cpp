@@ -52,20 +52,20 @@ void emit(const std::filesystem::path& path) {
             previous[j] = h.t;
         }
     }
-    const auto row = [&](double time, const Counts& counts) {
+    const auto row = [&](double time, const Counts& counts, unsigned keyMask) {
         std::cout << md << '\t' << time;
         for (int count : counts) std::cout << '\t' << count;
-        std::cout << '\n';
+        std::cout << '\t' << keyMask << '\n';
     };
-    for (size_t i = 0; i < frames.size(); ++i) row(frames[i].t, events[i]);
+    for (size_t i = 0; i < frames.size(); ++i) row(frames[i].t, events[i], frames[i].keys & 127u);
     double end = frames.back().t;
     for (const auto& n : chart.notes) end = std::max(end, n.end - chart.notes.front().start);
-    if (end > frames.back().t + 1.e-7) row(end, Counts{});
+    if (end > frames.back().t + 1.e-7) row(end, Counts{}, 0);
 }
 
 int main(int argc, char** argv) try {
     if (argc < 2) return 1;
-    std::cout << std::fixed << std::setprecision(6) << "md5\ttime_s\tfresh_keys\tsplit_rows\tquick_rehits\tgrip_rows\tscratch_heads\tgrip_and_split_rows\tleft_center_left\tright_center_left\tleft_center_right\tright_center_right\n";
+    std::cout << std::fixed << std::setprecision(6) << "md5\ttime_s\tfresh_keys\tsplit_rows\tquick_rehits\tgrip_rows\tscratch_heads\tgrip_and_split_rows\tleft_center_left\tright_center_left\tleft_center_right\tright_center_right\tkey_mask\n";
     for (int i = 1; i < argc; ++i) emit(argv[i]);
     return std::cout.good() ? 0 : 2;
 } catch (const std::exception& e) {
