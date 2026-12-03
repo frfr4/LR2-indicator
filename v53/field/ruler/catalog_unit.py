@@ -7,7 +7,7 @@ import numpy as np
 from ruler_l import load, ROOT, OUT, Study, header, learn, transform, PRIMARY, timed
 
 
-def create(d):
+def create(d,display=transform,out=OUT,version="v53l1"):
     rows,y=load(d)
     model=learn(d)
     assert header(model)==(ROOT/"offset.hpp").read_text()
@@ -15,7 +15,7 @@ def create(d):
     result=y.copy()
     sel=np.ix_(t,PRIMARY)
     model=(model[0],np.round(model[1],12))
-    result[sel]=transform(y[sel],model).round(2)
+    result[sel]=display(y[sel],model).round(2)
     np.testing.assert_array_equal(result[sel].argmax(1),y[sel].argmax(1))
     for i in np.flatnonzero(t):
         line=rows[i].split()
@@ -23,8 +23,8 @@ def create(d):
             line[1+a]=f"{result[i,a]:.2f}"
         rows[i]="\t".join(line)+"\n"
     raw="".join(rows).encode()
-    OUT.mkdir(exist_ok=True)
-    (OUT/"charts-v53l1.tsv.gz").write_bytes(gzip.compress(raw,mtime=0))
+    out.mkdir(exist_ok=True)
+    (out/f"charts-{version}.tsv.gz").write_bytes(gzip.compress(raw,mtime=0))
     return result,hashlib.sha256(raw).hexdigest()
 
 
