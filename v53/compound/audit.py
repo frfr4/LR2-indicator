@@ -11,9 +11,9 @@ sys.path.insert(0, str(HERE.parent / "research"))
 from cohort import AXES, PRIMARY, Cohort, keyed
 
 
-def high(scores, fraction=.8):
-    peak = max(scores[i] for i in PRIMARY)
-    return tuple(AXES[i] for i in PRIMARY if scores[i] > 0 and scores[i] >= fraction * peak)
+def high(scores, fraction=.8, axes=PRIMARY):
+    peak = max(scores[i] for i in axes)
+    return tuple(AXES[i] for i in axes if scores[i] > 0 and scores[i] >= fraction * peak)
 
 
 def mentions():
@@ -44,6 +44,8 @@ def run():
         supports = {r["md5"]: r for r in csv.DictReader(f, delimiter="\t")}
     rows, references = [], defaultdict(list)
     band = defaultdict(Counter)
+    five_axes = tuple(i for i in PRIMARY if AXES[i] != "TECH")
+    five_counts = defaultdict(Counter)
     for key, title, labels in zip(corpus.keys, corpus.titles, corpus.labels):
         scores = [float(x) for x in table[key][:8]]
         src = sources[key]
@@ -63,6 +65,7 @@ def run():
             for threshold in (.7, .8, .9):
                 axes = high(scores, threshold)
                 band[group, threshold]["+".join(axes)] += 1
+                five_counts[group, threshold]["+".join(high(scores,threshold,five_axes))] += 1
         def save_mentions(name, tags):
             if tags:
                 references[name].append((tags, rated, set(top)))
@@ -82,6 +85,8 @@ def run():
            "specialist","source","community_mentions","mentioned_below_80pct",*AXES], rows)
     write(out/"combinations.tsv", ["group","fraction","axes","count"],
           ([g,t,a,n] for (g,t),counts in sorted(band.items()) for a,n in sorted(counts.items())))
+    write(out/"five-pattern-combinations.tsv", ["group","fraction","axes","count"],
+          ([g,t,a,n] for (g,t),counts in sorted(five_counts.items()) for a,n in sorted(counts.items())))
     def metrics(ref):
         values = {}
         for size in range(1, 6):

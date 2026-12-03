@@ -8,6 +8,7 @@
 | --- | --- |
 | results/charts.tsv.gz | 6,238차분의 8축 점수, 6주축 중 1위, 최고 주축의 80% 이상인 모든 축, 전문표와 공개 평가에서 언급된 동작 |
 | results/combinations.tsv | 70%, 80%, 90% 기준에서의 모든 조합. 공식 HARD 정수대별 및 1천명 이상 3.00 이상 27.00 미만 구간도 별도 집계 |
+| results/five-pattern-combinations.tsv | 사용자가 지정한 NOTES·JACK·CHORD·SCRATCH·DELAY 다섯 패턴 안에서만 최고점과 조합을 다시 집계한다. TECH 제외 |
 | community-tags.tsv, sources.json | 공개 태그·서술에 나온 차분별 동작과 MD5, 출처. 1,025차분. GUI의 여섯 축과 대응시키기 어려운 일반 동시치기와 축 연타 맥락은 SIMULTANEOUS와 ANCHOR로 분리 |
 | results/mentions.json | 언급된 동작 수별로 해당 축 전부가 게임 80%선 안에 들어온 수. 그래프의 정확도나 미언급 동작의 오탐률을 나타내지 않는다 |
 | results/events.tsv.gz | 155차분, 채보 첫 입력 기준 시각(초)과 동작별 접촉 수. 음원·키음은 포함하지 않는다 |
