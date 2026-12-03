@@ -32,13 +32,29 @@ class Study(Data):
         assert self.high.sum() == 1090
         self.p, self.s, self.note = roles(self)
         self.tags = np.array([[a in tags for a in NAMES] for tags in self.c.labels])
-        self.other = ~np.isin(self.c.family, self.c.family[self.reviewed])
+        with (HERE/"examples.tsv").open() as f:
+            examples = list(csv.DictReader(f, delimiter="\t"))
+        self.examples = np.array([self.index[row["md5"]] for row in examples])
+        assert not set(self.c.family[self.examples]) & set(self.c.family[self.reviewed])
+        for i, row in zip(self.examples,examples):
+            assert self.c.titles[i]==row["label"]
+            self.p[i,NAMES.index(row["primary"])]=True
+            if row["strong"]:
+                self.s[i,NAMES.index(row["strong"])]=True
+        self.other = ~np.isin(self.c.family, self.c.family[np.r_[self.reviewed,self.examples]])
 
     def replay(self, exe):
+        from clock import align
+        changes = {md:{} for md in self.events}
+        with gzip.open(HERE/"key-clock.tsv.gz","rt") as f:
+            for line in f:
+                md,i,delta=line.split()
+                assert abs(int(delta))==1
+                changes[md][int(i)] = int(delta)
         lines = []
         for md, m in zip(self.keys, self.c.motion):
-            seq = self.events.get(md, ())
-            row = [md, *m[21:93], len(seq), *(f"{us} {k}" for us, k, _ in seq)]
+            seq = align(self.events[md],changes[md]) if md in self.events else ()
+            row = [md, *m[21:93], len(seq), *(f"{us} {k}" for us, k in seq)]
             lines.append("\t".join(map(str, row)))
         result = subprocess.check_output([Path(exe).resolve()], input="\n".join(lines)+"\n", text=True)
         data = keyed(result.splitlines())

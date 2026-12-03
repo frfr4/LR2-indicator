@@ -27,7 +27,7 @@ int main(int argc,char** argv) try {
             auto chart=decodeChart(path,7,unsigned(std::stoul(md.substr(0,8),nullptr,16)),&tempo);
             double main=0.;
             const auto rows=v37::timeline(chart,tempo,main);
-            emit(md,ind::measure(rows,measureMotion(rows,chart.notes)));
+            emit(md,ind::measure(ind::keyboard(chart,tempo),measureMotion(rows,chart.notes)));
         }
         return 0;
     }

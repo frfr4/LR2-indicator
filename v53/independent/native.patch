@@ -1,0 +1,136 @@
+--- a/LR2/chart_radar/sections.hpp
++++ b/LR2/chart_radar/sections.hpp
+@@ -10,7 +10,7 @@
+ #include "gauge47.hpp"
+ #include "pressure.hpp"
+ #include "native53.hpp"
+-#include "attribution.hpp"
++#include "score.hpp"
+
+ namespace chart_radar::v44 {
+ struct Sections {
+@@ -19,9 +19,7 @@
+     v47::HumanFeatures human{};
+     v50::Load pattern{};
+     v52::Spectra pressure{};
+-    v53::study::Evidence patternEvidence{};
+-    v53::etterna::Inputs style{};
+-    v53::attribution::Contacts contacts{};
++    v53::independent::Inputs actions{};
+     int judgeRank=2;
+     std::array<double,10> mini{};
+     v47::Scratch47 scratch{};
+@@ -238,8 +236,8 @@
+     out.pressure=v52::pressure(frames);
+     out.pattern=v50::measure(frames);
+     out.mini=v47::miniJacks(frames);
+-    out.patternEvidence=v53::patternEvidence(chart,timing,frames,out.pattern,out.mini,out.style,out.pressure);
+-    out.contacts=v53::attribution::contacts(frames);
++    out.actions=v53::independent::measure(v53::independent::keyboard(chart,timing),
++                                          v53::measureMotion(frames,chart.notes));
+     out.scratch=v47::scratchActions(chart.notes,frames);
+     out.stagger=v47::staggerActions(frames);
+     out.gaugePath=gauge47::measure(chart,timing);
+--- a/LR2/chart_radar/model44.hpp
++++ b/LR2/chart_radar/model44.hpp
+@@ -12,15 +12,11 @@
+     return std::max(0.,c.y[i-1]+(x-c.x[i-1])*(c.y[i]-c.y[i-1])/(c.x[i]-c.x[i-1]));
+ }
+ inline Scores scores(const Sections& x) {
+-    const auto baseline=v47::axisScores(x.human,x,x.scratch,x.stagger);
+-    v53::study::Axes detail{};
+-    for(size_t i=0;i<detail.size();++i)detail[i]=baseline[detailOrder[i]];
+-    const auto prior=v53::study::attribute(detail,x.patternEvidence);
+-    const auto previous=v53::risk::classify(prior,x.patternEvidence);
+-    const auto reference=v53::etterna::classify(previous,x.style);
+-    const auto changed=v53::attribution::classify(reference,x.style,x.contacts);
+-    Scores result{};
+-    for(size_t i=0;i<detail.size();++i)result[detailOrder[i]]=changed[i];
++    // Legacy scale is used for STAMINA and SOF-LAN only.
++    auto result=v47::axisScores(x.human,x,x.scratch,x.stagger);
++    const auto movement=v53::independent::score(x.actions);
++    for(size_t a=0;a<movement.size();++a)
++        result[detailOrder[v53::study::primary[a]]]=movement[a];
+     return result;
+ }
+ inline double compound(const Scores& scores) {
+--- a/LR2/chart_radar/catalog.hpp
++++ b/LR2/chart_radar/catalog.hpp
+@@ -49,10 +49,10 @@
+         if (status!=SQLITE_OK) {cache.reset();return;}
+         sqlite3_busy_timeout(ptr,350);
+         sqlite3_exec(ptr,"PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL",nullptr,nullptr,nullptr);
+-        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53e_chart (hash TEXT,mode INTEGER,"
++        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53f_chart (hash TEXT,mode INTEGER,"
+                 "a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,"
+                 "end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)!=SQLITE_OK) {cache.reset();return;}
+-        readCache(ptr,"SELECT * FROM radar_v53e_chart",entries);
++        readCache(ptr,"SELECT * FROM radar_v53f_chart",entries);
+         if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_hard_poor_v1 "
+                 "(hash TEXT,mode INTEGER,cents INTEGER,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
+             auto q=query(ptr,"SELECT hash,mode,cents FROM radar_hard_poor_v1");
+@@ -86,6 +86,8 @@
+             while(sqlite3_step(q.get())==SQLITE_ROW && sqlite3_column_text(q.get(),0))
+                 gaugeKinds.emplace(reinterpret_cast<const char*>(sqlite3_column_text(q.get(),0)),sqlite3_column_int(q.get(),1));
+         }
++        auto v53eModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53e_chart'");
++        if(sqlite3_step(v53eModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53e_chart WHERE mode<>7",entries);
+         auto v53dModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53d_chart'");
+         if(sqlite3_step(v53dModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53d_chart WHERE mode<>7",entries);
+         auto v53cModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53c_chart'");
+@@ -198,7 +200,7 @@
+         const auto path=std::filesystem::u8path(file);
+         readTable(path,baseline);
+         readTable(path.parent_path()/"charts-v40.tsv",legacy,&poor);
+-        readTable(path.parent_path()/"charts-v53e.tsv",entries,&poor,false);
++        readTable(path.parent_path()/"charts-v53f.tsv",entries,&poor,false);
+         readSummaries(path.parent_path()/"selection-v47.tsv");
+         std::ifstream ids(path.parent_path()/"physical-v26.tsv");
+         std::string id,hash;
+@@ -344,7 +346,7 @@
+             }
+             if (cache) {
+                 try {
+-                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53e_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)");
++                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53f_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)");
+                     sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);
+                     sqlite3_bind_int(put.get(),2,mode);
+                     for (int i=0;i<Count;++i) sqlite3_bind_int64(put.get(),3+i,displayCents(value[i]));
+--- a/LR2/chart_radar/tests/v47_runtime_check.cpp
++++ b/LR2/chart_radar/tests/v47_runtime_check.cpp
+@@ -45,7 +45,7 @@
+     {
+         std::ofstream f(dir/"clear-v43.tsv");
+         f<<hidden<<" . 1357 . 1600\n"<<overridden<<" -102 1357 . 1600\n";
+-        std::ofstream table(dir/"charts-v53e.tsv");
++        std::ofstream table(dir/"charts-v53f.tsv");
+         for(const auto& id:{overridden,regular})
+             table<<id<<" 1 2 3 4 5 6 7 8 0 0 0 15.00 -1.00\n";
+         std::ofstream summaries(dir/"selection-v47.tsv");
+@@ -55,9 +55,9 @@
+         sqlite3* raw=nullptr;
+         check(sqlite3_open(dbFile.string().c_str(),&raw)==SQLITE_OK,"open cache");
+         Database db(raw,sqlite3_close);
+-        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53d_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))");
++        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53e_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))");
+         command(raw,"CREATE TABLE IF NOT EXISTS selection_stats_v44(hash TEXT,mode INTEGER,average REAL,maximum REAL,easy REAL,hard REAL,PRIMARY KEY(hash,mode))");
+-        command(raw,"INSERT OR REPLACE INTO radar_v53d_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL)");
++        command(raw,"INSERT OR REPLACE INTO radar_v53e_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL)");
+         command(raw,"INSERT OR REPLACE INTO selection_stats_v44 VALUES('dddddddddddddddddddddddddddddddd',7,777,778,9,10),('dddddddddddddddddddddddddddddddd',5,77,78,NULL,NULL)");
+     }
+     {
+--- a/LR2/chart_radar/tests/separation_check.cpp
++++ b/LR2/chart_radar/tests/separation_check.cpp
+@@ -27,9 +27,9 @@
+     const auto baseline=v52::published(sections,shape,signal,v52::physicalInputs(sections,physical,signal),v52::gaugeInputs(sections),load);
+     v53::study::Axes inputs{};
+     for(size_t i=0;i<inputs.size();++i)inputs[i]=baseline[detailOrder[i]];
+-    const auto prior=v53::study::attribute(inputs,sections.patternEvidence);
+-    const auto reference=v53::etterna::classify(v53::risk::classify(prior,sections.patternEvidence),sections.style);
+-    const auto expected=v53::attribution::classify(reference,sections.style,sections.contacts);
++    auto expected=inputs;
++    const auto movement=v53::independent::score(sections.actions);
++    for(size_t j=0;j<movement.size();++j)expected[v53::study::primary[j]]=movement[j];
+     for(size_t i=0;i<inputs.size();++i) {
+         const auto axis=detailOrder[i];
+         if(std::abs(published[axis]-expected[i])>.011 ||

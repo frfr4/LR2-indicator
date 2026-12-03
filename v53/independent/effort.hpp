@@ -45,6 +45,15 @@ inline double recover(double dt, double scale) {
     return 1./(1.+x*x*x*x);
 }
 
+// Use the first keyboard head as the clock origin, even if scratching starts earlier.
+inline auto keyboard(const DecodedChart& chart, const RadarTempo& tempo) {
+    auto bare=chart;
+    bare.notes.erase(std::remove_if(bare.notes.begin(),bare.notes.end(),
+        [](const Note& n){return n.lane==7;}),bare.notes.end());
+    double bpm=0.;
+    return v37::timeline(bare,tempo,bpm);
+}
+
 template<class Frames> Inputs measure(const Frames& frames, const Motion& hand) {
     struct Stroke { int64_t us; unsigned mask; };
     std::vector<Stroke> rows;
@@ -55,6 +64,12 @@ template<class Frames> Inputs measure(const Frames& frames, const Motion& hand) 
         if(!rows.empty() && us==rows.back().us) rows.back().mask|=k;
         else rows.push_back({us,k});
     }
+    std::vector<v50::Hit> strikes;
+    for(const auto& row:rows) {
+        const double time=row.us*1.e-6;
+        strikes.push_back({time,0.,strikes.empty()?1.:time-strikes.back().t,row.mask,0});
+    }
+    const auto familiar=v50::repeatedMotifs(strikes);
     Effort work;
     std::array<double,7> last{}, previous{}, run{};
     last.fill(-1.e6);
@@ -78,6 +93,7 @@ template<class Frames> Inputs measure(const Frames& frames, const Motion& hand) 
         // Only past beats inform subdivision. A later note never relabels a hit.
         const double split=pulse>0.?std::max(0.,1.-dt/pulse):0.;
         const double shift=disjoint*split*speed;
+        const double narrow=disjoint*(width==1 || other==1);
         double isolated=0., anchor=0., uneven=0., rapid=0., broken=0., solo=0., returning=0.;
         for(unsigned j=0;j<7;++j) {
             const unsigned bit=1u<<j;
@@ -88,13 +104,13 @@ template<class Frames> Inputs measure(const Frames& frames, const Motion& hand) 
                 (1.-std::min(gap,previous[j])/std::max(gap,previous[j])):0.;
             const bool same=before[j]==k && width>=2;
             const bool active=before[j] && !same;
-            if(active) {
+            if(active && gap<.38) {
                 const double single=(width==1 || countKeys(before[j])==1)?force:0.;
                 isolated+=single;
-                solo+=width==1 && before[j]==k?force:0.;
+                solo+=width==1 && before[j]==k?force*std::log1p(1.+run[j]):0.;
                 rapid=std::max(rapid,force*recover(gap,.135));
                 uneven=std::max(uneven,irregular*force);
-                if((prior&bit) && previous[j]>0.)broken+=irregular*force;
+                if((prior&bit) && i>=2 && (rows[i-2].mask&bit))broken+=irregular*force;
                 if(prior&bit) {
                     run[j]=recover(gap,.32)*(run[j]+1.);
                     if(width!=other) anchor=std::max(anchor,force*std::log1p(run[j]));
@@ -111,15 +127,22 @@ template<class Frames> Inputs measure(const Frames& frames, const Motion& hand) 
         Bank rowLoad{};
         rowLoad[Flow]={jump, moving*carry, moving*local, moving*width*carry,
                        jump*packed, moving*changed*local, jump*local, multi*fresh*carry*(prior!=0)};
-        rowLoad[Stream]={singles*carry, singles*local, shift, shift*shift, disjoint*local,
-                         disjoint*speed*speed*carry, shift*fresh, disjoint*change*local};
+        rowLoad[Stream]={singles*carry, singles*local, shift, shift*shift, narrow*local,
+                         narrow*speed*speed*carry, shift*fresh, disjoint*change*local};
         rowLoad[Rehit]={isolated,solo,anchor,rapid,broken,isolated*isolated,
                         anchor*anchor, (both && width!=other)?rapid*carry:0.};
+        // Rejoining a partially released grip counts even if only one
+        // anchor was kept through the intervening strike.
+        if(i>=2 && width>=2 && other==1 && both && (k&rows[i-2].mask&~prior))
+            returning+=local;
         rowLoad[Grip]={chords*local,chords*both*local,chords*changed*local,returning,
                        chords*width*carry,chords*speed*local,
                        chords*(k==prior)*both*local, both && (width>=2 || other>=2)?local:0.};
         const double irregular=(k!=prior && prior)?change*carry:0.;
-        rowLoad[Coordination]={uneven,broken,irregular*std::abs(width-other),irregular*both,
+        // Predictable rotations alone do not imply irregular coordination.
+        // A continuing finger actually changing cadence is still measurable.
+        if(!familiar[i] || broken>0.)
+            rowLoad[Coordination]={uneven,broken,irregular*std::abs(width-other),irregular*both,
                                irregular*changed*speed,uneven*packed,broken*local,uneven*uneven};
         work.add(dt,rowLoad,width);
         if(i) {

@@ -16,6 +16,9 @@ int main(int argc, char** argv) try {
                 [](const Note& n){ return n.lane==7; }),chart.notes.end());
             const auto scores=v44::scores(v44::measure(chart,tempo));
             for (auto axis : detailOrder) std::cout << '\t' << scores[axis];
+#ifdef DIRECT_ONLY
+            break;
+#endif
         }
         std::cout << '\n';
     }
