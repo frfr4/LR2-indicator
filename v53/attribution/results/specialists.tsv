@@ -1,0 +1,57 @@
+group	model	axis	n	first	strong
+other_families	D	NOTES	1705	1148	1352
+other_families	D	TECH	0	0	0
+other_families	D	DELAY	541	429	463
+other_families	D	JACK	380	159	309
+other_families	D	CHORD	3	3	3
+other_families	D	SCRATCH	28	24	28
+other_families	D	both	95		21
+other_families	E	NOTES	1705	1243	1483
+other_families	E	TECH	0	0	0
+other_families	E	DELAY	541	433	477
+other_families	E	JACK	380	179	298
+other_families	E	CHORD	3	3	3
+other_families	E	SCRATCH	28	26	28
+other_families	E	both	95		30
+holdout_other	D	NOTES	260	174	205
+holdout_other	D	TECH	0	0	0
+holdout_other	D	DELAY	76	64	69
+holdout_other	D	JACK	56	26	44
+holdout_other	D	CHORD	0	0	0
+holdout_other	D	SCRATCH	4	3	4
+holdout_other	D	both	11		3
+holdout_other	E	NOTES	260	188	222
+holdout_other	E	TECH	0	0	0
+holdout_other	E	DELAY	76	65	70
+holdout_other	E	JACK	56	30	45
+holdout_other	E	CHORD	0	0	0
+holdout_other	E	SCRATCH	4	4	4
+holdout_other	E	both	11		3
+timed_other	D	NOTES	20	16	17
+timed_other	D	TECH	0	0	0
+timed_other	D	DELAY	10	7	7
+timed_other	D	JACK	10	1	9
+timed_other	D	CHORD	0	0	0
+timed_other	D	SCRATCH	5	5	5
+timed_other	D	both	2		1
+timed_other	E	NOTES	20	18	19
+timed_other	E	TECH	0	0	0
+timed_other	E	DELAY	10	6	8
+timed_other	E	JACK	10	0	6
+timed_other	E	CHORD	0	0	0
+timed_other	E	SCRATCH	5	5	5
+timed_other	E	both	2		0
+summary_other	D	NOTES	1685	1132	1335
+summary_other	D	TECH	0	0	0
+summary_other	D	DELAY	531	422	456
+summary_other	D	JACK	370	158	300
+summary_other	D	CHORD	3	3	3
+summary_other	D	SCRATCH	23	19	23
+summary_other	D	both	93		20
+summary_other	E	NOTES	1685	1225	1464
+summary_other	E	TECH	0	0	0
+summary_other	E	DELAY	531	427	469
+summary_other	E	JACK	370	179	292
+summary_other	E	CHORD	3	3	3
+summary_other	E	SCRATCH	23	21	23
+summary_other	E	both	93		30

@@ -1,0 +1,143 @@
+{
+  "records": 6238,
+  "timed": 249,
+  "reviewed_families": 97,
+  "reviewed": 101,
+  "D": {
+    "n": 97,
+    "winner": 74,
+    "secondary_first": 7,
+    "joint": 13,
+    "covered": 9,
+    "exact": 6,
+    "strong_recall": {
+      "NOTES": [
+        35,
+        44
+      ],
+      "TECH": [
+        0,
+        1
+      ],
+      "DELAY": [
+        17,
+        18
+      ],
+      "JACK": [
+        14,
+        18
+      ],
+      "CHORD": [
+        15,
+        18
+      ],
+      "SCRATCH": [
+        12,
+        12
+      ]
+    },
+    "hard26": 6
+  },
+  "E": {
+    "n": 97,
+    "winner": 97,
+    "secondary_first": 0,
+    "joint": 13,
+    "covered": 13,
+    "exact": 8,
+    "strong_recall": {
+      "NOTES": [
+        44,
+        44
+      ],
+      "TECH": [
+        1,
+        1
+      ],
+      "DELAY": [
+        18,
+        18
+      ],
+      "JACK": [
+        18,
+        18
+      ],
+      "CHORD": [
+        18,
+        18
+      ],
+      "SCRATCH": [
+        12,
+        12
+      ]
+    },
+    "hard26": 13
+  },
+  "E_group_cv": {
+    "n": 97,
+    "winner": 83,
+    "secondary_first": 3,
+    "joint": 13,
+    "covered": 10,
+    "exact": 6,
+    "strong_recall": {
+      "NOTES": [
+        43,
+        44
+      ],
+      "TECH": [
+        0,
+        1
+      ],
+      "DELAY": [
+        16,
+        18
+      ],
+      "JACK": [
+        17,
+        18
+      ],
+      "CHORD": [
+        16,
+        18
+      ],
+      "SCRATCH": [
+        12,
+        12
+      ]
+    },
+    "hard26": 11
+  },
+  "easy_players": {
+    "charts": 1249,
+    "observations": 7900086,
+    "successes": 6270325,
+    "estimated": 6212432.994
+  },
+  "hard_players": {
+    "charts": 1236,
+    "observations": 7890756,
+    "successes": 4634916,
+    "estimated": 4575978.8784
+  },
+  "preserved_peak_outliers": 56,
+  "catalog_sha256": "4c22b232a2f586f8c388d6fd494682420eb4df418441daf301cb2523e71b1255",
+  "winners": {
+    "D": {
+      "CHORD": 1367,
+      "NOTES": 3127,
+      "JACK": 555,
+      "DELAY": 1007,
+      "SCRATCH": 169,
+      "TECH": 13
+    },
+    "E": {
+      "JACK": 739,
+      "CHORD": 1048,
+      "NOTES": 3077,
+      "SCRATCH": 280,
+      "DELAY": 1005,
+      "TECH": 89
+    }
+  }
+}

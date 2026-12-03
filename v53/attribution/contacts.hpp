@@ -1,6 +1,7 @@
 #pragma once
 #include "etterna_attribution.hpp"
 #include <cstdint>
+#include <bitset>
 
 namespace chart_radar::v53::attribution {
 using study::Axes;
@@ -9,6 +10,11 @@ using Features = std::array<double, 38>;
 
 struct Contacts {
     bool available = false;
+    double diversity = 0., flowPeak = 0., soloPeak = 0., movingAnchor = 0., interruptedPeak = 0.;
+    // 0..3 multi-key, non-overlapping movement, singles, split rhythm
+    // 4..7 shared keys, chord overlap, grip changes, identical chord
+    // 8..9 irregular lane intervals (all / overlapping rows)
+    // 10..14 lane run, moving run, flow run, irregular and split peaks
     std::array<double, 15> signals{};
 };
 
@@ -32,6 +38,8 @@ Contacts contacts(const Frames& frames) {
     const auto gap = [&](size_t i) {
         return std::max(.001, (rows[i].us - rows[i-1].us) * 1.e-6);
     };
+    std::bitset<128 * 128> transitions;
+    double localFlow = 0., solo = 0., interrupted = 0.;
     double total = 0., variedRun = 0., flowRun = 0., longestFlow = 0.;
     std::array<double, 7> consecutive{}, variation{}, last{}, previousGap{};
     last.fill(-1.e6);
@@ -47,7 +55,7 @@ Contacts contacts(const Frames& frames) {
         const double work = std::sqrt(width) * rate;
         const double recovery = 1. / (1. + std::pow(dt / .32, 4));
         total += work;
-        double uneven = 0.;
+        double uneven = 0., activeVariation = 0.;
         for (int k = 0; k < 7; ++k) {
             const auto bit = 1u << k;
             if (!(current & bit)) {
@@ -63,7 +71,7 @@ Contacts contacts(const Frames& frames) {
                 variation[k] = carry * variation[k] + recovery * (prior != current);
                 const double load = consecutive[k] * rate;
                 x[10] = std::max(x[10], load);
-                variedRun = std::max(variedRun, variation[k] * rate);
+                activeVariation = std::max(activeVariation, variation[k] * rate);
             }
             if (previousGap[k] > 0.) {
                 const double ratio = std::min(elapsed, previousGap[k]) / std::max(elapsed, previousGap[k]);
@@ -73,10 +81,28 @@ Contacts contacts(const Frames& frames) {
             previousGap[k] = elapsed;
             last[k] = t;
         }
+        variedRun = std::max(variedRun, activeVariation);
         if (!i) continue;
+        transitions.set(prior * 128 + current);
         const bool chord = width >= 2 && other >= 2;
         const double nearGap = std::max(i > 1 ? gap(i-1) : dt, i+1 < rows.size() ? gap(i+1) : dt);
         const double split = std::max(0., 1. - dt / nearGap);
+        // Build and decay evidence at each contact, including when another
+        // pattern occupies the rest of the song. No fixed duration buckets.
+        const double memory = recovery * .92;
+        localFlow = memory * (localFlow + (!overlap && std::max(width, other) >= 2));
+        solo = memory * (solo + (width == 1 && current == prior));
+        interrupted *= memory;
+        if (i >= 2 && (overlap & rows[i-2].keys)) {
+            const double priorGap = gap(i-1);
+            interrupted += recovery * (1.-std::min(dt, priorGap)/std::max(dt, priorGap))
+                           / (1. + std::pow(priorGap / .32, 4));
+        }
+        result.interruptedPeak = std::max(result.interruptedPeak, interrupted);
+        result.flowPeak = std::max(result.flowPeak, localFlow);
+        result.soloPeak = std::max(result.soloPeak, solo);
+        if (width != other && overlap)
+            result.movingAnchor = std::max(result.movingAnchor, activeVariation);
         const double weight = work * recovery;
         x[0] += work * (width >= 2);
         x[1] += weight * (!overlap && (width >= 2 || other >= 2));
@@ -93,6 +119,7 @@ Contacts contacts(const Frames& frames) {
         x[13] = std::max(x[13], uneven * rate);
         x[14] = std::max(x[14], !overlap ? split * rate : 0.);
     }
+    result.diversity = std::min(1., (transitions.count() - 1.) / 64.);
     for (size_t j = 0; j < 10; ++j) x[j] /= total;
     x[10] = std::log1p(x[10]);
     x[11] = std::log1p(variedRun);
@@ -111,6 +138,8 @@ inline Features features(const Axes& base, const etterna::Inputs& in, const Cont
     const auto& key = hand[KeyHeads];
     const double load = std::max(.1, key[Max4]);
     const double scale = std::max(.01, peak(base));
+    // fit.py consumes 0..5 relative D axes, 6..15 broad/peak pressures,
+    // 16..22 hand and device loads, and 23..37 contact-order signals.
     Features f{};
     size_t col = 0;
     for (int axis : study::primary) f[col++] = base[axis] / scale;

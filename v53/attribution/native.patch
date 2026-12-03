@@ -1,0 +1,211 @@
+--- a/LR2/chart_radar/sections.hpp
++++ b/LR2/chart_radar/sections.hpp
+@@ -10,6 +10,7 @@
+ #include "gauge47.hpp"
+ #include "pressure.hpp"
+ #include "native53.hpp"
++#include "attribution.hpp"
+
+ namespace chart_radar::v44 {
+ struct Sections {
+@@ -20,6 +21,7 @@
+     v52::Spectra pressure{};
+     v53::study::Evidence patternEvidence{};
+     v53::etterna::Inputs style{};
++    v53::attribution::Contacts contacts{};
+     int judgeRank=2;
+     std::array<double,10> mini{};
+     v47::Scratch47 scratch{};
+@@ -237,6 +239,7 @@
+     out.pattern=v50::measure(frames);
+     out.mini=v47::miniJacks(frames);
+     out.patternEvidence=v53::patternEvidence(chart,timing,frames,out.pattern,out.mini,out.style,out.pressure);
++    out.contacts=v53::attribution::contacts(frames);
+     out.scratch=v47::scratchActions(chart.notes,frames);
+     out.stagger=v47::staggerActions(frames);
+     out.gaugePath=gauge47::measure(chart,timing);
+--- a/LR2/chart_radar/model44.hpp
++++ b/LR2/chart_radar/model44.hpp
+@@ -17,7 +17,8 @@
+     for(size_t i=0;i<detail.size();++i)detail[i]=baseline[detailOrder[i]];
+     const auto prior=v53::study::attribute(detail,x.patternEvidence);
+     const auto previous=v53::risk::classify(prior,x.patternEvidence);
+-    const auto changed=v53::etterna::classify(previous,x.style);
++    const auto reference=v53::etterna::classify(previous,x.style);
++    const auto changed=v53::attribution::classify(reference,x.style,x.contacts);
+     Scores result{};
+     for(size_t i=0;i<detail.size();++i)result[detailOrder[i]]=changed[i];
+     return result;
+--- a/LR2/chart_radar/selector_native.hpp
++++ b/LR2/chart_radar/selector_native.hpp
+@@ -81,10 +81,12 @@
+             target=catalog.find(key,item->keymode);
+             poorExtra=catalog.poorExtra(key,item->keymode);
+             stats=catalog.selectionStats(key,item->keymode);
+-            if ((!target || !poorExtra.has_value() || !stats) && !chartTask.valid() && (failedChart!=key || now>=chartRetry) && item->filepath.c_str()) {
++            if ((!target || !poorExtra.has_value() || !stats || catalog.needsTiming(key,item->keymode)) && !chartTask.valid() && (failedChart!=key || now>=chartRetry) && item->filepath.c_str()) {
+                 requestedChart=key;
+                 chartTask=std::async(std::launch::async,[this,key,mode=item->keymode,path=std::string(item->filepath.c_str())]{
+-                    return catalog.resolve(key,path,mode,true,true);
++                    auto result=catalog.resolve(key,path,mode,true,true);
++                    if(catalog.needsTiming(key,mode))result.reset();
++                    return result;
+                 });
+             }
+             if (!target && (failedChart==key || !item->filepath.c_str() || !*item->filepath.c_str()))
+--- a/LR2/chart_radar/catalog.hpp
++++ b/LR2/chart_radar/catalog.hpp
+@@ -22,7 +22,7 @@
+ }
+ class ChartCatalog {
+     mutable std::mutex mutex;
+-    struct Entry { Scores scores; ChartTraits traits; std::optional<double> hard{},easy{}; };
++    struct Entry { Scores scores; ChartTraits traits; std::optional<double> hard{},easy{}; bool provisional=false; };
+     using Entries = std::unordered_map<std::string,Entry>;
+     Entries entries, baseline, legacy;
+     using PoorMap = std::unordered_map<std::string,int>;
+@@ -49,10 +49,10 @@
+         if (status!=SQLITE_OK) {cache.reset();return;}
+         sqlite3_busy_timeout(ptr,350);
+         sqlite3_exec(ptr,"PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL",nullptr,nullptr,nullptr);
+-        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53d_chart (hash TEXT,mode INTEGER,"
++        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53e_chart (hash TEXT,mode INTEGER,"
+                 "a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,"
+                 "end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)!=SQLITE_OK) {cache.reset();return;}
+-        readCache(ptr,"SELECT * FROM radar_v53d_chart",entries);
++        readCache(ptr,"SELECT * FROM radar_v53e_chart",entries);
+         if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_hard_poor_v1 "
+                 "(hash TEXT,mode INTEGER,cents INTEGER,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
+             auto q=query(ptr,"SELECT hash,mode,cents FROM radar_hard_poor_v1");
+@@ -86,6 +86,8 @@
+             while(sqlite3_step(q.get())==SQLITE_ROW && sqlite3_column_text(q.get(),0))
+                 gaugeKinds.emplace(reinterpret_cast<const char*>(sqlite3_column_text(q.get(),0)),sqlite3_column_int(q.get(),1));
+         }
++        auto v53dModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53d_chart'");
++        if(sqlite3_step(v53dModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53d_chart WHERE mode<>7",entries);
+         auto v53cModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53c_chart'");
+         if(sqlite3_step(v53cModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53c_chart WHERE mode<>7",entries);
+         auto v53bModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53b_chart'");
+@@ -143,8 +145,15 @@
+                sqlite3_column_type(rows.get(),12)==SQLITE_FLOAT)hard=sqlite3_column_double(rows.get(),12);
+             if (valid && sqlite3_column_type(rows.get(),10)==SQLITE_INTEGER &&
+                 sqlite3_column_type(rows.get(),11)==SQLITE_INTEGER && (late==0 || late==1) && shortfall>=0 && shortfall<=100)
+-                dest.emplace(key(reinterpret_cast<const char*>(h),sqlite3_column_int(rows.get(),1)),
+-                                Entry{v,{late!=0,shortfall},hard});
++            {
++                auto item=dest.emplace(key(reinterpret_cast<const char*>(h),sqlite3_column_int(rows.get(),1)),
++                                       Entry{v,{late!=0,shortfall},hard});
++                auto& entry=item.first->second;
++                if(entry.provisional) {
++                    entry.scores=v;
++                    entry.provisional=false;
++                }
++            }
+         }
+     }
+     static void readTable(const std::filesystem::path& file,Entries& dest,PoorMap* losses=nullptr,bool old=true) {
+@@ -169,6 +178,8 @@
+                         double easy;if(in>>easy && std::isfinite(easy))entry.easy=easy;
+                     }
+                 }
++                std::string source;
++                if(!old && (in>>source))entry.provisional=(source=="summary");
+                 dest.emplace(id,entry);
+             }
+         }
+@@ -187,7 +198,7 @@
+         const auto path=std::filesystem::u8path(file);
+         readTable(path,baseline);
+         readTable(path.parent_path()/"charts-v40.tsv",legacy,&poor);
+-        readTable(path.parent_path()/"charts-v53.tsv",entries,&poor,false);
++        readTable(path.parent_path()/"charts-v53e.tsv",entries,&poor,false);
+         readSummaries(path.parent_path()/"selection-v47.tsv");
+         std::ifstream ids(path.parent_path()/"physical-v26.tsv");
+         std::string id,hash;
+@@ -195,6 +206,10 @@
+         if (!cachePath.empty()) {
+             try {openCache(cachePath);} catch(const std::exception&) {cache.reset();}
+         }
++    }
++    bool needsTiming(const std::string& hash,int mode) const {
++        const auto entry=finalEntry(hash,mode);
++        return entry && entry->provisional;
+     }
+     double patternRating(const std::string& hash,int mode) const {
+         if(mode==7)if(const auto entry=finalEntry(hash,mode))return v44::compound(entry->scores);
+@@ -262,9 +277,11 @@
+         } catch(const std::exception&) { /* Keep session results if the cache is read-only. */ }
+     }
+     std::optional<Scores> resolve(const std::string& hash,const std::string& file,int mode=7,bool needPoor=false,bool needStats=false) {
+-        const auto existing=find(hash,mode);
++        const auto current=finalEntry(hash,mode);
++        const bool provisional=current && current->provisional;
++        const auto existing=current ? std::optional<Scores>(current->scores) : std::nullopt;
+         const bool missingStats=needStats && !selectionStats(hash,mode);
+-        if (existing && !missingStats && (!needPoor || poorExtra(hash,mode).has_value())) return existing;
++        if (existing && !provisional && !missingStats && (!needPoor || poorExtra(hash,mode).has_value())) return existing;
+         if (file.empty()) return existing;
+         try {
+             auto path=std::filesystem::u8path(file);
+@@ -297,7 +314,7 @@
+                     } catch(const std::exception&) { /* Keep the selection-time value in memory. */ }
+                 }
+             }
+-            if (existing) return existing;
++            if (existing && !provisional) return existing;
+             Entry result{};
+             if(mode==7) {
+                 result.scores=v44::scores(*measured);
+@@ -319,9 +336,15 @@
+             const auto& value=result.scores;
+             const auto& traits=result.traits;
+             std::lock_guard<std::mutex> lock(mutex);
+-            if (entries.emplace(key(hash,mode),result).second && cache) {
++            auto added=entries.emplace(key(hash,mode),result);
++            if(!added.second && !added.first->second.provisional)return added.first->second.scores;
++            if(!added.second) {
++                added.first->second.scores=value;
++                added.first->second.provisional=false;
++            }
++            if (cache) {
+                 try {
+-                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53d_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)");
++                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53e_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)");
+                     sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);
+                     sqlite3_bind_int(put.get(),2,mode);
+                     for (int i=0;i<Count;++i) sqlite3_bind_int64(put.get(),3+i,displayCents(value[i]));
+--- a/LR2/chart_radar/tests/v47_runtime_check.cpp
++++ b/LR2/chart_radar/tests/v47_runtime_check.cpp
+@@ -45,7 +45,7 @@
+     {
+         std::ofstream f(dir/"clear-v43.tsv");
+         f<<hidden<<" . 1357 . 1600\n"<<overridden<<" -102 1357 . 1600\n";
+-        std::ofstream table(dir/"charts-v53.tsv");
++        std::ofstream table(dir/"charts-v53e.tsv");
+         for(const auto& id:{overridden,regular})
+             table<<id<<" 1 2 3 4 5 6 7 8 0 0 0 15.00 -1.00\n";
+         std::ofstream summaries(dir/"selection-v47.tsv");
+@@ -55,9 +55,9 @@
+         sqlite3* raw=nullptr;
+         check(sqlite3_open(dbFile.string().c_str(),&raw)==SQLITE_OK,"open cache");
+         Database db(raw,sqlite3_close);
+-        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53c_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))");
++        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53d_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))");
+         command(raw,"CREATE TABLE IF NOT EXISTS selection_stats_v44(hash TEXT,mode INTEGER,average REAL,maximum REAL,easy REAL,hard REAL,PRIMARY KEY(hash,mode))");
+-        command(raw,"INSERT OR REPLACE INTO radar_v53c_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL)");
++        command(raw,"INSERT OR REPLACE INTO radar_v53d_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL)");
+         command(raw,"INSERT OR REPLACE INTO selection_stats_v44 VALUES('dddddddddddddddddddddddddddddddd',7,777,778,9,10),('dddddddddddddddddddddddddddddddd',5,77,78,NULL,NULL)");
+     }
+     {
+--- a/LR2/chart_radar/tests/separation_check.cpp
++++ b/LR2/chart_radar/tests/separation_check.cpp
+@@ -28,7 +28,8 @@
+     v53::study::Axes inputs{};
+     for(size_t i=0;i<inputs.size();++i)inputs[i]=baseline[detailOrder[i]];
+     const auto prior=v53::study::attribute(inputs,sections.patternEvidence);
+-    const auto expected=v53::etterna::classify(v53::risk::classify(prior,sections.patternEvidence),sections.style);
++    const auto reference=v53::etterna::classify(v53::risk::classify(prior,sections.patternEvidence),sections.style);
++    const auto expected=v53::attribution::classify(reference,sections.style,sections.contacts);
+     for(size_t i=0;i<inputs.size();++i) {
+         const auto axis=detailOrder[i];
+         if(std::abs(published[axis]-expected[i])>.011 ||

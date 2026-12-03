@@ -16,6 +16,15 @@ void emit(const std::string& md, const Array& row) {
     std::cout << '\n';
 }
 
+void emitFeatures(const std::string& md, const study::Axes& base, const etterna::Inputs& inputs,
+                  const Contacts& sequence) {
+    std::cout << md;
+    for (double v : features(base, inputs, sequence)) std::cout << '\t' << v;
+    for (double v : {sequence.diversity, sequence.flowPeak, sequence.soloPeak, sequence.movingAnchor, sequence.interruptedPeak})
+        std::cout << '\t' << v;
+    std::cout << '\n';
+}
+
 int main(int argc, char** argv) try {
     std::cout << std::setprecision(15);
     if (argc > 1) {
@@ -33,7 +42,7 @@ int main(int argc, char** argv) try {
 #ifdef FITTED
             emit(md, attribution::classify(base, measured.style, sequence));
 #else
-            emit(md, features(base, measured.style, sequence));
+            emitFeatures(md, base, measured.style, sequence);
 #endif
         }
         return 0;
@@ -64,7 +73,7 @@ int main(int argc, char** argv) try {
 #ifdef FITTED
         emit(md, attribution::classify(base, in, sequence));
 #else
-        emit(md, features(base, in, sequence));
+        emitFeatures(md, base, in, sequence);
 #endif
     }
     return std::cin.eof() && std::cout.good() ? 0 : 2;

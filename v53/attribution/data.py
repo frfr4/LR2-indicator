@@ -1,7 +1,6 @@
 """Replay measurements from the preserved cohort, attaching event order only where available."""
 import csv
 import gzip
-import json
 import subprocess
 import sys
 from pathlib import Path
