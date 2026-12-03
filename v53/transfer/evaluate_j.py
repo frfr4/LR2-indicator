@@ -25,7 +25,7 @@ def compare(d,before,after,take):
     return {k:scale_error(d,v,take) for k,v in (("I",before),("J",after))}
 
 
-def held(d,x,original,iv,ex,before,scores,coef,beta):
+def held(d,x,original,iv,ex,before,scores,coef,beta,basic,full_model):
     r=d.reviewed
     reviewed=d.high & np.isin(np.arange(len(x)),r)
     dev=d.timed & d.other & d.high & (d.c.split=="development")
@@ -37,6 +37,12 @@ def held(d,x,original,iv,ex,before,scores,coef,beta):
     folds=np.full(len(x),-1)
     base=before[:,PRIMARY].copy()
     prepared=iv.copy()
+    simple=x.copy()
+    simple[:,1,105:115]=basic[:,1,105:115]
+    simple[:,1,163]=basic[:,1,163]
+    simple[:,3,85:95]=basic[:,3,85:95]
+    np.testing.assert_array_equal(simple,basic)
+    fixed=parent(simple[:,:,:228],apply(simple[:,:,:200],full_model),coef)
     # H is refitted on each original fold. I's pressure cohort never
     # includes any family with a recorded timeline.
     for rows in (r,np.flatnonzero(dev)):
@@ -45,12 +51,13 @@ def held(d,x,original,iv,ex,before,scores,coef,beta):
             model=fit(d,original[:,:,:200],rows[tr] if rows is r else r,ex,d.c.family[test])
             base[test]=parent(original[test,:,:228],apply(original[test,:,:200],model),coef)
             prepared[test]=parent(x[test,:,:228],apply(x[test,:,:200],model),coef)
+            fixed[test]=parent(simple[test,:,:228],apply(simple[test,:,:200],model),coef)
             folds[test]=fold
     for i in r:
         old=prior[d.votes[i][0]]
         assert old[0]==d.keys[i] and int(old[4])==folds[i]
         np.testing.assert_array_equal(base[i],np.array(old[-6:],float))
-    variants={"I":base,"without_group":points(original,base,beta)}
+    variants={"I":base,"without_both":points(original,base,beta),"without_smoothing":points(simple,fixed,beta)}
     for name in ("return","flow","anchor","pair","wrist","phase","scale","tail","risk"):
         variants["without_"+name]=points(x,prepared,beta,omit=name)
     variants["J"]=points(x,prepared,beta)
@@ -65,9 +72,11 @@ def held(d,x,original,iv,ex,before,scores,coef,beta):
         a=before.copy()
         a[np.ix_(d.timed,PRIMARY)]=v[d.timed]
         report[name]=dict(classification=assess(d,v[r],r),scale=scale_error(d,a,eligible))
+    a=before.copy()
+    a[np.ix_(d.timed,PRIMARY)]=variants["J"][d.timed]
     assert report["I"]["classification"]["winner"]==90 and report["I"]["scale"]["beyond100"]==48
     write(OUT/"errors.tsv",["md5","id","title","HARD","players","target","I_peak","J_peak",
-          "I_error","J_error","axis","J_without_group","J_without_return","J_without_flow","J_without_anchor",
+          "I_error","J_error","axis","J_without_both","J_without_smoothing","J_without_return","J_without_flow","J_without_anchor",
           "J_without_pair","J_without_wrist","J_without_phase","J_without_scale","J_without_tail","J_without_risk"],
           [[d.keys[i],d.votes.get(i,["-"])[0],d.c.titles[i],d.hard[i],d.players[i],d.ruler[i],
             h[i].max(),a[i].max(),round(h[i].max()-d.ruler[i],3),round(a[i].max()-d.ruler[i],3),
@@ -98,16 +107,17 @@ def held(d,x,original,iv,ex,before,scores,coef,beta):
     return result
 
 
-def main(measure,fitted,direct=None,features=None):
+def main(measure,fitted,parent_measure,direct=None,features=None):
     OUT.mkdir(exist_ok=True)
     d=Study()
     x=replay(d,measure)
     original=replay(d,measure,"--original-clock")
     np.testing.assert_array_equal(x[:,5],original[:,5])
     np.testing.assert_array_equal(x[:,:,228:],original[:,:,228:])
-    raw,labels=practice(measure)
+    raw,labels=practice(parent_measure)
     ex=raw[:,:,:200],labels
     t=d.timed
+    assert raw.shape[2]==228  # frozen I training exercises
     assert x.shape==(6238,6,233) and t.sum()==249 and np.isfinite(x).all() and x.min()>=0.
     before,lines=previous(d)
     beta=coefficient(d,before)
@@ -150,7 +160,8 @@ def main(measure,fitted,direct=None,features=None):
                       [("all",d.high),("timed",d.high&t),("summary",d.high&~t),
                        ("reserved_other",d.other&d.high&(d.c.split=="reserved"))]}
     print(report["high_support"],flush=True)
-    report.update(held(d,x,original,iv,ex,before,scores,coef,beta))
+    basic=replay(d,measure,"--prepared-only")
+    report.update(held(d,x,original,iv,ex,before,scores,coef,beta,basic,model))
     write(OUT/'signals.tsv',["id","md5","familiar","changed","pulse","identical","retained",
          "handover","new_pair","cross","return","reach","phase","key_movement","strain","log_cost",*NAMES],
           [[d.votes.get(i,["-"])[0],d.keys[i],*np.round(x[i,[0,3,4],228:230].ravel(),5),

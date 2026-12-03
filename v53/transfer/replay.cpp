@@ -20,7 +20,8 @@ void emit(const std::string& md, const ind::Observations& x) {
 int main(int argc,char** argv) try {
     std::cout<<std::setprecision(15);
     const bool original=argc==2 && std::string(argv[1])=="--original-clock";
-    if(argc>1 && !original) {
+    const bool grouped=argc==2 && std::string(argv[1])=="--prepared-only";
+    if(argc>1 && !original && !grouped) {
         for(int i=1;i<argc;++i) {
             const std::filesystem::path path(argv[i]);
             auto md=path.stem().string();
@@ -53,7 +54,7 @@ int main(int argc,char** argv) try {
             if(!(std::cin>>us>>row.keys>>row.scratch))return 1;
             row.t=us*1.e-6;
         }
-        emit(md,ind::observe(rows,hand,full,total,!original));
+        emit(md,ind::observe(rows,hand,full,total,!original,!original && !grouped));
     }
     return std::cin.eof() && std::cout.good()?0:2;
 } catch(const std::exception& e) { std::cerr<<e.what()<<'\n';return 3; }

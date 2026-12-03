@@ -10,17 +10,24 @@ int main() {
     if(gestures(rows,true).size()!=rows.size())
         throw std::runtime_error("a fast regular stream was grouped");
     rows.clear();
-    for(int i=0;i<30;++i)rows.push_back({i*.006,1u<<(i%2)});
+    for(int i=0;i<60;++i)rows.push_back({i*.0075,1u<<(i%7)});
+    if(gestures(rows,true).size()!=rows.size())
+        throw std::runtime_error("one continuous roll gave false evidence");
+    rows.clear();
+    for(int i=0;i<24;++i) {
+        rows.push_back({i*.16,1});
+        rows.push_back({i*.16+.006,2});
+    }
     const auto grouped=gestures(rows,true);
     if(grouped.size()>=rows.size() || gestures(rows,false).size()!=rows.size())
         throw std::runtime_error("repeated flams not recognized");
     unsigned heads=0;
     for(const auto& h:grouped)heads+=chart_radar::v53::countKeys(h.keys);
     if(heads!=rows.size())throw std::runtime_error("a repeated key was lost");
-    rows.push_back({.300,1});
-    rows.push_back({.330,2});
-    rows.push_back({.360,4});
-    rows.push_back({.380,4});
+    rows.push_back({4.000,1});
+    rows.push_back({4.030,2});
+    rows.push_back({4.060,4});
+    rows.push_back({4.080,4});
     rows.push_back({60.,1});
     rows.push_back({60.030,2});
     const auto all=gestures(rows,true);

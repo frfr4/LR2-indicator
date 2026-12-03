@@ -1,5 +1,5 @@
 #pragma once
-#include "together.hpp"
+#include "repeat.hpp"
 
 namespace chart_radar::v53::transfer {
 using namespace independent;
@@ -176,7 +176,7 @@ template<class Frames>
 std::vector<fingers::RowHit> gestures(const Frames& frames,bool group) {
     std::vector<fingers::RowHit> rows;
     rows.reserve(frames.size());
-    double recent=0.;
+    double recent=0.,previousGap=1.;
     int64_t last=0,begin=0;
     unsigned prev=0;
     for(const auto& f:frames) {
@@ -186,7 +186,11 @@ std::vector<fingers::RowHit> gestures(const Frames& frames,bool group) {
         if(group && prev) {
             const auto gap=now-last;
             recent*=std::exp(-gap/3.e6);
-            if(!(prev&k))recent+=1./(1.+std::pow(gap/8000.,6));
+            // A roll may contain many tiny gaps within a single hand
+            // motion. It supplies less independent evidence than a fresh
+            // attack following enough room to prepare another grip.
+            if(!(prev&k))recent+=(1.-recover(previousGap,.045))/(1.+std::pow(gap/8000.,6));
+            previousGap=gap*1.e-6;
         }
         const double support=std::pow(recent,4);
         const double span=45000.*support/(support+16.);
@@ -202,11 +206,12 @@ std::vector<fingers::RowHit> gestures(const Frames& frames,bool group) {
 }
 
 template<class Frames,class All>
-Observations observe(const Frames& frames,const Motion& motion,const All& full,double total,bool group=true) {
+Observations observe(const Frames& frames,const Motion& motion,const All& full,double total,bool group=true,bool smooth=true) {
     // The movement classifier sees prepared attacks. Return and platter
     // measurements retain all original microsecond timestamps.
     const auto rows=gestures(frames,group);
     auto base=together::observe(rows,motion,full);
+    if(smooth)interrupted(base,rows);
     Observations out{};
     for(size_t a=0;a<Skills;++a)std::copy(base[a].begin(),base[a].end(),out[a].begin());
     keys(out,frames);

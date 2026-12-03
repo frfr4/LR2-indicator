@@ -35,7 +35,7 @@ def install(root):
                 raise RuntimeError(f"Expected a fresh I copy at {path}, mismatch for {old!r}")
             body=body.replace(old,new)
         files[path]=body
-    for name in ("exchange.hpp","risk_j.hpp","points_j.hpp"):
+    for name in ("exchange.hpp","repeat.hpp","risk_j.hpp","points_j.hpp"):
         shutil.copyfile(HERE/name,dest/name)
     for path,body in files.items():
         path.write_text(body)
