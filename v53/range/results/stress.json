@@ -1,0 +1,36 @@
+{
+  "rows": 2755,
+  "nonzero_scratch_removed": 2729,
+  "L2_all": {
+    "n": 2755,
+    "mirror_changes": 0,
+    "winner_changes": 133,
+    "peak_drops": 4,
+    "over10": 1,
+    "largest_drop": 14.18
+  },
+  "L2_screens": {
+    "n": 9,
+    "mirror_changes": 0,
+    "winner_changes": 0,
+    "peak_drops": 0,
+    "over10": 0,
+    "largest_drop": 0.0
+  },
+  "M_all": {
+    "n": 2755,
+    "mirror_changes": 0,
+    "winner_changes": 151,
+    "peak_drops": 4,
+    "over10": 1,
+    "largest_drop": 14.18
+  },
+  "M_screens": {
+    "n": 9,
+    "mirror_changes": 0,
+    "winner_changes": 1,
+    "peak_drops": 0,
+    "over10": 0,
+    "largest_drop": 0.0
+  }
+}

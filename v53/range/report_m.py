@@ -79,4 +79,18 @@ def report(d,ids,x):
 
 if __name__=="__main__":
     data=Study()
-    report(data,*load(data,Path(sys.argv[1])))
+    if sys.argv[1]=="--verify-archive":
+        import tempfile
+        with np.load(sys.argv[2],allow_pickle=False) as saved, tempfile.TemporaryDirectory() as tmp:
+            original_dir=OUT
+            OUT=Path(tmp)
+            report(data,saved["ids"],saved["x"])
+            for candidate in OUT.iterdir():
+                expected=original_dir/candidate.name
+                if candidate.suffix==".gz":
+                    assert gzip.decompress(candidate.read_bytes())==gzip.decompress(expected.read_bytes()),candidate.name
+                else:
+                    assert candidate.read_text()==expected.read_text(),candidate.name
+            print("The archived timings reproduce the catalog and all comparison reports")
+    else:
+        report(data,*load(data,Path(sys.argv[1])))
