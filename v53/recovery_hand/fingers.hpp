@@ -95,7 +95,56 @@ struct Groups {
 constexpr size_t CountFeatures=160;
 using Observations=std::array<std::array<double,CountFeatures>,Skills>;
 
-template<class Frames> Observations observe(const Frames& frames,const Motion& motion) {
+// Use the chart clock including platter onsets. No keyboard channel is
+// updated here. Mapped-key independence and outer-key returns are distinct.
+template<class Frames> void measureDeck(Observations& out,const Frames& full) {
+    Effort deck;
+    double previousTime=0.,last=-100.,prevGap=0.,keyTime=-100., handTime[2]={-100.,-100.};
+    unsigned prior=0, previousGrip=0;
+    bool pending=false;
+    for(const auto& f:full) {
+        const unsigned k=unsigned(f.keys)&127u;
+        if(!k && !f.scratch)continue;
+        const double now=std::nearbyint(f.t*1.e6)*1.e-6;
+        const double gap=std::max(.001,now-last);
+        const double side[2]={double(countKeys(k&7)),double(countKeys(k&112))};
+        const double edges=countKeys(k&99);
+        Bank b{};
+        if(pending && k) {
+            // Returning to the outer keys after a turntable stroke.
+            b[Deck][7]=recover(gap,.15)*(edges+.5*countKeys(k^previousGrip));
+            pending=false;
+        }
+        if(f.scratch) {
+            const double velocity=recover(gap,.38)*.18/(gap+.045);
+            const double phase=prevGap>0.?1.-std::min(gap,prevGap)/std::max(gap,prevGap):0.;
+            const double reentry=recover(now-keyTime,.19);
+            const double exchange=countKeys(prior^k);
+            const double turn=.5*(side[0]*recover(now-handTime[0],.16)+side[1]*recover(now-handTime[1],.16));
+            b[Deck][0]=double(!k);
+            b[Deck][1]=velocity*double(!k);
+            b[Deck][2]=phase*recover(gap,.52)*recover(prevGap,.52);
+            b[Deck][3]=reentry*double(!k)*countKeys(prior);
+            b[Deck][4]=turn*(1.+exchange);
+            b[Deck][5]=phase*reentry*exchange*double(k!=0);
+            b[Deck][6]=velocity*(1.+edges)*double(k!=0);
+            previousGrip=k;pending=true;
+            if(last>=0.)prevGap=gap;
+            last=now;
+        }
+        if(k) {
+            prior=k;
+            keyTime=now;
+            for(int j=0;j<2;++j)if(side[j]>0.)handTime[j]=now;
+        }
+        const double dt=std::max(0.,now-previousTime);
+        deck.add(dt,b,countKeys(k)+double(f.scratch!=0));
+        previousTime=now;
+    }
+    std::copy(deck.peak[Deck].begin(),deck.peak[Deck].end(),out[Deck].begin()+80);
+}
+
+template<class Frames,class All> Observations observe(const Frames& frames,const Motion& motion,const All& full) {
     std::vector<RowHit> rows;
     for(const auto& f:frames) {
         const unsigned k=unsigned(f.keys)&127;
@@ -108,8 +157,11 @@ template<class Frames> Observations observe(const Frames& frames,const Motion& m
     for(size_t a=0;a<Skills;++a)std::copy(base[a].begin(),base[a].end(),out[a].begin());
     std::array<Layout,4> maps{};
     std::array<Groups,7> fingers{};
-    std::array<double,7> busy{};
-    Effort extra, context;
+    std::array<double,7> train{};
+    double gripRun=0., streamRun=0., anchorRun=0., singleRun=0., shapeRun=0.;
+    unsigned lastWide=0;
+    double wideTime=-100.;
+    Effort extra, sequence;
     double handTime[2]={-100.,-100.}, handGap[2]={};
     double pulse=0., prevGap=0., phase=0., priorPhase=0., sweep=0.;
     for(size_t i=0;i<rows.size();++i) {
@@ -146,18 +198,19 @@ template<class Frames> Observations observe(const Frames& frames,const Motion& m
             if(handTime[side]>=0.)handGap[side]=gap;
             handTime[side]=now;
         }
-        double change=0., omitted=0., jack=0., irregular=0., load=0., reuse=0., held=0.;
+        double change=0., omitted=0., jack=0., irregular=0., sustain=0., isolated=0., held=0.;
         for(unsigned j=0;j<7;++j) {
-            busy[j]*=std::exp(-dt/.21);
-            if(!(k&(1u<<j)))continue;
+            if(!(k&(1u<<j))) {train[j]=0.; continue;}
             auto& f=fingers[j];
             const double g=std::max(.001,now-f.last);
             const double cost=recover(g,.22)*.16/(g+.04);
             const bool direct=p&(1u<<j);
             const double trouble=f.strike(now,direct || (g<.16 && g<1.4*f.step),std::max(.04,dt));
-            reuse+=cost;
-            load+=busy[j];
-            busy[j]+=1.;
+            train[j]=direct?recover(g,.29)*(train[j]+1.):0.;
+            if(direct && (k!=p || width==1))
+                sustain=std::max(sustain,cost*std::log1p(train[j]));
+            if(direct && std::min(width,old)==1)
+                isolated=std::max(isolated,cost);
             // Repeating an intact multikey shape is a grip event.
             if(width>=2 && k==p) continue;
             change+=f.surprise; omitted+=f.skip;
@@ -180,18 +233,43 @@ template<class Frames> Observations observe(const Frames& frames,const Motion& m
         bank[Grip]={turn,turn*width,chords*release,chords*opposite,chords*sync,
                     chords*double(shared>1),chords*double(width==old),chords*double(k!=p)*shared};
         extra.add(dt,bank,width);
-        // Keyboard-only physical workload; no values from another radar axis.
-        Bank effort{};
-        effort[0]={double(width),std::max(left,right),reuse,load,opposite+middle,
-                   rush,uneven+irregular,near*countKeys(k^p)};
-        context.add(dt,effort,width);
+        // A grip can survive a filler between two chords. Count the
+        // returning fingers and the departing fingers on the same action.
+        const double rejoin=(width>=2 && k!=lastWide && (k&lastWide))?
+            recover(now-wideTime,.22)*countKeys(lastWide&k):0.;
+        if(width>=2) {lastWide=k;wideTime=now;}
+        const double wide=double(width>=3), pair=double(width>=2 && old>=2);
+        const double fixed=double(k==p), fresh=countKeys(k&~p);
+        const double narrow=double(std::min(width,old)==1);
+        const double stable=even*even*near;
+        const double fluid=double(!shared)*shortStep;
+        const double exchange=double(width>=2 && old>=2 && k!=p && shared);
+        const double center=double(shared==1 && width+old<=5);
+        gripRun=near*pair*(.82*gripRun+exchange);
+        anchorRun=near*double(shared>0)*(.87*anchorRun+center);
+        streamRun=fluid*(1.+.9*streamRun);
+        singleRun=near*narrow*double(!shared)*(.8*singleRun+1.);
+        shapeRun=line*(1.+.85*shapeRun);
+        Bank b{};
+        b[Flow]={shapeRun*even,line*fresh*stable,line*double(width==2),line*double(width>=3),
+                 line*double(width!=old)*even,line*sync*even,line*(1.+opposite),line*fresh*rush};
+        b[Stream]={fluid*stable,fluid*double(width==1),streamRun*roll,streamRun*cut,
+                   fluid*double(width==1 && old==1),fluid*switchHand*even,
+                   singleRun*shortStep,fluid*double(width>=2 && old>=2)};
+        b[Rehit]={sustain,sustain*sustain,anchorRun,center*pace,isolated*stable,
+                  isolated*double(k==p),double(width<=2)*held,isolated*double(q&p&k?1:0)};
+        b[Grip]={chords*wide,chords*wide*double(k!=p),chords*wide*fresh,
+                 rejoin*wide,gripRun*wide,gripRun*double(!fixed),chords*double(old>=3 && width>=3),
+                 rejoin*double(width>=3)*stable};
+        sequence.add(dt,b,width);
         if(i) {pulse=pulse>0.?.85*pulse+.15*std::min(dt,.35):std::min(dt,.35); prevGap=dt;}
         priorPhase=phase;phase=direction;
     }
     for(size_t a=0;a<Deck;++a) {
         std::copy(extra.peak[a].begin(),extra.peak[a].end(),out[a].begin()+80);
-        std::copy(context.peak[0].begin(),context.peak[0].end(),out[a].begin()+120);
+        std::copy(sequence.peak[a].begin(),sequence.peak[a].end(),out[a].begin()+120);
     }
+    measureDeck(out,full);
     return out;
 }
 }

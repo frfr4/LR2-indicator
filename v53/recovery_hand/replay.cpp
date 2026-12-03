@@ -27,11 +27,11 @@ int main(int argc,char** argv) try {
             auto chart=decodeChart(path,7,unsigned(std::stoul(md.substr(0,8),nullptr,16)),&tempo);
             double main=0.;
             const auto rows=v37::timeline(chart,tempo,main);
-            emit(md,ind::observe(independent::keyboard(chart,tempo),measureMotion(rows,chart.notes)));
+            emit(md,ind::observe(independent::keyboard(chart,tempo),measureMotion(rows,chart.notes),rows));
         }
         return 0;
     }
-    struct Event { double t; unsigned keys; };
+    struct Event { double t; unsigned keys, scratch; };
     for(std::string md;std::cin>>md;) {
         Motion hand{};
         for(auto& channel:hand.signal)for(auto& v:channel)if(!(std::cin>>v))return 1;
@@ -43,7 +43,14 @@ int main(int argc,char** argv) try {
             if(!(std::cin>>us>>row.keys))return 1;
             row.t=us*1.e-6;
         }
-        emit(md,ind::observe(rows,hand));
+        if(!(std::cin>>n))return 1;
+        std::vector<Event> full(n);
+        for(auto& row:full) {
+            int64_t us;
+            if(!(std::cin>>us>>row.keys>>row.scratch))return 1;
+            row.t=us*1.e-6;
+        }
+        emit(md,ind::observe(rows,hand,full));
     }
     return std::cin.eof() && std::cout.good()?0:2;
 } catch(const std::exception& e) { std::cerr<<e.what()<<'\n';return 3; }
