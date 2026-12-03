@@ -1,0 +1,10 @@
+case	md5	fastest_same_key_rate	comparison_rate	bouts	longest_at_rate_s	frontier_points	grip_timing_relation
+137.45s	d8f81b58032c4c6e0ce30c5dc9a87d8c	20.0	20.0	1	137.45	1	below_requested_rate
+7.35s	35cd27b9364428f3c887fde475e96958	20.0	20.0	1	7.35	1	below_requested_rate
+75ms	808204fd93c40e2a308f1f5529d62fd5	40.0	40.0	1	0.075	1	below_requested_rate
+one_simultaneous_input	e6b55b80ac5b906b6b4feb29d7b88a5c	0	20.0	0	0.0	0	below_requested_rate
+overlapping	0381b9d6d18fb7973a510d4164a5f3b4	30.00030000300003	20.0	50	0.033333	2	overlap
+separate	9a7699623590163d0e1bebbbf0ef09e5	10.0	20.0	0	0.0	2	separate
+short_burst_inside_long_jack	daf60b1cd32ef31b12d57a911ba20d2a	40.0	40.0	1	0.15	2	below_requested_rate
+slow_200ms_between_strikes	a673bc4942f90c4a038a854c4e13d1fb	5.0	5.0	1	8.0	1	below_requested_rate
+two_separate_bursts	b7c98efdc61d918da327724fc09096c8	40.0	40.0	2	0.075	2	below_requested_rate

@@ -1,0 +1,22 @@
+{
+  "real_charts": 155,
+  "chart_movement_checks": 2635,
+  "charts_with_frontier_under_half_second": 155,
+  "charts_with_frontier_over_90s": 151,
+  "reviewed_example": {
+    "md5": "afc2ca303065298c51f43f249e26ebff",
+    "title": "The Lady Is A Trump[ANOTHER]",
+    "observed_players": 19782,
+    "official_hard": 10.27,
+    "community_mentions": "JACK",
+    "v53C_strong_axes": "DELAY",
+    "movement": "lane_1",
+    "comparison_rate": 5,
+    "start_us": 24527687,
+    "end_us": 36742671,
+    "duration_us": 12214984,
+    "onsets": 64
+  },
+  "oracle_checks": 38220,
+  "native_synthetic_charts": 9
+}

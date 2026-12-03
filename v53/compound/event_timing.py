@@ -41,6 +41,16 @@ def read_charts(path):
             yield md, events
 
 
+def onset_load(events):
+    """Preserve instantaneous demands even when there is no preceding input."""
+    widths = [keys.bit_count() for _, keys, _ in events]
+    return {
+        "max_simultaneous_keys": max(widths, default=0),
+        "rows_by_key_count": [widths.count(n) for n in range(8)],
+        "scratch_with_keys": sum(bool(keys and scratch) for _, keys, scratch in events),
+    }
+
+
 def movement(events, name):
     """One interval per consecutive relevant input. Absolute seconds do not decide its identity."""
     if name == "scratch":
@@ -72,7 +82,7 @@ def movement(events, name):
             if 1 < i < len(points)-1:
                 gap = times[i] - times[i-1]
                 flank = min(times[i-1]-times[i-2], times[i+1]-times[i])
-                if flank-gap > 2:  # native timestamps are printed to a microsecond
+                if gap < flank:
                     units = added * (flank-gap) / flank
         else:
             raise ValueError("unknown movement "+name)
@@ -97,6 +107,39 @@ def groups_at_rate(times, speed, floor):
             runs.append((times[first], times[last+1]))
     return runs
 
+
+def compound_bouts(events, requirements):
+    """Intersect qualifying intervals. Report separated sections as well as true overlaps."""
+    if len(requirements)<2:
+        raise ValueError("at least two different movements required")
+    by_action = {}
+    for name, floor in requirements.items():
+        times, work = movement(events,name)
+        by_action[name] = groups_at_rate(times,rates(times,work),floor)
+    all_groups = iter(by_action.values())
+    shared = next(all_groups)
+    for other in all_groups:
+        intersection = []
+        i = j = 0
+        while i < len(shared) and j < len(other):
+            a,b = shared[i]
+            c,d = other[j]
+            if max(a,c)<min(b,d):
+                intersection.append((max(a,c),min(b,d)))
+            if b<=d:
+                i+=1
+            if d<=b:
+                j+=1
+        shared=intersection
+    if not all(by_action.values()):
+        status = "below_requested_rate"
+    elif shared:
+        status = "overlap"
+    else:
+        status = "separate"
+    return {"at_rates":requirements, "relationship":status,
+            "bouts_per_movement":{k:len(v) for k,v in by_action.items()},
+            "overlap_s":[[a/1e6,b/1e6] for a,b in shared]}
 
 def frontier(times, speed):
     """Longest continuous run for every positive floor at which that maximum changes.
