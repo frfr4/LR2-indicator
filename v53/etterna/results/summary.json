@@ -1,0 +1,67 @@
+{
+  "records": 6238,
+  "fields": 8,
+  "direct_matches": 157,
+  "mina_archived": 1710,
+  "mina_in_catalog": 1710,
+  "primary_winners": {
+    "C": {
+      "CHORD": 1361,
+      "NOTES": 2333,
+      "JACK": 562,
+      "DELAY": 1801,
+      "SCRATCH": 168,
+      "TECH": 13
+    },
+    "candidate": {
+      "CHORD": 1367,
+      "NOTES": 3127,
+      "JACK": 555,
+      "DELAY": 1007,
+      "SCRATCH": 169,
+      "TECH": 13
+    }
+  },
+  "changed_by_axis": {
+    "NOTES": 2661,
+    "TECH": 12,
+    "DELAY": 5144,
+    "JACK": 2293,
+    "CHORD": 88,
+    "STAMINA": 0,
+    "SCRATCH": 2718,
+    "SOF-LAN": 0
+  },
+  "compound": {
+    "C": {
+      "specialist_pairs": {
+        "registered_pairs": 96,
+        "both_80pct": 11,
+        "both_top2": 23
+      },
+      "all_five_strong_axis_counts": {
+        "2": 2042,
+        "1": 3672,
+        "3": 469,
+        "4": 53,
+        "5": 2
+      }
+    },
+    "candidate": {
+      "specialist_pairs": {
+        "registered_pairs": 96,
+        "both_80pct": 21,
+        "both_top2": 34
+      },
+      "all_five_strong_axis_counts": {
+        "2": 2293,
+        "1": 3257,
+        "3": 606,
+        "4": 76,
+        "5": 6
+      }
+    }
+  },
+  "game_cold_and_warm": 157,
+  "catalog_sha256": "6d851c7728ee2ae2ddfe452261d76cc49b7417b6a9cec0a3c7d26eab6c133881"
+}

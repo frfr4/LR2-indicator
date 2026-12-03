@@ -1,0 +1,17 @@
+layout	population	higher_skill	margin_msd	n	C_pair_agrees	candidate_pair_agrees
+seven	all	NOTES	0.0	1687	966	1338
+seven	all	NOTES	1.0	1642	952	1321
+seven	all	DELAY	0.0	22	15	17
+seven	all	DELAY	1.0	11	9	10
+seven	outside_training_families	NOTES	0.0	342	194	266
+seven	outside_training_families	NOTES	1.0	331	190	262
+seven	outside_training_families	DELAY	0.0	5	3	3
+seven	outside_training_families	DELAY	1.0	3	2	2
+four_max	all	NOTES	0.0	1250	775	1118
+four_max	all	NOTES	1.0	810	484	736
+four_max	all	DELAY	0.0	441	251	230
+four_max	all	DELAY	1.0	207	150	157
+four_max	outside_training_families	NOTES	0.0	260	165	230
+four_max	outside_training_families	NOTES	1.0	173	104	152
+four_max	outside_training_families	DELAY	0.0	87	55	50
+four_max	outside_training_families	DELAY	1.0	46	37	38

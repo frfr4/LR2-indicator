@@ -1,0 +1,104 @@
+--- a/LR2/chart_radar/catalog.hpp
++++ b/LR2/chart_radar/catalog.hpp
+@@ -49,10 +49,10 @@
+         if (status!=SQLITE_OK) {cache.reset();return;}
+         sqlite3_busy_timeout(ptr,350);
+         sqlite3_exec(ptr,"PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL",nullptr,nullptr,nullptr);
+-        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53c_chart (hash TEXT,mode INTEGER,"
++        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53d_chart (hash TEXT,mode INTEGER,"
+                 "a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,"
+                 "end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)!=SQLITE_OK) {cache.reset();return;}
+-        readCache(ptr,"SELECT * FROM radar_v53c_chart",entries);
++        readCache(ptr,"SELECT * FROM radar_v53d_chart",entries);
+         if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_hard_poor_v1 "
+                 "(hash TEXT,mode INTEGER,cents INTEGER,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
+             auto q=query(ptr,"SELECT hash,mode,cents FROM radar_hard_poor_v1");
+@@ -86,6 +86,8 @@
+             while(sqlite3_step(q.get())==SQLITE_ROW && sqlite3_column_text(q.get(),0))
+                 gaugeKinds.emplace(reinterpret_cast<const char*>(sqlite3_column_text(q.get(),0)),sqlite3_column_int(q.get(),1));
+         }
++        auto v53cModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53c_chart'");
++        if(sqlite3_step(v53cModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53c_chart WHERE mode<>7",entries);
+         auto v53bModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53b_chart'");
+         if(sqlite3_step(v53bModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53b_chart WHERE mode<>7",entries);
+         auto v52Modes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v52_chart'");
+@@ -319,7 +321,7 @@
+             std::lock_guard<std::mutex> lock(mutex);
+             if (entries.emplace(key(hash,mode),result).second && cache) {
+                 try {
+-                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53c_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)");
++                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53d_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)");
+                     sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);
+                     sqlite3_bind_int(put.get(),2,mode);
+                     for (int i=0;i<Count;++i) sqlite3_bind_int64(put.get(),3+i,displayCents(value[i]));
+--- a/LR2/chart_radar/model44.hpp
++++ b/LR2/chart_radar/model44.hpp
+@@ -16,7 +16,8 @@
+     v53::study::Axes detail{};
+     for(size_t i=0;i<detail.size();++i)detail[i]=baseline[detailOrder[i]];
+     const auto prior=v53::study::attribute(detail,x.patternEvidence);
+-    const auto changed=v53::risk::classify(prior,x.patternEvidence);
++    const auto previous=v53::risk::classify(prior,x.patternEvidence);
++    const auto changed=v53::etterna::classify(previous,x.style);
+     Scores result{};
+     for(size_t i=0;i<detail.size();++i)result[detailOrder[i]]=changed[i];
+     return result;
+--- a/LR2/chart_radar/native53.hpp
++++ b/LR2/chart_radar/native53.hpp
+@@ -1,16 +1,21 @@
+ #pragma once
+ #include "hand53.hpp"
+ #include "patternC.hpp"
++#include "etterna_attribution.hpp"
+
+ namespace chart_radar::v53 {
+ inline study::Evidence patternEvidence(const DecodedChart& chart, const RadarTempo& tempo,
+                                        const std::vector<v37::Frame>& frames, const v50::Load& full,
+-                                       const std::array<double,10>& mini) {
++                                       const std::array<double,10>& mini, etterna::Inputs& style,
++                                       const v52::Spectra& fullPressure) {
+     const auto hand = measureMotion(frames, chart.notes);
+     const auto rate = [&](Channel ch) {
+         const auto& values = hand.signal[ch];
+         return study::sustainedRate(values[Max4], values[Top10], values[Max12]);
+     };
++    style.hand = hand;
++    std::copy_n(mini.begin(),style.mini.size(),style.mini.begin());
++    style.keyboard = fullPressure;
+     auto keyboard = full;
+     double keySpan = frames.empty() ? 0. : frames.back().t;
+     if (std::any_of(frames.begin(), frames.end(), [](const auto& f){return f.scratch;})) {
+@@ -20,8 +25,13 @@
+             [](const Note& n){return n.lane == 7;}), bare.notes.end());
+         keySpan = bare.notes.empty() ? 0. : bare.notes.back().start-bare.notes.front().start;
+         double main = 0.;
+-        keyboard = v50::measure(v37::timeline(bare, tempo, main));
++        const auto bareFrames = v37::timeline(bare, tempo, main);
++        keyboard = v50::measure(bareFrames);
++        style.keyboard = v52::pressure(bareFrames);
+     }
++    style.distributed = keyboard.distributed;
++    style.repeated = keyboard.repeated;
++    style.split = std::round(100.*keyboard.delay)/100.;
+     return {rate(KeyHeads), rate(FreshKeys), rate(GripChanges), rate(ScratchHeads),
+             rate(ScratchRepeats), rate(PlatterTogether), rate(ScratchHold),
+             .50*mini[1]+.35*mini[4]+.15*mini[2], hand.coupled, hand.unclassified,
+--- a/LR2/chart_radar/sections.hpp
++++ b/LR2/chart_radar/sections.hpp
+@@ -19,6 +19,7 @@
+     v50::Load pattern{};
+     v52::Spectra pressure{};
+     v53::study::Evidence patternEvidence{};
++    v53::etterna::Inputs style{};
+     int judgeRank=2;
+     std::array<double,10> mini{};
+     v47::Scratch47 scratch{};
+@@ -235,7 +236,7 @@
+     out.pressure=v52::pressure(frames);
+     out.pattern=v50::measure(frames);
+     out.mini=v47::miniJacks(frames);
+-    out.patternEvidence=v53::patternEvidence(chart,timing,frames,out.pattern,out.mini);
++    out.patternEvidence=v53::patternEvidence(chart,timing,frames,out.pattern,out.mini,out.style,out.pressure);
+     out.scratch=v47::scratchActions(chart.notes,frames);
+     out.stagger=v47::staggerActions(frames);
+     out.gaugePath=gauge47::measure(chart,timing);
