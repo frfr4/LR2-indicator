@@ -1,0 +1,22 @@
+[
+  {
+    "name": "v52-mina-0",
+    "id": 15252712620,
+    "digest": "sha256:7a077f6bb092684ffba93fe47a2e99fe282a6efdbcd14684467faf9f23120eb7"
+  },
+  {
+    "name": "v52-mina-3",
+    "id": 15252677475,
+    "digest": "sha256:5589ef66c27af6ffda30eef2035e761d66b52a5dd6bc627451cb56da6d70cabe"
+  },
+  {
+    "name": "v52-mina-1",
+    "id": 15252478557,
+    "digest": "sha256:0b270abf673bec4c1308443d294e786957b36d3915d15efabde2d601142eb709"
+  },
+  {
+    "name": "v52-mina-2",
+    "id": 15252354894,
+    "digest": "sha256:89ad49672e88e888c00e5aa5606729e49654cd0115cabb1369a05d4cd2f27854"
+  }
+]
