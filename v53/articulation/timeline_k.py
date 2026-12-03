@@ -24,6 +24,17 @@ def group(md,gap):
     return "gaps" if gap else "sample-"+str(int(md[0],16)//2)
 
 
+def upper(d):
+    # 26.xx is extrapolated independently of the core 1,090 scores.
+    use=(d.hard>=26)&(d.hard<27)&(d.players>=1000)&~d.timed&~d.high
+    assert use.sum()==6
+    return use
+
+
+def timed(d):
+    return d.timed | np.logical_or(*cohorts(d)) | upper(d)
+
+
 def originals(d):
     changes={md:{} for md in d.events}
     with gzip.open(J.parent/"independent/key-clock.tsv.gz","rt") as src:
@@ -56,22 +67,23 @@ def decode(line):
 
 def gathered(d):
     gaps,extra=cohorts(d)
+    extrap=upper(d)
     seen=set()
     for file in sorted(EVENTS.glob("*.tsv.gz")):
         with gzip.open(file,"rt") as src:
             for line in src:
                 md,clocks=decode(line)
                 i=d.index[md]
-                assert (extra[i] or gaps[i]) and md not in seen
-                assert file.name==group(md,gaps[i])+".tsv.gz"
+                assert (extra[i] or gaps[i] or extrap[i]) and md not in seen
+                assert file.name==("upper" if extrap[i] else group(md,gaps[i]))+".tsv.gz"
                 seen.add(md)
                 yield md,clocks
-    assert seen=={d.keys[i] for i in np.flatnonzero(gaps|extra)}
+    assert seen=={d.keys[i] for i in np.flatnonzero(gaps|extra|extrap)}
 
 
 def pack(d,extractor,root,which):
     gaps,extra=cohorts(d)
-    need={"gaps":gaps,"sample":extra,"original":d.timed}[which]
+    need={"gaps":gaps,"sample":extra,"upper":upper(d),"original":d.timed}[which]
     paths=[root/(md+".bms") for md in sorted(d.keys[i] for i in np.flatnonzero(need))]
     for f in paths:
         if hashlib.md5(f.read_bytes()).hexdigest()!=f.stem:
@@ -85,7 +97,8 @@ def pack(d,extractor,root,which):
         if which=="original":
             assert pair==old[md],md
         else:
-            parts.setdefault(group(md,which=="gaps"),[]).append(row+"\n")
+            name="upper" if which=="upper" else group(md,which=="gaps")
+            parts.setdefault(name,[]).append(row+"\n")
     EVENTS.mkdir(exist_ok=True)
     for name,rows in parts.items():
         (EVENTS/(name+".tsv.gz")).write_bytes(gzip.compress("".join(rows).encode(),mtime=0))
