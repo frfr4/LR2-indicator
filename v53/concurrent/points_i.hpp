@@ -33,6 +33,9 @@ inline double points(size_t a,const Reading& x) {
     if(a!=Deck) {
         double ref=0.;
         for(size_t j=0;j<24;++j)ref+=scale[j]*std::pow(std::log1p(x[Pressure+j]),2.5);
+        // Only the pressure reference tapers outside the calibrated range.
+        // This continuation has unit slope at tailStart. Scores stay unbounded.
+        if(ref>tailStart)ref=tailStart-tailWidth*std::expm1(-(ref-tailStart)/tailWidth);
         y*=std::exp(.32*.4*std::tanh(std::log((ref+1.)/(y+1.))/.4));
     }
     return std::round(y*100.)/100.;

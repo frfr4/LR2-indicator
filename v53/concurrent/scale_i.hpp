@@ -27,4 +27,5 @@ inline constexpr double scale[24]={
     0,
     0,
 };
+inline constexpr double tailStart=766.75440299322145, tailWidth=34.495597006778553;
 }

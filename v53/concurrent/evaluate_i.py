@@ -10,7 +10,7 @@ from sklearn.model_selection import GroupKFold
 
 from contacts import H, HERE, NAMES, Study, write
 from baseline import PRIMARY, keyed
-from calibrate import points, cohort, learn
+from calibrate import points, cohort, calibration
 from train_h import apply, fit, practice
 from timeline import replay
 from verify import assess, scale_error, strong
@@ -47,6 +47,7 @@ def held(d,x,ex,before,scores,coef):
         assert old[0]==d.keys[i] and int(old[4])==folds[i]
         np.testing.assert_array_equal(base[i],np.array(old[-6:],float))
     variants={'H':base,'actions':points(x,base,coef,pressure=False),
+              'unbounded_reference':points(x,base,coef,tail=False),
               'without_overlap':points(x,base,coef,overlap=False),
               'with_phase':points(x,base,coef,phase=350.),'I':points(x,base,coef)}
     report={}
@@ -95,7 +96,7 @@ def main(measure,fitted,direct=None,features=None):
     model=fit(d,x[:,:,:200],d.reviewed,ex)
     base=apply(x[:,:,:200],model)
     np.testing.assert_array_equal(base[t],before[np.ix_(t,PRIMARY)])
-    coef=learn(d,cohort(d))[1]
+    coef=calibration(d,cohort(d))
     v=points(x,base,coef)
     np.testing.assert_array_equal(replay(d,fitted).squeeze(2),v)
     for src,expected,tolerance in [(direct,v,0.),(features,x,1.e-7)]:
@@ -126,6 +127,15 @@ def main(measure,fitted,direct=None,features=None):
                        ("reserved_other",d.other&d.high&(d.c.split=="reserved"))]}
     print(report["high_support"],flush=True)
     report.update(held(d,x,ex,before,scores,coef))
+    without=points(x,base,coef,overlap=False)
+    ref=np.log1p(x[:,0,204:])**2.5@coef[0]
+    _,start,width=coef
+    mapped=np.minimum(ref,start)-width*np.expm1(-np.maximum(0.,ref-start)/width)
+    write(OUT/"signals.tsv",["id","md5","NOTES_move","DELAY_move","JACK_move","CHORD_move",
+          "CHORD_rotate","contact","phase","rhythm","finger","raw_ref","used_ref","without_overlap","SCRATCH"],
+          [[d.votes.get(i,["-"])[0],d.keys[i],*np.round(x[i,[0,2,3,4],200],4),
+            round(x[i,4,201],4),*np.round(x[i,5,200:204],4),round(ref[i],2),round(mapped[i],2),
+            without[i,5],v[i,5]] for i in np.flatnonzero(t)])
     report["earlier_examples"]={d.c.titles[i]:v[i].tolist() for i in d.examples}
 
     bands, checks = [], []
@@ -145,7 +155,7 @@ def main(measure,fitted,direct=None,features=None):
                                int((six[take,j]>=.8*six[take].max(1)).sum())])
     write(OUT/"specialists.tsv",["group","model","axis","n","first","strong"],checks)
     write(OUT/"hard-bands.tsv",["HARD","players","model","n","timed","p10","p50","p90",*NAMES],bands)
-    write(OUT/"high-support.tsv",["md5","title","players","HARD","source","ruler","H","I","G_error","H_error"],
+    write(OUT/"high-support.tsv",["md5","title","players","HARD","source","ruler","H","I","H_error","I_error"],
           [[d.keys[i],d.c.titles[i],d.players[i],d.hard[i],"timed" if t[i] else "summary",
             d.ruler[i],before[i].max(),scores[i].max(),round(before[i].max()-d.ruler[i],2),
             round(scores[i].max()-d.ruler[i],2)] for i in np.flatnonzero(d.high)])
@@ -153,11 +163,13 @@ def main(measure,fitted,direct=None,features=None):
     # silently change the existing population or use this extension to fit.
     upper=np.flatnonzero((d.hard>=26)&(d.hard<27))
     extrap=reference(d.hard[upper])
-    write(OUT/"upper26.tsv",["md5","title","players","HARD","extrapolated","H","I","G_error","H_error"],
+    write(OUT/"upper26.tsv",["md5","title","players","HARD","extrapolated","H","I","H_error","I_error"],
         [[d.keys[i],d.c.titles[i],d.players[i],d.hard[i],round(y,2),before[i].max(),scores[i].max(),
           round(before[i].max()-y,2),round(scores[i].max()-y,2)] for i,y in zip(upper,extrap)])
+    unbounded=before.copy()
+    unbounded[np.ix_(t,PRIMARY)]=points(x,base,coef,tail=False)[t]
     report["upper26_extrapolated"]={}
-    for k,data in (("H",before),("I",scores)):
+    for k,data in (("H",before),("unbounded_reference",unbounded),("I",scores)):
         e=abs(data[upper].max(1)-extrap)[d.players[upper]>=1000]
         report["upper26_extrapolated"][k]=dict(n=len(e),median=round(float(np.median(e)),2),
                                                 beyond100=int(sum(e>100)))
