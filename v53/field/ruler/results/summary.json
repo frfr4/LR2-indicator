@@ -1,0 +1,124 @@
+{
+  "rows": 6238,
+  "timed": 2627,
+  "catalog_sha256": "17f33e2b6b6a5336038b36628cf5110093513aab180da5ccf69548d0e15c74c1",
+  "roles": {
+    "L1": {
+      "n": 97,
+      "exact_all": 48,
+      "ranked": 43,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 4,
+      "strong_recall": {
+        "NOTES": [
+          44,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 63,
+      "unlisted": {
+        "NOTES": 10,
+        "TECH": 6,
+        "DELAY": 9,
+        "JACK": 6,
+        "CHORD": 12,
+        "SCRATCH": 1
+      }
+    },
+    "L1_cv": {
+      "n": 97,
+      "exact_all": 49,
+      "ranked": 42,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 3,
+      "strong_recall": {
+        "NOTES": [
+          43,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 63,
+      "unlisted": {
+        "NOTES": 11,
+        "TECH": 11,
+        "DELAY": 8,
+        "JACK": 8,
+        "CHORD": 12,
+        "SCRATCH": 1
+      }
+    }
+  },
+  "panel": [
+    "final_solo",
+    363,
+    244,
+    285,
+    337,
+    351,
+    0,
+    296,
+    347,
+    358,
+    0,
+    17,
+    6,
+    3.03,
+    0.278,
+    5.865
+  ],
+  "speed": {
+    "slower_peak_higher": 1,
+    "min_delta": -25.9,
+    "winner_changed": 132
+  }
+}
