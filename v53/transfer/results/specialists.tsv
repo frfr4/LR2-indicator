@@ -17,7 +17,7 @@ timed	I	DELAY	10	5	9
 timed	I	JACK	10	5	9
 timed	I	CHORD	0	0	0
 timed	I	SCRATCH	5	5	5
-other	J	NOTES	1701	1418	1682
+other	J	NOTES	1701	1417	1682
 other	J	TECH	0	0	0
 other	J	DELAY	539	426	532
 other	J	JACK	380	203	339
@@ -29,7 +29,7 @@ holdout	J	DELAY	76	63	76
 holdout	J	JACK	56	35	50
 holdout	J	CHORD	0	0	0
 holdout	J	SCRATCH	4	4	4
-timed	J	NOTES	19	17	19
+timed	J	NOTES	19	16	19
 timed	J	TECH	0	0	0
 timed	J	DELAY	10	5	8
 timed	J	JACK	10	3	9

@@ -1,0 +1,95 @@
+{
+  "roles": {
+    "I_group_cv": {
+      "all_primary_strong": 92,
+      "no_unlisted": 57,
+      "both": 54,
+      "lead_le10": 7,
+      "border_le10": 7
+    },
+    "J_group_cv": {
+      "all_primary_strong": 95,
+      "no_unlisted": 57,
+      "both": 56,
+      "lead_le10": 10,
+      "border_le10": 10
+    },
+    "I": {
+      "all_primary_strong": 93,
+      "no_unlisted": 55,
+      "both": 52,
+      "lead_le10": 5,
+      "border_le10": 3
+    },
+    "J": {
+      "all_primary_strong": 95,
+      "no_unlisted": 54,
+      "both": 53,
+      "lead_le10": 5,
+      "border_le10": 4
+    }
+  },
+  "error": {
+    "closer": 95,
+    "farther": 82,
+    "equal": 0,
+    "returned": 13,
+    "new": 2
+  },
+  "risk": {
+    "pairs": 5,
+    "counts": [
+      29240,
+      223,
+      9277
+    ],
+    "development": {
+      "n": 8,
+      "I_peak": [
+        99.29,
+        4
+      ],
+      "J_without_risk": [
+        99.29,
+        4
+      ],
+      "J_peak": [
+        67.31,
+        1
+      ]
+    },
+    "other": {
+      "n": 8,
+      "I_peak": [
+        40.4,
+        1
+      ],
+      "J_without_risk": [
+        42.5,
+        1
+      ],
+      "J_peak": [
+        34.02,
+        1
+      ]
+    }
+  },
+  "speed": {
+    "n": 249,
+    "mirror_equal": 249,
+    "winner_changes": [
+      8,
+      4
+    ],
+    "any_change": 12,
+    "faster_lower": 0,
+    "largest_per_axis": [
+      28.34,
+      63.11,
+      54.95,
+      39.3,
+      29.73,
+      37.67
+    ]
+  }
+}

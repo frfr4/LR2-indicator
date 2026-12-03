@@ -38,12 +38,12 @@ def rated(d,table):
             margins.append([included,not extra,included and not extra,lead<=10.,abs(margin)<=10.])
             output.append([row["id"],row["md5"],name,row["primary"],row["secondary"],
                     NAMES[order[0]],NAMES[order[1]],round(lead,2),round(margin,2),
-                    "+".join(sorted(primary-strong)),"+".join(sorted(extra))])
+                    "+".join(sorted(primary-strong)), "+".join(sorted(extra)),len(extra)])
         assert len(margins)==97
         counts[name]=dict(zip(("all_primary_strong","no_unlisted","both","lead_le10","border_le10"),
                               map(int,np.sum(margins,axis=0))))
     write(OUT/"margins.tsv",["id","md5","model","primary","secondary","winner","second","lead",
-          "best_primary_minus_best_other","weak_primary","unlisted_strong"],output)
+          "best_primary_minus_best_other","weak_primary","unlisted_strong","n_unlisted"],output)
     return counts
 
 
