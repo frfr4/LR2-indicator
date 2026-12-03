@@ -16,7 +16,7 @@ L.2에서 여러 단계가 상단의 차이를 줄였다. [제보 9개](screens.
 
 ## 점수와 한계
 
-[제보 전후 6축](results/screens.tsv) · [54개 점수의 세 경로](results/paths.tsv) · [등급별 분포](results/oj.tsv) · [3~26 구간별 오차](results/bands.tsv) · [검증군](results/comparison.tsv)
+[Windows 선곡 패널 9장](render/README.md) · [제보 전후 6축](results/screens.tsv) · [54개 점수의 세 경로](results/paths.tsv) · [등급별 분포](results/oj.tsv) · [3~26 구간별 오차](results/bands.tsv) · [검증군](results/comparison.tsv)
 
 | OJ | 개수 | L.2 동작 최고점 중앙값 | M 동작 최고점 중앙값 |
 | --- | ---: | ---: | ---: |
