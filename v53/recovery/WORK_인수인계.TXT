@@ -85,3 +85,5 @@ v53/compound/인수인계.TXT 맨 끝, README.md의 첫 절 및 WORKLOG.md 끝�
 
 14. 2026-12-03 KST — Etterna 축 정의로 전수 재검측
 v53/etterna/인수인계.TXT와 WORKLOG.md 끝을 읽는다. NOTES는 Jumpstream·Handstream, DELAY는 Stream, CHORD는 Chordjack, JACK은 Chordjack 밖의 Jack·JackSpeed다. SCRATCH는 별도이며 여러 주축이 함께 높을 수 있다. ★1 Akasagarbha └(┐┘)┌와 ★19 Satori ～3rd EyEs -EXTRA-는 NOTES 주축 대조, 후자는 SCRATCH 복합 대조이기도 하다. 6,238개 기존 실측과 이전 시간 자료를 보존한다.
+
+14번 완료 지점은 7f567c16 이후 v53/etterna/README.md 및 같은 폴더 인수인계.TXT 끝이다. 6,238×8 전수, 157개 실제 게임 캐시 재검, 1,710개 Etterna 비교, 16개 합성, 3.xx~26.xx 구간별 분포를 저장했다. 두 곡의 결과는 NOTES, NOTES+SCRATCH다. DELAY 강축 재현 감소와 스크래치 추가 시 건반 점수가 같이 오르는 문제가 남아 D는 연구 후보로 보존한다. Windows 배포는 C, 리커맨드 전 구간 완성은 아직 아니다.
