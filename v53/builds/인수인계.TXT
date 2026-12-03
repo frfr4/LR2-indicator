@@ -1,3 +1,28 @@
+OpenLR2 v53N Windows x64 선곡 레이더 시험판 · 2026-12-03 22:21 KST
+
+최신 시험판은 이 폴더의 OpenLR2_v53N_Windows_x64_candidate.zip이다. 게임을 종료하고 WMIX FHD 설치 폴더를 백업한다. ZIP의 실행 파일과 LR2files를 기존 항목과 같은 위치에 풀고 OpenLR2_indicator Patched.exe를 실행한다. DB 삭제나 OpenLR2HandRisk.exe 별도 실행은 필요 없다. 이전 ZIP은 그대로 보존했다. ZIP 안의 인수인계.TXT는 v53/open/인수인계.TXT와 같다.
+
+게임 기반 GOMazk/OpenLR2 09b666a9595d81a1f13126bcf1c1850afa83381b
+계산식·6,238행 표·Windows 빌드 소스 a466081573013456e7d5f5c70e0bc47c2cfd5417
+비교·재현 866d8519 · 동작별 추정과 DELAY 고정 집단 937c0879
+Actions 성공 https://github.com/frfr4/LR2-indicator/actions/runs/47113373497
+ZIP 커밋 bb482ff39a872671a6c048b65c259fae1e003b97
+Windows artifact 15723727843 · 11,261,756 bytes · 154개 경로 CRC 통과
+ZIP SHA-256 f859c28af95344ee7a9320e7a29ea1e93a09b0cd29c37efb8a73ac4a3209f839
+게임 SHA-256 7efae2b7c288c89e7e49b4907363fc65ffbc08b8b5e804314d6919c1682e912b
+측정기 SHA-256 59fc19a657e234c7fa575ca42fec8a22afe1477a4d73153bb208efaae30e923e
+게임 표 charts-v53n.tsv · 타건 시각 반영 2,835개, 원본을 읽을 때 다시 계산할 잠정값 3,403개
+7키 캐시 radar_v53n_8eed42fa55543220_chart
+표 SHA-256 9b631177379bde0870ee27f838d704726667fa0e26f7fc659443b0512cc498fa
+루트에서 python v53/builds/verify_n.py로 실행 파일과 FMOD의 AMD64 형식, 캐시, 표, 인수인계와 M 대비 변경 범위를 확인한다. python v53/open/archive_check.py로 표와 검증 자료를 대조한다.
+
+렌더 artifact 15722793657 · SHA-256 1da26eddf4f47f7b801d021d70bcb602a4fd86fc3fd60bf59f88ba3fc31f0294
+소프트웨어와 DX11 각 51장이다. v53/open/render/README.md에 제보 10건의 DX11 화면과 수치를 모았다. DX9은 러너에서 프레임버퍼를 초기화하지 못했다. 실제 PC에서의 플레이와 판정은 미확인이다. 격자와 축 이름 위치를 유지해 묵염 HYPER 같은 큰 그래프는 시험 화면 밖까지 뻗는다.
+
+N은 선곡 레이더에서 여러 단계에 남았던 점수 압축을 제거하고 체력과 변속을 독립 계산한다. 1~5점대 110개의 동작 주축과 8축 1위가 각각 유지됐다. OJ 2~3과 5~6의 DELAY 중앙값 간격은 M에서 DELAY 주축이던 같은 차분을 비교하면 56.43→93.765점이다. 26점대 38개의 중앙절대오차는 26.88→62.66점, 27 이상 17개는 46.96→130.20점으로 커졌다. 다음 검토 대상은 v53/open/results/paths.tsv의 고난도 SCRATCH 과대치와 results/reversals.tsv의 가속 역전 3건이다. 전 구간 정확도는 아직 검증 중이다.
+
+아래는 이전 빌드와 당시 지시를 남긴 기록이다.
+
 2026-12-03 v53M 배포 후 추가 지시 · 새 빌드 없음
 
 다음 빌드는 AGENTS.md의 전 구간 완성 기준과 v53/recovery/WORK_인수인계.TXT 27번을 이어받는다. 리커맨드 1~3과 24 초과에서도 점수를 인위적으로 제한하지 않고 실제 동작 강도를 구분해야 한다. 오차를 줄이려고 상하한이나 800점대 포화를 되살리지 않는다. M에는 구판 로그 경로가 남아 있다. 배포한 ZIP과 그 안의 인수인계는 당시 상태로 보존했다.

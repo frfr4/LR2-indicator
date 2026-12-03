@@ -1,6 +1,6 @@
 # v53N 선곡 레이더 시험판
 
-[설치와 인수인계](인수인계.TXT) · [제보 10개](results/screens.tsv) · [1~28점대](results/levels.tsv) · [고표본 비교](results/comparison.tsv) · [개별 극단부](results/edges.tsv) · [변속](results/scroll.tsv) · [주축 변화](results/winners.tsv)
+[Windows x64 ZIP](../builds/OpenLR2_v53N_Windows_x64_candidate.zip) · [DX11 선곡 화면 10장](render/README.md) · [설치와 인수인계](인수인계.TXT) · [제보 10개](results/screens.tsv) · [1~28점대](results/levels.tsv) · [고표본 비교](results/comparison.tsv) · [개별 극단부](results/edges.tsv) · [변속](results/scroll.tsv) · [주축 변화](results/winners.tsv)
 
 저레벨에서 잘 맞던 분류가 유지되는지, 극단적으로 빠른 동작의 차이가 레이더에 나타나는지 확인하는 시험판이다. 점수의 상하한을 없애면서 구간에 따라 오차가 커졌다. 스킨의 축·격자·좌표는 그대로이며 높은 수치는 격자 밖까지 나간다. 클리어 추정은 종전 계산식을 유지한다.
 
