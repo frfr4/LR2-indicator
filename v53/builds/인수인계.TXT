@@ -1,3 +1,7 @@
+2026-12-03 v53M 배포 후 추가 지시 · 새 빌드 없음
+
+다음 빌드는 AGENTS.md의 전 구간 완성 기준과 v53/recovery/WORK_인수인계.TXT 27번을 이어받는다. 리커맨드 1~3과 24 초과에서도 점수를 인위적으로 제한하지 않고 실제 동작 강도를 구분해야 한다. 오차를 줄이려고 상하한이나 800점대 포화를 되살리지 않는다. M에는 구판 로그 경로가 남아 있다. 배포한 ZIP과 그 안의 인수인계는 당시 상태로 보존했다.
+
 OpenLR2 v53M Windows x64 상단 구분력 시험판 · 2026-12-03 21:12 KST
 
 최신 시험판은 이 폴더의 OpenLR2_v53M_Windows_x64_candidate.zip이다. WMIX FHD 설치 폴더를 복사해 두고 게임을 종료한다. ZIP 안의 실행 파일과 LR2files 폴더를 같은 위치에 풀어 OpenLR2_indicator Patched.exe를 실행한다. 이전 7키 캐시를 읽지 않으므로 DB 삭제나 OpenLR2HandRisk.exe 실행이 필요 없다. 구버전 ZIP도 남겨 뒀다. ZIP 내부 인수인계.TXT는 v53/range/인수인계.TXT와 같다.
