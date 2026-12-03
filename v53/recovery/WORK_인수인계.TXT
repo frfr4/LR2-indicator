@@ -87,3 +87,6 @@ v53/compound/인수인계.TXT 맨 끝, README.md의 첫 절 및 WORKLOG.md 끝�
 v53/etterna/인수인계.TXT와 WORKLOG.md 끝을 읽는다. NOTES는 Jumpstream·Handstream, DELAY는 Stream, CHORD는 Chordjack, JACK은 Chordjack 밖의 Jack·JackSpeed다. SCRATCH는 별도이며 여러 주축이 함께 높을 수 있다. ★1 Akasagarbha └(┐┘)┌와 ★19 Satori ～3rd EyEs -EXTRA-는 NOTES 주축 대조, 후자는 SCRATCH 복합 대조이기도 하다. 6,238개 기존 실측과 이전 시간 자료를 보존한다.
 
 14번 완료 지점은 7f567c16 이후 v53/etterna/README.md 및 같은 폴더 인수인계.TXT 끝이다. 6,238×8 전수, 157개 실제 게임 캐시 재검, 1,710개 Etterna 비교, 16개 합성, 3.xx~26.xx 구간별 분포를 저장했다. 두 곡의 결과는 NOTES, NOTES+SCRATCH다. DELAY 강축 재현 감소와 스크래치 추가 시 건반 점수가 같이 오르는 문제가 남아 D는 연구 후보로 보존한다. Windows 배포는 C, 리커맨드 전 구간 완성은 아직 아니다.
+
+15. 2026-12-03 KST — 난이도별 5축 사람 판정 대기
+v53/review/README.md에 HARD 3.xx~26.xx 각 점수대·각 축 3개, 총 360개 고유 차분이 있다. 282개는 공식 HARD, 78개는 추정 HARD다. 34개는 예상 주축이 D의 2위다. 목록의 ID와 candidates.json의 MD5로 차분을 고정했다. 중간 선정 커밋은 9b1c6ec6이다. radar-review.html은 예상이 숨겨진 판정표다. 공동주축·보조축과 메모를 채팅용 텍스트로 복사하거나 JSON으로 이어쓸 수 있다. 이미 분류받은 두 예시 및 앞선 대조 곡군은 새 분류 대상에서 제외했다. 최종 사람이 판정한 항목부터 비교한다. 미응답은 미판정이며, 예상 360개를 훈련 정답으로 사용하지 않는다. 기존 6,238개 실측을 사용했다. 현재 게임 버전은 14번 기록과 같다.

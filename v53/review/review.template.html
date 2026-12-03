@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HARD 3–26 레이더 판정표</title>
+<style>
+:root{color-scheme:light;--ink:#1e2936;--dim:#4e606d;--line:#d4dedf;--accent:#00685d}
+*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:var(--ink);font:16px/1.55 "Inter","Malgun Gothic",system-ui,sans-serif}
+main{max-width:78rem;margin:auto;padding:2.5rem clamp(1rem,4vw,3rem)}h1{margin:0;font-size:clamp(1.6rem,4vw,2.4rem)}p{margin:.4rem 0 1rem;color:var(--dim)}
+nav,.actions,.roles{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}nav{margin:1.25rem 0}.actions{margin-bottom:.7rem}
+select,button,input,textarea{font:inherit;color:var(--ink)}button,select,.upload{padding:.35rem .6rem;background:white;border:1px solid #9baeb1;border-radius:.35rem}button,.upload,select{cursor:pointer}a{color:var(--accent);text-underline-offset:.18em}
+#chatText,#backupText{width:100%;min-height:6rem;padding:.6rem;border:1px solid var(--line);border-radius:.35rem}#list{display:grid;gap:.65rem}article{padding:.8rem 1rem;background:white;border:1px solid var(--line);border-radius:.45rem}
+h2{display:flex;align-items:baseline;gap:.65rem;font-size:1.02rem;line-height:1.45;margin:0 0 .1rem;overflow-wrap:anywhere}
+.code{font:600 .85rem/1.6 monospace;white-space:nowrap;color:var(--dim)}.meta,.evidence,#status,.axis,.note{color:var(--dim);font-size:.87rem}
+.roles{margin:.55rem 0}.axis{display:flex;align-items:center;gap:.25rem}.axis select{padding:.1rem .25rem;font-size:.87rem}
+select[data-role="주축"]{background:#d8efe8;border-color:#338278}select[data-role="보조"]{background:#e5f0fa;border-color:#699abb}
+.note{display:flex;align-items:baseline;gap:.5rem}.note input{border:0;border-bottom:1px solid var(--line);min-width:0;flex:1;color:var(--ink)}
+.evidence{border-left:3px solid #438274;padding-left:.5rem;margin-top:.65rem}.reveal{cursor:pointer}#status{min-height:1.4em;margin:0 0 .4rem}
+</style></head><body><main>
+<h1>HARD 3–26 레이더 판정표</h1>
+<p>곡명을 누르면 해당 차분의 채보가 열립니다. 손으로 처리할 때 무엇이 어려운지 보고 축마다 주축 또는 보조를 선택하세요. 주축을 여러 개 고르면 공동주축으로 기록됩니다.</p>
+<nav aria-label="후보 표시"><label>HARD 점수대 <select id="band"></select></label><label class="reveal"><input type="checkbox" id="reveal"> 예상 주축과 근거 보기</label><span id="count"></span></nav>
+<div class="actions"><button type="button" id="chat" aria-expanded="false" aria-controls="chatText">채팅용 판정 보기</button><button type="button" id="backup" aria-expanded="false" aria-controls="backupPanel">판정 JSON 이어쓰기</button></div>
+<textarea id="chatText" aria-label="채팅용 판정" readonly hidden></textarea>
+<div id="backupPanel" hidden><label for="backupText">현재 판정을 복사해 보관하거나, 이전 판정 JSON을 붙여 넣어 이어쓸 수 있습니다.</label><textarea id="backupText" spellcheck="false"></textarea><button type="button" id="restore">붙여 넣은 판정 적용</button></div>
+<p id="status" role="status"></p><div id="list"></div>
+</main><script id="candidate-data" type="application/json">{{CANDIDATES}}</script>
+<script>
+"use strict";
+const rows=JSON.parse(document.getElementById("candidate-data").textContent);
+const axes=["NOTES","DELAY","JACK","CHORD","SCRATCH"];
+const defs=["Jumpstream·Handstream","Stream","Jack·JackSpeed","Chordjack","스크래치"];
+const key="openlr2/radar-review/9b1c6ec6";
+const byMd=new Map(rows.map(r=>[r.md5,r]));
+const answers=new Map();
+const el=id=>document.getElementById(id);
+const make=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
+function evidence(r){
+  const details=[r.model_first?"D에서도 1위":"D의 1위 "+r.winner+" · 예상 축은 5축 중 "+r.axis_rank+"위",
+    "예상 축 "+r.scores[r.axis].toFixed(2)+"점","6주축 최고점의 "+(100*r.relative).toFixed(1)+"%",
+    "같은 HARD 점수대 동작 지표 "+r.motion_percentile+"백분위"];
+  if(r.specialist)details.push("해당 전문표 등록");
+  if(r.mentioned)details.push("기존 유저 평가에서 해당 축 언급");
+  if(r.mina4)details.push("Mina 4키 투영의 건반 4축 중 1위");
+  return "예상 "+r.axis+" · "+details.join(" / ");
+}
+function readAnswers(doc){
+  if(!doc||doc.set!==key||!Array.isArray(doc.answers))throw Error("다른 판정표 형식입니다.");
+  const out=new Map();
+  for(const a of doc.answers){
+    if(!a||byMd.get(a.md5)?.id!==a.id||!byMd.has(a.md5)||!Array.isArray(a.primary)||!Array.isArray(a.secondary)||
+       ![...a.primary,...a.secondary].every(ax=>axes.includes(ax))||a.primary.some(ax=>a.secondary.includes(ax))||
+       typeof a.memo!=="string"||out.has(a.md5))throw Error("차분 ID 또는 축 값이 맞지 않습니다.");
+    if(a.primary.length||a.secondary.length||a.memo.trim())out.set(a.md5,{id:a.id,md5:a.md5,primary:[...new Set(a.primary)],secondary:[...new Set(a.secondary)],memo:a.memo});
+  }
+  return out;
+}
+function payload(){return {set:key,answers:[...answers.values()].sort((a,b)=>a.id.localeCompare(b.id))}}
+function persist(){
+  try{localStorage.setItem(key,JSON.stringify(payload()))}
+  catch{el("status").textContent="브라우저 자동 저장을 사용할 수 없습니다. 판정 JSON 이어쓰기에서 내용을 복사해 보관하세요."}
+}
+function counter(){
+  el("count").textContent="기록 "+answers.size+" / "+rows.length;
+  if(!el("chatText").hidden)el("chatText").value=payload().answers.map(a=>
+    [a.id,a.primary.length?"주축 "+a.primary.join("+"):"",a.secondary.length?"보조 "+a.secondary.join("+"):"",a.memo].filter(Boolean).join(" · ")
+  ).join("\n");
+}
+function record(r,inputs,memo){
+  const names=role=>inputs.filter(s=>s.value===role).map(s=>s.dataset.axis);
+  const a={id:r.id,md5:r.md5,primary:names("주축"),secondary:names("보조"),memo:memo.value};
+  if(a.primary.length||a.secondary.length||a.memo.trim())answers.set(r.md5,a);
+  else answers.delete(r.md5);
+  persist();counter();
+}
+function card(r){
+  const entry=make("article"); entry.id="chart-"+r.id;
+  const head=make("h2"),link=make("a",null,r.title);
+  link.href="https://bms-score-viewer.pages.dev/view?md5="+r.md5;link.target="_blank";link.rel="noopener noreferrer";
+  head.append(make("span","code",r.id),link);
+  const meta=[(r.official?"공식 HARD ":"추정 HARD ")+r.hard.toFixed(2),"관측 플레이어 "+r.players.toLocaleString("ko-KR")+"명"];
+  if(r.stars)meta.push("★"+r.stars);
+  if(r.oj)meta.push("Overjoy "+r.oj);
+  const roles=make("div","roles"),memo=make("input"),note=make("label","note","메모"),inputs=[];
+  const a=answers.get(r.md5);
+  axes.forEach((ax,i)=>{
+    const label=make("label","axis",ax),s=make("select");
+    s.dataset.axis=ax;s.setAttribute("aria-label",r.id+" "+ax+" 판정");label.title=defs[i];
+    for(const [caption,value] of [["—",""],["주축","주축"],["보조","보조"]])s.add(new Option(caption,value));
+    s.value=a?.primary.includes(ax)?"주축":a?.secondary.includes(ax)?"보조":"";
+    s.dataset.role=s.value;inputs.push(s);label.append(s);roles.append(label);
+    s.onchange=()=>{s.dataset.role=s.value;record(r,inputs,memo)};
+  });
+  memo.value=a?.memo||"";memo.placeholder="어려운 구간, 기타 주축, 판단 보류 등";
+  memo.oninput=()=>record(r,inputs,memo);note.append(memo);
+  entry.append(head,make("div","meta",meta.join(" · ")),roles,note);
+  if(el("reveal").checked)entry.append(make("div","evidence",evidence(r)));
+  return entry;
+}
+function render(){
+  const subset=rows.filter(r=>r.band===Number(el("band").value)).sort((a,b)=>a.id.localeCompare(b.id));
+  el("list").replaceChildren(...subset.map(card));counter();
+}
+for(let i=3;i<=26;i++)el("band").add(new Option(i+"점대",i));
+el("band").onchange=render;el("reveal").onchange=render;
+el("chat").onclick=()=>{
+  const field=el("chatText");field.hidden=!field.hidden;
+  el("chat").setAttribute("aria-expanded",String(!field.hidden));counter();
+  if(!field.hidden){field.focus();field.select()}
+};
+el("backup").onclick=()=>{
+  const panel=el("backupPanel");panel.hidden=!panel.hidden;
+  el("backup").setAttribute("aria-expanded",String(!panel.hidden));
+  if(!panel.hidden){
+    el("backupText").value=JSON.stringify(payload(),null,2);
+    el("backupText").focus();el("backupText").select();
+  }
+};
+el("restore").onclick=()=>{
+  try{
+    const loaded=readAnswers(JSON.parse(el("backupText").value));
+    for(const [md,a] of loaded)answers.set(md,a);
+    el("status").textContent=loaded.size+"개 판정을 가져왔습니다. 같은 차분에는 붙여 넣은 판정을 적용했습니다.";
+    persist();render();
+  }catch(err){el("status").textContent="읽기 실패 · "+err.message}
+};
+try{
+  const raw=localStorage.getItem(key);
+  if(raw)for(const [md,a] of readAnswers(JSON.parse(raw)))answers.set(md,a);
+}catch{el("status").textContent="저장된 판정을 읽을 수 없습니다. 판정 JSON을 불러올 수 있습니다."}
+render();
+</script></body></html>
