@@ -1,0 +1,28 @@
+OpenLR2 v53O · Windows x64 선곡 레이더 시험판 · 2026-12-03 KST
+
+게임을 닫고 WMIX FHD 설치 폴더를 백업한다. ZIP 안의 실행 파일과 LR2files를 기존 항목과
+같은 위치에 풀고 OpenLR2_indicator Patched.exe에서 7키 채보를 고른다. DB 삭제와 측정기
+별도 실행은 필요 없다. 이전 버전으로 복구하려면 백업 폴더로 돌아간다.
+
+사용자가 v53N에서 JACK과 CHORD가 이상해졌다고 지적했다. O는 실제 타건 시각으로 한 키의
+재입력과 정지, 여러 키의 동시 재입력, 고정한 손가락과 바뀌는 손가락을 구분한다.
+여러 손가락의 연타가 동시에 끊겨도 손가락 사이의 중복 부담을 JACK에 붙이지 않는다.
+다른 6축, EASY/HARD, 스킨과 격자는 N대로 유지했다. 곡별 예외와 점수 상하한은 없다.
+
+검증표의 6,238개 중 2,835개를 타건 시각으로 다시 계산했다. 나머지 3,403개는 잠정값이며
+로컬 원본을 읽을 때 새 식으로 계산한다. 공개 HARD 1~5점대 110개의 주축을 유지했다.
+사용자 지정 주축 97/97과 복합주축 포함 12/13을 유지했다. 단독 JACK 전문표 21→26/47이다.
+같은 전문표 집단에는 CHORD 단독 정답이 없어 CHORD는 사용자 평가와 합성 대조로 검증했다.
+묵염 HYPER의 동작 1위는 CHORD, 8축 1위는 STAMINA다. unhappy century는 JACK이 근소하게 앞선다.
+
+시험값이다. HARD 26점대 38개의 중앙절대오차는 62.66→63.18점이다. 98%·원속·102% 재생에서
+JACK이 감소한 차분 12개, CHORD 2개가 남았다. Drop! [EX]에서는 DELAY 하락으로 건반 5축
+최고점이 최대 16.79점 떨어졌다. 13-01 End Time -Extra-의 복합 CHORD는 여전히 약하다.
+
+표 LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/charts-v53o.tsv
+7키 캐시 radar_v53o_d254aa5f6b35bcb3_chart
+표 SHA-256 9396fa396fe3de6f1800f227db0e7d105477853eaed5bbd33ceb39f806790d9e
+GitHub frfr4/LR2-indicator · radar-v53-recovery-20261202
+재개 시 WORKLOG.md 끝과 v53/returns/README.md, results/review.tsv 및 results/reversals.tsv를 본다.
+설치는 N 다음 v53/returns/install_o.py, Windows 빌드는 .github/workflows/OpenLR2-radar-v53o.yml이다.
+중간 검증과 실패도 작업일지에 적고 매 빌드 인수인계를 갱신한다.
