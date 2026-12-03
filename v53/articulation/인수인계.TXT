@@ -1,0 +1,9 @@
+v53K · 2026-12-03 KST · 연구 빌드 중간 인수인계
+
+같은 GitHub 브랜치 radar-v53-recovery-20261202에서 WORKLOG.md 마지막 부분, v53/transfer/인수인계.TXT와 이 문서부터 본다. 채팅 중단에 대비해 중간에도 작업 목적·사용자 의견·실험과 실패·검증을 WORKLOG.md에 적고 GitHub에 자주 커밋한다. 빌드마다 인수인계.TXT를 갱신한다. 배포판 C와 UI·램프는 그대로 유지한다. 차분 원본을 업로드하거나 6,238개 실측을 다시 수집하지 않는다.
+
+원칙은 HARD 3~26 전 구간의 실제 손 부담이다. Etterna 4키 모티브의 NOTES는 Jumpstream·Handstream, DELAY는 쪼갠 Stream, CHORD는 Chordjack, JACK은 독립 Jack·Jackspeed다. TECH·SCRATCH, 복합주축·보조를 따로 검증한다. 스크래치가 없는 건반 시계에 두 중앙키 분담을 적용한다. 키보드·비트콘 장비가 기록되지 않았고 개인별 운지를 모른다. 다른 축 점수로 차감하거나 특정 차분을 예외 처리하지 않는다.
+
+중간 체크포인트는 8f61717b의 원인 진단, 4d210054의 4·6·24점대 전부, 9c3026b7의 고표본 시계 복구다. python v53/articulation/timeline_k.py 결과가 249 933이어야 한다. 두 시계가 있는 1,182개에 고표본 1,090개 전부가 포함된다. K 추가 눈금은 development 468개 394곡군으로만 학습한다. 격리한 4·6·24와 reserved는 계수 선택에 쓰지 않는다. 과거 I·J의 요약행 사용 여부를 별도로 적는다.
+
+J README의 native-D와 native-J, replay-J를 복구한다. v53/transfer도 include 경로에 추가해 articulation/replay.cpp를 측정기로 빌드한다. price_k.py에 측정기와 replay-J를 순서대로 주면 model_k.hpp를 생성한다. -DFITTED로 채점기를 빌드하고 J 복사본에 install.py를 적용한다. 첫 합성 검사에서 단일 잭이 아닌 고정 화음에 JACK 1.55점이 붙는 문제를 찾아 같은 축의 독립 재타 근거로 묶었다. 기존 합성·연결·캐시·세 게임 검사·실제 시계 1,182개 대조와 분리표 확인까지 마친 뒤 최종 인수인계를 쓴다.
