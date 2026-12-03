@@ -92,7 +92,7 @@ struct Groups {
     }
 };
 
-constexpr size_t CountFeatures=160;
+constexpr size_t CountFeatures=200;
 using Observations=std::array<std::array<double,CountFeatures>,Skills>;
 
 // Use the chart clock including platter onsets. No keyboard channel is
@@ -161,7 +161,13 @@ template<class Frames,class All> Observations observe(const Frames& frames,const
     double gripRun=0., streamRun=0., anchorRun=0., singleRun=0., shapeRun=0.;
     unsigned lastWide=0;
     double wideTime=-100.;
+    std::vector<v50::Hit> actions;
+    for(const auto& row:rows)
+        actions.push_back({row.t,0.,actions.empty()?1.:row.t-actions.back().t,row.keys,0});
+    const auto familiar=v50::repeatedMotifs(actions);
     Effort extra, sequence;
+    std::array<double,4> coordination{};
+    double narrowTrain=0., narrowDose=0., broadDose=0.;
     double handTime[2]={-100.,-100.}, handGap[2]={};
     double pulse=0., prevGap=0., phase=0., priorPhase=0., sweep=0.;
     for(size_t i=0;i<rows.size();++i) {
@@ -172,7 +178,7 @@ template<class Frames,class All> Observations observe(const Frames& frames,const
         const double pace=near*.135/(dt+.04);
         const double even=prevGap>0.?std::min(dt,prevGap)/std::max(dt,prevGap):0.;
         const double line=near*double(!shared && (width>=2 || old>=2));
-        const double shortStep=near*recover(dt,.078)*(1.-recover(dt,.017));
+        const double shortStep=near*recover(dt,.078)*(1.-recover(dt,.017))*double(!shared);
         const double cut=pulse>0.?std::max(0.,1.-dt/pulse):0.;
         sweep=shortStep*(1.+.85*sweep);
         Fingering::Change h[2];
@@ -187,7 +193,7 @@ template<class Frames,class All> Observations observe(const Frames& frames,const
         const double direction=(left-right)/width;
         const double sync=double(left>0 && right>0);
         const double switchHand=std::abs(direction-phase);
-        double offbeat=near*std::abs(phase-direction)*std::abs(phase-priorPhase)*(1.-even);
+        double offbeat=double(i>1)*near*std::abs(phase-direction)*std::abs(phase-priorPhase)*(1.-even);
         // A steady global pulse can conceal a drifting accent in one hand.
         for(unsigned side=0;side<2;++side) {
             if(!(k&(side?112u:7u)))continue;
@@ -233,6 +239,16 @@ template<class Frames,class All> Observations observe(const Frames& frames,const
         bank[Grip]={turn,turn*width,chords*release,chords*opposite,chords*sync,
                     chords*double(shared>1),chords*double(width==old),chords*double(k!=p)*shared};
         extra.add(dt,bank,width);
+        // Rehearsed rolls and steady alternating grips still cost physical
+        // work on their action axes. TECH measures a change in coordination.
+        const bool transfer=release>0. || width!=old || (prevGap>0. && std::abs(dt-prevGap)>2.e-6);
+        if(!familiar[i] && transfer) {
+            coordination[0]+=middle*middle;
+            coordination[1]+=opposite*opposite;
+            coordination[2]+=offbeat*offbeat;
+        }
+        // A changing stop-count on the same digit survives a repeated bar.
+        if(!familiar[i] || (k==p && width==1))coordination[3]+=change*change;
         // A grip can survive a filler between two chords. Count the
         // returning fingers and the departing fingers on the same action.
         const double rejoin=(width>=2 && k!=lastWide && (k&lastWide))?
@@ -257,18 +273,30 @@ template<class Frames,class All> Observations observe(const Frames& frames,const
                    fluid*double(width==1 && old==1),fluid*switchHand*even,
                    singleRun*shortStep,fluid*double(width>=2 && old>=2)};
         b[Rehit]={sustain,sustain*sustain,anchorRun,center*pace,isolated*stable,
-                  isolated*double(k==p),double(width<=2)*held,isolated*double(q&p&k?1:0)};
+                  isolated*double(k==p),double(width<=2)*held,isolated*double(bool(q&p&k))};
         b[Grip]={chords*wide,chords*wide*double(k!=p),chords*wide*fresh,
                  rejoin*wide,gripRun*wide,gripRun*double(!fixed),chords*double(old>=3 && width>=3),
                  rejoin*double(width>=3)*stable};
         sequence.add(dt,b,width);
+        // Two accumulated costs, independent of the learned channels.
+        // The narrow chain may continue through a repeated pair. An intact
+        // multikey repeat alone contributes no isolated jack evidence.
+        narrowTrain=near*(.82*narrowTrain+double(width<=2 && old<=2 && shared));
+        if(k!=p)narrowDose+=narrowTrain*narrowTrain;
+        const double broadContact=double(pair && shared && k!=p && width+old>=6);
+        const double grip=near*broadContact*(width+old);
+        broadDose+=grip*grip;
         if(i) {pulse=pulse>0.?.85*pulse+.15*std::min(dt,.35):std::min(dt,.35); prevGap=dt;}
         priorPhase=phase;phase=direction;
     }
     for(size_t a=0;a<Deck;++a) {
         std::copy(extra.peak[a].begin(),extra.peak[a].end(),out[a].begin()+80);
         std::copy(sequence.peak[a].begin(),sequence.peak[a].end(),out[a].begin()+120);
+
     }
+    for(size_t j=0;j<4;++j)out[Coordination][160+j]=std::sqrt(coordination[j]);
+    out[Rehit][163]=std::sqrt(narrowDose);
+    out[Grip][183]=std::sqrt(broadDose);
     measureDeck(out,full);
     return out;
 }

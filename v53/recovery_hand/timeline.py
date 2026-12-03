@@ -40,7 +40,7 @@ if __name__=="__main__":
         table=[]
         for md in sorted(direct):
             i=d.index[md]
-            x=np.array(direct[md],float).reshape(6,160)
+            x=np.array(direct[md],float).reshape(6,-1)
             np.testing.assert_allclose(a[i],x,rtol=0,atol=1.e-7,err_msg=md)
             contacts=[k for _,k,s in d.events[md] if s]
             table.append([d.votes[i][0] if i in d.votes else "-",md,len(contacts),
