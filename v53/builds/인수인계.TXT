@@ -1,3 +1,10 @@
+OpenLR2 v53L.2 Windows x64 첫 빌드 기록 · 2026-12-03 20:30 KST
+
+07dc5d77 · https://github.com/frfr4/LR2-indicator/actions/runs/47095198659
+컴파일과 6,238행 패키지 로딩, 독립 입력 92,928회, 동작 대조 49개를 통과한 뒤 v43의 고정 화음 반복을 JACK으로 보는 검사에서 중단됐다. 이 실행에서는 배포 파일을 올리지 않았다.
+9149e14d · https://github.com/frfr4/LR2-indicator/actions/runs/47096099629
+기존 L.2 규칙에 맞게 테스트의 단일 키 JACK과 고정 화음 CHORD 기대값을 분리해 다시 빌드한다. 점수표와 게임 계산식은 그대로다. v53/windows/인수인계.TXT에 설치와 재개 절차가 있다. 이전 후보 파일은 아래에 보존했다.
+
 OpenLR2 v53C Windows x64 빌드 인수인계 / 2026-12-03 KST
 
 현재 후보 파일은 같은 폴더의 OpenLR2_v53C_Windows_x64_candidate.zip이다. WMIX FHD 설치 폴더에 압축을 풀고 OpenLR2_indicator Patched.exe를 실행한다. 설치 전 기존 파일은 보관한다. 합성 BMS로 검사한 운지·장비별 실수 비용 측정기는 Measure-HandRisk.ps1과 OpenLR2HandRisk.exe이다. ZIP 안 인수인계.TXT에 입력 및 출력 예시가 있다.
