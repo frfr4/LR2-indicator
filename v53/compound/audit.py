@@ -1,7 +1,6 @@
 """Make chart-level compound predictions and measure recovery of explicit community mentions."""
 import csv
 import gzip
-import itertools
 import json
 import sys
 from collections import Counter, defaultdict

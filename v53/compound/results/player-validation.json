@@ -1,0 +1,140 @@
+{
+  "hard_observed_clear_fraction": {
+    "charts": 112,
+    "fold_charts": [
+      22,
+      25,
+      25,
+      14,
+      26
+    ],
+    "metrics": {
+      "prior": {
+        "mae": 0.07554,
+        "median": 0.05159,
+        "p90": 0.16469
+      },
+      "mean_residual": {
+        "mae": 0.07393,
+        "median": 0.05625,
+        "p90": 0.17169
+      },
+      "four_seconds": {
+        "mae": 0.07544,
+        "median": 0.05797,
+        "p90": 0.16863
+      },
+      "multi_duration": {
+        "mae": 0.07884,
+        "median": 0.06177,
+        "p90": 0.16575
+      }
+    },
+    "records": 824040
+  },
+  "hard_official_stars": {
+    "charts": 112,
+    "fold_charts": [
+      22,
+      25,
+      25,
+      14,
+      26
+    ],
+    "metrics": {
+      "prior": {
+        "mae": 1.50009,
+        "median": 1.065,
+        "p90": 2.797,
+        "within_user_tolerance": 16
+      },
+      "mean_residual": {
+        "mae": 1.49311,
+        "median": 1.02126,
+        "p90": 2.8464,
+        "within_user_tolerance": 15
+      },
+      "four_seconds": {
+        "mae": 1.51419,
+        "median": 1.16183,
+        "p90": 3.11459,
+        "within_user_tolerance": 15
+      },
+      "multi_duration": {
+        "mae": 1.60748,
+        "median": 1.31658,
+        "p90": 3.13963,
+        "within_user_tolerance": 13
+      }
+    }
+  },
+  "easy_observed_clear_fraction": {
+    "charts": 112,
+    "fold_charts": [
+      22,
+      25,
+      25,
+      14,
+      26
+    ],
+    "metrics": {
+      "prior": {
+        "mae": 0.06692,
+        "median": 0.04932,
+        "p90": 0.14734
+      },
+      "mean_residual": {
+        "mae": 0.06563,
+        "median": 0.04929,
+        "p90": 0.14875
+      },
+      "four_seconds": {
+        "mae": 0.06547,
+        "median": 0.04671,
+        "p90": 0.14365
+      },
+      "multi_duration": {
+        "mae": 0.06793,
+        "median": 0.04841,
+        "p90": 0.13979
+      }
+    },
+    "records": 824077
+  },
+  "easy_official_stars": {
+    "charts": 106,
+    "fold_charts": [
+      22,
+      22,
+      24,
+      13,
+      25
+    ],
+    "metrics": {
+      "prior": {
+        "mae": 1.51292,
+        "median": 1.195,
+        "p90": 3.385,
+        "within_user_tolerance": 9
+      },
+      "mean_residual": {
+        "mae": 1.47003,
+        "median": 1.13236,
+        "p90": 3.22837,
+        "within_user_tolerance": 14
+      },
+      "four_seconds": {
+        "mae": 1.47581,
+        "median": 1.05764,
+        "p90": 3.04631,
+        "within_user_tolerance": 14
+      },
+      "multi_duration": {
+        "mae": 1.56478,
+        "median": 1.25636,
+        "p90": 3.12878,
+        "within_user_tolerance": 12
+      }
+    }
+  }
+}

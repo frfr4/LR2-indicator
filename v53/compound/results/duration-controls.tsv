@@ -1,0 +1,11 @@
+case	md5	key_heads	peak_0.5s	peak_6s	peak_30s	peak_90s	bouts_at_12_rehits_per_s	total_above_s	longest_above_s	split_grip_relation	split_grip_shared_s
+0.5s	350340a69afaabb0cfc246bb2ca772a7	12	18.0	1.5	0.3	0.1	1	0.4	0.4	missing_action	0.0
+15x6_with_rest	cdb812cf25228a4af6c01a653183f14d	1802	20.0	19.833333	15.866667	14.988889	15	88.5	5.9	missing_action	0.0
+30s	7774e5464f30d2e17cf191429ab3751e	602	20.0	20.0	19.966667	6.655556	1	29.9	29.9	missing_action	0.0
+6s	ade89475c164c26d0b07b940a5f949f1	122	20.0	19.833333	3.966667	1.322222	1	5.9	5.9	missing_action	0.0
+90s	7a0c25e3bceb425b4da7841ea23b5cdf	1802	20.0	20.0	20.0	19.988889	1	89.9	89.9	missing_action	0.0
+half_peak_on_90s	9ea457b7891d4fbe5f2454d004fe6424	1812	40.0	21.666667	20.333333	20.1	1	89.9	89.9	missing_action	0.0
+off_grid_half	6693b4f51bab41ae1107d14b399d154f	12	18.0	1.5	0.3	0.1	1	0.4	0.4	missing_action	0.0
+phases_apart	9a7699623590163d0e1bebbbf0ef09e5	302	10.0	10.0	3.3	1.1	0	0	0.0	separate	0.0
+phases_together	0381b9d6d18fb7973a510d4164a5f3b4	202	6.0	5.0	1.666667	0.555556	0	0	0.0	overlap	4.666667
+stream_only	835c78922fd60008f07e4863b24c3818	102	0.0	0.0	0.0	0.0	0	0	0.0	missing_action	0.0
