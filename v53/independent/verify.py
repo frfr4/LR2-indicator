@@ -51,8 +51,15 @@ def main(features, replay, direct=None):
     summary = provisional(d,x)
     approx = train(d,summary,r)
     estimated = apply(summary,approx,context(d,summary))
+    # All 18 deck inputs are present even when key order is missing.
+    # A single movement must give the same score in the table and in game.
+    np.testing.assert_array_equal(summary[:,5], x[:,5])
+    estimated[:,5] = predictions[:,5]
+    np.testing.assert_array_equal(predictions[:,5] > 0, x[:,5,0] > 0)
     scores = d.e.copy()
     scores[:,PRIMARY] = np.where(t[:,None], predictions, estimated)
+    np.testing.assert_array_equal(scores[:,6], predictions[:,5])
+    np.testing.assert_array_equal(scores[:,[5,7]], d.e[:,[5,7]])
     assert np.isfinite(scores).all() and scores.min()>=0.
     body = []
     for md,row,timed in zip(d.keys,scores,t):
@@ -72,6 +79,8 @@ def main(features, replay, direct=None):
     cv,fold = crossvalidate(d,x,drills_x)
     masked,second_fold = crossvalidate(d,summary,None)
     np.testing.assert_array_equal(fold,second_fold)
+    # Reuse only each held-out fold's scratch reading, never the training fit.
+    masked[:,5] = cv[:,5]
     prior = keyed((HERE.parent/"attribution/results/judgments.tsv").read_text().splitlines()[1:])
     # Join by frozen review ID, preserving exactly the E validation scores.
     old = np.array([prior[d.votes[i][0]][17:23] for i in r],float)

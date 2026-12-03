@@ -1,7 +1,7 @@
 {
   "rows": 6238,
   "timed": 249,
-  "catalog_sha256": "90701ec4255537b8fa86ef1eadee723bb877899517b46a9a147071a4f57761a3",
+  "catalog_sha256": "5ba94a1c5f21ad63455646b3339707c01e80af02d2b20b1660b4e900d2c2f537",
   "high_support": {
     "all": {
       "E": {
@@ -15,10 +15,10 @@
       "F": {
         "n": 1090,
         "median": 48.29,
-        "p90": 128.49,
-        "above100": 73,
-        "below100": 116,
-        "beyond100": 189
+        "p90": 130.11,
+        "above100": 67,
+        "below100": 126,
+        "beyond100": 193
       }
     },
     "timed": {
@@ -51,10 +51,10 @@
       "F": {
         "n": 904,
         "median": 45.25,
-        "p90": 117.13,
-        "above100": 54,
-        "below100": 77,
-        "beyond100": 131
+        "p90": 118.49,
+        "above100": 48,
+        "below100": 87,
+        "beyond100": 135
       }
     },
     "reserved_other": {
@@ -68,11 +68,11 @@
       },
       "F": {
         "n": 197,
-        "median": 49.06,
-        "p90": 119.31,
+        "median": 48.48,
+        "p90": 120.73,
         "above100": 10,
-        "below100": 18,
-        "beyond100": 28
+        "below100": 20,
+        "beyond100": 30
       }
     }
   },
@@ -236,11 +236,11 @@
     "winner": 77,
     "secondary_first": 7,
     "joint": 13,
-    "covered": 7,
+    "covered": 6,
     "exact": 2,
     "strong_recall": {
       "NOTES": [
-        39,
+        40,
         44
       ],
       "TECH": [
@@ -260,7 +260,7 @@
         18
       ],
       "SCRATCH": [
-        11,
+        9,
         12
       ]
     },
