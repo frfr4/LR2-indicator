@@ -1,0 +1,338 @@
+{
+  "community": {
+    "by_mentioned_axis_count": {
+      "1": {
+        "charts": 504,
+        "all_mentioned_visible": 297
+      },
+      "2": {
+        "charts": 290,
+        "all_mentioned_visible": 27
+      },
+      "3": {
+        "charts": 57,
+        "all_mentioned_visible": 1
+      },
+      "4": {
+        "charts": 5,
+        "all_mentioned_visible": 0
+      },
+      "5": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      }
+    },
+    "per_axis": {
+      "CHORD": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      },
+      "DELAY": {
+        "mentioned": 169,
+        "strong": 148,
+        "winner": 123
+      },
+      "JACK": {
+        "mentioned": 253,
+        "strong": 74,
+        "winner": 41
+      },
+      "NOTES": {
+        "mentioned": 636,
+        "strong": 359,
+        "winner": 286
+      },
+      "SCRATCH": {
+        "mentioned": 217,
+        "strong": 29,
+        "winner": 15
+      },
+      "TECH": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      }
+    }
+  },
+  "getaji": {
+    "by_mentioned_axis_count": {
+      "1": {
+        "charts": 472,
+        "all_mentioned_visible": 281
+      },
+      "2": {
+        "charts": 286,
+        "all_mentioned_visible": 27
+      },
+      "3": {
+        "charts": 56,
+        "all_mentioned_visible": 1
+      },
+      "4": {
+        "charts": 5,
+        "all_mentioned_visible": 0
+      },
+      "5": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      }
+    },
+    "per_axis": {
+      "CHORD": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      },
+      "DELAY": {
+        "mentioned": 164,
+        "strong": 144,
+        "winner": 119
+      },
+      "JACK": {
+        "mentioned": 243,
+        "strong": 73,
+        "winner": 41
+      },
+      "NOTES": {
+        "mentioned": 611,
+        "strong": 345,
+        "winner": 277
+      },
+      "SCRATCH": {
+        "mentioned": 214,
+        "strong": 28,
+        "winner": 15
+      },
+      "TECH": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      }
+    }
+  },
+  "mochi": {
+    "by_mentioned_axis_count": {
+      "1": {
+        "charts": 48,
+        "all_mentioned_visible": 20
+      },
+      "2": {
+        "charts": 6,
+        "all_mentioned_visible": 0
+      },
+      "3": {
+        "charts": 2,
+        "all_mentioned_visible": 0
+      },
+      "4": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      },
+      "5": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      }
+    },
+    "per_axis": {
+      "CHORD": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      },
+      "DELAY": {
+        "mentioned": 8,
+        "strong": 7,
+        "winner": 7
+      },
+      "JACK": {
+        "mentioned": 13,
+        "strong": 1,
+        "winner": 0
+      },
+      "NOTES": {
+        "mentioned": 38,
+        "strong": 17,
+        "winner": 12
+      },
+      "SCRATCH": {
+        "mentioned": 7,
+        "strong": 1,
+        "winner": 0
+      },
+      "TECH": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      }
+    }
+  },
+  "simultaneous_context_CHORD_proxy": {
+    "by_mentioned_axis_count": {
+      "1": {
+        "charts": 168,
+        "all_mentioned_visible": 119
+      },
+      "2": {
+        "charts": 171,
+        "all_mentioned_visible": 26
+      },
+      "3": {
+        "charts": 93,
+        "all_mentioned_visible": 3
+      },
+      "4": {
+        "charts": 17,
+        "all_mentioned_visible": 1
+      },
+      "5": {
+        "charts": 1,
+        "all_mentioned_visible": 0
+      }
+    },
+    "per_axis": {
+      "CHORD": {
+        "mentioned": 450,
+        "strong": 251,
+        "winner": 175
+      },
+      "DELAY": {
+        "mentioned": 41,
+        "strong": 31,
+        "winner": 16
+      },
+      "JACK": {
+        "mentioned": 86,
+        "strong": 31,
+        "winner": 19
+      },
+      "NOTES": {
+        "mentioned": 203,
+        "strong": 109,
+        "winner": 84
+      },
+      "SCRATCH": {
+        "mentioned": 82,
+        "strong": 11,
+        "winner": 5
+      },
+      "TECH": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      }
+    }
+  },
+  "specialist": {
+    "by_mentioned_axis_count": {
+      "1": {
+        "charts": 2643,
+        "all_mentioned_visible": 1933
+      },
+      "2": {
+        "charts": 96,
+        "all_mentioned_visible": 11
+      },
+      "3": {
+        "charts": 1,
+        "all_mentioned_visible": 0
+      },
+      "4": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      },
+      "5": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      }
+    },
+    "per_axis": {
+      "CHORD": {
+        "mentioned": 8,
+        "strong": 8,
+        "winner": 8
+      },
+      "DELAY": {
+        "mentioned": 591,
+        "strong": 531,
+        "winner": 495
+      },
+      "JACK": {
+        "mentioned": 386,
+        "strong": 241,
+        "winner": 164
+      },
+      "NOTES": {
+        "mentioned": 1821,
+        "strong": 1211,
+        "winner": 1032
+      },
+      "SCRATCH": {
+        "mentioned": 32,
+        "strong": 30,
+        "winner": 28
+      },
+      "TECH": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      }
+    }
+  },
+  "wiki-ten": {
+    "by_mentioned_axis_count": {
+      "1": {
+        "charts": 1,
+        "all_mentioned_visible": 0
+      },
+      "2": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      },
+      "3": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      },
+      "4": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      },
+      "5": {
+        "charts": 0,
+        "all_mentioned_visible": 0
+      }
+    },
+    "per_axis": {
+      "CHORD": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      },
+      "DELAY": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      },
+      "JACK": {
+        "mentioned": 1,
+        "strong": 0,
+        "winner": 0
+      },
+      "NOTES": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      },
+      "SCRATCH": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      },
+      "TECH": {
+        "mentioned": 0,
+        "strong": 0,
+        "winner": 0
+      }
+    }
+  }
+}

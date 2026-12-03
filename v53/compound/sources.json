@@ -1,0 +1,20 @@
+{
+  "getaji": {
+    "url": "https://getaji-bms-library.pages.dev/table_data.json",
+    "snapshot_sha256": "2ed8213f5fc6bf5b719057182ce087efd24460d6fd21b5565510c21d99d8f559",
+    "rows": 9003,
+    "unique_catalog_matches": 1296
+  },
+  "mochi": {
+    "url": "https://raw.githubusercontent.com/mochibms/oraja_difficulty_table/main/SP_BMS/data.json",
+    "snapshot_sha256": "96f10e88789a674aebfd9b5dd214869b8949c784bea4a6e1ad9cf49fae3b99fb",
+    "rows": 1086,
+    "unique_catalog_matches": 426
+  },
+  "wiki-ten": {
+    "url": "https://w.atwiki.jp/bms_progress/pages/579.html"
+  },
+  "mallow": {
+    "url": "https://note.com/mallow_8th_note/n/nf6d84b93557b"
+  }
+}
