@@ -52,6 +52,14 @@ def check(measure,fitted):
         assert x["fixed"+step][4,229]==0.
         assert min(x["pass"+step][4,228:230])>0.
         assert x["sync"+step][5,231]>x["shift"+step][5,231]
+    fast,mid,slow=(y["pass"+str(step)][4] for step in (10,12,18))
+    assert fast>mid>slow and fast>1.5*slow
+    # Repeating 13-2 and full-hand exchanges must not acquire an artificial
+    # JACK lead from a regularly returning pair alone.
+    original=contrasts_i.contrasts.measure(fitted)
+    for step in ("10","12","18"):
+        for key in ("outside","exchange"):
+            assert original[key+step][0,0]>original[key+step][3,0]
     for total in (0,240,400):
         np.testing.assert_array_equal(y["pair12"],y["total"+str(total)])
     for low,high in ((80,160),(160,239),(239,240)):

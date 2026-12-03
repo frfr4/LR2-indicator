@@ -1,0 +1,913 @@
+{
+  "rows": 6238,
+  "timed": 249,
+  "catalog_sha256": "a703c40b7ac993eb5cd02ea3b4b92e03f5d56a75928e3a0c4776d30c8d0f41d6",
+  "high_support": {
+    "all": {
+      "I": {
+        "n": 1090,
+        "median": 30.86,
+        "p90": 94.21,
+        "above100": 39,
+        "below100": 50,
+        "beyond100": 89
+      },
+      "J": {
+        "n": 1090,
+        "median": 30.61,
+        "p90": 90.03,
+        "above100": 40,
+        "below100": 38,
+        "beyond100": 78
+      }
+    },
+    "timed": {
+      "I": {
+        "n": 186,
+        "median": 53.75,
+        "p90": 130.77,
+        "above100": 16,
+        "below100": 25,
+        "beyond100": 41
+      },
+      "J": {
+        "n": 186,
+        "median": 52.13,
+        "p90": 121.32,
+        "above100": 17,
+        "below100": 16,
+        "beyond100": 33
+      }
+    },
+    "summary": {
+      "I": {
+        "n": 904,
+        "median": 27.13,
+        "p90": 77.82,
+        "above100": 23,
+        "below100": 25,
+        "beyond100": 48
+      },
+      "J": {
+        "n": 904,
+        "median": 27.13,
+        "p90": 77.1,
+        "above100": 23,
+        "below100": 22,
+        "beyond100": 45
+      }
+    },
+    "reserved_other": {
+      "I": {
+        "n": 197,
+        "median": 32.4,
+        "p90": 91.14,
+        "above100": 8,
+        "below100": 8,
+        "beyond100": 16
+      },
+      "J": {
+        "n": 197,
+        "median": 32.4,
+        "p90": 91.14,
+        "above100": 8,
+        "below100": 6,
+        "beyond100": 14
+      }
+    }
+  },
+  "I": {
+    "n": 97,
+    "exact_all": 41,
+    "ranked": 39,
+    "with_support": 45,
+    "winner": 87,
+    "secondary_first": 5,
+    "joint": 13,
+    "covered": 10,
+    "exact": 3,
+    "strong_recall": {
+      "NOTES": [
+        43,
+        44
+      ],
+      "TECH": [
+        1,
+        1
+      ],
+      "DELAY": [
+        18,
+        18
+      ],
+      "JACK": [
+        16,
+        18
+      ],
+      "CHORD": [
+        17,
+        18
+      ],
+      "SCRATCH": [
+        11,
+        12
+      ]
+    },
+    "hard26": 12
+  },
+  "J": {
+    "n": 97,
+    "exact_all": 41,
+    "ranked": 42,
+    "with_support": 45,
+    "winner": 92,
+    "secondary_first": 2,
+    "joint": 13,
+    "covered": 12,
+    "exact": 3,
+    "strong_recall": {
+      "NOTES": [
+        44,
+        44
+      ],
+      "TECH": [
+        0,
+        1
+      ],
+      "DELAY": [
+        18,
+        18
+      ],
+      "JACK": [
+        18,
+        18
+      ],
+      "CHORD": [
+        17,
+        18
+      ],
+      "SCRATCH": [
+        12,
+        12
+      ]
+    },
+    "hard26": 12
+  },
+  "I_group_cv": {
+    "n": 97,
+    "exact_all": 45,
+    "ranked": 38,
+    "with_support": 45,
+    "winner": 90,
+    "secondary_first": 5,
+    "joint": 13,
+    "covered": 10,
+    "exact": 3,
+    "strong_recall": {
+      "NOTES": [
+        42,
+        44
+      ],
+      "TECH": [
+        0,
+        1
+      ],
+      "DELAY": [
+        18,
+        18
+      ],
+      "JACK": [
+        16,
+        18
+      ],
+      "CHORD": [
+        17,
+        18
+      ],
+      "SCRATCH": [
+        11,
+        12
+      ]
+    },
+    "hard26": 13
+  },
+  "J_group_cv": {
+    "n": 97,
+    "exact_all": 45,
+    "ranked": 41,
+    "with_support": 45,
+    "winner": 95,
+    "secondary_first": 1,
+    "joint": 13,
+    "covered": 12,
+    "exact": 3,
+    "strong_recall": {
+      "NOTES": [
+        43,
+        44
+      ],
+      "TECH": [
+        0,
+        1
+      ],
+      "DELAY": [
+        18,
+        18
+      ],
+      "JACK": [
+        18,
+        18
+      ],
+      "CHORD": [
+        17,
+        18
+      ],
+      "SCRATCH": [
+        12,
+        12
+      ]
+    },
+    "hard26": 13
+  },
+  "ablation": {
+    "I": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 38,
+        "with_support": 45,
+        "winner": 90,
+        "secondary_first": 5,
+        "joint": 13,
+        "covered": 10,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            42,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            16,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            11,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 56.63,
+        "p90": 150.22,
+        "above100": 20,
+        "below100": 28,
+        "beyond100": 48
+      }
+    },
+    "without_group": {
+      "classification": {
+        "n": 97,
+        "exact_all": 44,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 94,
+        "secondary_first": 1,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            42,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 55.49,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    },
+    "without_return": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 95,
+        "secondary_first": 1,
+        "joint": 13,
+        "covered": 10,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            16,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 55.49,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    },
+    "without_flow": {
+      "classification": {
+        "n": 97,
+        "exact_all": 44,
+        "ranked": 39,
+        "with_support": 45,
+        "winner": 93,
+        "secondary_first": 3,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 52.94,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    },
+    "without_anchor": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 40,
+        "with_support": 45,
+        "winner": 94,
+        "secondary_first": 2,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 55.49,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    },
+    "without_pair": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 40,
+        "with_support": 45,
+        "winner": 94,
+        "secondary_first": 2,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 54.92,
+        "p90": 126.15,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    },
+    "without_wrist": {
+      "classification": {
+        "n": 97,
+        "exact_all": 46,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 95,
+        "secondary_first": 1,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 57.55,
+        "p90": 151.18,
+        "above100": 17,
+        "below100": 25,
+        "beyond100": 42
+      }
+    },
+    "without_phase": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 94,
+        "secondary_first": 2,
+        "joint": 13,
+        "covered": 11,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            11,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 55.49,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    },
+    "without_scale": {
+      "classification": {
+        "n": 97,
+        "exact_all": 44,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 95,
+        "secondary_first": 1,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 55.44,
+        "p90": 127.77,
+        "above100": 20,
+        "below100": 21,
+        "beyond100": 41
+      }
+    },
+    "without_tail": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 95,
+        "secondary_first": 1,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 56.37,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    },
+    "without_risk": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 95,
+        "secondary_first": 1,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 55.49,
+        "p90": 130.22,
+        "above100": 18,
+        "below100": 20,
+        "beyond100": 38
+      }
+    },
+    "J": {
+      "classification": {
+        "n": 97,
+        "exact_all": 45,
+        "ranked": 41,
+        "with_support": 45,
+        "winner": 95,
+        "secondary_first": 1,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            0,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13
+      },
+      "scale": {
+        "n": 177,
+        "median": 55.49,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    }
+  },
+  "timed_out_of_family": {
+    "votes": {
+      "I": {
+        "n": 72,
+        "median": 56.6,
+        "p90": 123.8,
+        "above100": 14,
+        "below100": 2,
+        "beyond100": 16
+      },
+      "J": {
+        "n": 72,
+        "median": 54.14,
+        "p90": 122.73,
+        "above100": 12,
+        "below100": 2,
+        "beyond100": 14
+      }
+    },
+    "scale_only": {
+      "I": {
+        "n": 84,
+        "median": 64.84,
+        "p90": 163.59,
+        "above100": 5,
+        "below100": 21,
+        "beyond100": 26
+      },
+      "J": {
+        "n": 84,
+        "median": 56.13,
+        "p90": 135.43,
+        "above100": 5,
+        "below100": 14,
+        "beyond100": 19
+      }
+    },
+    "reserved": {
+      "I": {
+        "n": 21,
+        "median": 52.04,
+        "p90": 124.64,
+        "above100": 1,
+        "below100": 5,
+        "beyond100": 6
+      },
+      "J": {
+        "n": 21,
+        "median": 52.02,
+        "p90": 122.07,
+        "above100": 1,
+        "below100": 3,
+        "beyond100": 4
+      }
+    },
+    "all": {
+      "I": {
+        "n": 177,
+        "median": 56.63,
+        "p90": 150.22,
+        "above100": 20,
+        "below100": 28,
+        "beyond100": 48
+      },
+      "J": {
+        "n": 177,
+        "median": 55.49,
+        "p90": 127.97,
+        "above100": 18,
+        "below100": 19,
+        "beyond100": 37
+      }
+    }
+  },
+  "earlier_examples": {
+    "Satori \uff5e3rd EyEs -EXTRA-": [
+      729.71,
+      373.92,
+      612.33,
+      533.83,
+      537.16,
+      662.12
+    ],
+    "Akasagarbha": [
+      232.65,
+      173.84,
+      204.75,
+      146.78,
+      119.7,
+      90.51
+    ]
+  },
+  "upper26_extrapolated": {
+    "I": {
+      "n": 11,
+      "median": 32.28,
+      "beyond100": 3
+    },
+    "J": {
+      "n": 11,
+      "median": 15.83,
+      "beyond100": 3
+    }
+  }
+}

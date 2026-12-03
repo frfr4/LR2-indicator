@@ -25,7 +25,7 @@ def compare(d,before,after,take):
     return {k:scale_error(d,v,take) for k,v in (("I",before),("J",after))}
 
 
-def held(d,x,ex,before,scores,coef,beta):
+def held(d,x,original,iv,ex,before,scores,coef,beta):
     r=d.reviewed
     reviewed=d.high & np.isin(np.arange(len(x)),r)
     dev=d.timed & d.other & d.high & (d.c.split=="development")
@@ -36,22 +36,24 @@ def held(d,x,ex,before,scores,coef,beta):
     prior=keyed((I/'results/judgments.tsv').read_text().splitlines()[1:])
     folds=np.full(len(x),-1)
     base=before[:,PRIMARY].copy()
+    prepared=iv.copy()
     # H is refitted on each original fold. I's pressure cohort never
     # includes any family with a recorded timeline.
     for rows in (r,np.flatnonzero(dev)):
         for fold,(tr,te) in enumerate(GroupKFold(5).split(rows,groups=d.c.family[rows])):
             test=rows[te]
-            model=fit(d,x[:,:,:200],rows[tr] if rows is r else r,ex,d.c.family[test])
-            base[test]=parent(x[test,:,:228],apply(x[test,:,:200],model),coef)
+            model=fit(d,original[:,:,:200],rows[tr] if rows is r else r,ex,d.c.family[test])
+            base[test]=parent(original[test,:,:228],apply(original[test,:,:200],model),coef)
+            prepared[test]=parent(x[test,:,:228],apply(x[test,:,:200],model),coef)
             folds[test]=fold
     for i in r:
         old=prior[d.votes[i][0]]
         assert old[0]==d.keys[i] and int(old[4])==folds[i]
         np.testing.assert_array_equal(base[i],np.array(old[-6:],float))
-    variants={"I":base}
-    for name in ("return","flow","anchor","wrist","phase","scale","tail","risk"):
-        variants["without_"+name]=points(x,base,beta,omit=name)
-    variants["J"]=points(x,base,beta)
+    variants={"I":base,"without_group":points(original,base,beta)}
+    for name in ("return","flow","anchor","pair","wrist","phase","scale","tail","risk"):
+        variants["without_"+name]=points(x,prepared,beta,omit=name)
+    variants["J"]=points(x,prepared,beta)
     report={}
     h=before.copy()
     h[np.ix_(d.timed,PRIMARY)]=base[d.timed]
@@ -65,8 +67,8 @@ def held(d,x,ex,before,scores,coef,beta):
         report[name]=dict(classification=assess(d,v[r],r),scale=scale_error(d,a,eligible))
     assert report["I"]["classification"]["winner"]==90 and report["I"]["scale"]["beyond100"]==48
     write(OUT/"errors.tsv",["md5","id","title","HARD","players","target","I_peak","J_peak",
-          "I_error","J_error","axis","J_without_return","J_without_flow","J_without_anchor",
-          "J_without_wrist","J_without_phase","J_without_scale","J_without_tail","J_without_risk"],
+          "I_error","J_error","axis","J_without_group","J_without_return","J_without_flow","J_without_anchor",
+          "J_without_pair","J_without_wrist","J_without_phase","J_without_scale","J_without_tail","J_without_risk"],
           [[d.keys[i],d.votes.get(i,["-"])[0],d.c.titles[i],d.hard[i],d.players[i],d.ruler[i],
             h[i].max(),a[i].max(),round(h[i].max()-d.ruler[i],3),round(a[i].max()-d.ruler[i],3),
             NAMES[variants["J"][i].argmax()],
@@ -100,6 +102,9 @@ def main(measure,fitted,direct=None,features=None):
     OUT.mkdir(exist_ok=True)
     d=Study()
     x=replay(d,measure)
+    original=replay(d,measure,"--original-clock")
+    np.testing.assert_array_equal(x[:,5],original[:,5])
+    np.testing.assert_array_equal(x[:,:,228:],original[:,:,228:])
     raw,labels=practice(measure)
     ex=raw[:,:,:200],labels
     t=d.timed
@@ -108,10 +113,11 @@ def main(measure,fitted,direct=None,features=None):
     beta=coefficient(d,before)
     q=cost(d)
     np.testing.assert_allclose(x[:,:,232],np.repeat(q[:,None],6,axis=1),atol=1.e-9)
-    model=fit(d,x[:,:,:200],d.reviewed,ex)
+    model=fit(d,original[:,:,:200],d.reviewed,ex)
     coef=calibration(d,cohort(d))
     iv=parent(x[:,:,:228],apply(x[:,:,:200],model),coef)
-    np.testing.assert_array_equal(iv[t],before[np.ix_(t,PRIMARY)])
+    cold=parent(original[:,:,:228],apply(original[:,:,:200],model),coef)
+    np.testing.assert_array_equal(cold[t],before[np.ix_(t,PRIMARY)])
     v=points(x,iv,beta)
     np.testing.assert_array_equal(replay(d,fitted).squeeze(2),v)
     for src,expected,tolerance in [(direct,v,0.),(features,x,1.e-7)]:
@@ -144,11 +150,12 @@ def main(measure,fitted,direct=None,features=None):
                       [("all",d.high),("timed",d.high&t),("summary",d.high&~t),
                        ("reserved_other",d.other&d.high&(d.c.split=="reserved"))]}
     print(report["high_support"],flush=True)
-    report.update(held(d,x,ex,before,scores,coef,beta))
+    report.update(held(d,x,original,iv,ex,before,scores,coef,beta))
     write(OUT/'signals.tsv',["id","md5","familiar","changed","pulse","identical","retained",
-         "handover","cross","return","reach","phase","key_movement","log_cost",*NAMES],
+         "handover","new_pair","cross","return","reach","phase","key_movement","strain","log_cost",*NAMES],
           [[d.votes.get(i,["-"])[0],d.keys[i],*np.round(x[i,[0,3,4],228:230].ravel(),5),
-            *np.round(x[i,5,228:232],5),round(np.sqrt(x[i,0,219]*x[i,0,227]),5),round(q[i],6),*v[i]]
+            round(x[i,4,230],5),*np.round(x[i,5,228:232],5),round(np.sqrt(x[i,0,219]*x[i,0,227]),5),
+            round(np.sqrt(x[i,0,214]*x[i,0,222]),5),round(q[i],6),*v[i]]
            for i in np.flatnonzero(t)])
     dev=set(cohort(d))
     write(OUT/'risk.tsv',["md5","title","timed","development","players","HARD","total","poor_loss",

@@ -70,6 +70,15 @@ template<class Frames> void keys(Observations& out,const Frames& frames) {
             if(common&second)out[Grip][A]+=load;
             else if(second&prev)out[Grip][B]+=load;
         }
+        // Two or more fingers re-strike together on one hand, but at
+        // least one of them only recently joined the repeated grip.
+        if(k!=prev && countKeys(common)>=2) {
+            const double speed=.25*recover(gap,.20);
+            for(unsigned mask:{7u,15u,112u,120u}) {
+                const unsigned group=common&mask;
+                if(countKeys(group)>=2)out[Grip][C]+=speed*countKeys(group&~second);
+            }
+        }
         double pulse=0.,identical=0.;
         for(int j=0;j<7;++j)if(k&(1u<<j)) {
             auto& q=digit[j];
@@ -159,9 +168,45 @@ inline double logCost(double total) {
     return std::log(std::max(1.,10./std::max(1,(int(total)-80)/16)));
 }
 
+// Approximate the gesture a player can prepare as one chord. Repeated
+// near-coincidences of *different* fingers provide local evidence for a
+// split onset. Every candidate is measured from the FIRST note of the
+// gesture. Never absorb a second hit of the same physical key.
+template<class Frames>
+std::vector<fingers::RowHit> gestures(const Frames& frames,bool group) {
+    std::vector<fingers::RowHit> rows;
+    rows.reserve(frames.size());
+    double recent=0.;
+    int64_t last=0,begin=0;
+    unsigned prev=0;
+    for(const auto& f:frames) {
+        const unsigned k=unsigned(f.keys)&127;
+        if(!k)continue;
+        const auto now=static_cast<int64_t>(std::nearbyint(f.t*1.e6));
+        if(group && prev) {
+            const auto gap=now-last;
+            recent*=std::exp(-gap/3.e6);
+            if(!(prev&k))recent+=1./(1.+std::pow(gap/8000.,6));
+        }
+        const double support=std::pow(recent,4);
+        const double span=45000.*support/(support+16.);
+        if(group && prev && now-begin<=span && !(rows.back().keys&k))
+            rows.back().keys|=k;
+        else {
+            rows.push_back({now*1.e-6,k});
+            begin=now;
+        }
+        last=now;prev=k;
+    }
+    return rows;
+}
+
 template<class Frames,class All>
-Observations observe(const Frames& frames,const Motion& motion,const All& full,double total) {
-    auto base=together::observe(frames,motion,full);
+Observations observe(const Frames& frames,const Motion& motion,const All& full,double total,bool group=true) {
+    // The movement classifier sees prepared attacks. Return and platter
+    // measurements retain all original microsecond timestamps.
+    const auto rows=gestures(frames,group);
+    auto base=together::observe(rows,motion,full);
     Observations out{};
     for(size_t a=0;a<Skills;++a)std::copy(base[a].begin(),base[a].end(),out[a].begin());
     keys(out,frames);

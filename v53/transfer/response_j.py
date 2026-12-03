@@ -1,6 +1,6 @@
 """Vectorized equivalent of points_j.hpp and same-channel counterfactuals."""
 import numpy as np
-from audit_j import Study
+import audit_j  # set up the frozen parent modules
 from calibrate import act
 
 
@@ -12,11 +12,15 @@ def points(x,prior,beta,omit="",wrist=(6.5,650,.5,4,.1),scale=(.18,100,.57,535,1
     n,_,_,j,c,s=x[:,:,228:232].transpose(1,2,0)
     y=prior.copy()
     if omit!="flow":
-        y[:,0]*=1.+.11*act(n[0],42,8)*act(n[1],40,8)
+        y[:,0]*=1.+.16*act(n[0],49.5,14)*act(n[1],42,6)
     if omit!="return":
-        y[:,3]=combine(y[:,3],423*act(np.sqrt(j[0]*j[1]),7.5,6),14)
+        y[:,3]=combine(y[:,3],426*act(np.sqrt(j[0]*j[1]),7.5,6)*act(prior[:,3],125,6),14)
     if omit!="anchor":
-        y[:,4]=combine(y[:,4],715*act(np.sqrt(c[0]*c[1]),26,8),14)
+        anchor=725*act(c[0],32,4)*act(c[1],8,6)*act(prior[:,4],370,8)
+        y[:,4]=combine(y[:,4],anchor,14)
+    if omit!="pair":
+        pair=765*act(c[2],35,12)*act(prior[:,4],550,14)
+        y[:,4]=combine(y[:,4],pair,22)
     if omit!="wrist":
         mid,height,h,p,reach=wrist
         burden=s[0]**h*s[1]**(1.-h-reach)*(s[2]/5.)**reach
@@ -26,7 +30,9 @@ def points(x,prior,beta,omit="",wrist=(6.5,650,.5,4,.1),scale=(.18,100,.57,535,1
     if omit!="scale":
         w,m,offset,st,p,deck=scale
         movement=np.sqrt(x[:,:5,219]*x[:,:5,227])
-        y[:,:5]*=1.+w*(act(movement,m,6)-offset)*(1.-act(y[:,:5],st,p))
+        strain=np.sqrt(x[:,:5,214]*x[:,:5,222])
+        effort=(movement/m)**.6*(strain/25.6)**.4
+        y[:,:5]*=1.+w*(act(effort,1.,6)-offset)*(1.-act(y[:,:5],st,p))
         y[:,5]*=1.-deck*(1.-act(y[:,5],350,5))
     if omit!="tail":
         y=np.minimum(y,750.)+145.*np.log1p(np.maximum(y-750.,0.)/145.)
