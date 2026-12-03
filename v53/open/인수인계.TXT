@@ -1,0 +1,27 @@
+OpenLR2 v53N · Windows x64 선곡 레이더 시험판 · 2026-12-03 KST
+
+게임 종료 후 기존 WMIX FHD 설치 폴더를 복사해 둔다. ZIP 안의 실행 파일과 LR2files를
+기존 파일과 같은 위치에 풀고 OpenLR2_indicator Patched.exe에서 7키 차분을 선택한다.
+DB 삭제, 별도 측정, OpenLR2HandRisk.exe 실행은 필요 없다. 복구 시 백업 폴더로 돌아간다.
+
+사용자는 낮은 레벨의 장점을 유지하고 OJ 2~3과 5~6의 DELAY, 묵염 HYPER의 동작별 부담,
+FREEDOM DiVE와 Love & Justice의 NOTES 차이, 600 이상 변속을 구분해 달라고 했다.
+N은 선곡 6축의 H 이후 로그와 압력 제한을 제거했다. 체력은 지속과 회복, 변속은 실제
+읽어야 하는 노트와 배치 변화로 따로 계산한다. 1~3과 24 초과도 같은 계산을 적용한다.
+등급·곡명·MD5별 예외와 점수 상하한을 넣지 않는다. 격자·좌표·예상 EASY/HARD는 유지한다.
+
+수치가 정확하다고 확정한 버전은 아니다. 공개 HARD 1~5점대 110개에서 동작 주축이 유지됐다.
+사용자 지정 주축 97/97, 복합 포함 12/13이다. 1천 명 이상 주 검증군 1,090개에서 8축 최고점의
+눈금 오차 중앙값은 34.69→32.51점, 100점 초과 102→107개다. 26점대 38개는 26.88→62.66점으로
+악화했다. 1~2점대 6개와 26 이상은 눈금 외삽이다. 상단을 다시 누르지 말고 과대치를 추적한다.
+묵염 HYPER의 동작 주축은 CHORD에서 JACK으로 바뀌었다. 체감 검토가 필요하다.
+
+표 위치는 LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/charts-v53n.tsv
+6,238개 중 2,835개는 타건 시각 반영, 3,403개는 로컬 원본이 있으면 다시 계산하는 잠정값이다.
+7키 캐시 radar_v53n_8eed42fa55543220_chart
+표 SHA-256 9b631177379bde0870ee27f838d704726667fa0e26f7fc659443b0512cc498fa
+
+GitHub frfr4/LR2-indicator · radar-v53-recovery-20261202
+WORKLOG.md 끝, v53/open/README.md와 results/screens.tsv, levels.tsv, oj.tsv, scroll.tsv를 확인한다.
+빌드는 .github/workflows/OpenLR2-radar-v53n.yml, 설치 순서는 M 다음 v53/open/install.py다.
+새 작업마다 근거와 실패 내역을 WORKLOG.md에 이어 쓰고 매 빌드에 인수인계.TXT를 보존한다.
