@@ -1,0 +1,214 @@
+{
+  "cache": "radar_v53o_e60e42369b29af7b_chart",
+  "changed_primary": 90,
+  "low_verified": 110,
+  "N": {
+    "wins": {
+      "NOTES": 1280,
+      "TECH": 16,
+      "DELAY": 366,
+      "JACK": 385,
+      "CHORD": 656,
+      "SCRATCH": 132
+    },
+    "solo": 290,
+    "jack": 21,
+    "jack_total": 47,
+    "chord_total": 0,
+    "review": {
+      "n": 97,
+      "exact_all": 50,
+      "ranked": 43,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 4,
+      "strong_recall": {
+        "NOTES": [
+          44,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 65,
+      "unlisted": {
+        "NOTES": 8,
+        "TECH": 6,
+        "DELAY": 7,
+        "JACK": 5,
+        "CHORD": 11,
+        "SCRATCH": 2
+      }
+    },
+    "bands": {
+      "1-5": [
+        110,
+        27.642,
+        11
+      ],
+      "6-14": [
+        431,
+        39.098,
+        55
+      ],
+      "15-23": [
+        459,
+        29.74,
+        35
+      ],
+      "24": [
+        99,
+        29.145,
+        5
+      ],
+      "25": [
+        82,
+        38.515,
+        10
+      ],
+      "26": [
+        38,
+        62.66,
+        6
+      ],
+      "27+": [
+        17,
+        130.2,
+        11
+      ]
+    }
+  },
+  "O": {
+    "wins": {
+      "NOTES": 1278,
+      "TECH": 17,
+      "DELAY": 365,
+      "JACK": 441,
+      "CHORD": 604,
+      "SCRATCH": 130
+    },
+    "solo": 295,
+    "jack": 26,
+    "jack_total": 47,
+    "chord_total": 0,
+    "review": {
+      "n": 97,
+      "exact_all": 50,
+      "ranked": 43,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 4,
+      "strong_recall": {
+        "NOTES": [
+          44,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 66,
+      "unlisted": {
+        "NOTES": 8,
+        "TECH": 5,
+        "DELAY": 7,
+        "JACK": 5,
+        "CHORD": 9,
+        "SCRATCH": 2
+      }
+    },
+    "bands": {
+      "1-5": [
+        110,
+        27.642,
+        11
+      ],
+      "6-14": [
+        431,
+        39.098,
+        55
+      ],
+      "15-23": [
+        459,
+        29.43,
+        32
+      ],
+      "24": [
+        99,
+        30.564,
+        5
+      ],
+      "25": [
+        82,
+        42.806,
+        10
+      ],
+      "26": [
+        38,
+        66.04,
+        8
+      ],
+      "27+": [
+        17,
+        128.65,
+        11
+      ]
+    }
+  },
+  "sha256": "3be486d78f9acd2a2b503a32d7031870da891c5a3b382f0cbcdd5959bcd968f6",
+  "JACK_down": [
+    13,
+    -1.43
+  ],
+  "CHORD_down": [
+    2,
+    -1.1
+  ],
+  "peak5_down": [
+    3,
+    -4.18
+  ]
+}
