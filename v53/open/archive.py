@@ -33,7 +33,7 @@ def pack(extract, folder, raw):
                 inputs[k]=[*(format(float(z),".2f") for z in v[:8]),v[13],v[18],v[25],*v[26:46]]
     assert set(inputs)==ids|{k for k,v in table.items() if v[-1]=="timed"}
     blob="".join("\t".join([k,*inputs[k]])+"\n" for k in sorted(inputs))
-    (HERE/"events/aux.tsv.gz").write_bytes(gzip.compress(blob.encode(),mtime=0))
+    (HERE/"events/observations.tsv.gz").write_bytes(gzip.compress(blob.encode(),mtime=0))
     print(len(ids),"clocks and",len(inputs),"auxiliary rows, M timed ratings matched")
 
 

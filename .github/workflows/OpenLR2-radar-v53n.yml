@@ -1,4 +1,4 @@
-name: OpenLR2 v53N Windows x64 open scale playtest
+name: OpenLR2 v53N Windows x64 radar playtest
 on:
   push:
     branches: [radar-v53-recovery-20261202]

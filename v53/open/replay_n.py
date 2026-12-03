@@ -19,7 +19,7 @@ def inputs_n(d):
     return events
 
 def auxiliary(d,ids):
-    with gzip.open(HERE/'events/aux.tsv.gz','rt') as f:
+    with gzip.open(HERE/'events/observations.tsv.gz','rt') as f:
         rows={v[0]:v[1:] for v in map(str.split,f)}
     assert len(rows)==len(ids)==2835
     return np.array([rows[d.keys[i]] for i in ids],float)
