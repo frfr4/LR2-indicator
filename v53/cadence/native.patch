@@ -1,0 +1,185 @@
+diff --git a/LR2/chart_radar/sections.hpp b/LR2/chart_radar/sections.hpp
+--- a/LR2/chart_radar/sections.hpp
++++ b/LR2/chart_radar/sections.hpp
+@@ -237,7 +237,7 @@
+     out.pattern=v50::measure(frames);
+     out.mini=v47::miniJacks(frames);
+     out.actions=v53::returns_o::observe(v53::independent::keyboard(chart,timing),
+-                                          v53::measureMotion(frames,chart.notes),frames,chart.total);
++                                          v53::cadence::live(frames,chart.notes),frames,chart.total);
+     out.scratch=v47::scratchActions(chart.notes,frames);
+     out.stagger=v47::staggerActions(frames);
+     out.gaugePath=gauge47::measure(chart,timing);
+diff --git a/LR2/chart_radar/hand53.hpp b/LR2/chart_radar/hand53.hpp
+--- a/LR2/chart_radar/hand53.hpp
++++ b/LR2/chart_radar/hand53.hpp
+@@ -15,6 +15,7 @@
+ using MotionRow=std::array<double,Channels>;
+ enum Summary { Max1, Max4, Max12, Top10, Dose, Q95, Summaries };
+ struct Motion {
++    double holdRate=0.;
+     std::array<std::array<double,Summaries>,Channels> signal{};
+     std::array<double,Channels> fourStart{};
+     double length=0.,unclassified=0.,coupled=0.;
+diff --git a/LR2/chart_radar/effort.hpp b/LR2/chart_radar/effort.hpp
+--- a/LR2/chart_radar/effort.hpp
++++ b/LR2/chart_radar/effort.hpp
+@@ -150,11 +150,7 @@
+             pulse=pulse>0. ? .8*pulse+.2*std::min(dt,.4):std::min(dt,.4);
+         }
+     }
+-    // Turntable effort includes motion on its own and concurrent use of
+-    // mapped scratch or a physical controller. It has no write path to keys.
+-    size_t pos=0;
+-    for(auto ch:{ScratchHeads,ScratchRepeats,KeyboardTogether,PlatterTogether,MixedHands,ScratchHold})
+-        for(auto slot:{Max1,Max4,Max12})work.peak[Deck][pos++]=hand.signal[ch][slot];
++    // Turntable onsets are measured on the full clock in together::observe.
+     return work.peak;
+ }
+ }
+diff --git a/LR2/chart_radar/together.hpp b/LR2/chart_radar/together.hpp
+--- a/LR2/chart_radar/together.hpp
++++ b/LR2/chart_radar/together.hpp
+@@ -1,5 +1,6 @@
+ #pragma once
+-#include "fingers.hpp"
++#include "span.hpp"
++#include "units.hpp"
+
+ namespace chart_radar::v53::together {
+ using namespace independent;
+@@ -127,13 +128,21 @@
+     for(size_t a=0;a<Skills;++a)std::copy(base[a].begin(),base[a].end(),out[a].begin());
+     keyboard(out,rows);
+     platter(out[Deck],full);
+-    // Preserve the historical 1, 4 and 12 s pressure maxima, including for a
+-    // short prefix. A longer chart must not change a short prefix's divisor.
+-    if(!rows.empty()) {
+-        if(rows.back().t-rows.front().t<11.5)rows.push_back({rows.front().t+11.5,0});
+-        const auto spectrum=v52::pressure(rows);
+-        for(size_t a=0;a<Deck;++a)for(size_t j=0;j<24;++j)out[a][Pressure+j]=spectrum[j*5+4];
++    // The same interval optimizer serves all channels. The legacy basis
++    // has three coordinate scales per channel, not three sampled lengths.
++    const cadence::Hands load(rows);
++    for(size_t j=0;j<8;++j) {
++        const double value=load.demand[j].maximum().rate, work=load.demand[j].work();
++        for(size_t k=j;k<24;k+=8)
++            for(size_t a=0;a<Deck;++a)out[a][Pressure+k]=cadence::basis(value,work,k/8)*cadence::keyScale[k];
+     }
++    const auto deck=cadence::platter(full,motion.holdRate);
++    for(size_t i=0;i<15;++i)out[Deck][i]=cadence::basis(deck[i/3],deck[6+i/3],i%3)*cadence::deckScale[i];
++    // Dense scratch strokes continuing without intervening releases add
++    // an independent wrist dose even with few keys on the other hand.
++    out[Deck][2]=std::hypot(out[Deck][2],.45*std::sqrt(deck[7]));
++    out[Deck][5]=std::hypot(out[Deck][5],.21*std::sqrt(deck[7]));
++    out[Deck][15]=deck[5]*1.45;out[Deck][16]=deck[5]*.85;out[Deck][17]=deck[5]*.55;
+     return out;
+ }
+ }
+diff --git a/LR2/chart_radar/field.hpp b/LR2/chart_radar/field.hpp
+--- a/LR2/chart_radar/field.hpp
++++ b/LR2/chart_radar/field.hpp
+@@ -7,7 +7,7 @@
+ using articulation::Unit;
+ using fingers::Results;
+ constexpr size_t Gesture=articulation::CountFeatures;
+-using Reading=std::array<double,Gesture+1>;
++using Reading=std::array<double,Gesture+2>;
+ using Observations=std::array<Reading,Skills>;
+
+ struct Attack {
+diff --git a/LR2/chart_radar/contact.hpp b/LR2/chart_radar/contact.hpp
+--- a/LR2/chart_radar/contact.hpp
++++ b/LR2/chart_radar/contact.hpp
+@@ -19,7 +19,7 @@
+     double stops=0.,skips=0.;
+     double last=-100.,older=-100.;
+     double broad=0.,movement=0.;
+-    std::array<double,3> rolling{},peak{};
++    cadence::Series gripCost,singleCost;
+     void strike(double now,unsigned k) {
+         const auto shared=prev&k;
+         const int n=countKeys(shared),a=countKeys(k),b=countKeys(prev);
+@@ -58,11 +58,8 @@
+                 }
+             }
+         }
+-        constexpr double tau[]={.38,2.8,17.};
+-        for(size_t i=0;i<3;++i) {
+-            rolling[i]=rolling[i]*std::exp(-dt/tau[i])+force;
+-            peak[i]=std::max(peak[i],rolling[i]/tau[i]);
+-        }
++        gripCost.add(now,force);
++        if(n==1)singleCost.add(now,carry*.15/(dt+.035)*std::sqrt(1.+.12*countKeys(k^prev)));
+         prior=prev;prev=k;older=last;last=now;
+     }
+     void apply(Reading& grip,Reading& jack) const {
+@@ -72,7 +69,10 @@
+         jack[93]=std::sqrt(skips);
+         grip[183]=std::sqrt(broad);
+         grip[together::Movement]=std::sqrt(movement);
+-        std::copy(peak.begin(),peak.end(),grip.begin());
++        const double demand=gripCost.maximum().rate;
++        grip[0]=1.65*demand;grip[1]=1.04*demand;grip[2]=.66*demand;
++        grip[field::Gesture+1]=demand;
++        jack[field::Gesture+1]=singleCost.maximum().rate;
+     }
+ };
+ template<class Frames> Contact contacts(const Frames& frames) {
+@@ -142,6 +142,10 @@
+         std::copy(grouped[Grip].begin(),grouped[Grip].end(),grip.begin());
+         std::copy(grouped[Rehit].begin(),grouped[Rehit].end(),jack.begin());
+         contacts(strokes).apply(grip,jack);
++        for(auto a:{Rehit,Grip}) {
++            auto& x=out[a][field::Gesture+1];
++            x+=support*((a==Rehit?jack:grip)[field::Gesture+1]-x);
++        }
+         for(size_t j=0;j<together::CountFeatures;++j) {
+             out[Grip][j]+=support*(grip[j]-out[Grip][j]);
+             out[Rehit][j]+=support*(jack[j]-out[Rehit][j]);
+@@ -150,7 +154,9 @@
+     return out;
+ }
+
+-inline double points(size_t a,const Reading& x) {
++inline double measurePoints(size_t a,const Reading& x,bool priced) {
++    if(a==Deck)
++        return open_n::cents(x[Unit]*(open_n::unscaled(a,x)+(priced?4.*x[3]/cadence::deckScale[3]:0.)));
+     if(a!=Rehit && a!=Grip)return open_n::points(a,x);
+     const double raw=open_n::motor(a,x);
+     const double base=open_n::specific(a,x,open_n::motorMap(raw));
+@@ -172,8 +178,13 @@
+     // A large unrelated burst is weak evidence about this movement.
+     // The geometric mean retains the uncapped effort of the action.
+     const double intensity=std::sqrt(raw*ref::points*std::pow(ratio,1.65));
+-    return open_n::cents(x[Unit]*std::max(fit,std::max(intensity,repeat)*risk));
++    const double baseScore=x[Unit]*std::max(fit,std::max(intensity,repeat)*risk);
++    // The direct rate term is linear in the independently sustained
++    // workload: no ceiling and no subtraction from another skill.
++    const double directRate=(a==Rehit?105.:85.)*x[field::Gesture+1];
++    return open_n::cents(priced?.95*baseScore+.05*x[Unit]*directRate:baseScore);
+ }
++inline double points(size_t a,const Reading& x) {return measurePoints(a,x,true);}
+ inline Results score(const Observations& x) {
+     Results out{};
+     for(size_t a=0;a<Skills;++a)out[a]=points(a,x[a]);
+diff --git a/LR2/chart_radar/open_n.hpp b/LR2/chart_radar/open_n.hpp
+--- a/LR2/chart_radar/open_n.hpp
++++ b/LR2/chart_radar/open_n.hpp
+@@ -1,6 +1,6 @@
+ #pragma once
+ #include "range_m.hpp"
+-#include "unit_n.hpp"
++#include "unit_p.hpp"
+
+ namespace chart_radar::v53::open_n {
+ using namespace independent;
+@@ -35,7 +35,7 @@
+     }
+     // An isolated exercise far from every measured profile should use
+     // the absolute unit. Do not extrapolate the sign of tiny residuals.
+-    const double support=upper::ramp((nearest-.10)/.15);
++    const double support=upper::ramp((nearest-.30)/.30);
+     return std::exp(adjustment*support);
+ }
+
