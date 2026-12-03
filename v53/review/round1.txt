@@ -1,0 +1,101 @@
+03-01 · 주축 NOTES · 보조 SCRATCH
+03-02 · 주축 NOTES
+03-03 · 주축 DELAY+JACK
+03-04 · 주축 NOTES+SCRATCH
+03-05 · 주축 NOTES
+03-06 · 주축 CHORD · 보조 NOTES
+03-07 · 주축 DELAY
+03-08 · 주축 NOTES+JACK · jack보다는 tech에 가까움.
+03-09 · 주축 CHORD
+03-10 · 주축 CHORD
+03-11 · 주축 NOTES · 보조 CHORD
+03-12 · 주축 NOTES
+03-13 · 주축 CHORD · 보조 NOTES
+03-14 · 주축 NOTES · 보조 CHORD
+03-15 · 주축 NOTES · 보조 SCRATCH
+05-01 · 주축 NOTES · 보조 CHORD
+05-04 · 보조 SCRATCH · tech 주축
+05-05 · 주축 NOTES · 보조 CHORD
+05-08 · 주축 NOTES
+05-09 · 주축 DELAY
+05-10 · 주축 SCRATCH
+05-12 · 주축 NOTES · tech 보조
+05-13 · 주축 JACK · 보조 NOTES
+07-01 · 주축 NOTES+JACK
+07-07 · 주축 NOTES+JACK · 보조 DELAY
+07-08 · 주축 JACK
+07-10 · 주축 DELAY
+07-12 · 주축 NOTES · 보조 CHORD
+09-07 · 주축 JACK+SCRATCH · 보조 NOTES · tech에 가까운 jack
+11-02 · 주축 CHORD · 보조 NOTES
+11-05 · 주축 DELAY+JACK · 보조 SCRATCH · tech에 가까움
+11-11 · 주축 CHORD · chordjack 의 정석
+11-12 · 주축 SCRATCH · 보조 NOTES
+11-15 · 주축 SCRATCH · scratch의 정석
+13-01 · 주축 NOTES+DELAY+CHORD · 복합적 쓰레기
+13-02 · 주축 NOTES
+13-03 · 주축 SCRATCH
+13-04 · 주축 NOTES · 보조 CHORD
+13-06 · 보조 SCRATCH · tech에 가까움
+13-10 · 주축 NOTES · 보조 JACK · 순간밀도가 확 높은 일정 구간만 jack, 나머지는 notes
+13-14 · 주축 NOTES · 보조 DELAY
+15-02 · 주축 NOTES
+15-08 · 주축 CHORD
+15-10 · 주축 NOTES+CHORD
+15-12 · 주축 JACK · jack+tech
+15-14 · 주축 NOTES
+17-06 · 주축 NOTES+CHORD
+17-09 · 주축 CHORD · 보조 SCRATCH
+17-11 · jack+tech+delay
+17-13 · 주축 NOTES · 보조 CHORD
+17-14 · 주축 JACK · 보조 SCRATCH · tech+jack (까다로운 짤짤이 연타를 하나씩 비워서 손가락이 깔끔하게 처리하기 힘듬)
+17-15 · 주축 NOTES
+19-02 · 주축 NOTES · 보조 CHORD
+19-03 · 주축 NOTES · 보조 CHORD
+19-05 · 주축 NOTES · 보조 CHORD+SCRATCH · tech에 가까움
+19-08 · 주축 CHORD · chordjack의 정석
+19-13 · 주축 NOTES · 보조 SCRATCH
+19-15 · 주축 DELAY · 보조 SCRATCH
+21-01 · 주축 DELAY · 보조 NOTES+SCRATCH
+21-02 · 주축 NOTES
+21-04 · 주축 CHORD · chordjack의 정석
+21-05 · 주축 NOTES · 보조 CHORD
+21-06 · 주축 CHORD · chordjack의 정석
+21-08 · delay의 정석 (단순히 계단 형태가 아니라, notes로 배정될만한 것을 이렇게 비트를 쪼개 만든 경우가 delay로 많이 봄.)
+21-12 · 주축 CHORD · chordjack의 정석
+21-14 · 주축 SCRATCH
+21-15 · 주축 NOTES
+23-02 · 주축 JACK
+23-03 · 주축 DELAY
+23-04 · 주축 NOTES · 보조 DELAY
+23-07 · 주축 NOTES
+23-09 · 주축 NOTES · 보조 DELAY+SCRATCH
+23-10 · tech jack의 정석
+23-11 · 주축 DELAY
+23-12 · 주축 JACK
+23-13 · 주축 CHORD · 보조 JACK+SCRATCH
+23-14 · 주축 SCRATCH · 보조 NOTES
+23-15 · 주축 CHORD · 보조 JACK
+25-01 · 주축 JACK
+25-02 · 주축 NOTES · 보조 DELAY+JACK+CHORD
+25-03 · 주축 NOTES
+25-04 · 주축 NOTES · 보조 CHORD
+25-06 · 주축 DELAY · 보조 JACK
+25-07 · 보조 JACK · tech jack
+25-08 · 주축 NOTES · 보조 JACK+CHORD+SCRATCH
+25-09 · 주축 DELAY+SCRATCH · 보조 NOTES
+25-12 · 주축 SCRATCH · tech
+25-14 · 주축 JACK
+26-01 · 주축 CHORD
+26-02 · 주축 NOTES · 보조 CHORD
+26-03 · 주축 NOTES · 후반부는 tech jack포함
+26-04 · 주축 NOTES · 보조 DELAY · 후반부에 폭타와 같이 나오는 살짝 긁는 듯한 delay가 포인트
+26-05 · 주축 JACK+SCRATCH
+26-06 · 주축 JACK
+26-07 · 주축 DELAY · 보조 NOTES+SCRATCH
+26-09 · 주축 SCRATCH
+26-10 · 주축 DELAY
+26-11 · 주축 DELAY · 보조 NOTES
+26-12 · 주축 DELAY
+26-13 · 주축 JACK
+26-15 · 주축 DELAY+JACK · 보조 SCRATCH · tech에 가까움
