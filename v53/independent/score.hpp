@@ -13,7 +13,15 @@ inline double points(size_t a, const std::array<double,40>& observations) {
         const auto* w=weight[a]+i;
         value+=w[0]*std::sqrt(x)+w[n]*linear+w[2*n]*(2*x*x/(1.+x*x))+w[3*n]*(3*x/(2.+x));
     }
-    return std::round(100.*gain*std::pow(value,exponent))/100.;
+    const double raw=gain*std::pow(value,exponent);
+    const size_t end=std::size(sourcePoints)-1;
+    double result=displayPoints[end]+.425*(raw-sourcePoints[end]);
+    for(size_t j=1;j<=end;++j) if(raw<=sourcePoints[j]) {
+        const double ratio=(raw-sourcePoints[j-1])/(sourcePoints[j]-sourcePoints[j-1]);
+        result=displayPoints[j-1]+ratio*(displayPoints[j]-displayPoints[j-1]);
+        break;
+    }
+    return std::round(100.*result)/100.;
 }
 inline Results score(const Inputs& measured) {
     Results out{};

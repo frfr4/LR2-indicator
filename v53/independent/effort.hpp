@@ -154,7 +154,7 @@ template<class Frames> Inputs measure(const Frames& frames, const Motion& hand) 
     // mapped scratch or a physical controller. It has no write path to keys.
     size_t pos=0;
     for(auto ch:{ScratchHeads,ScratchRepeats,KeyboardTogether,PlatterTogether,MixedHands,ScratchHold})
-        for(auto slot:{Max1,Max4,Max12,Top10,Dose})work.peak[Deck][pos++]=hand.signal[ch][slot];
+        for(auto slot:{Max1,Max4,Max12})work.peak[Deck][pos++]=hand.signal[ch][slot];
     return work.peak;
 }
 }

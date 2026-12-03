@@ -8,6 +8,7 @@ import numpy as np
 
 from inputs import HERE, NAMES, PRIMARY, Study, evaluate, keyed, write
 from exercises import drills
+from calibration import context
 from train import apply, crossvalidate, provisional, train
 
 OUT = HERE/"results"
@@ -49,7 +50,7 @@ def main(features, replay, direct=None):
             np.testing.assert_array_equal(predictions[d.index[k]],np.array(bms[k],float),err_msg=k)
     summary = provisional(d,x)
     approx = train(d,summary,r)
-    estimated = apply(summary,approx)
+    estimated = apply(summary,approx,context(d,summary))
     scores = d.e.copy()
     scores[:,PRIMARY] = np.where(t[:,None], predictions, estimated)
     assert np.isfinite(scores).all() and scores.min()>=0.

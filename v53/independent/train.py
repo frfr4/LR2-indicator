@@ -1,6 +1,5 @@
 """Fit positive per-action responses. Only the training loss compares skills."""
 import sys
-from pathlib import Path
 
 import numpy as np
 from scipy.optimize import minimize
@@ -8,12 +7,13 @@ from sklearn.model_selection import GroupKFold
 
 from inputs import HERE, Study
 from exercises import drills
+from calibration import knots, convert, context, fit_context, estimate
 
 def provisional(d, x):
     m = d.c.motion
     # Keyboard-only pressure percentiles (3 observation scales x 8 channels).
     pressure = np.expm1(m[:,165:285]).reshape(len(m),3,8,5)
-    keys, hand, reuse, rapid, chord, within, shared, change = (
+    keys, _, _, rapid, chord, within, shared, change = (
         pressure[:,:,a,1:].reshape(len(m),12) for a in range(8))
     reach = m[:,21:93].reshape(len(m),12,6)
     out = np.zeros_like(x)
@@ -22,7 +22,7 @@ def provisional(d, x):
         out[:,axis,:block.shape[1]] = block
     # Local stroke detectors in the measured archive, before any score shaping.
     store(0, np.sqrt(chord*change), np.sqrt(chord*keys), within, reach[:,4,:4])
-    store(1, m[:,9], m[:,106:112], m[:,9,None]*np.sqrt(keys), reach[:,5,:], m[:,105]*m[:,9])
+    store(1, m[:,9], m[:,106:112], m[:,9,None]*np.sqrt(keys), reach[:,5,:], np.sqrt(m[:,9]*reach[:,1,1]))
     store(2, m[:,10], change, m[:,10,None]*np.sqrt(change), np.sqrt(m[:,10,None]*keys))
     store(3, m[:,11], rapid, shared, reach[:,2], m[:,106:112], m[:,17])
     store(4, m[:,12], m[:,18], reach[:,3], np.sqrt(shared*chord), np.sqrt(within*shared), m[:,116])
@@ -36,10 +36,13 @@ def basis(x):
     return np.concatenate([np.sqrt(x), linear, 2*x*x/(1.+x*x), 3*x/(2+x)], axis=2)
 
 
-def apply(x, model):
-    scale, coef, gain, exponent = model
+def apply(x, model, pressure=None):
+    scale, coef, gain, exponent, mapping, timed = model
     value = np.einsum("ijk,jk->ij", basis(x/scale), coef)
-    return np.round(gain*value**exponent, 2)
+    raw = gain*value**exponent
+    if timed:
+        return np.round(convert(raw, mapping),2)
+    return estimate(pressure, raw, mapping, basis)
 
 
 def train(d, x, ids, exercises=None):
@@ -110,7 +113,7 @@ def train(d, x, ids, exercises=None):
         raise RuntimeError(result.message)
     coef = result.x.reshape(6,-1)
     # Learn one monotone conversion on training families. At inference each
-    # axis uses its own value and two frozen scalars, never a chart maximum.
+    # axis uses its own value and a fixed point curve, never a chart maximum.
     if timed:
         take = ids
         weight = .45
@@ -123,30 +126,41 @@ def train(d, x, ids, exercises=None):
     exponent = 1.+weight*(slope-1.)
     gain = 500*np.exp(bias*weight)
     assert exponent > 0 and gain > 0 and np.all(coef>=0)
-    return scale, coef, gain, exponent
+    raw = gain*np.einsum("ijk,jk->ij",basis(x/scale),coef)**exponent
+    if timed:
+        use = d.high & d.timed & ((d.other & (d.c.split=="development")) |
+                                  np.isin(np.arange(len(x)),ids))
+        mapping = knots(raw[use].max(1),d.ruler[use],6)
+    else:
+        mapping = fit_context(d,context(d,x),raw,basis)
+    return scale, coef, gain, exponent, mapping, timed
 
 
 def crossvalidate(d, x, exercises):
     r = d.reviewed
     out = np.zeros((len(r),6))
+    coords = None if exercises is not None else context(d,x)
     fold = np.zeros(len(r),int)
     for j, (train_ix,test_ix) in enumerate(GroupKFold(5).split(r,groups=d.c.family[r])):
         learn, test = r[train_ix], r[test_ix]
         assert not set(d.c.family[learn]) & set(d.c.family[test])
         model = train(d,x,learn,exercises)
-        out[test_ix] = apply(x[test],model)
+        out[test_ix] = apply(x[test],model,None if coords is None else coords[test])
         fold[test_ix] = j
     return out,fold
 
 
 def export(model):
-    scale, coef, gain, exponent = model
+    scale, coef, gain, exponent, mapping, timed = model
+    assert timed
     lines = ["#pragma once", "namespace chart_radar::v53::independent {"]
     for name, matrix in (("unit",scale),("weight",coef)):
         lines.append(f"inline constexpr double {name}[6][{matrix.shape[1]}] = {{")
         for row in matrix:
             lines.append("    {"+", ".join(format(v,".17g") for v in row)+"},")
         lines.append("};")
+    for name, row in zip(("sourcePoints","displayPoints"), mapping):
+        lines.append("inline constexpr double "+name+"[] = {"+", ".join(format(v,".17g") for v in row)+"};")
     lines.extend([f"inline constexpr double gain={gain:.17g}, exponent={exponent:.17g};","}",""])
     (HERE/"response.hpp").write_text("\n".join(lines))
 
