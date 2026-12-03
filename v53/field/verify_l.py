@@ -11,7 +11,7 @@ from audit_k import keyed
 
 def verify(d,exe,direct=None):
     ids,x=measure(d,exe,clocks(d))
-    assert x.shape==(2623,6,4) and np.isfinite(x).all() and x.min()>=0.
+    assert x.shape==(2627,6,4) and np.isfinite(x).all() and x.min()>=0.
     k,evidence,ref,l=x.transpose(2,0,1)
     with gzip.open(K/"results/charts-v53k.tsv.gz","rt") as f:
         old=keyed(f.read().splitlines())

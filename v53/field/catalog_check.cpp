@@ -28,6 +28,6 @@ int main(int argc, char** argv) try {
             throw std::runtime_error("catalog " + id);
         provisional += catalog.needsTiming(id, 7);
     }
-    if (seen.size() != 6238 || provisional != 3615) return 2;
+    if (seen.size() != 6238 || provisional != 3611) return 2;
     std::cout << seen.size() << " rows, " << provisional << " provisional\n";
 } catch (const std::exception& e) { std::cerr << e.what() << '\n'; return 3; }

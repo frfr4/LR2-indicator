@@ -6,13 +6,15 @@ import subprocess
 import sys
 
 import numpy as np
-from cohort_l import HERE, Study, select, prior, blind
+from cohort_l import HERE, Study, select, prior, blind, coverage, timed
 from timeline_k import decode, originals, gathered, measure
 
 EVENTS=HERE/"events"
 
 
 def part(d,i):
+    if not d.other[i]:
+        return "related"
     if 3<=d.hard[i]<27:
         return "levels"
     # The family-blind set can be replayed after the development run is frozen.
@@ -21,7 +23,7 @@ def part(d,i):
 
 
 def pack(d,exe,root,stage):
-    want=select(d)
+    want=select(d)|coverage(d)
     groups={}
     for i in np.flatnonzero(want):
         name=part(d,i)
@@ -42,7 +44,7 @@ def pack(d,exe,root,stage):
 
 
 def extra(d):
-    added=select(d)
+    added=select(d)|coverage(d)
     seen=set()
     for f in sorted(EVENTS.glob("*.tsv.gz")):
         with gzip.open(f,"rt") as stream:
@@ -59,7 +61,7 @@ def clocks(d):
     all_rows=dict(originals(d))
     all_rows.update(gathered(d))
     all_rows.update(extra(d))
-    assert set(all_rows)==set(np.array(d.keys)[prior(d)|select(d)])
+    assert set(all_rows)==set(np.array(d.keys)[timed(d)])
     return all_rows
 
 

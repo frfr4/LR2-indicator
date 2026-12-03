@@ -80,3 +80,15 @@ if __name__=="__main__":
         print(label,use.sum(),"table",d.tags[use].sum(0),"also mentioned",
               (d.tags[use]&notes[use]).sum(0),"arm",arm[use].sum())
     print("new",new.sum(),"known HARD",sum(d.other & (d.hard>=3) & (d.hard<27)))
+
+
+def coverage(d):
+    # Added after the primary evaluation. Related to the user's examples.
+    # Finish the known 3..26.xx rows without expanding either panel.
+    add=(d.hard>=3)&(d.hard<27)&~(prior(d)|select(d))
+    assert add.sum()==4 and not d.other[add].any()
+    return add
+
+
+def timed(d):
+    return prior(d)|select(d)|coverage(d)

@@ -8,9 +8,7 @@ import subprocess
 import tempfile
 
 from cache_l import cache_table
-from cohort_l import HERE, select, prior
-def timed_rows(d):
-    return prior(d) | select(d)
+from cohort_l import HERE, timed as timed_rows
 
 from inputs import Study, keyed, write, NAMES
 import numpy as np
@@ -38,7 +36,7 @@ def catalog(exe, inputs):
     assert len(rows) == 6238 and all(len(r) == 15 and r[-1] in {"summary", "timed"} for r in rows)
     timed = [r for r in rows if r[-1] == "timed"]
     charts = [inputs / (r[0]+".bms") for r in timed]
-    assert len(timed) == 2623 and all(hashlib.md5(p.read_bytes()).hexdigest() == p.stem for p in charts)
+    assert len(timed) == 2627 and all(hashlib.md5(p.read_bytes()).hexdigest() == p.stem for p in charts)
     for mode in ("cold", "timed", "summary"):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
