@@ -1,6 +1,6 @@
 # v53O · JACK과 CHORD 분리
 
-[설치와 인수인계](인수인계.TXT) · [사용자 판정](results/review.tsv) · [선곡 18개](results/screens.tsv) · [단독 JACK 47개](results/specialists.tsv) · [주축이 바뀐 90개](results/winners.tsv) · [큰 변화](results/large-changes.tsv) · [가속 대조](results/speed.tsv)
+[Windows x64 ZIP](../builds/OpenLR2_v53O_Windows_x64_candidate.zip) · [DX11 선곡 화면 18장](render/README.md) · [설치와 인수인계](인수인계.TXT) · [사용자 판정](results/review.tsv) · [선곡 18개](results/screens.tsv) · [단독 JACK 47개](results/specialists.tsv) · [주축이 바뀐 90개](results/winners.tsv) · [큰 변화](results/large-changes.tsv) · [가속 대조](results/speed.tsv)
 
 N에서 두 손가락을 함께 반복한 경우와 한 손가락만 남긴 채 옆 손가락을 교체한 경우의 CHORD가 같았다. 동작 6축 중 JACK이 1위였다가 CHORD가 앞선 차분이 M→N에서 53개였다. O에서는 이 중 34개가 JACK으로 돌아왔고 19개는 CHORD를 유지한다. [바뀐 두 집단](results/flips-m-n.tsv)을 정답으로 두지 않았다.
 

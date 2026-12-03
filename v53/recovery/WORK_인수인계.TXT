@@ -141,3 +141,8 @@ o6의 9d73faa8부터 이어서 d6994da8의 M 재현, a37f9cd8의 N 계산·게�
 6,238행 중 2,835개는 타건 시각을 재생했다. 27번에서 잠정이던 1·2점대 6개를 포함해 공개 Walkure HARD 1,236개 전부 시각을 반영했다. 나머지 3,403개는 잠정행이다. 1~5점대 110개의 6축·8축 1위 모두 유지, 1천 명 이상 1,090개의 100점 초과 오차 102→107개, 26점대 38개의 중앙절대오차 26.88→62.66점이다. 27 이상 17개도 46.96→130.20점으로 커졌다. 사용자 지정 주축 97/97, 공동주축 전체 포함 12/13 유지, 별도 단독 전문표 297→290/363이다. 구간별 표본 수가 적고 양끝은 기존 눈금의 연장값이다. 실제 PC 플레이와 DX9은 미검증이다.
 
 다음 작업에서는 WORKLOG.md 끝을 읽고 python v53/builds/verify_n.py와 python v53/open/archive_check.py로 시작한다. results/paths.tsv에서 DISCHARGE RUSH 두 차분의 손목 반복과 건반 병행이 중복되는지, 묵염 HYPER의 JACK과 체력이 과한지 검토한다. results/reversals.tsv에서 Melotte 333, Bouquet colore와 banana man의 가속 역전을 확인한다. 상하한, 다른 축 감점, 등급·곡별 예외를 넣지 않는다. 계속 작업 중간에 GitHub에 기록하고 빌드마다 인수인계를 갱신한다.
+
+29. 2026-12-03 22:58 KST — v53O JACK·CHORD Windows x64 시험판 게시
+N의 두 축이 이상하다는 피드백으로 192ba06에서 M과 N을 대조했다. 7b5add57은 비교용이고 최종 소스는 0ba01116dad0542f0b71265bb4aa45e5a7c2ecdd이다. 검증표 f84311ba, Windows Actions 47119554266 성공, ZIP 05b0c77f769a77c8f9b72fed601072215a8c8c5d이다. v53/builds/OpenLR2_v53O_Windows_x64_candidate.zip의 SHA-256은 c3c021b27f8f29efc043c9b0cb84f397364affcb8ebbdb6d509b1a986f8e4d8f이다. 공개 ZIP과 Actions의 바이트가 같았다. Windows 설치와 표·캐시 정보는 v53/builds/인수인계.TXT 첫 부분에 있다. v53/returns/render에 DX11 선곡 화면 18개를 남겼다.
+
+단일 재타와 동시 재타, 고정과 교체, 박자보다 짧게 벌어진 화음을 구분했다. 다른 여섯 축과 램프·스킨은 유지했다. 단독 JACK 1위 21→26/47, 2위 이내 33→41/47이다. 사용자 지정 97/97과 복합 12/13을 유지했다. v53/returns/README.md와 results/panels.tsv에 차이가 난 집단을 구분했다. 13-01 End Time -Extra-, U9, Drop! [EX], 26점대 오차와 가속 역전부터 다시 본다. 실제 플레이와 DX9은 미확인이다.
