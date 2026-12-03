@@ -119,3 +119,6 @@ v53/articulation/인수인계.TXT 및 README.md, WORKLOG.md 끝에서 이어간�
 
 24. 2026-12-03 KST — v53L~L.2 새 곡군 주축·상단 눈금
 WORKLOG.md 끝과 v53/field/README.md 및 v53/field/upper/인수인계.TXT에서 이어간다. 37e239ad 표본 규칙, bc8c442b 67개 복원, d0b782f2 주축식 동결, d0b3f788 시계, 3ec3c6a1 신규 검증, 146a609f 공통 눈금, 849a4985 실패 분석, 2bbbbcf6 상단 연결이다. 원본 6,238행 유지, 시각 2,627개 및 요약 3,611개다. 사용자 판정과 다른 곡군의 단독 전문표는 285→296/363, 강한 중복 근거 46→50/58, 개별 언급만은 30→28/48이다. 확정 97/97, 공동주축 12/13, 고표본 100점 초과 107→102. 26.xx 외삽 고표본의 중앙오차 악화와 Drop! 속도 역전, 복합 축 과다, 단독표 불일치 67개가 남아 있다. 최신 캐시 radar_v53l2_9c5fdffd6b7b8c55_chart. Windows 배포는 C다. 채팅이 중단되어도 이어가도록 GitHub에 중간 커밋과 WORKLOG 누적을 계속하고 매 빌드 인수인계를 갱신한다.
+
+25. 2026-12-03 KST — v53L.2 Windows x64 인게임 시험판 배포
+최신 게임은 v53/builds/OpenLR2_v53L2_Windows_x64_candidate.zip이다. 이전 24번의 Windows C 유지 기록은 이번 사용자 요청으로 갱신됐다. 계산식 7861e914, 빌드 9149e14d, ZIP 03af126b, 성공한 Actions 47096099629. 체크섬과 설치 방법은 v53/builds/인수인계.TXT, ZIP 내부 인수인계.TXT 원본은 v53/windows/인수인계.TXT다. 기존 C 파일을 보존했다. C→L.2 설치 11단계와 v43의 구 고정 화음 연타 검사 변경은 v53/windows/install.py에 있다. 배포 ZIP 안의 실행 파일과 표는 python v53/builds/verify_l2.py로 대조한다. 소프트웨어와 DX11 선곡 레이더 검사 통과, DX9 초기화 불가. 원본 MD5 일치 2,627개씩 빈 캐시·확정 표·오래된 잠정 표 재시작을 로컬에서 재검증했다. 다음은 사용자가 인게임에서 본 이상한 축과 v53/field/upper/results/disagreements.tsv를 비교한다. 확인하지 않은 곡군을 별도 보존하고 다른 축을 감점하지 않는다. WORKLOG.md에 계속 누적하고 GitHub 중간 커밋과 매 빌드 인수인계.TXT를 유지한다.
