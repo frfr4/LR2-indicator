@@ -1,0 +1,49 @@
+#include "model44.hpp"
+#include "effort.hpp"
+#include <iomanip>
+#include <iostream>
+using namespace chart_radar;
+using namespace chart_radar::v53;
+namespace ind = chart_radar::v53::independent;
+#ifdef FITTED
+#include "score.hpp"
+#endif
+void emit(const std::string& md, const ind::Inputs& x) {
+    std::cout<<md;
+#ifdef FITTED
+    for(double v:ind::score(x))std::cout<<'\t'<<v;
+#else
+    for(auto& row:x)for(double v:row)std::cout<<'\t'<<v;
+#endif
+    std::cout<<'\n';
+}
+int main(int argc,char** argv) try {
+    std::cout<<std::setprecision(15);
+    if(argc>1) {
+        for(int i=1;i<argc;++i) {
+            const std::filesystem::path path(argv[i]);
+            auto md=path.stem().string();
+            RadarTempo tempo;
+            auto chart=decodeChart(path,7,unsigned(std::stoul(md.substr(0,8),nullptr,16)),&tempo);
+            double main=0.;
+            const auto rows=v37::timeline(chart,tempo,main);
+            emit(md,ind::measure(rows,measureMotion(rows,chart.notes)));
+        }
+        return 0;
+    }
+    struct Event { double t; unsigned keys; };
+    for(std::string md;std::cin>>md;) {
+        Motion hand{};
+        for(auto& channel:hand.signal)for(auto& v:channel)if(!(std::cin>>v))return 1;
+        size_t n;
+        if(!(std::cin>>n))return 1;
+        std::vector<Event> rows(n);
+        for(auto& row:rows) {
+            int64_t us;
+            if(!(std::cin>>us>>row.keys))return 1;
+            row.t=us*1.e-6;
+        }
+        emit(md,ind::measure(rows,hand));
+    }
+    return std::cin.eof() && std::cout.good()?0:2;
+} catch(const std::exception& e) { std::cerr<<e.what()<<'\n';return 3; }
