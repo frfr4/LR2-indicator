@@ -1,0 +1,123 @@
+{
+  "rows": 6238,
+  "timed": 2835,
+  "provisional": 3403,
+  "new": 80,
+  "cache": "radar_v53n_8eed42fa55543220_chart",
+  "sha256": "9b631177379bde0870ee27f838d704726667fa0e26f7fc659443b0512cc498fa",
+  "winner_changes": 169,
+  "hard_count": 1236,
+  "solo": 363,
+  "M": {
+    "review": {
+      "n": 97,
+      "exact_all": 47,
+      "ranked": 43,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 4,
+      "strong_recall": {
+        "NOTES": [
+          44,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 62,
+      "unlisted": {
+        "NOTES": 10,
+        "TECH": 9,
+        "DELAY": 9,
+        "JACK": 8,
+        "CHORD": 12,
+        "SCRATCH": 1
+      }
+    },
+    "solo_correct": 297,
+    "scroll_counts": [
+      8,
+      0,
+      0
+    ],
+    "scroll_max": 775.25
+  },
+  "N": {
+    "review": {
+      "n": 97,
+      "exact_all": 50,
+      "ranked": 43,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 4,
+      "strong_recall": {
+        "NOTES": [
+          44,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 65,
+      "unlisted": {
+        "NOTES": 8,
+        "TECH": 6,
+        "DELAY": 7,
+        "JACK": 5,
+        "CHORD": 11,
+        "SCRATCH": 2
+      }
+    },
+    "solo_correct": 290,
+    "scroll_counts": [
+      14,
+      2,
+      2
+    ],
+    "scroll_max": 1163.96
+  }
+}
