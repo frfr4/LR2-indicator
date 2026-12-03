@@ -6,13 +6,13 @@ other_families	D	JACK	380	159	309
 other_families	D	CHORD	3	3	3
 other_families	D	SCRATCH	28	24	28
 other_families	D	both	95		21
-other_families	E	NOTES	1705	1243	1483
+other_families	E	NOTES	1705	1343	1572
 other_families	E	TECH	0	0	0
-other_families	E	DELAY	541	433	477
-other_families	E	JACK	380	179	298
+other_families	E	DELAY	541	448	487
+other_families	E	JACK	380	167	298
 other_families	E	CHORD	3	3	3
-other_families	E	SCRATCH	28	26	28
-other_families	E	both	95		30
+other_families	E	SCRATCH	28	25	28
+other_families	E	both	95		36
 holdout_other	D	NOTES	260	174	205
 holdout_other	D	TECH	0	0	0
 holdout_other	D	DELAY	76	64	69
@@ -20,10 +20,10 @@ holdout_other	D	JACK	56	26	44
 holdout_other	D	CHORD	0	0	0
 holdout_other	D	SCRATCH	4	3	4
 holdout_other	D	both	11		3
-holdout_other	E	NOTES	260	188	222
+holdout_other	E	NOTES	260	198	241
 holdout_other	E	TECH	0	0	0
-holdout_other	E	DELAY	76	65	70
-holdout_other	E	JACK	56	30	45
+holdout_other	E	DELAY	76	67	71
+holdout_other	E	JACK	56	28	45
 holdout_other	E	CHORD	0	0	0
 holdout_other	E	SCRATCH	4	4	4
 holdout_other	E	both	11		3
@@ -48,10 +48,10 @@ summary_other	D	JACK	370	158	300
 summary_other	D	CHORD	3	3	3
 summary_other	D	SCRATCH	23	19	23
 summary_other	D	both	93		20
-summary_other	E	NOTES	1685	1225	1464
+summary_other	E	NOTES	1685	1325	1553
 summary_other	E	TECH	0	0	0
-summary_other	E	DELAY	531	427	469
-summary_other	E	JACK	370	179	292
+summary_other	E	DELAY	531	442	479
+summary_other	E	JACK	370	167	292
 summary_other	E	CHORD	3	3	3
-summary_other	E	SCRATCH	23	21	23
-summary_other	E	both	93		30
+summary_other	E	SCRATCH	23	20	23
+summary_other	E	both	93		36

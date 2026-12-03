@@ -22,12 +22,13 @@ inline Axes classify(const Axes& base, const etterna::Inputs& in, const Contacts
     // When the onset order is missing, omit all centered timing terms and
     // shrink the correction. A local BMS can supersede this provisional view.
     const size_t used = timing.available ? f.size() : f.size() - t.size();
-    Relative adjustment = weights[0];
+    const auto* coefficients = timing.available ? weights : summaryWeights;
+    Relative adjustment = coefficients[0];
     for (double& a : adjustment) a *= .45;
     for (size_t j = 0; j < used; ++j) {
         const double z = std::clamp((f[j]-center[j])/spread[j], -2.5, 2.5)
                          * (j < value.size() ? .8 : 1.) / std::sqrt(double(f.size()));
-        for (size_t k = 0; k < value.size(); ++k) adjustment[k] += z * weights[j+1][k];
+        for (size_t k = 0; k < value.size(); ++k) adjustment[k] += z * coefficients[j+1][k];
     }
     for (size_t j = 0; j < value.size(); ++j)
         value[j] = std::max(.40*f[j], value[j] + (timing.available ? 1. : .65)*adjustment[j]);

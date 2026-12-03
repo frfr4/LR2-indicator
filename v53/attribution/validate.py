@@ -20,7 +20,11 @@ def evaluate(scores, expected, support):
     wins = scores.argmax(1)
     strong = scores >= .8*scores.max(1, keepdims=True)
     idx = np.arange(len(wins))
-    return dict(n=int(known.sum()), winner=int(expected[idx, wins].sum()),
+    with_support = known & support.any(1)
+    weakest_primary = np.min(np.where(expected, scores, np.inf), axis=1, keepdims=True)
+    ordered = (~support | (scores < weakest_primary)).all(1)
+    return dict(n=int(known.sum()), exact_all=int((known & (expected == strong).all(1)).sum()),
+                ranked=int((with_support & ordered).sum()), with_support=int(with_support.sum()), winner=int(expected[idx, wins].sum()),
                 secondary_first=int((known & support[idx, wins]).sum()),
                 joint=int(joint.sum()), covered=int((joint & (~expected | strong).all(1)).sum()),
                 exact=int((joint & (expected == strong).all(1)).sum()),
@@ -60,7 +64,7 @@ def main():
     d = check_game(data, scores, args.check)
     refit = fit(data, raw[:, :38], data.reviewed)
     np.testing.assert_array_equal(predict(data, raw, refit), scores[:, PRIMARY])
-    cross, folds = cross_validate(data, raw)
+    cross, masked, folds = cross_validate(data, raw)
     r = data.reviewed
     primary, secondary, _ = roles(data)
     truth, assist = primary[r], secondary[r]
@@ -77,15 +81,20 @@ def main():
     def axes(values):
         return "+".join(NAMES[j] for j in np.argsort(-values) if values[j] >= .8*values.max())
 
+    # Masked and actual views use identical assignments and training families.
+    summary["E_summary_cv"] = evaluate(masked, truth, assist)
+    summary["E_summary_cv"]["hard26"] = evaluate(masked[hard26], truth[hard26], assist[hard26])["winner"]
     rows = []
     for j, i in enumerate(r):
         code, top, second, note = data.votes[i]
         values = [a[j] for a in predictions.values()]
         rows.append([code, data.keys[i], "+".join(top), "+".join(second), note, folds[j],
-                     *[NAMES[a.argmax()] for a in values], *[axes(a) for a in values], *values[1], *values[2]])
+                     *[NAMES[a.argmax()] for a in values], *[axes(a) for a in values], *values[1], *values[2],
+                     NAMES[masked[j].argmax()], axes(masked[j])])
     write(folder / "judgments.tsv",
           ["id", "md5", "primary", "secondary", "memo", "fold", *predictions,
-           *[name+"_strong" for name in predictions], *NAMES, *["cv_"+name for name in NAMES]], rows)
+           *[name+"_strong" for name in predictions], *NAMES, *["cv_"+name for name in NAMES],
+           "E_summary_cv", "E_summary_cv_strong"], rows)
 
     labels = np.array([[name in tags for name in NAMES] for tags in data.c.labels])
     other = ~np.isin(data.c.family, data.c.family[r])

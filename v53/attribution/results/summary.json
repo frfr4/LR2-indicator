@@ -5,6 +5,9 @@
   "reviewed": 101,
   "D": {
     "n": 97,
+    "exact_all": 43,
+    "ranked": 37,
+    "with_support": 45,
     "winner": 74,
     "secondary_first": 7,
     "joint": 13,
@@ -40,6 +43,9 @@
   },
   "E": {
     "n": 97,
+    "exact_all": 60,
+    "ranked": 44,
+    "with_support": 45,
     "winner": 97,
     "secondary_first": 0,
     "joint": 13,
@@ -75,6 +81,9 @@
   },
   "E_group_cv": {
     "n": 97,
+    "exact_all": 50,
+    "ranked": 38,
+    "with_support": 45,
     "winner": 83,
     "secondary_first": 3,
     "joint": 13,
@@ -108,6 +117,44 @@
     },
     "hard26": 11
   },
+  "E_summary_cv": {
+    "n": 97,
+    "exact_all": 43,
+    "ranked": 38,
+    "with_support": 45,
+    "winner": 78,
+    "secondary_first": 6,
+    "joint": 13,
+    "covered": 9,
+    "exact": 5,
+    "strong_recall": {
+      "NOTES": [
+        39,
+        44
+      ],
+      "TECH": [
+        0,
+        1
+      ],
+      "DELAY": [
+        18,
+        18
+      ],
+      "JACK": [
+        15,
+        18
+      ],
+      "CHORD": [
+        17,
+        18
+      ],
+      "SCRATCH": [
+        12,
+        12
+      ]
+    },
+    "hard26": 8
+  },
   "easy_players": {
     "charts": 1249,
     "observations": 7900086,
@@ -121,7 +168,7 @@
     "estimated": 4575978.8784
   },
   "preserved_peak_outliers": 56,
-  "catalog_sha256": "4c22b232a2f586f8c388d6fd494682420eb4df418441daf301cb2523e71b1255",
+  "catalog_sha256": "369d3c31aa3d2758c79acb582a9856eb724ddce0f85e5471650f8ded79854992",
   "winners": {
     "D": {
       "CHORD": 1367,
@@ -132,12 +179,12 @@
       "TECH": 13
     },
     "E": {
-      "JACK": 739,
-      "CHORD": 1048,
-      "NOTES": 3077,
-      "SCRATCH": 280,
-      "DELAY": 1005,
-      "TECH": 89
+      "CHORD": 966,
+      "NOTES": 3221,
+      "JACK": 689,
+      "SCRATCH": 257,
+      "DELAY": 1030,
+      "TECH": 75
     }
   }
 }

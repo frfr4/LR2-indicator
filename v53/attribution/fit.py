@@ -43,7 +43,7 @@ def design(x, mean, scale, timed):
     return np.column_stack([np.full(len(z), .45), z / np.sqrt(z.shape[1])])
 
 
-def fit(data, x, train):
+def _fit(data, x, train, ridge):
     mean, scale = x[train].mean(0), x[train].std(0).clip(.00001)
     design_all = design(x, mean, scale, data.timed)
     z = design_all[train]
@@ -88,9 +88,9 @@ def fit(data, x, train):
         slope = violation + unordered + .25*support
         grad = importance * diff + 18.*(slope.sum(1) - slope.sum(2))
         regular = np.einsum("ajk,ka->ja", gram, weights)
-        value = (np.sum(importance * diff**2) + 18.*penalty + .45*np.sum(weights**2)
+        value = (np.sum(importance * diff**2) + 18.*penalty + ridge*np.sum(weights**2)
                  + np.sum(weights * (regular - 2*rhs))) * .5
-        return value, (z.T @ grad + .45*weights + regular - rhs).ravel()
+        return value, (z.T @ grad + ridge*weights + regular - rhs).ravel()
 
     solution = minimize(loss, np.zeros(z.shape[1]*6), method="L-BFGS-B", jac=True,
                         options={"maxiter": 500, "ftol": 1.e-10})
@@ -99,12 +99,27 @@ def fit(data, x, train):
     return mean, scale, solution.x.reshape(-1, 6)
 
 
-def predict(data, measurements, model):
+def fit(data, x, train):
+    center, spread, full = _fit(data, x, train, .45)
+    # Learn the provisional view from the *same* training families, hiding
+    # event order even during training. Constant columns standardize to zero.
+    masked = x.copy()
+    masked[:, 23:] = 0.
+    _, _, summary = _fit(data, masked, train, 1.8)
+    assert not summary[24:].any()
+    return center, spread, full, summary[:24]
+
+
+def predict(data, measurements, model, *, hide_order=False):
+    if hide_order:
+        measurements = measurements.copy()
+        measurements[:, 23:] = 0.
+    timed = np.zeros_like(data.timed) if hide_order else data.timed
     x = measurements[:, :38]
     diversity, flow_peak, solo_peak, moving_anchor, interrupted = measurements[:, 38:].T
-    mean, scale, weights = model
-    corrected = evidence(x) + (design(x, mean, scale, data.timed) @ weights) * np.where(
-        data.timed, 1., .65)[:, None]
+    mean, scale, weights, summary = model
+    z = design(x, mean, scale, timed)
+    corrected = evidence(x) + np.where(timed[:, None], z @ weights, .65*(z[:, :24] @ summary))
     out = np.maximum(.40*x[:, :6], corrected)
     out[:, 0] = np.maximum(out[:, 0], 1.15*np.sqrt(x[:, 23]*x[:, 24])*(1.-x[:, 27]))
     out[:, 0] *= np.minimum(1., 10*x[:, 9])
@@ -112,7 +127,7 @@ def predict(data, measurements, model):
     out[:, 4] *= np.minimum(1., 15*x[:, 13])
     out[:, 5] *= np.minimum(1., 8*x[:, 5])
     out[x[:, 1] == 0., 1] = 0.
-    blend = np.where(data.timed, diversity, 1.)[:, None]
+    blend = np.where(timed, diversity, 1.)[:, None]
     out = x[:, :6] + blend*(out - x[:, :6])
     out[:, 1] = np.maximum(out[:, 1], .78*(1.-np.exp(-interrupted/1.8)))
     out[:, 3] *= 1.-.25*x[:, 28]*(1.-diversity)/(1.+moving_anchor)
@@ -128,7 +143,7 @@ def predict(data, measurements, model):
 
 
 def export(model):
-    mean, scale, weights = model
+    mean, scale, weights, summary = model
     def values(row):
         return ", ".join(format(value, ".17g") for value in row)
     lines = ["#pragma once", "namespace chart_radar::v53::attribution {",
@@ -136,6 +151,8 @@ def export(model):
              "inline constexpr Features spread{" + values(scale) + "};",
              "inline constexpr Relative weights[] = {"]
     lines.extend("    {" + values(row) + "}," for row in weights)
+    lines.extend(["};", "inline constexpr Relative summaryWeights[] = {"])
+    lines.extend("    {" + values(row) + "}," for row in summary)
     lines.extend(["};", "}", ""])
     (HERE / "weights.hpp").write_text("\n".join(lines))
 
@@ -144,12 +161,14 @@ def cross_validate(data, measurements):
     indices = data.reviewed
     folds = GroupKFold(n_splits=5)
     out = np.zeros((len(indices), 6))
+    blind = np.zeros_like(out)
     assignment = np.zeros(len(indices), dtype=int)
     for fold, (learn, test) in enumerate(folds.split(indices, groups=data.c.family[indices])):
         model = fit(data, measurements[:, :38], indices[learn])
         out[test] = predict(data, measurements, model)[indices[test]]
+        blind[test] = predict(data, measurements, model, hide_order=True)[indices[test]]
         assignment[test] = fold
-    return out, assignment
+    return out, blind, assignment
 
 
 if __name__ == "__main__":
