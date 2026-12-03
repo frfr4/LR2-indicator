@@ -83,7 +83,19 @@ def player_pairs(d,table):
     return result
 
 
-def main(data_path,speed_path):
+def retained_speed(d,table):
+    # Never emulate the mirror test when no BMS originals are available.
+    with gzip.open(OUT/"speed.tsv.gz","rt") as f:
+        saved=list(csv.DictReader(f,delimiter="\t"))
+    assert len(saved)==1188 and {row["md5"] for row in saved}==set(np.array(d.keys)[timed(d)])
+    for row in saved:
+        expected=table[d.index[row["md5"]],PRIMARY]
+        np.testing.assert_array_equal([float(row["base_"+axis]) for axis in NAMES],expected)
+    print("Verified saved baselines. Reusing the recorded mirror and speed tests.")
+    return json.loads((OUT/"summary.json").read_text())["speed"]
+
+
+def main(data_path,speed_path=None):
     d=Study()
     a=np.load(data_path)
     ids,x,price,cv,split,eligible=(a[k] for k in ("ids","x","price","price_cv","split","eligible"))
@@ -124,7 +136,7 @@ def main(data_path,speed_path):
     report["folds"]={key:compare(d,cv_table,m) for key,m in
         {"original":eligible,"reviewed":eligible&~d.other,"development":dev}.items()}
     report["paired"]=player_pairs(d,full)
-    report["speed"]=speed(d,k,speed_path)
+    report["speed"]=speed(d,k,speed_path) if speed_path else retained_speed(d,k)
     rows=[]
     for i in d.reviewed:
         code,p,s,note=d.votes[i]
