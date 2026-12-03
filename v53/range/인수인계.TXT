@@ -1,0 +1,32 @@
+OpenLR2 v53M Windows x64 선곡 레이더 시험판 · 2026-12-03 KST
+
+게임을 종료한 뒤 WMIX FHD 설치 폴더를 복사해 둔다. ZIP의 실행 파일과 LR2files 폴더를
+기존 항목과 같은 위치에 풀고 OpenLR2_indicator Patched.exe로 7키 차분을 선택한다.
+DB 삭제나 별도 분석은 필요 없다. 되돌릴 때는 게임을 끄고 백업한 폴더로 돌아간다.
+OpenLR2HandRisk.exe와 Measure-HandRisk.ps1은 개발용 손 배치 비교 도구다.
+선곡 레이더만 볼 때는 둘 다 실행할 필요 없다.
+
+L.2에서는 높은 점수에 여러 차례 로그를 적용해 9개 제보 차분의 6개 동작 축 최고점이
+830.00~862.66에 몰렸다. M은 각 축의 압축 전 손동작 부하와 빠른 반복·지속·누적을
+별도로 측정한다. 해당 축의 기존 추정, 동작 강도, 반복률 가운데 가장 큰 값을 쓴다.
+곡명·등급·플레이 수를 점수에 넣지 않는다. 한 축이 올라도 다른 축을 깎지 않는다.
+NOTES는 Jumpstream·Handstream, DELAY는 쪼갠 Stream, JACK은 일반 연타·Jackspeed,
+CHORD는 Chordjack이다. TECH와 SCRATCH도 따로 계산한다. STAMINA, SOF-LAN,
+예상 EASY/HARD, 스킨과 축 눈금은 그대로다. 높은 점수에서는 격자 밖으로 뻗는다.
+
+제보 차분의 동작 축 최고점은 848.37~2427.00이다. 상단이 벌어져도 모든 곡이 1,000을
+넘어야 하는 것은 아니다. 상단 숫자는 실험값이며 26.xx 38개에서 8축 최고점의 중앙절대오차가
+21.79→26.88점으로 늘었다. 표본 1천 이상 1,090개에서는 34.69점이 유지됐다.
+실제 플레이와 비교할 때에는 차분명까지 확인한다. 같은 제목이어도 배치가 다르다.
+
+표는 LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/charts-v53m.tsv다.
+기존 실측 6,238개를 유지하고 타건 시각 128개를 추가 복원했다. 2,755개는 시각 반영,
+3,483개는 요약 기반 잠정값이다. 읽을 수 있는 로컬 원본이 있으면 잠정값을 다시 계산한다.
+구판 7키 계산 캐시를 재사용하지 않는다. 새 캐시 radar_v53m_c63c0fd33f043f72_chart
+표 SHA-256 e1d93fea88afaa29d5871bac7134f7114e18bd0f59bda3ccc4142933ca6ba359
+
+GitHub frfr4/LR2-indicator 브랜치 radar-v53-recovery-20261202
+빌드 절차 .github/workflows/OpenLR2-radar-v53m.yml 및 v53/range/install.py
+WORKLOG.md 끝과 v53/recovery/WORK_인수인계.TXT, v53/builds/인수인계.TXT에서 이어간다.
+v53/range/results/screens.tsv와 bands.tsv에서 제보 9개 및 3~26 전 구간을 확인한다.
+채팅이 끊겨도 이어가도록 작업 중간에 GitHub에 커밋하고 매 빌드에 인수인계.TXT를 쓴다.

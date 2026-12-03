@@ -1,0 +1,110 @@
+{
+  "catalog_sha256": "e1d93fea88afaa29d5871bac7134f7114e18bd0f59bda3ccc4142933ca6ba359",
+  "cache": "radar_v53m_c63c0fd33f043f72_chart",
+  "rows": 6238,
+  "timed": 2755,
+  "new": 128,
+  "changed": 197,
+  "changed_winner": 43,
+  "changed_support": 1,
+  "wins": {
+    "L2": 296,
+    "M": 297
+  },
+  "review": {
+    "L2": {
+      "n": 97,
+      "exact_all": 47,
+      "ranked": 43,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 4,
+      "strong_recall": {
+        "NOTES": [
+          44,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 62,
+      "unlisted": {
+        "NOTES": 11,
+        "TECH": 9,
+        "DELAY": 9,
+        "JACK": 8,
+        "CHORD": 12,
+        "SCRATCH": 1
+      }
+    },
+    "M": {
+      "n": 97,
+      "exact_all": 47,
+      "ranked": 43,
+      "with_support": 45,
+      "winner": 97,
+      "secondary_first": 0,
+      "joint": 13,
+      "covered": 12,
+      "exact": 4,
+      "strong_recall": {
+        "NOTES": [
+          44,
+          44
+        ],
+        "TECH": [
+          1,
+          1
+        ],
+        "DELAY": [
+          18,
+          18
+        ],
+        "JACK": [
+          18,
+          18
+        ],
+        "CHORD": [
+          17,
+          18
+        ],
+        "SCRATCH": [
+          12,
+          12
+        ]
+      },
+      "hard26": 13,
+      "within_roles": 62,
+      "unlisted": {
+        "NOTES": 10,
+        "TECH": 9,
+        "DELAY": 9,
+        "JACK": 8,
+        "CHORD": 12,
+        "SCRATCH": 1
+      }
+    }
+  }
+}
