@@ -14,8 +14,8 @@ HANDOFF = "인수인계.TXT"
 BASE = "LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/"
 TABLE = BASE + "charts-v53o.tsv"
 OLD = BASE + "charts-v53n.tsv"
-CACHE = b"radar_v53o_d254aa5f6b35bcb3_chart"
-TABLE_HASH = "9396fa396fe3de6f1800f227db0e7d105477853eaed5bbd33ceb39f806790d9e"
+CACHE = b"radar_v53o_e60e42369b29af7b_chart"
+TABLE_HASH = "3be486d78f9acd2a2b503a32d7031870da891c5a3b382f0cbcdd5959bcd968f6"
 
 
 def require(condition, what):

@@ -88,20 +88,65 @@ template<class Frames> Contact contacts(const Frames& frames) {
     return out;
 }
 
+// Some chords are written as several distinct fingers a few milliseconds
+// apart. Compare the gaps to the surrounding pulse. The second largest
+// preceding gap ignores a single long rest. Never merge a repeated key.
+// Pure rolls have no short subdivision relative to that pulse.
+template<class Frames>
+std::vector<fingers::RowHit> prepared(const Frames& keys,double* support=nullptr) {
+    auto rows=transfer::gestures(keys,false);
+    std::array<double,8> gaps{};
+    size_t used=0;
+    double confidence=0.;
+    double last=0.,pulse=0.;
+    for(size_t i=0;i<rows.size();++i) {
+        const auto row=rows[i];
+        const double gap=row.t-last;
+        if(i) {
+            auto sorted=gaps;
+            std::sort(sorted.begin(),sorted.end());
+            pulse=sorted[6];
+            gaps[(i-1)%gaps.size()]=gap;
+        }
+        const bool split=used && gap<=.18*pulse &&
+                         row.t-rows[used-1].t<=.42*pulse &&
+                         !(rows[used-1].keys&row.keys);
+        if(split) {
+            rows[used-1].keys|=row.keys;
+            confidence+=recover(gap,.018);
+        }
+        else rows[used++]=row;
+        last=row.t;
+    }
+    if(support)*support=used==rows.size()?0.:confidence/double(rows.size()-used);
+    rows.resize(used);
+    return rows;
+}
 template<class Frames,class All>
 Observations observe(const Frames& keys,const Motion& motion,const All& full,double total) {
     auto out=open_n::observe(keys,motion,full,total);
-    // The split-onset recognizer can move distinct presses onto a
-    // shared row when the playback speed changes. Keep the original
-    // lane clock for both return actions, including their pressure.
-    const auto actual=transfer::gestures(keys,false);
-    if(actual.size()!=transfer::gestures(keys,true).size()) {
-        auto raw=together::observe(actual,motion,full);
-        transfer::interrupted(raw,actual);
+    double support=0.;
+    const auto strokes=prepared(keys,&support);
+    const auto clock=transfer::gestures(keys,false);
+    if(clock.size()!=transfer::gestures(keys,true).size()) {
+        auto raw=together::observe(clock,motion,full);
+        transfer::interrupted(raw,clock);
         for(auto a:{Rehit,Grip})
             std::copy(raw[a].begin(),raw[a].end(),out[a].begin());
     }
-    contacts(keys).apply(out[Grip],out[Rehit]);
+    contacts(clock).apply(out[Grip],out[Rehit]);
+    if(support>0.) {
+        auto grouped=together::observe(strokes,motion,full);
+        transfer::interrupted(grouped,strokes);
+        field::Reading grip{},jack{};
+        std::copy(grouped[Grip].begin(),grouped[Grip].end(),grip.begin());
+        std::copy(grouped[Rehit].begin(),grouped[Rehit].end(),jack.begin());
+        contacts(strokes).apply(grip,jack);
+        for(size_t j=0;j<together::CountFeatures;++j) {
+            out[Grip][j]+=support*(grip[j]-out[Grip][j]);
+            out[Rehit][j]+=support*(jack[j]-out[Rehit][j]);
+        }
+    }
     return out;
 }
 

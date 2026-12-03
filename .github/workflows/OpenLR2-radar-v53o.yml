@@ -9,6 +9,7 @@ on:
       - 'v53/returns/checks.cmake'
       - 'v53/returns/catalog_check.cpp'
       - 'v53/returns/isolation.cpp'
+      - 'v53/returns/clock_check.cpp'
       - 'v53/returns/render_samples.py'
       - 'v53/returns/results/screens.tsv'
       - 'v53/returns/results/charts-v53o.tsv.gz'
@@ -370,12 +371,14 @@ jobs:
       - name: Read all 6238 shipping rows through the O game catalog and test axis isolation
         shell: pwsh
         run: |
-          cmake --build --preset windows-vs-x64-relwithdebinfo --target OpenLR2OCatalog OpenLR2OIsolation OpenLR2OGestures
+          cmake --build --preset windows-vs-x64-relwithdebinfo --target OpenLR2OCatalog OpenLR2OIsolation OpenLR2OGestures OpenLR2OClock
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $bin = 'out/windows-vs-x64/RelWithDebInfo'
           & "./$bin/OpenLR2OCatalog.exe" stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           & "./$bin/OpenLR2OIsolation.exe"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & "./$bin/OpenLR2OClock.exe"
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           & "./$bin/OpenLR2OGestures.exe"
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
@@ -449,7 +452,7 @@ jobs:
           foreach ($name in @('charts-v47.tsv','selection-v47.tsv','clear-v43.tsv')) {
             if ((Get-Content "$radar/$name").Count -ne 6226) { throw "catalog count $name" }
           }
-          if ((Get-FileHash "$radar/charts-v53o.tsv").Hash.ToLower() -ne "9396fa396fe3de6f1800f227db0e7d105477853eaed5bbd33ceb39f806790d9e") { throw "candidate catalog mismatch" }
+          if ((Get-FileHash "$radar/charts-v53o.tsv").Hash.ToLower() -ne "3be486d78f9acd2a2b503a32d7031870da891c5a3b382f0cbcdd5959bcd968f6") { throw "candidate catalog mismatch" }
           if (!(Test-Path 'stage/인수인계.TXT')) { throw "handoff missing" }
           if (!(Test-Path 'stage/OpenLR2_indicator Patched.exe')) { throw 'missing executable' }
       - uses: actions/upload-artifact@v4
