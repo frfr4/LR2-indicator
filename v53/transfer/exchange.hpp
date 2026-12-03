@@ -4,88 +4,99 @@
 namespace chart_radar::v53::transfer {
 using namespace independent;
 constexpr size_t Begin=together::CountFeatures;
-constexpr size_t CountFeatures=Begin+40;
+enum : size_t { A=Begin, B, C, D, Risk, CountFeatures };
 using Reading=std::array<double,CountFeatures>;
 using Observations=std::array<Reading,Skills>;
 
 struct Cycle {
-    double time=-100.,previousGap=0.,chain=0.;
+    double time=-100.,previousGap=0.;
     unsigned mask=0;
 };
-inline double accord(double a,double b) {
+inline double accord(double a,double b,double precision=24.) {
     if(a<=0. || b<=0.)return 0.;
     const double e=std::log(a/b);
-    return std::exp(-24.*e*e);
+    return std::exp(-precision*e*e);
 }
 
-// An intervening note on a different finger need not release the first
-// finger from its pulse. Look for shared shapes and for changes of duty.
+// Test several return lengths in parallel. Only matching shapes with
+// comparable intervals are predictable. A changed finger still moves.
+struct History {
+    struct Entry { double time=-100.,gap=0.; unsigned keys=0; };
+    Entry past[16]{};
+    double confidence[16]{};
+    int pos=0;
+    double strike(double now,unsigned k) {
+        if(!k)return 0.;
+        const double gap=std::max(.001,now-past[(pos+15)%16].time);
+        double known=0.;
+        for(int i=0;i<16;++i) {
+            auto& h=past[(pos+15-i)%16];
+            if(!h.keys)continue;
+            const double share=double(countKeys(k&h.keys))/countKeys(k|h.keys);
+            const double match=share*share*(.35+.65*accord(h.gap,gap))*recover(now-h.time,2.);
+            confidence[i]=match*(.56+.44*confidence[i]);
+            known=std::max(known,confidence[i]);
+        }
+        past[pos]={now,gap,k};
+        pos=(pos+1)%16;
+        return known;
+    }
+};
+
+inline void accumulateSquare(double& sum,double amount) { sum+=amount*amount; }
+
+// Separate an interrupted finger pulse from a chord changing its anchor.
+// The bare keyboard timeline is independent of scratch and its clock origin.
 template<class Frames> void keys(Observations& out,const Frames& frames) {
+    History history;
     Cycle digit[7];
-    Effort sums;
     double last=-100.,older=-100.;
-    unsigned prev=0,prev2=0;
+    unsigned prev=0,second=0;
     for(const auto& f:frames) {
-        unsigned k=unsigned(f.keys)&127;
+        const unsigned k=unsigned(f.keys)&127;
         if(!k)continue;
         const double now=std::nearbyint(f.t*1.e6)*1.e-6;
-        const double dt=std::max(.001,now-last),period=std::max(.001,now-older);
-        int n=countKeys(k),m=countKeys(prev);
-        const double pace=recover(dt,.21)*.14/(.035+dt);
-        const unsigned across=k&prev2&~prev, kept=k&prev,other=prev&prev2;
-        const unsigned switcher=kept&~prev2;
-        Bank b{};
+        const double gap=std::max(.001,now-last);
+        const int n=countKeys(k);
+        const double known=history.strike(now,k);
+        const unsigned common=k&prev;
+        if(!common && prev) {
+            const double pace=recover(gap,.27);
+            accumulateSquare(out[Flow][A],n*known*pace);
+            accumulateSquare(out[Flow][B],n*(1.-known)*pace);
+        }
+        if(n>=2 && countKeys(prev)>=2 && k!=prev && countKeys(common)==1) {
+            const double load=accord(gap,last-older,12.)*recover(gap,.20);
+            if(common&second)out[Grip][A]+=load;
+            else if(second&prev)out[Grip][B]+=load;
+        }
+        double pulse=0.,identical=0.;
         for(int j=0;j<7;++j)if(k&(1u<<j)) {
-            Cycle& q=digit[j];
-            double gap=std::max(.001,now-q.time);
-            double link=recover(gap,.26),regular=accord(gap,q.previousGap);
-            double speed=link*.18/(.04+gap);
-            double change=accord(gap,1.5*q.previousGap)+accord(1.5*gap,q.previousGap);
-            const int swap=countKeys(k^q.mask);
-            q.chain=link*(1.+.8*q.chain);
-            double intensity=speed*std::log1p(q.chain);
+            auto& q=digit[j];
             if(q.mask) {
-                b[Rehit][0]+=intensity*change*swap;
-                b[Rehit][1]+=intensity*regular*double(swap>0);
-                b[Rehit][2]+=intensity*change*double((k&q.mask)==(1u<<j));
-                if(across&(1u<<j)) {
-                    double alternation=accord(dt,period-dt);
-                    b[Rehit][3]+=intensity*alternation*double(swap>0);
-                    b[Rehit][4]+=intensity*alternation*change;
-                    b[Rehit][5]+=intensity*alternation*regular*double(countKeys(across)==1);
-                    b[Grip][0]+=intensity*alternation*double(countKeys(across)>=2)*swap;
-                    b[Grip][1]+=intensity*alternation*double(countKeys(across)>=2);
+                const double g=std::max(.001,now-q.time);
+                if((k&second&~prev)&(1u<<j)) {
+                    const double force=recover(g,.23)*.145/(.04+g);
+                    const double aligned=accord(g,now-older)*accord(gap,last-older);
+                    if(countKeys(k&second)>=2)pulse+=force*accord(g,q.previousGap)*aligned;
+                    if(k==second)identical+=force*aligned;
                 }
-                q.previousGap=gap;
+                q.previousGap=g;
             }
             q.time=now;q.mask=k;
         }
-        if(n>=2 && m>=2 && kept) {
-            double wide=std::sqrt(double((n-1)*(m-1)));
-            b[Grip][2]=pace*wide*countKeys(kept);
-            b[Grip][3]=pace*wide*countKeys(switcher)*countKeys(other&~k);
-            b[Grip][4]=pace*wide*countKeys(kept)*countKeys(k^prev);
-            b[Grip][5]=pace*wide*double(bool(other)&&!(kept&prev2));
-            b[Grip][6]=pace*std::sqrt(double(n*m))*double(countKeys(kept)==1);
-        }
-        if(!kept && prev) {
-            b[Flow][0]=pace*std::sqrt(double(n*m));
-            b[Flow][1]=pace*double(n>=2 && m>=2);
-            b[Flow][2]=pace*countKeys(k^prev2)*double(n>=2 && m>=2);
-        }
-        sums.add(dt,b,n);
-        prev2=prev;prev=k;older=last;last=now;
+        accumulateSquare(out[Rehit][A],pulse);
+        accumulateSquare(out[Rehit][B],identical);
+        second=prev;prev=k;older=last;last=now;
     }
-    for(size_t a=0;a<Deck;++a)
-        std::copy(sums.peak[a].begin(),sums.peak[a].end(),out[a].begin()+Begin);
+    for(auto a:{Flow,Rehit})for(auto j:{A,B})out[a][j]=std::sqrt(out[a][j]);
 }
 
 // A scratch uses a dedicated digit on a keyboard. On a controller, reaching
 // and returning to the outer keys also occupies the wrist. Evaluate both
 // platter sides and both allocations of the central key symmetrically.
 template<class All> void overlap(Reading& out,const All& frames) {
-    Effort sums;
-    double last=-100.,interval=0.,seen=0.;
+    double last=-100.,interval=0.;
     double previous[7]={-100.,-100.,-100.,-100.,-100.,-100.,-100.};
     unsigned lastMask=0;
     for(size_t p=0;p<frames.size();++p) {
@@ -93,7 +104,6 @@ template<class All> void overlap(Reading& out,const All& frames) {
         unsigned k=unsigned(f.keys)&127;
         if(!k && !f.scratch)continue;
         const double now=std::nearbyint(f.t*1.e6)*1.e-6;
-        Bank b{};
         if(f.scratch) {
             const double gap=std::max(.001,now-last);
             double before[7]={},after[7]={},sync[7]={};
@@ -106,19 +116,18 @@ template<class All> void overlap(Reading& out,const All& frames) {
                 for(int j=0;j<7;++j)if(fresh&(1u<<j))after[j]=recover(dt,.155);
                 found|=fresh;
             }
-            double clock=0.,phase=0.;
+            double phase=0.;
             for(int j=0;j<7;++j) {
                 before[j]=recover(now-previous[j],.155);
                 sync[j]=double(bool(k&(1u<<j)));
                 if(sync[j]) {
                     double lag=now-previous[j];
                     phase+=accord(gap,1.5*lag)*recover(lag,.24);
-                    clock+=accord(gap,lag)*recover(lag,.24);
                 }
             }
             double tempo=recover(gap,.35)*.2/(gap+.055);
             double change=interval>0.?recover(interval,.44)*std::abs(gap-interval)/std::max(gap,interval):0.;
-            double keyboard=0.,platter=0.,returning=0.,cross=0.;
+            double platter=0.,returning=0.,cross=0.;
             for(unsigned mask:{7u,15u,112u,120u}) {
                 double in=0.,away=0.,at=0.,reach=0.,again=0.;
                 for(int j=0;j<7;++j)if(mask&(1u<<j)) {
@@ -127,37 +136,37 @@ template<class All> void overlap(Reading& out,const All& frames) {
                     again+=before[j]*after[j]*(1.+sync[j]);
                 }
                 const double busy=std::sqrt((in+at)*(away+at));
-                keyboard+=.25*busy;
                 platter+=.25*busy*reach;
                 returning+=.25*again;
                 cross+=.25*busy*countKeys((lastMask^k)&mask);
             }
-            auto& s=b[Deck];
-            s[0]=keyboard;
-            s[1]=platter;
-            s[2]=tempo*keyboard;
-            s[3]=tempo*platter;
-            s[4]=change*tempo*cross;
-            s[5]=phase;
-            s[6]=clock;
-            s[7]=returning*(1.+tempo);
+            accumulateSquare(out[A],change*tempo*cross);
+            accumulateSquare(out[B],returning*(1.+tempo));
+            accumulateSquare(out[C],tempo*platter);
+            accumulateSquare(out[D],phase);
             if(last>=0.)interval=gap;
             last=now;lastMask=k;
         }
         for(int j=0;j<7;++j)if(k&(1u<<j))previous[j]=now;
-        sums.add(std::max(.0,now-seen),b,countKeys(k)+double(bool(f.scratch)));
-        seen=now;
     }
-    std::copy(sums.peak[Deck].begin(),sums.peak[Deck].end(),out.begin()+Begin);
+    for(auto j:{A,B,C,D})out[j]=std::sqrt(out[j]);
+}
+
+// Extra HARD damage from the header only. The note-count component of
+// the gauge must not make bare keyboard ratings depend on scratch count.
+inline double logCost(double total) {
+    if(!(total>0.))return 0.;
+    return std::log(std::max(1.,10./std::max(1,(int(total)-80)/16)));
 }
 
 template<class Frames,class All>
-Observations observe(const Frames& frames,const Motion& motion,const All& full) {
+Observations observe(const Frames& frames,const Motion& motion,const All& full,double total) {
     auto base=together::observe(frames,motion,full);
     Observations out{};
     for(size_t a=0;a<Skills;++a)std::copy(base[a].begin(),base[a].end(),out[a].begin());
     keys(out,frames);
     overlap(out[Deck],full);
+    for(auto& row:out)row[Risk]=logCost(total);
     return out;
 }
 }
