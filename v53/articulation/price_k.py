@@ -25,8 +25,8 @@ def development(d):
 
 
 def profile(x):
-    assert x.shape[1:]==(6,259)
-    return x[:,:,239:].reshape(-1,120)
+    assert x.shape[1:]==(6,261)
+    return x[:,:,241:].reshape(-1,120)
 
 
 def moves(x,j,omit=""):
@@ -41,6 +41,11 @@ def moves(x,j,omit=""):
     if omit!="cycle":
         rapid=775*act(jack[3],21,10)*act(p[:,3],450,10)
         p[:,3]=combine(p[:,3],rapid,16)*(1.+.032*act(jack[4],9,6))
+    if omit!="alternating":
+        # Rounded fit to the projected single hand in bridge_k.py.
+        effort=np.sqrt(x[:,3,239]*x[:,3,240])
+        evidence=12.7*effort/np.hypot(1.,effort/42.4)
+        p[:,3]=combine(p[:,3],evidence*np.exp(.1264517932201242*x[:,3,232]),12)
     if omit!="stream":
         changing=np.hypot(stream[1],.38*stream[2])
         p[:,2]*=1.-.18*act(p[:,2],130,6)*(1.-act(changing,15,9))
@@ -100,7 +105,7 @@ def train(d,measure_k,score_j):
     ids,x=measure(d,measure_k,clocks)
     check,j=measure(d,score_j,clocks)
     np.testing.assert_array_equal(ids,check)
-    return learn(profile(x),moves(x,j[:,:,0]),d.ruler[ids])
+    return learn(profile(x),moves(x,j[:,:,0],omit="alternating"),d.ruler[ids])
 
 
 if __name__=="__main__":

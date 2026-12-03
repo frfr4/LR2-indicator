@@ -65,7 +65,8 @@ def check(d,measure_k,score_k,score_j,measure_j,measure_i,direct=None,features=N
     train=development(d)[ids]
     unit_inputs=profile(x)
     motion=moves(x,j[ids])
-    model=learn(unit_inputs[train],motion[train],d.ruler[ids[train]])
+    frozen=moves(x,j[ids],omit="alternating")
+    model=learn(unit_inputs[train],frozen[train],d.ruler[ids[train]])
     assert export(model)==(HERE/"model_k.hpp").read_text()
     price=unit(unit_inputs,model)
     k=points(motion,price)
@@ -85,7 +86,7 @@ def check(d,measure_k,score_k,score_j,measure_j,measure_i,direct=None,features=N
     rows=np.flatnonzero(train)
     for fold,(tr,te) in enumerate(GroupKFold(5).split(rows,groups=d.c.family[ids[rows]])):
         a,b=rows[tr],rows[te]
-        fit_k=learn(unit_inputs[a],motion[a],d.ruler[ids[a]])
+        fit_k=learn(unit_inputs[a],frozen[a],d.ruler[ids[a]])
         price_cv[b]=unit(unit_inputs[b],fit_k)
         split[ids[b]]=fold
     return dict(ids=ids,x=x,j=j,k=k,price=price,price_cv=price_cv,folded=folded,eligible=eligible,split=split)

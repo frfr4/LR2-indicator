@@ -722,6 +722,63 @@
         "beyond100": 34
       }
     },
+    "alternating": {
+      "roles": {
+        "n": 97,
+        "exact_all": 50,
+        "ranked": 43,
+        "with_support": 45,
+        "winner": 97,
+        "secondary_first": 0,
+        "joint": 13,
+        "covered": 12,
+        "exact": 3,
+        "strong_recall": {
+          "NOTES": [
+            43,
+            44
+          ],
+          "TECH": [
+            1,
+            1
+          ],
+          "DELAY": [
+            18,
+            18
+          ],
+          "JACK": [
+            18,
+            18
+          ],
+          "CHORD": [
+            17,
+            18
+          ],
+          "SCRATCH": [
+            12,
+            12
+          ]
+        },
+        "hard26": 13,
+        "within_roles": 64,
+        "unlisted": {
+          "NOTES": 11,
+          "TECH": 12,
+          "DELAY": 8,
+          "JACK": 7,
+          "CHORD": 11,
+          "SCRATCH": 1
+        }
+      },
+      "scale": {
+        "n": 177,
+        "median": 50.69,
+        "p90": 131.56,
+        "above100": 17,
+        "below100": 16,
+        "beyond100": 33
+      }
+    },
     "stream": {
       "roles": {
         "n": 97,

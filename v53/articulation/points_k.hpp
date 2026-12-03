@@ -64,6 +64,10 @@ inline double points(size_t a,const Reading& x) {
         v=combine(v,burst,14)*(.8+.2*response(solo,4.65,9));
         const double rapid=775.*response(x[Dose],21.,10)*response(v,450.,10);
         v=combine(v,rapid,16)*(1.+.032*response(x[Shift],9.,6));
+        // Calibrated only on single-key projections (bridge_k.py).
+        const double effort=std::sqrt(x[ReturnCarry]*x[ReturnEnergy]);
+        const double bridge=12.7*effort/std::hypot(1.,effort/42.4);
+        v=combine(v,bridge*std::exp(transfer::headerSlope*x[Risk]),12);
     }
     if(a==Deck)v=combine(v,720.*response(x[Shift],6.,8),12);
     return std::round(convert(v,x[Unit])*100.)/100.;

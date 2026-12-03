@@ -6,7 +6,7 @@ using namespace independent;
 using transfer::accord;
 using transfer::Risk;
 constexpr size_t Begin=transfer::CountFeatures;
-enum : size_t { Attack=Begin, Carry, Energy, Dose, Shift, Unit, CountFeatures };
+enum : size_t { Attack=Begin, Carry, Energy, Dose, Shift, Unit, ReturnCarry, ReturnEnergy, CountFeatures };
 using Reading=std::array<double,CountFeatures>;
 using Observations=std::array<Reading,Skills>;
 using Profile=std::array<double,120>;
@@ -40,6 +40,7 @@ struct Memory {
 
 struct Hand {
     unsigned last=0;
+    bool alone=false;
     double time=-100.;
     double lane[7]={-100.,-100.,-100.,-100.,-100.,-100.,-100.};
     double pulse[7]{},muscle[7]{},sequence[7]{};
@@ -47,7 +48,7 @@ struct Hand {
     transfer::History recent;
     Memory memory;
 
-    void hit(Bank& b,double now,unsigned k) {
+    void hit(Bank& b,double now,unsigned k,double previous,bool single) {
         if(!k)return;
         const int n=countKeys(k),m=countKeys(last);
         const auto common=k&last;
@@ -88,7 +89,11 @@ struct Hand {
         auto add=[](Row& dst,const Row& src) {
             for(size_t i=0;i<src.size();++i)dst[i]+=.5*src[i];
         };
-        add(b[0],{solo,dose,change,stream,swing*drive});
+        // One finger returns while only the opposite hand intervened.
+        // Require two single-key endpoints. A full fixed chord may leave
+        // just one digit on this hand in one of the two assignments.
+        const double isolated=alone && single && time<previous ? solo:0.;
+        add(b[0],{solo,dose,change,stream,swing*drive,isolated});
         add(b[1],{double(n),n*v,v*changed,rapid,dose,n*(1.-.68*known),
                   v*std::sqrt(double(n))*(1.-known)+split,debt});
         const double root=std::sqrt(fit.rare);
@@ -96,7 +101,7 @@ struct Hand {
                   changed*pace*fit.rare,pace*n*fit.fresh,std::sqrt(double(n*m))*pace*fit.rare});
         add(b[3],{n*fit.shape,effort*fit.shape,n*root,tight*root,n*(.2+.8*fit.rare),
                   (effort+pace*std::sqrt(double(n)))*root,pace*fit.timing,group*fit.rare});
-        time=now;last=k;
+        time=now;last=k;alone=single;
     }
 };
 
@@ -130,7 +135,7 @@ template<class Frames> Profile keyboard(Observations& out,const Frames& frames) 
         const double now=std::nearbyint(f.t*1.e6)*1.e-6,dt=std::max(.001,now-last);
         Bank b{};
         int i=0;
-        for(unsigned mask:{7u,15u,112u,120u})hands[i++].hit(b,now,k&mask);
+        for(unsigned mask:{7u,15u,112u,120u})hands[i++].hit(b,now,k&mask,last,countKeys(k)==1);
         release.strike(k,dt);
         work.add(dt,b,countKeys(k));
         last=now;
@@ -145,6 +150,8 @@ template<class Frames> Profile keyboard(Observations& out,const Frames& frames) 
     out[Rehit][Energy]=action[3];
     out[Rehit][Dose]=action[6];
     out[Rehit][Shift]=action[11];
+    out[Rehit][ReturnCarry]=action[26];
+    out[Rehit][ReturnEnergy]=action[28];
     Profile profile{};
     std::copy_n(out[Flow].begin()+together::Pressure,24,profile.begin());
     size_t w=24;

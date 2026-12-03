@@ -136,7 +136,7 @@ def main(data_path,speed_path):
           *(name+"_strong" for name in evaluation),*(name+"_"+axis for name in evaluation for axis in NAMES)],rows)
     variants={}
     report["ablation"]={}
-    for name in ("single","cycle","stream","release","exchange","wrist","unit"):
+    for name in ("single","cycle","alternating","stream","release","exchange","wrist","unit"):
         z=points(moves(x,held_j[ids],omit=name),np.ones_like(cv) if name=="unit" else cv)
         v=table(z)
         variants[name]=v
@@ -192,9 +192,9 @@ def main(data_path,speed_path):
     write(OUT/"bands.tsv",["HARD","population","method","n","timed","with_target",*NAMES,"bias","median","mean","p90",
           "above100","below100"],bands)
     write(OUT/"signals.tsv.gz",["md5","id","unit","cv_unit","exchange","release","stream_carry","stream_energy",
-          "solo_peak","solo_carry","solo_energy","dose","cadence","wrist",*("J_"+n for n in NAMES),*("K_"+n for n in NAMES)],
+          "solo_peak","solo_carry","solo_energy","dose","cadence","wrist","other_hand_carry","other_hand_energy",*("J_"+n for n in NAMES),*("K_"+n for n in NAMES)],
           [[d.keys[i],d.votes.get(i,["-"])[0],round(price[l],7),round(cv[l],7),
-           *np.round([x[l,0,235],x[l,1,233],*x[l,2,234:236],*x[l,3,233:238],x[l,5,237]],6),
+           *np.round([x[l,0,235],x[l,1,233],*x[l,2,234:236],*x[l,3,233:238],x[l,5,237],*x[l,3,239:241]],6),
            *j[i],*a["k"][l]] for l,i in enumerate(ids)])
     (OUT/"summary.json").write_text(json.dumps(report,indent=2)+"\n")
     print(report["roles"]["K_cv"],report["native"]["all"],report["folds"]["original"],report["speed"])
