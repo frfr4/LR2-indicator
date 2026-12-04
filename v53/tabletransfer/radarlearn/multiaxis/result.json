@@ -1,0 +1,151 @@
+{
+  "run_digest": "f26aad780ccb8943fc595cc5a82f8449279679eb6e14e4f1ddfd00ca9a83c31a",
+  "frozen_sha256": "1995d88b86fa3ca68237971e38452bfcab5fd0295bb7282a4126a20cb400f6f1",
+  "prediction_sha256": "dbaecbcf2e9a4c01552e1ab89a60c1417c6aa9453df59f598c38c8953fa2f206",
+  "source_sha256": {
+    "data/charts.tsv": "febac32b584b4abfb112b6b84480632edf11782f823efc500c423e616c2d5348",
+    "data/train/hard.tsv": "615de6181f2ded78c87722e14009f37ad41f6d6f3c5b3f88340ee6324bef459d",
+    "data/train/labels.tsv": "2252463c876eff8c2ac9491c0b1ca0926b1789616fe14a8cac5c5248ff53bc0e",
+    "data/select/hard.tsv": "f937fc9eaf57ce79f6b28ae73f6ca2a5273c116899049683c3b6e9335c5fab3e",
+    "data/select/labels.tsv": "cbd41bcd26c2ab19377e2b82982cb366343f5e4be2ebb4481e996a0156fa7531",
+    "multiaxis/features.tsv": "dce805893cd2a2a844544c74305b1fcd16d1ac9425692b1e4162095ebf21a343",
+    "multiaxis/pairs.tsv": "ba64cdca005e940404f7777a3df86e07e490261bc5985038f48cd4657ed5d9ee",
+    "data.py": "518f590f2f9714f965228b0c1b84124959e943e429f57887f0271ff27cd72067",
+    "model.py": "5a61458a84c72392b261dfddb565bc7ab2da87dd070d12fecef28b921cbb32f4",
+    "train.py": "f88818205052acdde030f7f2ef8974937e7e83d3fda732f6e5c105695a775655",
+    "motion.hpp": "72c24f1b7dee0f82fb59fe06ceeb0ab18f42247d894666df334bd16932477cab",
+    "probe.cpp": "23182427e36043cee74ba619c65d8b9d9c7128d1afc755fba5f10fff7837b1af",
+    "protocol.md": "f262f0614b6dfdaa02899cb1abdd2a22ece201164d6b90700dc12a7baadf5004"
+  },
+  "select_metrics": {
+    "S": {
+      "composite": 42.561568340388014,
+      "peak_mae": 34.88240459700135,
+      "positive_gap": 5.61656803419752,
+      "mention_gap": 15.558501365471615,
+      "pair_gap": 25.0
+    },
+    "candidate": {
+      "composite": 38.64042310284049,
+      "peak_mae": 35.63028617151216,
+      "positive_gap": 5.048945962172411,
+      "mention_gap": 14.623356415322023,
+      "pair_gap": 2.690060486808218
+    }
+  },
+  "choice_id": 144,
+  "choice_params": {
+    "power": 1.0096415842883288,
+    "positive": 0.31796984248997356,
+    "mention": 0.19350000197464762,
+    "pair": 3.6042846289189274,
+    "ridge": 0.01534471284527836,
+    "margin": 27.143198112025857,
+    "strong": 0.7588554795645177
+  },
+  "deployed_research_model": {
+    "coef": [
+      [
+        0.9058754794070465,
+        0.0,
+        1.0132248890016358,
+        1.0658355933648629
+      ],
+      [
+        0.8920019947937119,
+        13.992064399476543,
+        0.0,
+        0.5072512453390271
+      ],
+      [
+        0.9528177645725905,
+        2.5770457856835,
+        0.0,
+        7.980744544285564
+      ],
+      [
+        0.9642536976032626,
+        3.5581965113641254,
+        2.159144655136219,
+        0.8517468254942182
+      ],
+      [
+        0.9244085233256797,
+        0.42594530513029893,
+        1.8006470667053156,
+        1.129221622467521
+      ]
+    ],
+    "ruler": [
+      55.95574065016431,
+      28.22413917836956
+    ],
+    "power": 1.0096415842883288
+  },
+  "source_counts": {
+    "train": {
+      "charts": 2412,
+      "families": 1419,
+      "public_hard": 365,
+      "annotated_strong_by_axis": {
+        "NOTES": 832,
+        "TECH": 0,
+        "DELAY": 223,
+        "JACK": 172,
+        "CHORD": 0,
+        "STAMINA": 0,
+        "SCRATCH": 10,
+        "SOF-LAN": 0
+      },
+      "only_mention_by_axis": {
+        "NOTES": 137,
+        "TECH": 0,
+        "DELAY": 30,
+        "JACK": 61,
+        "CHORD": 5,
+        "STAMINA": 10,
+        "SCRATCH": 68,
+        "SOF-LAN": 22
+      }
+    },
+    "select": {
+      "charts": 543,
+      "families": 321,
+      "public_hard": 90,
+      "annotated_strong_by_axis": {
+        "NOTES": 188,
+        "TECH": 0,
+        "DELAY": 54,
+        "JACK": 36,
+        "CHORD": 0,
+        "STAMINA": 0,
+        "SCRATCH": 4,
+        "SOF-LAN": 0
+      },
+      "only_mention_by_axis": {
+        "NOTES": 34,
+        "TECH": 0,
+        "DELAY": 13,
+        "JACK": 18,
+        "CHORD": 1,
+        "STAMINA": 3,
+        "SCRATCH": 27,
+        "SOF-LAN": 4
+      }
+    }
+  },
+  "configs": 512,
+  "distinct_oof": 512,
+  "axis_fits": [
+    7680,
+    60,
+    5
+  ],
+  "point_definition": [
+    "S축 양의 배율",
+    "동작1",
+    "동작2",
+    "동작3"
+  ],
+  "decision": "연구 후보 동결, 제품 S 유지"
+}

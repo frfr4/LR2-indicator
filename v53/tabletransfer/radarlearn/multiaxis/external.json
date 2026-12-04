@@ -1,0 +1,11 @@
+{
+  "source_manifest_sha256": "888fd2ce698f3d78a69b50d3c185e13b0a49d47c85acf6c6da49513bf87ad935",
+  "frozen_sha256": "1995d88b86fa3ca68237971e38452bfcab5fd0295bb7282a4126a20cb400f6f1",
+  "prediction_sha256": "44ee1283730ab5edee41ec2adaee04f95867d3751492a5c6b90c5a24c7ca5e55",
+  "exact_md5": 768,
+  "rows_scored": 768,
+  "model_refits": 0,
+  "labels_accessed_by_scorer": 0,
+  "unchanged_external_baseline_cells": 2304,
+  "external_native_sha256": "987de8b608dcca521206ed5de6230a170e2828b532ef2e8258733abe100aeef2"
+}

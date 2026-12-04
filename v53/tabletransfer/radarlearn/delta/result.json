@@ -1,0 +1,30 @@
+{
+  "teacher_rows": 2939,
+  "usable_train": 2338,
+  "usable_select": 531,
+  "train_families": 1397,
+  "select_families": 317,
+  "configs": 960,
+  "ridge_fits": 3840,
+  "oof_fingerprints": 960,
+  "select_positive_pairs": 282,
+  "allowed_count": 0,
+  "selected": 885,
+  "source_oof": 0.06686461919702646,
+  "fitted_oof": 0.04091149311769352,
+  "source_select": 0.0718338258140933,
+  "fitted_select": 0.04109872630607612,
+  "source_top2": 258,
+  "fitted_top2": 257,
+  "inputs": {
+    "charts.tsv": "febac32b584b4abfb112b6b84480632edf11782f823efc500c423e616c2d5348",
+    "native.tsv": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+    "teacher.tsv": "b01bbc0fc1237a983a0462692e71ab496da638141659214dedb274590ac2d4d3",
+    "labels.tsv": "cbd41bcd26c2ab19377e2b82982cb366343f5e4be2ebb4481e996a0156fa7531",
+    "train.py": "fb6430803688f95c10028e7427349d7a593260b42ff7afa1e0ee85c4faf5c08d",
+    "protocol.md": "8df7dace1edc57fd4cf895b1224dfef1130bf01e3316c08e2a5f702d45d698b1"
+  },
+  "eligibility": "진단 및 공통 봉인검증 대상",
+  "model_sha256": "b1081d415a6d8a0dbc6bd87f1eb85f9872902ff7f736b63b388454911bec0c52",
+  "predictions_sha256": "94875dc69f9cf2a57b4d402aff8fcf2d2a3061a675f01d021fcf152f15ea5de5"
+}

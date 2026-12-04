@@ -1,0 +1,29 @@
+{
+  "all": {
+    "charts": 6420,
+    "s_tech_top": 83,
+    "candidate_tech_top": 56,
+    "gained_previous_leader": {
+      "CHORD": 4
+    },
+    "lost_new_leader": {
+      "JACK": 10,
+      "NOTES": 16,
+      "CHORD": 1,
+      "DELAY": 4
+    }
+  },
+  "extra": {
+    "charts": 768,
+    "s_tech_top": 36,
+    "candidate_tech_top": 6,
+    "gained_previous_leader": {},
+    "lost_new_leader": {
+      "JACK": 13,
+      "NOTES": 11,
+      "DELAY": 5,
+      "CHORD": 1
+    }
+  },
+  "tie_policy": "공동 1위에 TECH가 포함된 경우 포함"
+}

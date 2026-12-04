@@ -1,0 +1,16 @@
+{
+  "catalog": {
+    "rows": 6420,
+    "max_abs_difference": 8.640199666842818e-12,
+    "other_axis_exact": 44940,
+    "predictions_sha256": "94875dc69f9cf2a57b4d402aff8fcf2d2a3061a675f01d021fcf152f15ea5de5",
+    "native_sha256": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d"
+  },
+  "external": {
+    "rows": 768,
+    "max_abs_difference": 9.663381206337363e-12,
+    "other_axis_exact": 5376,
+    "predictions_sha256": "21b51393f74c6e9501bce6151221630f6bc2270d840e924e5eca54880d606aea",
+    "native_sha256": "987de8b608dcca521206ed5de6230a170e2828b532ef2e8258733abe100aeef2"
+  }
+}
