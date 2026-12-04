@@ -1,0 +1,31 @@
+{
+  "adjustment": {
+    "eligible": 600,
+    "nonzero_used": 454,
+    "received": 845,
+    "received_nonzero_without_original": 0,
+    "sha256": "dd91c66d1177a3aa483af737ce29d41b25e4bb136086cafa11c4166bbd90be18",
+    "statuses": {
+      "insufficient": 146,
+      "no_existing_aux": 245,
+      "supported": 454
+    }
+  },
+  "baseline_sha256": "544ae0dc03da7d2beca27d89d7a2e0d67d6ab5be25abc345ebe6410cccb428e1",
+  "candidate_sha256": "7924a8367494116c0a25b28fb2dbca54aef83d1f8dee615dac7dc82217417f68",
+  "eligible": false,
+  "external_808_used": 0,
+  "inputs": "5166b9e9bcc89b0b229c2f9fa8d699e8cd9e9728159dac00edfc3dfac0adafec",
+  "new_configurations": 1,
+  "new_easy_fits": 1,
+  "original_development_holdout": 387,
+  "reference_gauge_fits": 4,
+  "tests": {
+    "easy_mae": true,
+    "easy_p90": false,
+    "easy_strict": false,
+    "gap_mae": true,
+    "gap_p90": true,
+    "hard_identical": true
+  }
+}

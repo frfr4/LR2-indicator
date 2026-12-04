@@ -1,0 +1,16 @@
+{
+  "code": {
+    "players_fit.py": "4dc877895ccb15b444932956b9420667b02e5f18f5bd288de298e1e65b2742b5",
+    "protocol.md": "25b193c48933c8caaeca5d1b2ccb1ee074a4e890c6423ae7e6ed9b9fa7fa002d",
+    "run.py": "86f209411a38ca4839c241f10ac56637fd1c7a2669b1037b56d401da6a3d41c3",
+    "study.py": "47bea563573d4390c6019c427e370b99798ee5da0ad931f273141a4eb9ef1e32"
+  },
+  "inputs": {
+    "entries.json": "d351121265bb0f726811b85f6c0054cc9199f15de625436648a61a95f943fbb7",
+    "observations.zip": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+    "s_inputs.npz": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716"
+  },
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0"
+}
