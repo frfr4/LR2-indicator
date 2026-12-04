@@ -14,3 +14,5 @@ python -BS v53/tabletransfer/private_backup.py restore "$BACKUPS/openlr2-fingerq
 python -BS v53/tabletransfer/fingerqueue/verify.py
 
 20:31 KST 최종 묶음 openlr2-fingerqueue-final-20261204.tar.gz, SHA-256 83102a9f1b430fb7f389a26cf961f33467d0fed9df16fe226b80ef959fa155b9, 13,705,220바이트. 게이지·레이더 동결 예측과 중단점, 재개 시 최초 지문 보호를 추가한 버전의 동일 예측 대조, 해시가 일치한 NORMAL 공개 리플레이 원자료와 검산을 함께 보관했다. 위 두 복구 명령의 파일명을 이 최종 파일명으로 사용하면 이번 연구 전체를 한 번에 복원한다. 빈 폴더에 1,245파일 복원, 재복원 추가 0개. 공개 원천은 replay/README.md, 실물 로그의 재현은 replay/verify.py를 사용한다. 배속·장비·수동 연주 여부·노트별 판정이 확정되지 않은 이 한 건을 게이지·주축 실측 정답으로 넣지 않았다.
+
+2026-12-04 20:45 KST. 게이지비교.md에 첫 클리어 난도를 물을 개발 원곡 3쌍을 제시했다. PRIVATE/gauge-blind-pairs-20261204/selected.json은 선정 근거, presented.json은 번호·A/B 순서와 사전 지문이다. presented.json SHA-256은 77c16a7f50b943e66a614368891cb5fb04ca8f3f8ecc7b26004366e24fd252a6. 응답을 받으면 같은 번호로 게이지별 상대 순서와 근거 구간, 판단 조건을 비공개로 보관한다. 비슷함과 판단 어려움은 따로 구분한다. 지목 구간을 확인하고 다른 원곡으로 일반화 여부를 검사한다.
