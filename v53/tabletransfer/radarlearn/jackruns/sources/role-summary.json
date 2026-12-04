@@ -1,0 +1,221 @@
+{
+  "cohorts": {
+    "blind30": {
+      "charts": 99,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 1,
+        "long_explicit": 0,
+        "short_explicit": 2
+      },
+      "explicit_counts": {
+        "5": 1
+      },
+      "families": 30,
+      "labels_sha256": "23b2488755b3cfea95c0a1426be22e59a7ed3a11d0c515cdcbd76e23e2b41bd8"
+    },
+    "confirm": {
+      "charts": 545,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 1,
+        "counted_four_plus": 1,
+        "long_explicit": 0,
+        "short_explicit": 20
+      },
+      "explicit_counts": {
+        "2": 3,
+        "4": 1
+      },
+      "families": 310,
+      "labels_sha256": "e9b2419cea97b42cc5603eb5ce6bbb7f12ef2e1f7fd71a3d49917d8740a963e7"
+    },
+    "cross_role_quarantine": {
+      "charts": 430,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 48
+      },
+      "explicit_counts": {
+        "2": 4
+      },
+      "families": 196,
+      "labels_sha256": "ab7d6c082fa3c0a3f075dbf2875b23acdb81c28d962027505e9a1bb23f626467"
+    },
+    "legacy_eval": {
+      "charts": 2821,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 1,
+        "counted_four_plus": 6,
+        "long_explicit": 0,
+        "short_explicit": 97
+      },
+      "explicit_counts": {
+        "2": 12,
+        "3": 5,
+        "4": 5,
+        "8": 1
+      },
+      "families": 1257,
+      "labels_sha256": "308363bbaeca50645f1bbc271d74f39740c6f7031db7abaef485927259775703"
+    },
+    "new_example_eval": {
+      "charts": 7,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 1
+      },
+      "explicit_counts": {},
+      "families": 7,
+      "labels_sha256": "6324aa2d815487518e65f7056e5a8a269a98cf06e8f0eeb8e510c342580c6fdd"
+    },
+    "new_external_confirm": {
+      "charts": 301,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 24
+      },
+      "explicit_counts": {
+        "2": 1
+      },
+      "families": 300,
+      "labels_sha256": "11d2e3ca92f02b101cf7aa0768da27242afe650a017cb56bd7738743267ec8b8"
+    },
+    "new_quarantine": {
+      "charts": 59,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 8
+      },
+      "explicit_counts": {
+        "2": 2,
+        "3": 1
+      },
+      "families": 44,
+      "labels_sha256": "3a4b87549c5ea52512346c28cbdf8c338328c50aedc3df8b0b81e6d062c6a58b"
+    },
+    "new_related_blind30": {
+      "charts": 6,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 0
+      },
+      "explicit_counts": {},
+      "families": 6,
+      "labels_sha256": "621781f0f43761cc04e84308d00d3947748ae045004dea942bb1209c192dbdab"
+    },
+    "new_related_confirm": {
+      "charts": 39,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 2
+      },
+      "explicit_counts": {},
+      "families": 39,
+      "labels_sha256": "33a56b6d4776240145dada56ebcbd9a6422240ee6959306a46fa6d502c56e4e9"
+    },
+    "new_related_legacy_eval": {
+      "charts": 175,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 29
+      },
+      "explicit_counts": {
+        "2": 3
+      },
+      "families": 174,
+      "labels_sha256": "70e75f277c6ebf86d6df686bdef2b12275b2886f013d4fe20807dc8c1752cf77"
+    },
+    "new_related_select": {
+      "charts": 36,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 3
+      },
+      "explicit_counts": {
+        "2": 1
+      },
+      "families": 36,
+      "labels_sha256": "faa44c42ee258de8647625527db60e108405cb8ec0463f4e7d2a42dce4e74a9c"
+    },
+    "new_related_train": {
+      "charts": 145,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 14
+      },
+      "explicit_counts": {
+        "2": 2
+      },
+      "families": 145,
+      "labels_sha256": "de1047bc4ddd2120357fb714d7856cdac3653d33ef4052a683421607941334c6"
+    },
+    "select": {
+      "charts": 458,
+      "declared_charts": {
+        "alternating_short_explicit": 0,
+        "anchor_rehit_explicit": 0,
+        "count_range_unspecified": 0,
+        "counted_four_plus": 0,
+        "long_explicit": 0,
+        "short_explicit": 7
+      },
+      "explicit_counts": {},
+      "families": 281,
+      "labels_sha256": "7324f8ae7e2de133342b97fdc67fa30ebce46946b2e10c143f3d12065736f6e5"
+    }
+  },
+  "models": {
+    "alternation": {
+      "external-predictions.tsv": "2f9b5f35f74ff0cbd4f9151f68b3530121c5c19ef2c99cd8edd1b58bdef5a767",
+      "frozen": "d96e0a09d2d7a4e350ab07e6853e632e421810d220669f620951050c30dc75a2",
+      "predictions.tsv": "4a4e9c7817a02dc3db1165d3261e7b568317c931f19e9a5210d85562fd86d4ae"
+    },
+    "model": {
+      "external-predictions.tsv": "61b167a678753bc159e6ffaa6913e081bb2c244014c71eb1291d03e34cafa5c1",
+      "frozen": "849bd2448332893cc7b95880d379192219e4ba9237484ffb2ce236b398d53f28",
+      "predictions.tsv": "f7c688d268dc1cbdf00d111b01cd5459c192d03836aaa45c8fa803a4d244f67c"
+    }
+  }
+}

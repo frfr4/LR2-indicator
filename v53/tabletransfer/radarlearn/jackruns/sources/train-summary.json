@@ -1,0 +1,40 @@
+{
+  "charts": 2067,
+  "distinct_charts_by_kind": {
+    "anchor_action_unsized": 1,
+    "anchor_unspecified": 16,
+    "jack_or_chord_table": 5,
+    "mixed_rehit_table": 144,
+    "short_explicit": 36,
+    "simultaneous_unsized": 85,
+    "vertical_table_unsized": 9,
+    "vertical_unsized": 15
+  },
+  "distinct_families_by_kind": {
+    "anchor_action_unsized": 1,
+    "anchor_unspecified": 14,
+    "jack_or_chord_table": 5,
+    "mixed_rehit_table": 128,
+    "short_explicit": 34,
+    "simultaneous_unsized": 65,
+    "vertical_table_unsized": 8,
+    "vertical_unsized": 13
+  },
+  "exact_hits_charts": {
+    "2": 4
+  },
+  "families": 1255,
+  "labels_sha256": "1c879ef3b8fb2187d2bd8119e342db2b10f30b3d0e4e0861ea04028faa0efe47",
+  "rows": 320,
+  "source_sha256": {
+    "gachi": "8c0b086c855af0bf36586ffeef4b6ff8658023f8220a8d67de394830c80a1e41",
+    "getaji": "2ed8213f5fc6bf5b719057182ce087efd24460d6fd21b5565510c21d99d8f559",
+    "khibine": "a4ca06e833a25bab51fe5d13922dfe3ed50aab7570adc2410b3d772cdf797886",
+    "minijack": "92ccb69376f79442ac987610394d4ee76e7acb92acec85c6de714d9e38e7f60f",
+    "mochi": "96f10e88789a674aebfd9b5dd214869b8949c784bea4a6e1ad9cf49fae3b99fb",
+    "normal2": "c22fda6e634256b5e734d4be07df1683219f485e58d1c724995187718faeebef",
+    "vertical": "b177414b0c71dd6c9e0300c847cb2b2d8d0ad3d682d9385e9ae1d480e66c8209"
+  },
+  "unmarked": 1799,
+  "with_signal": 268
+}

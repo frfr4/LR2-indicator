@@ -1,0 +1,44 @@
+{
+  "candidate_charts": 48,
+  "charts_by_hits_and_reproduction": {
+    "16": {
+      "exact": 1
+    },
+    "2": {
+      "exact": 3
+    },
+    "3": {
+      "exact": 4
+    },
+    "4": {
+      "exact": 2
+    },
+    "5": {
+      "exact": 2,
+      "within_longer": 1
+    },
+    "8": {
+      "exact": 1
+    }
+  },
+  "confirmed_sp7": 48,
+  "connected_or_uncertain": 35,
+  "disjoint_charts": 13,
+  "disjoint_families": 13,
+  "fetch": {
+    "ok": 48
+  },
+  "method": "native catalog seed, equal intervals within 1% or 2 microseconds; start/middle/end = thirds",
+  "pairs_sha256": "75d77f26f3cf7ff913ece659facd6d5dee778921507d2aefdefd34ae343b3344",
+  "planned_sha256": "d7aba1cad919e3040087b55b6470a7e5494eb19e81bce6ed5722eb2a48b37dfc",
+  "probe_sha256": "c093e395de3882b935d63538b79160f4fd60337300b8eeef9aa389bcc010e947",
+  "snapshots": {
+    "gachi": "8c0b086c855af0bf36586ffeef4b6ff8658023f8220a8d67de394830c80a1e41",
+    "getaji": "2ed8213f5fc6bf5b719057182ce087efd24460d6fd21b5565510c21d99d8f559",
+    "khibine": "a4ca06e833a25bab51fe5d13922dfe3ed50aab7570adc2410b3d772cdf797886",
+    "mochi": "96f10e88789a674aebfd9b5dd214869b8949c784bea4a6e1ad9cf49fae3b99fb",
+    "normal2": "c22fda6e634256b5e734d4be07df1683219f485e58d1c724995187718faeebef",
+    "renda2": "111663f81efcd5e957d2182ff5581fec07c0f7e8285b3a6ac662caa6514a4942",
+    "vertical": "b177414b0c71dd6c9e0300c847cb2b2d8d0ad3d682d9385e9ae1d480e66c8209"
+  }
+}

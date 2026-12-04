@@ -29,9 +29,17 @@ def digest(path):
 
 def pack(root, archive, kind):
     root,archive=outside(root),outside(archive)
-    if archive.is_relative_to(root) or archive.exists():
+    trees=[root]
+    if kind=="jackruns":
+        trees=[root/"jackruns-20261204",root/"radarlearn-20261204/jackruns/sources"]
+    if any(archive.is_relative_to(tree) for tree in trees) or archive.exists():
         raise ValueError("새 묶음은 입력 트리 바깥의 새 파일명을 사용합니다")
-    if kind=="radarlearn":
+    if kind=="jackruns":
+        required=("model/frozen.json","alternation/frozen.json","validation/model-receipt.json",
+                  "validation/alternation-receipt.json","counterfactual/windows.json")
+        if not all((trees[0]/name).is_file() for name in required) or not (trees[1]/"train.tsv").is_file():
+            raise ValueError("동결한 재타 연구와 분리된 근거 폴더가 필요합니다")
+    elif kind=="radarlearn":
         required=("validation/sealed.json","validation/external-sealed.json","data/charts.tsv",
                   "data/external/native.tsv","delta/frozen.json","multiaxis/frozen.json",
                   "phrases/frozen.json","returns/frozen.json")
@@ -41,12 +49,17 @@ def pack(root, archive, kind):
         raise ValueError("완료된 표 연구 폴더가 필요합니다")
     files={}
     top_skip={"when-native.py","watcher-pid","guard-no-label-material"}
-    for f in sorted(root.rglob("*")):
+    for f in sorted(p for tree in trees for p in tree.rglob("*")):
         rel=f.relative_to(root)
         first=rel.parts[0]
-        if kind!="radarlearn" and ((first in DATA)!=(kind=="inputs") or first in top_skip or first.startswith("mock-")):
+        if kind in ("inputs","runs") and ((first in DATA)!=(kind=="inputs") or first in top_skip or first.startswith("mock-")):
             continue
         if f.is_symlink():
+            # 이 두 실행기는 다른 비공개 트리를 임시 링크로 연결해 감사한 뒤 결과 파일을 따로 보존한다.
+            transient=(Path("jackruns-20261204/boundary-replay"),
+                       Path("radarlearn-20261204/jackruns/sources/additional/family-audit"))
+            if kind=="jackruns" and any(rel.is_relative_to(d) for d in transient):
+                continue
             raise ValueError(f"기호 링크는 묶음에 넣을 수 없습니다: {rel}")
         if not f.is_file() or f.suffix==".lock" or f.name.startswith(".nfs"):
             continue
@@ -136,7 +149,7 @@ if __name__=="__main__":
         a=sub.add_parser(name)
         if name=="pack":
             a.add_argument("root",type=Path)
-            a.add_argument("kind",choices=("inputs","runs","radarlearn"))
+            a.add_argument("kind",choices=("inputs","runs","radarlearn","jackruns"))
         a.add_argument("archive",type=Path)
         if name=="restore":
             a.add_argument("target",type=Path)

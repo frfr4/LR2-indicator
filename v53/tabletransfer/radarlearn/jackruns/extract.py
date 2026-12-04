@@ -23,8 +23,9 @@ def input_paths(private):
     roots=[private/'tabletransfer/charts',private/'identifiability-sources/charts',private/'identifiability-sources/external']
     paths={}
     for k in ids:paths[k]=next(p for root in roots if (p:=root/(k+'.bms')).is_file())
-    with (data/'external/physical.tsv').open() as src:
-        more={r['md5']:Path(r['bms']) for r in csv.DictReader(src,delimiter='\t')}
+    external=data/'external'
+    with (external/'physical-relative.tsv').open() as src:
+        more={r['md5']:external/r['bms'] for r in csv.DictReader(src,delimiter='\t')}
     if set(paths)&set(more) or (len(paths),len(more))!=(6420,768):raise ValueError('원본 범위 변경')
     return paths|more
 
@@ -71,8 +72,9 @@ def controls(exe):
     return dict(synthetic_conditions=checks+1,cases=cases,stop_split=True)
 
 
-def extract(private,exe):
-    own=private/'jackruns-20261204';own.mkdir(exist_ok=True)
+def extract(private,exe,own=None):
+    own=own or (private/'jackruns-20261204')
+    own.mkdir(parents=True,exist_ok=True)
     paths=input_paths(private);ids=sorted(paths)
     check=controls(exe)
     file_sha={p.name:digest(p) for p in [HERE/'runs.hpp',HERE/'read.hpp',HERE/'extract.cpp',HERE/'extract.py',exe]}
@@ -116,4 +118,5 @@ def extract(private,exe):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('private',type=Path);p.add_argument('exe',type=Path)
-    a=p.parse_args();extract(a.private.resolve(),a.exe.resolve())
+    p.add_argument('--output',type=Path,help='독립 검산용 비공개 출력 폴더')
+    a=p.parse_args();extract(a.private.resolve(),a.exe.resolve(),a.output)

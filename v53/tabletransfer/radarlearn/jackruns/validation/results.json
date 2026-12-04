@@ -1,0 +1,5150 @@
+{
+  "novel": {
+    "charts": 13,
+    "families": 13,
+    "jack_cpp_python_max": 1.1368683772161603e-13,
+    "axis_targets": 0,
+    "sources": {
+      "native.tsv": "7c8661fbda4a596be0e95a46a664a6605d0d5ee1c377df2bfe54ccb0ded54d04",
+      "predictions.tsv": "d7f12ef657c8d0e91d261ef75c48066809164b70db28a6a907e019aea0bd2370",
+      "physical.tsv": "941f0818d574de9884f4cc719fb6dfb970eb69876ad4688284950ac93714150f"
+    },
+    "reproduction": {
+      "16": {
+        "exact": 1
+      },
+      "2": {
+        "exact": 3
+      },
+      "3": {
+        "exact": 4
+      },
+      "4": {
+        "exact": 2
+      },
+      "5": {
+        "exact": 2,
+        "within_longer": 1
+      },
+      "8": {
+        "exact": 1
+      }
+    },
+    "TECH": {
+      "increases": 8,
+      "decreases": 5,
+      "unchanged": 0,
+      "mean": 12.395232283127212,
+      "median": 2.4287425530226434,
+      "min": -5.499186184823941,
+      "max": 72.23135624740229,
+      "base_axis_leaders": 0,
+      "axis_leaders": 0,
+      "changed_leaders": 0
+    },
+    "JACK": {
+      "increases": 12,
+      "decreases": 1,
+      "unchanged": 0,
+      "mean": 34.77300646500486,
+      "median": 37.45066037313413,
+      "min": -2.8961490561051164,
+      "max": 70.18210608567318,
+      "base_axis_leaders": 10,
+      "axis_leaders": 11,
+      "changed_leaders": 1
+    }
+  },
+  "synthetic": {
+    "named_cases": 161,
+    "unique_bms": 141,
+    "readout_checks": {
+      "altbursts-2-6": {
+        "groups_2_3_4_5plus": [
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      "altbursts-3-6": {
+        "groups_2_3_4_5plus": [
+          0,
+          10,
+          0,
+          0
+        ]
+      },
+      "anchor-every-6": {
+        "anchor_hits": 8,
+        "anchor_intervals": 7,
+        "cyclic_intervals": 7
+      },
+      "anchor-sparse-6": {
+        "anchor_hits": 8,
+        "anchor_intervals": 7,
+        "cyclic_intervals": 0
+      },
+      "altbursts-2-12": {
+        "groups_2_3_4_5plus": [
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      "altbursts-3-12": {
+        "groups_2_3_4_5plus": [
+          0,
+          10,
+          0,
+          0
+        ]
+      },
+      "anchor-every-12": {
+        "anchor_hits": 8,
+        "anchor_intervals": 7,
+        "cyclic_intervals": 7
+      },
+      "anchor-sparse-12": {
+        "anchor_hits": 8,
+        "anchor_intervals": 7,
+        "cyclic_intervals": 0
+      },
+      "altbursts-2-24": {
+        "groups_2_3_4_5plus": [
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      "altbursts-3-24": {
+        "groups_2_3_4_5plus": [
+          0,
+          10,
+          0,
+          0
+        ]
+      },
+      "anchor-every-24": {
+        "anchor_hits": 8,
+        "anchor_intervals": 7,
+        "cyclic_intervals": 7
+      },
+      "anchor-sparse-24": {
+        "anchor_hits": 8,
+        "anchor_intervals": 7,
+        "cyclic_intervals": 0
+      }
+    },
+    "timing_notation_equal": true,
+    "raw_speed_pairs": 282,
+    "raw_speed_decreases": 0,
+    "comparisons": {
+      "fixed_blocks": {
+        "S": {
+          "faster_lower": 0,
+          "faster_pairs": 56,
+          "longer_lower": 0,
+          "longer_pairs": 54,
+          "fast_short_higher_than_slow_long": 23,
+          "cross_pairs": 24,
+          "min_cross": -3.0142406700472577,
+          "max_cross": 63.46586118733475
+        },
+        "candidate": {
+          "faster_lower": 0,
+          "faster_pairs": 56,
+          "longer_lower": 0,
+          "longer_pairs": 54,
+          "fast_short_higher_than_slow_long": 21,
+          "cross_pairs": 24,
+          "min_cross": -13.517918264219112,
+          "max_cross": 56.50347310604196
+        }
+      },
+      "fixed_taps": {
+        "S": {
+          "faster_lower": 0,
+          "faster_pairs": 56,
+          "longer_lower": 0,
+          "longer_pairs": 54,
+          "fast_short_higher_than_slow_long": 22,
+          "cross_pairs": 24,
+          "min_cross": -5.659243581622228,
+          "max_cross": 61.49399797886408
+        },
+        "candidate": {
+          "faster_lower": 0,
+          "faster_pairs": 56,
+          "longer_lower": 0,
+          "longer_pairs": 54,
+          "fast_short_higher_than_slow_long": 21,
+          "cross_pairs": 24,
+          "min_cross": -15.872756725142793,
+          "max_cross": 54.747928980677585
+        }
+      }
+    }
+  },
+  "raw_S_checks": {
+    "direct_charts": 991,
+    "prior_used": 6350,
+    "prior_rechecked": 12,
+    "max_disagreement": 0.0,
+    "charts": 7329,
+    "layouts": 6,
+    "speeds": [
+      0.98,
+      1.0,
+      1.02
+    ]
+  },
+  "speed": {
+    "weights_sha256": "922bb021b10093de28e2defc77307a22f407076b18edda8d5d8574e9121a9241",
+    "sweep_binary_sha256": "f9590d0e05a1726a0055b018c3caed674c17236d34206a7f00e30792be45c6ff",
+    "results": {
+      "native": {
+        "charts": 6420,
+        "pairs": 77040,
+        "decreases": 0,
+        "equal": 0,
+        "minimum": 1.5995364573931354,
+        "maximum": 100.55328480024309,
+        "changed_classifications": 0,
+        "max_scaled_price_feature_error": 3.828354350865155e-11,
+        "max_price_error_against_scaling": 1.4841498341411352e-07,
+        "max_native_cpp_frozen_difference": 2.2737367544323206e-13
+      },
+      "external": {
+        "charts": 768,
+        "pairs": 9216,
+        "decreases": 0,
+        "equal": 0,
+        "minimum": 0.11231124452087426,
+        "maximum": 47.98863031110761,
+        "changed_classifications": 0,
+        "max_scaled_price_feature_error": 1.6067385032368272e-12,
+        "max_price_error_against_scaling": 3.8130565371830016e-10,
+        "max_native_cpp_frozen_difference": 2.2737367544323206e-13
+      },
+      "synthetic": {
+        "charts": 141,
+        "pairs": 1692,
+        "decreases": 0,
+        "equal": 48,
+        "minimum": 0.0,
+        "maximum": 11.766777355656671,
+        "changed_classifications": 0,
+        "max_scaled_price_feature_error": 4.7402117302034894e-14,
+        "max_price_error_against_scaling": 5.4569682106375694e-12
+      },
+      "legacy": {
+        "patterns": 13,
+        "tempos": [
+          75,
+          100,
+          125,
+          150,
+          175,
+          200,
+          240
+        ],
+        "layouts": 6,
+        "pairs": 468,
+        "decreases": 0,
+        "equal": 0,
+        "minimum": 0.01675185673937208
+      }
+    }
+  },
+  "models": {
+    "JACK": {
+      "receipt": {
+        "frozen_sha256": "849bd2448332893cc7b95880d379192219e4ba9237484ffb2ce236b398d53f28",
+        "predictions_sha256": "f7c688d268dc1cbdf00d111b01cd5459c192d03836aaa45c8fa803a4d244f67c",
+        "external_predictions_sha256": "61b167a678753bc159e6ffaa6913e081bb2c244014c71eb1291d03e34cafa5c1",
+        "charts_sha256": "febac32b584b4abfb112b6b84480632edf11782f823efc500c423e616c2d5348",
+        "confirm_evidence_sha256": "d5bc4753d98c5a4b709dc637292e4dda175ee7ebfbd643c88492103b282fcd02",
+        "external_evidence_sha256": "07334e0f637349745d6e32b5e49844fdf32f9f66ee2033f480104ae513bd8331"
+      },
+      "changes": {
+        "native_rows": 6420,
+        "external_rows": 768,
+        "fixed_other_axis_cells": 50316,
+        "new_top1_on_native": 944
+      },
+      "blind30": {
+        "S": {
+          "initial": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                20,
+                27
+              ],
+              "일반_최고축": [
+                19,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                14,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                3,
+                7
+              ],
+              "모든주축이_모든부축보다높음": [
+                8,
+                12
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                8,
+                10
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                2,
+                2
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                12,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                6,
+                6
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                21,
+                27
+              ],
+              "일반_최고축": [
+                20,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                15,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                4,
+                6
+              ],
+              "모든주축이_모든부축보다높음": [
+                8,
+                13
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                8,
+                9
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                3,
+                3
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                11,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                7,
+                7
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "same_display_permission": [
+            22,
+            27
+          ]
+        },
+        "candidate": {
+          "initial": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                17,
+                27
+              ],
+              "일반_최고축": [
+                16,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                11,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                5,
+                10
+              ],
+              "모든주축이_모든부축보다높음": [
+                6,
+                12
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                5,
+                10
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                2,
+                2
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                12,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                6,
+                6
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                18,
+                27
+              ],
+              "일반_최고축": [
+                17,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                12,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                6,
+                9
+              ],
+              "모든주축이_모든부축보다높음": [
+                6,
+                13
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                5,
+                9
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                3,
+                3
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                11,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                7,
+                7
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "same_display_permission": [
+            18,
+            27
+          ]
+        }
+      },
+      "historical": {
+        "all": {
+          "S": {
+            "user_top1": [
+              96,
+              97
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              63,
+              97
+            ],
+            "user_named_high": [
+              94,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              56,
+              59
+            ],
+            "specialist_top1": [
+              293,
+              363
+            ],
+            "jack_or_chord": [
+              381,
+              397
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                216,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "candidate": {
+            "user_top1": [
+              87,
+              97
+            ],
+            "user_named_tech": [
+              0,
+              1
+            ],
+            "user_legacy_range": [
+              55,
+              97
+            ],
+            "user_named_high": [
+              90,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              54,
+              59
+            ],
+            "specialist_top1": [
+              279,
+              363
+            ],
+            "jack_or_chord": [
+              383,
+              397
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                196,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                43,
+                65
+              ],
+              "JACK": [
+                37,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "peak": {
+            "S": {
+              "charts": 428,
+              "mae": 55.238457690773615,
+              "median": 41.93521105062577,
+              "p90": 118.63598881132187,
+              "worst": 409.3800000000001,
+              "over100": 58
+            },
+            "candidate": {
+              "charts": 428,
+              "mae": 57.23721441569554,
+              "median": 42.04356415311936,
+              "p90": 128.70661184375166,
+              "worst": 409.3800000000001,
+              "over100": 67
+            },
+            "mae_comparison": {
+              "charts": 428,
+              "families": 294,
+              "S_chart_mean": 55.238457690773615,
+              "candidate_chart_mean": 57.23721441569554,
+              "family_delta": 2.276195376857888,
+              "family_delta_bootstrap_95": [
+                0.25917139564681935,
+                4.39955524825276
+              ]
+            }
+          }
+        },
+        "expanded": {
+          "S": {
+            "user_top1": [
+              96,
+              97
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              63,
+              97
+            ],
+            "user_named_high": [
+              94,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              56,
+              59
+            ],
+            "specialist_top1": [
+              291,
+              360
+            ],
+            "jack_or_chord": [
+              377,
+              393
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                215,
+                245
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                2,
+                3
+              ]
+            }
+          },
+          "candidate": {
+            "user_top1": [
+              87,
+              97
+            ],
+            "user_named_tech": [
+              0,
+              1
+            ],
+            "user_legacy_range": [
+              55,
+              97
+            ],
+            "user_named_high": [
+              90,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              54,
+              59
+            ],
+            "specialist_top1": [
+              277,
+              360
+            ],
+            "jack_or_chord": [
+              379,
+              393
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                195,
+                245
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                43,
+                65
+              ],
+              "JACK": [
+                37,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                2,
+                3
+              ]
+            }
+          },
+          "peak": {
+            "S": {
+              "charts": 425,
+              "mae": 54.87259589036602,
+              "median": 41.92052822628261,
+              "p90": 117.22703620394466,
+              "worst": 409.3800000000001,
+              "over100": 56
+            },
+            "candidate": {
+              "charts": 425,
+              "mae": 56.885461486287404,
+              "median": 41.94989387496892,
+              "p90": 125.10920709227604,
+              "worst": 409.3800000000001,
+              "over100": 65
+            },
+            "mae_comparison": {
+              "charts": 425,
+              "families": 289,
+              "S_chart_mean": 54.87259589036602,
+              "candidate_chart_mean": 56.885461486287404,
+              "family_delta": 2.3993714961577775,
+              "family_delta_bootstrap_95": [
+                0.4376512900586768,
+                4.563283478154022
+              ]
+            }
+          }
+        },
+        "outside_blind": {
+          "S": {
+            "user_top1": [
+              89,
+              90
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              58,
+              90
+            ],
+            "user_named_high": [
+              87,
+              90
+            ],
+            "primary_above_secondary_pairs": [
+              51,
+              54
+            ],
+            "specialist_top1": [
+              293,
+              363
+            ],
+            "jack_or_chord": [
+              378,
+              394
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                216,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "candidate": {
+            "user_top1": [
+              80,
+              90
+            ],
+            "user_named_tech": [
+              0,
+              1
+            ],
+            "user_legacy_range": [
+              51,
+              90
+            ],
+            "user_named_high": [
+              83,
+              90
+            ],
+            "primary_above_secondary_pairs": [
+              49,
+              54
+            ],
+            "specialist_top1": [
+              279,
+              363
+            ],
+            "jack_or_chord": [
+              380,
+              394
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                196,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                43,
+                65
+              ],
+              "JACK": [
+                37,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "peak": {
+            "S": {
+              "charts": 404,
+              "mae": 53.565994932603246,
+              "median": 40.856735234578736,
+              "p90": 112.1376725442106,
+              "worst": 409.3800000000001,
+              "over100": 49
+            },
+            "candidate": {
+              "charts": 404,
+              "mae": 55.48760387372466,
+              "median": 41.22714183326063,
+              "p90": 120.8055703095552,
+              "worst": 409.3800000000001,
+              "over100": 58
+            },
+            "mae_comparison": {
+              "charts": 404,
+              "families": 285,
+              "S_chart_mean": 53.565994932603246,
+              "candidate_chart_mean": 55.48760387372466,
+              "family_delta": 2.13979756193995,
+              "family_delta_bootstrap_95": [
+                0.038817760421092425,
+                4.222102518109789
+              ]
+            }
+          }
+        }
+      },
+      "length_evidence": {
+        "confirm": {
+          "short_explicit": {
+            "charts": 20,
+            "families": 15,
+            "S": {
+              "JACK": {
+                "top1": 5,
+                "top3": 12
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 13
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 13,
+                "top3": 20
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 9
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "isolated_confirm": {
+          "short_explicit": {
+            "charts": 10,
+            "families": 9,
+            "S": {
+              "JACK": {
+                "top1": 4,
+                "top3": 5
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 8
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 6,
+                "top3": 10
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 6
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "legacy": {
+          "short_explicit": {
+            "charts": 97,
+            "families": 81,
+            "S": {
+              "JACK": {
+                "top1": 27,
+                "top3": 67
+              },
+              "TECH": {
+                "top1": 3,
+                "top3": 56
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 51,
+                "top3": 84
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 54
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 6,
+            "families": 6,
+            "S": {
+              "JACK": {
+                "top1": 3,
+                "top3": 5
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 2
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 5,
+                "top3": 6
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 2
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "blind30": {
+          "short_explicit": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 1
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 1
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "external": {
+          "short_explicit": {
+            "charts": 24,
+            "families": 24,
+            "S": {
+              "JACK": {
+                "top1": 11,
+                "top3": 21
+              },
+              "TECH": {
+                "top1": 3,
+                "top3": 20
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 18,
+                "top3": 23
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 19
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "nominated": {
+          "short_explicit": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 1
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 1
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        }
+      },
+      "length_source_sha256": {
+        "confirm": "e9b2419cea97b42cc5603eb5ce6bbb7f12ef2e1f7fd71a3d49917d8740a963e7",
+        "legacy_eval": "308363bbaeca50645f1bbc271d74f39740c6f7031db7abaef485927259775703",
+        "blind30": "23b2488755b3cfea95c0a1426be22e59a7ed3a11d0c515cdcbd76e23e2b41bd8",
+        "new_external_confirm": "11d2e3ca92f02b101cf7aa0768da27242afe650a017cb56bd7738743267ec8b8",
+        "new_example_eval": "6324aa2d815487518e65f7056e5a8a269a98cf06e8f0eeb8e510c342580c6fdd"
+      },
+      "confirm": {
+        "charts": 545,
+        "families": 311,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 272,
+            "families": 182,
+            "named_first": 205,
+            "named_top3_mean": 0.9834558823529411,
+            "reciprocal_rank_family_delta": -0.014247557997557997,
+            "reciprocal_rank_family_delta_95": [
+              -0.03326312576312576,
+              0.00409855769230769
+            ],
+            "per_axis": {
+              "NOTES": [
+                191,
+                140,
+                190
+              ],
+              "DELAY": [
+                64,
+                43,
+                60
+              ],
+              "JACK": [
+                28,
+                20,
+                27
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 80,
+            "families": 44,
+            "named_first": 58,
+            "named_top3_mean": 0.796875,
+            "reciprocal_rank_family_delta": 0.004946789321789318,
+            "reciprocal_rank_family_delta_95": [
+              -0.026073457792207797,
+              0.03803154310966808
+            ],
+            "per_axis": {
+              "NOTES": [
+                57,
+                35,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                7
+              ],
+              "JACK": [
+                23,
+                16,
+                23
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                9
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 272,
+            "families": 182,
+            "named_first": 212,
+            "named_top3_mean": 0.9742647058823529,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                191,
+                153,
+                190
+              ],
+              "DELAY": [
+                64,
+                44,
+                62
+              ],
+              "JACK": [
+                28,
+                13,
+                23
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 80,
+            "families": 44,
+            "named_first": 54,
+            "named_top3_mean": 0.759375,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                57,
+                42,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                8
+              ],
+              "JACK": [
+                23,
+                5,
+                16
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                10
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "candidate": {
+            "charts": 93,
+            "mae": 31.368991679711897,
+            "median": 25.58097003102273,
+            "p90": 59.60759792042279,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "mae_comparison": {
+            "charts": 93,
+            "families": 76,
+            "S_chart_mean": 29.63994780840281,
+            "candidate_chart_mean": 31.368991679711897,
+            "family_delta": 1.214772601083475,
+            "family_delta_bootstrap_95": [
+              -2.1532510519575303,
+              4.388425762496983
+            ]
+          }
+        }
+      },
+      "confirm_expanded": {
+        "charts": 537,
+        "families": 308,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 268,
+            "families": 180,
+            "named_first": 202,
+            "named_top3_mean": 0.9850746268656716,
+            "reciprocal_rank_family_delta": -0.014405864197530866,
+            "reciprocal_rank_family_delta_95": [
+              -0.03314274691358025,
+              0.003727816358024684
+            ],
+            "per_axis": {
+              "NOTES": [
+                190,
+                140,
+                189
+              ],
+              "DELAY": [
+                61,
+                42,
+                58
+              ],
+              "JACK": [
+                26,
+                18,
+                25
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 79,
+            "families": 43,
+            "named_first": 57,
+            "named_top3_mean": 0.800632911392405,
+            "reciprocal_rank_family_delta": -0.000752122554448139,
+            "reciprocal_rank_family_delta_95": [
+              -0.030707825765965306,
+              0.029581372277593183
+            ],
+            "per_axis": {
+              "NOTES": [
+                56,
+                35,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                7
+              ],
+              "JACK": [
+                22,
+                15,
+                22
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                9
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 268,
+            "families": 180,
+            "named_first": 209,
+            "named_top3_mean": 0.9757462686567164,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                190,
+                153,
+                189
+              ],
+              "DELAY": [
+                61,
+                43,
+                60
+              ],
+              "JACK": [
+                26,
+                11,
+                21
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 79,
+            "families": 43,
+            "named_first": 54,
+            "named_top3_mean": 0.7626582278481012,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                56,
+                42,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                8
+              ],
+              "JACK": [
+                22,
+                5,
+                15
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                10
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "candidate": {
+            "charts": 93,
+            "mae": 31.368991679711897,
+            "median": 25.58097003102273,
+            "p90": 59.60759792042279,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "mae_comparison": {
+            "charts": 93,
+            "families": 76,
+            "S_chart_mean": 29.63994780840281,
+            "candidate_chart_mean": 31.368991679711897,
+            "family_delta": 1.214772601083475,
+            "family_delta_bootstrap_95": [
+              -2.055856052963931,
+              4.451406240888473
+            ]
+          }
+        }
+      },
+      "confirm_isolated": {
+        "charts": 450,
+        "families": 267,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 233,
+            "families": 161,
+            "named_first": 177,
+            "named_top3_mean": 0.9828326180257511,
+            "reciprocal_rank_family_delta": -0.01677881297446515,
+            "reciprocal_rank_family_delta_95": [
+              -0.03551953933747412,
+              0.002441770186335401
+            ],
+            "per_axis": {
+              "NOTES": [
+                164,
+                122,
+                163
+              ],
+              "DELAY": [
+                58,
+                40,
+                55
+              ],
+              "JACK": [
+                20,
+                13,
+                19
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 33,
+            "families": 23,
+            "named_first": 23,
+            "named_top3_mean": 0.8686868686868686,
+            "reciprocal_rank_family_delta": -0.03623188405797102,
+            "reciprocal_rank_family_delta_95": [
+              -0.07155797101449277,
+              -0.005412137681159544
+            ],
+            "per_axis": {
+              "NOTES": [
+                24,
+                14,
+                23
+              ],
+              "DELAY": [
+                6,
+                3,
+                3
+              ],
+              "JACK": [
+                7,
+                5,
+                7
+              ],
+              "SCRATCH": [
+                8,
+                1,
+                5
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 233,
+            "families": 161,
+            "named_first": 184,
+            "named_top3_mean": 0.9721030042918455,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                164,
+                132,
+                163
+              ],
+              "DELAY": [
+                58,
+                41,
+                57
+              ],
+              "JACK": [
+                20,
+                9,
+                15
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 33,
+            "families": 23,
+            "named_first": 26,
+            "named_top3_mean": 0.8535353535353535,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                24,
+                18,
+                23
+              ],
+              "DELAY": [
+                6,
+                3,
+                4
+              ],
+              "JACK": [
+                7,
+                4,
+                5
+              ],
+              "SCRATCH": [
+                8,
+                1,
+                5
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 80,
+            "mae": 28.25371233221548,
+            "median": 25.03778035855504,
+            "p90": 56.703197463929925,
+            "worst": 97.45786503203828,
+            "over100": 0
+          },
+          "candidate": {
+            "charts": 80,
+            "mae": 29.873651781163268,
+            "median": 25.306277908204095,
+            "p90": 59.137413751309175,
+            "worst": 91.63617480139885,
+            "over100": 0
+          },
+          "mae_comparison": {
+            "charts": 80,
+            "families": 66,
+            "S_chart_mean": 28.25371233221548,
+            "candidate_chart_mean": 29.873651781163268,
+            "family_delta": 0.9260120237336571,
+            "family_delta_bootstrap_95": [
+              -2.9451876846982024,
+              4.599357526663501
+            ]
+          }
+        }
+      },
+      "external_confirm": {
+        "charts": 301,
+        "families": 300,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 3,
+            "families": 3,
+            "named_first": 2,
+            "named_top3_mean": 1.0,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              -0.5,
+              0.5
+            ],
+            "per_axis": {
+              "DELAY": [
+                1,
+                1,
+                1
+              ],
+              "JACK": [
+                1,
+                1,
+                1
+              ],
+              "SCRATCH": [
+                1,
+                0,
+                1
+              ]
+            }
+          },
+          "mention": {
+            "charts": 205,
+            "families": 204,
+            "named_first": 81,
+            "named_top3_mean": 0.5325203252032521,
+            "reciprocal_rank_family_delta": -0.005535130718954247,
+            "reciprocal_rank_family_delta_95": [
+              -0.022033292483660132,
+              0.011544287854030479
+            ],
+            "per_axis": {
+              "NOTES": [
+                72,
+                14,
+                53
+              ],
+              "DELAY": [
+                16,
+                6,
+                10
+              ],
+              "JACK": [
+                53,
+                45,
+                52
+              ],
+              "CHORD": [
+                7,
+                0,
+                1
+              ],
+              "STAMINA": [
+                38,
+                0,
+                2
+              ],
+              "SCRATCH": [
+                63,
+                9,
+                26
+              ],
+              "SOF-LAN": [
+                38,
+                7,
+                11
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 3,
+            "families": 3,
+            "named_first": 2,
+            "named_top3_mean": 1.0,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "DELAY": [
+                1,
+                1,
+                1
+              ],
+              "JACK": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                1,
+                1,
+                1
+              ]
+            }
+          },
+          "mention": {
+            "charts": 205,
+            "families": 204,
+            "named_first": 81,
+            "named_top3_mean": 0.5410569105691058,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                72,
+                21,
+                56
+              ],
+              "DELAY": [
+                16,
+                9,
+                10
+              ],
+              "JACK": [
+                53,
+                31,
+                49
+              ],
+              "CHORD": [
+                7,
+                0,
+                1
+              ],
+              "STAMINA": [
+                38,
+                0,
+                3
+              ],
+              "SCRATCH": [
+                63,
+                12,
+                26
+              ],
+              "SOF-LAN": [
+                38,
+                8,
+                11
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 0
+          },
+          "candidate": {
+            "charts": 0
+          },
+          "mae_comparison": {
+            "charts": 0,
+            "families": 0
+          }
+        }
+      },
+      "example_eval": {
+        "charts": 7,
+        "families": 7,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 0
+          },
+          "mention": {
+            "charts": 2,
+            "families": 2,
+            "named_first": 1,
+            "named_top3_mean": 0.16666666666666666,
+            "reciprocal_rank_family_delta": 0.04166666666666666,
+            "reciprocal_rank_family_delta_95": [
+              -0.08333333333333331,
+              0.16666666666666663
+            ],
+            "per_axis": {
+              "TECH": [
+                1,
+                0,
+                0
+              ],
+              "JACK": [
+                1,
+                1,
+                1
+              ],
+              "CHORD": [
+                1,
+                0,
+                0
+              ],
+              "SCRATCH": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 0
+          },
+          "mention": {
+            "charts": 2,
+            "families": 2,
+            "named_first": 0,
+            "named_top3_mean": 0.6666666666666666,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "TECH": [
+                1,
+                0,
+                1
+              ],
+              "JACK": [
+                1,
+                0,
+                1
+              ],
+              "CHORD": [
+                1,
+                0,
+                0
+              ],
+              "SCRATCH": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 0
+          },
+          "candidate": {
+            "charts": 0
+          },
+          "mae_comparison": {
+            "charts": 0,
+            "families": 0
+          }
+        }
+      }
+    },
+    "TECH": {
+      "receipt": {
+        "frozen_sha256": "d96e0a09d2d7a4e350ab07e6853e632e421810d220669f620951050c30dc75a2",
+        "predictions_sha256": "4a4e9c7817a02dc3db1165d3261e7b568317c931f19e9a5210d85562fd86d4ae",
+        "external_predictions_sha256": "2f9b5f35f74ff0cbd4f9151f68b3530121c5c19ef2c99cd8edd1b58bdef5a767",
+        "charts_sha256": "febac32b584b4abfb112b6b84480632edf11782f823efc500c423e616c2d5348",
+        "confirm_evidence_sha256": "d5bc4753d98c5a4b709dc637292e4dda175ee7ebfbd643c88492103b282fcd02",
+        "external_evidence_sha256": "07334e0f637349745d6e32b5e49844fdf32f9f66ee2033f480104ae513bd8331"
+      },
+      "changes": {
+        "native_rows": 6420,
+        "external_rows": 768,
+        "fixed_other_axis_cells": 50316,
+        "new_top1_on_native": 38
+      },
+      "blind30": {
+        "S": {
+          "initial": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                20,
+                27
+              ],
+              "일반_최고축": [
+                19,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                14,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                3,
+                7
+              ],
+              "모든주축이_모든부축보다높음": [
+                8,
+                12
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                8,
+                10
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                2,
+                2
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                12,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                6,
+                6
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                21,
+                27
+              ],
+              "일반_최고축": [
+                20,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                15,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                4,
+                6
+              ],
+              "모든주축이_모든부축보다높음": [
+                8,
+                13
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                8,
+                9
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                3,
+                3
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                11,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                7,
+                7
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "same_display_permission": [
+            22,
+            27
+          ]
+        },
+        "candidate": {
+          "initial": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                20,
+                27
+              ],
+              "일반_최고축": [
+                19,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                14,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                3,
+                7
+              ],
+              "모든주축이_모든부축보다높음": [
+                8,
+                12
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                8,
+                10
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                2,
+                2
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                12,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                6,
+                6
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "hits_and_denominators": {
+              "주축_또는_결합": [
+                21,
+                27
+              ],
+              "일반_최고축": [
+                20,
+                26
+              ],
+              "일반_상위2에_주축포함": [
+                23,
+                26
+              ],
+              "일반_상위3에_주축포함": [
+                24,
+                26
+              ],
+              "단일주축": [
+                15,
+                20
+              ],
+              "주축실패시_명시한부축최고": [
+                4,
+                6
+              ],
+              "모든주축이_모든부축보다높음": [
+                8,
+                13
+              ],
+              "공동주축_하나이상최고": [
+                5,
+                6
+              ],
+              "공동주축_모두상위K": [
+                2,
+                6
+              ],
+              "두주축_모두상위2": [
+                2,
+                5
+              ],
+              "결합두축_상위2": [
+                1,
+                1
+              ]
+            },
+            "single_axis": {
+              "NOTES": [
+                8,
+                9
+              ],
+              "DELAY": [
+                3,
+                5
+              ],
+              "JACK": [
+                3,
+                3
+              ],
+              "SCRATCH": [
+                1,
+                1
+              ],
+              "TECH": [
+                0,
+                2
+              ]
+            },
+            "named_primary_in_top3": {
+              "NOTES": [
+                11,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                7,
+                7
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "same_display_permission": [
+            21,
+            27
+          ]
+        }
+      },
+      "historical": {
+        "all": {
+          "S": {
+            "user_top1": [
+              96,
+              97
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              63,
+              97
+            ],
+            "user_named_high": [
+              94,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              56,
+              59
+            ],
+            "specialist_top1": [
+              293,
+              363
+            ],
+            "jack_or_chord": [
+              381,
+              397
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                216,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "candidate": {
+            "user_top1": [
+              96,
+              97
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              63,
+              97
+            ],
+            "user_named_high": [
+              94,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              56,
+              59
+            ],
+            "specialist_top1": [
+              293,
+              363
+            ],
+            "jack_or_chord": [
+              381,
+              397
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                216,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "peak": {
+            "S": {
+              "charts": 428,
+              "mae": 55.238457690773615,
+              "median": 41.93521105062577,
+              "p90": 118.63598881132187,
+              "worst": 409.3800000000001,
+              "over100": 58
+            },
+            "candidate": {
+              "charts": 428,
+              "mae": 55.19638983161213,
+              "median": 41.870494982985974,
+              "p90": 118.63598881132187,
+              "worst": 409.3800000000001,
+              "over100": 58
+            },
+            "mae_comparison": {
+              "charts": 428,
+              "families": 294,
+              "S_chart_mean": 55.238457690773615,
+              "candidate_chart_mean": 55.19638983161213,
+              "family_delta": -0.06860089045732783,
+              "family_delta_bootstrap_95": [
+                -0.23460124241306307,
+                0.025176982795111227
+              ]
+            }
+          }
+        },
+        "expanded": {
+          "S": {
+            "user_top1": [
+              96,
+              97
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              63,
+              97
+            ],
+            "user_named_high": [
+              94,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              56,
+              59
+            ],
+            "specialist_top1": [
+              291,
+              360
+            ],
+            "jack_or_chord": [
+              377,
+              393
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                215,
+                245
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                2,
+                3
+              ]
+            }
+          },
+          "candidate": {
+            "user_top1": [
+              96,
+              97
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              63,
+              97
+            ],
+            "user_named_high": [
+              94,
+              97
+            ],
+            "primary_above_secondary_pairs": [
+              56,
+              59
+            ],
+            "specialist_top1": [
+              291,
+              360
+            ],
+            "jack_or_chord": [
+              377,
+              393
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                215,
+                245
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                2,
+                3
+              ]
+            }
+          },
+          "peak": {
+            "S": {
+              "charts": 425,
+              "mae": 54.87259589036602,
+              "median": 41.92052822628261,
+              "p90": 117.22703620394466,
+              "worst": 409.3800000000001,
+              "over100": 56
+            },
+            "candidate": {
+              "charts": 425,
+              "mae": 54.83023108161044,
+              "median": 41.820461739689335,
+              "p90": 117.22703620394466,
+              "worst": 409.3800000000001,
+              "over100": 56
+            },
+            "mae_comparison": {
+              "charts": 425,
+              "families": 289,
+              "S_chart_mean": 54.87259589036602,
+              "candidate_chart_mean": 54.83023108161044,
+              "family_delta": -0.06978775707423661,
+              "family_delta_bootstrap_95": [
+                -0.2388533254720295,
+                0.026931295827849738
+              ]
+            }
+          }
+        },
+        "outside_blind": {
+          "S": {
+            "user_top1": [
+              89,
+              90
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              58,
+              90
+            ],
+            "user_named_high": [
+              87,
+              90
+            ],
+            "primary_above_secondary_pairs": [
+              51,
+              54
+            ],
+            "specialist_top1": [
+              293,
+              363
+            ],
+            "jack_or_chord": [
+              378,
+              394
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                216,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "candidate": {
+            "user_top1": [
+              89,
+              90
+            ],
+            "user_named_tech": [
+              1,
+              1
+            ],
+            "user_legacy_range": [
+              58,
+              90
+            ],
+            "user_named_high": [
+              87,
+              90
+            ],
+            "primary_above_secondary_pairs": [
+              51,
+              54
+            ],
+            "specialist_top1": [
+              293,
+              363
+            ],
+            "jack_or_chord": [
+              378,
+              394
+            ],
+            "specialist_by_axis": {
+              "NOTES": [
+                216,
+                247
+              ],
+              "TECH": [
+                0,
+                0
+              ],
+              "DELAY": [
+                49,
+                65
+              ],
+              "JACK": [
+                25,
+                47
+              ],
+              "CHORD": [
+                0,
+                0
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ]
+            }
+          },
+          "peak": {
+            "S": {
+              "charts": 404,
+              "mae": 53.565994932603246,
+              "median": 40.856735234578736,
+              "p90": 112.1376725442106,
+              "worst": 409.3800000000001,
+              "over100": 49
+            },
+            "candidate": {
+              "charts": 404,
+              "mae": 53.52142799269949,
+              "median": 40.68834124826975,
+              "p90": 112.1376725442106,
+              "worst": 409.3800000000001,
+              "over100": 49
+            },
+            "mae_comparison": {
+              "charts": 404,
+              "families": 285,
+              "S_chart_mean": 53.565994932603246,
+              "candidate_chart_mean": 53.52142799269949,
+              "family_delta": -0.0707672343665066,
+              "family_delta_bootstrap_95": [
+                -0.24550250648668245,
+                0.026682006109997707
+              ]
+            }
+          }
+        }
+      },
+      "length_evidence": {
+        "confirm": {
+          "short_explicit": {
+            "charts": 20,
+            "families": 15,
+            "S": {
+              "JACK": {
+                "top1": 5,
+                "top3": 12
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 13
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 5,
+                "top3": 12
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 12
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "isolated_confirm": {
+          "short_explicit": {
+            "charts": 10,
+            "families": 9,
+            "S": {
+              "JACK": {
+                "top1": 4,
+                "top3": 5
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 8
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 4,
+                "top3": 5
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 7
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "legacy": {
+          "short_explicit": {
+            "charts": 97,
+            "families": 81,
+            "S": {
+              "JACK": {
+                "top1": 27,
+                "top3": 67
+              },
+              "TECH": {
+                "top1": 3,
+                "top3": 56
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 24,
+                "top3": 65
+              },
+              "TECH": {
+                "top1": 7,
+                "top3": 62
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 6,
+            "families": 6,
+            "S": {
+              "JACK": {
+                "top1": 3,
+                "top3": 5
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 2
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 3,
+                "top3": 5
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 2
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "blind30": {
+          "short_explicit": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 1
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 1
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 1,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "external": {
+          "short_explicit": {
+            "charts": 24,
+            "families": 24,
+            "S": {
+              "JACK": {
+                "top1": 11,
+                "top3": 21
+              },
+              "TECH": {
+                "top1": 3,
+                "top3": 20
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 9,
+                "top3": 21
+              },
+              "TECH": {
+                "top1": 5,
+                "top3": 19
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        },
+        "nominated": {
+          "short_explicit": {
+            "charts": 1,
+            "families": 1,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 1
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 1
+              },
+              "TECH": {
+                "top1": 1,
+                "top3": 1
+              }
+            }
+          },
+          "counted_four_plus": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "anchor_rehit_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "long_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          },
+          "alternating_short_explicit": {
+            "charts": 0,
+            "families": 0,
+            "S": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            },
+            "candidate": {
+              "JACK": {
+                "top1": 0,
+                "top3": 0
+              },
+              "TECH": {
+                "top1": 0,
+                "top3": 0
+              }
+            }
+          }
+        }
+      },
+      "length_source_sha256": {
+        "confirm": "e9b2419cea97b42cc5603eb5ce6bbb7f12ef2e1f7fd71a3d49917d8740a963e7",
+        "legacy_eval": "308363bbaeca50645f1bbc271d74f39740c6f7031db7abaef485927259775703",
+        "blind30": "23b2488755b3cfea95c0a1426be22e59a7ed3a11d0c515cdcbd76e23e2b41bd8",
+        "new_external_confirm": "11d2e3ca92f02b101cf7aa0768da27242afe650a017cb56bd7738743267ec8b8",
+        "new_example_eval": "6324aa2d815487518e65f7056e5a8a269a98cf06e8f0eeb8e510c342580c6fdd"
+      },
+      "confirm": {
+        "charts": 545,
+        "families": 311,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 272,
+            "families": 182,
+            "named_first": 211,
+            "named_top3_mean": 0.9705882352941176,
+            "reciprocal_rank_family_delta": -0.0028998778998778996,
+            "reciprocal_rank_family_delta_95": [
+              -0.008852258852258852,
+              0.0006105006105006105
+            ],
+            "per_axis": {
+              "NOTES": [
+                191,
+                152,
+                189
+              ],
+              "DELAY": [
+                64,
+                44,
+                62
+              ],
+              "JACK": [
+                28,
+                13,
+                23
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 80,
+            "families": 44,
+            "named_first": 52,
+            "named_top3_mean": 0.759375,
+            "reciprocal_rank_family_delta": -0.01893939393939394,
+            "reciprocal_rank_family_delta_95": [
+              -0.045454545454545456,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                57,
+                40,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                8
+              ],
+              "JACK": [
+                23,
+                5,
+                16
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                10
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 272,
+            "families": 182,
+            "named_first": 212,
+            "named_top3_mean": 0.9742647058823529,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                191,
+                153,
+                190
+              ],
+              "DELAY": [
+                64,
+                44,
+                62
+              ],
+              "JACK": [
+                28,
+                13,
+                23
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 80,
+            "families": 44,
+            "named_first": 54,
+            "named_top3_mean": 0.759375,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                57,
+                42,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                8
+              ],
+              "JACK": [
+                23,
+                5,
+                16
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                10
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "candidate": {
+            "charts": 93,
+            "mae": 29.672505329132388,
+            "median": 25.58097003102273,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "mae_comparison": {
+            "charts": 93,
+            "families": 76,
+            "S_chart_mean": 29.63994780840281,
+            "candidate_chart_mean": 29.672505329132388,
+            "family_delta": 0.03984012405067267,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.11952037215201802
+            ]
+          }
+        }
+      },
+      "confirm_expanded": {
+        "charts": 537,
+        "families": 308,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 268,
+            "families": 180,
+            "named_first": 208,
+            "named_top3_mean": 0.9720149253731343,
+            "reciprocal_rank_family_delta": -0.002932098765432098,
+            "reciprocal_rank_family_delta_95": [
+              -0.008950617283950616,
+              0.000617283950617284
+            ],
+            "per_axis": {
+              "NOTES": [
+                190,
+                152,
+                188
+              ],
+              "DELAY": [
+                61,
+                43,
+                60
+              ],
+              "JACK": [
+                26,
+                11,
+                21
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 79,
+            "families": 43,
+            "named_first": 52,
+            "named_top3_mean": 0.7626582278481012,
+            "reciprocal_rank_family_delta": -0.01937984496124031,
+            "reciprocal_rank_family_delta_95": [
+              -0.04844961240310078,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                56,
+                40,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                8
+              ],
+              "JACK": [
+                22,
+                5,
+                15
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                10
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 268,
+            "families": 180,
+            "named_first": 209,
+            "named_top3_mean": 0.9757462686567164,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                190,
+                153,
+                189
+              ],
+              "DELAY": [
+                61,
+                43,
+                60
+              ],
+              "JACK": [
+                26,
+                11,
+                21
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 79,
+            "families": 43,
+            "named_first": 54,
+            "named_top3_mean": 0.7626582278481012,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                56,
+                42,
+                53
+              ],
+              "DELAY": [
+                10,
+                5,
+                8
+              ],
+              "JACK": [
+                22,
+                5,
+                15
+              ],
+              "STAMINA": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                25,
+                2,
+                10
+              ],
+              "SOF-LAN": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "candidate": {
+            "charts": 93,
+            "mae": 29.672505329132388,
+            "median": 25.58097003102273,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          },
+          "mae_comparison": {
+            "charts": 93,
+            "families": 76,
+            "S_chart_mean": 29.63994780840281,
+            "candidate_chart_mean": 29.672505329132388,
+            "family_delta": 0.03984012405067267,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.11952037215201802
+            ]
+          }
+        }
+      },
+      "confirm_isolated": {
+        "charts": 450,
+        "families": 267,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 233,
+            "families": 161,
+            "named_first": 183,
+            "named_top3_mean": 0.9678111587982833,
+            "reciprocal_rank_family_delta": -0.003278122843340234,
+            "reciprocal_rank_family_delta_95": [
+              -0.010351966873706004,
+              0.0006901311249137336
+            ],
+            "per_axis": {
+              "NOTES": [
+                164,
+                131,
+                162
+              ],
+              "DELAY": [
+                58,
+                41,
+                57
+              ],
+              "JACK": [
+                20,
+                9,
+                15
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 33,
+            "families": 23,
+            "named_first": 25,
+            "named_top3_mean": 0.8535353535353535,
+            "reciprocal_rank_family_delta": -0.025362318840579712,
+            "reciprocal_rank_family_delta_95": [
+              -0.07246376811594203,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                24,
+                17,
+                23
+              ],
+              "DELAY": [
+                6,
+                3,
+                4
+              ],
+              "JACK": [
+                7,
+                4,
+                5
+              ],
+              "SCRATCH": [
+                8,
+                1,
+                5
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 233,
+            "families": 161,
+            "named_first": 184,
+            "named_top3_mean": 0.9721030042918455,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                164,
+                132,
+                163
+              ],
+              "DELAY": [
+                58,
+                41,
+                57
+              ],
+              "JACK": [
+                20,
+                9,
+                15
+              ],
+              "SCRATCH": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "mention": {
+            "charts": 33,
+            "families": 23,
+            "named_first": 26,
+            "named_top3_mean": 0.8535353535353535,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                24,
+                18,
+                23
+              ],
+              "DELAY": [
+                6,
+                3,
+                4
+              ],
+              "JACK": [
+                7,
+                4,
+                5
+              ],
+              "SCRATCH": [
+                8,
+                1,
+                5
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 80,
+            "mae": 28.25371233221548,
+            "median": 25.03778035855504,
+            "p90": 56.703197463929925,
+            "worst": 97.45786503203828,
+            "over100": 0
+          },
+          "candidate": {
+            "charts": 80,
+            "mae": 28.25371233221548,
+            "median": 25.03778035855504,
+            "p90": 56.703197463929925,
+            "worst": 97.45786503203828,
+            "over100": 0
+          },
+          "mae_comparison": {
+            "charts": 80,
+            "families": 66,
+            "S_chart_mean": 28.25371233221548,
+            "candidate_chart_mean": 28.25371233221548,
+            "family_delta": 0.0,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "external_confirm": {
+        "charts": 301,
+        "families": 300,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 3,
+            "families": 3,
+            "named_first": 2,
+            "named_top3_mean": 1.0,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "DELAY": [
+                1,
+                1,
+                1
+              ],
+              "JACK": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                1,
+                1,
+                1
+              ]
+            }
+          },
+          "mention": {
+            "charts": 205,
+            "families": 204,
+            "named_first": 77,
+            "named_top3_mean": 0.5247967479674798,
+            "reciprocal_rank_family_delta": -0.012772331154684097,
+            "reciprocal_rank_family_delta_95": [
+              -0.021514842047930284,
+              -0.005392156862745099
+            ],
+            "per_axis": {
+              "NOTES": [
+                72,
+                21,
+                54
+              ],
+              "DELAY": [
+                16,
+                9,
+                10
+              ],
+              "JACK": [
+                53,
+                27,
+                49
+              ],
+              "CHORD": [
+                7,
+                0,
+                1
+              ],
+              "STAMINA": [
+                38,
+                0,
+                3
+              ],
+              "SCRATCH": [
+                63,
+                12,
+                24
+              ],
+              "SOF-LAN": [
+                38,
+                8,
+                11
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 3,
+            "families": 3,
+            "named_first": 2,
+            "named_top3_mean": 1.0,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "DELAY": [
+                1,
+                1,
+                1
+              ],
+              "JACK": [
+                1,
+                0,
+                1
+              ],
+              "SCRATCH": [
+                1,
+                1,
+                1
+              ]
+            }
+          },
+          "mention": {
+            "charts": 205,
+            "families": 204,
+            "named_first": 81,
+            "named_top3_mean": 0.5410569105691058,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "NOTES": [
+                72,
+                21,
+                56
+              ],
+              "DELAY": [
+                16,
+                9,
+                10
+              ],
+              "JACK": [
+                53,
+                31,
+                49
+              ],
+              "CHORD": [
+                7,
+                0,
+                1
+              ],
+              "STAMINA": [
+                38,
+                0,
+                3
+              ],
+              "SCRATCH": [
+                63,
+                12,
+                26
+              ],
+              "SOF-LAN": [
+                38,
+                8,
+                11
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 0
+          },
+          "candidate": {
+            "charts": 0
+          },
+          "mae_comparison": {
+            "charts": 0,
+            "families": 0
+          }
+        }
+      },
+      "example_eval": {
+        "charts": 7,
+        "families": 7,
+        "labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 0
+          },
+          "mention": {
+            "charts": 2,
+            "families": 2,
+            "named_first": 0,
+            "named_top3_mean": 0.6666666666666666,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "TECH": [
+                1,
+                0,
+                1
+              ],
+              "JACK": [
+                1,
+                0,
+                1
+              ],
+              "CHORD": [
+                1,
+                0,
+                0
+              ],
+              "SCRATCH": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "S_labels": {
+          "primary": {
+            "charts": 0
+          },
+          "positive": {
+            "charts": 0
+          },
+          "mention": {
+            "charts": 2,
+            "families": 2,
+            "named_first": 0,
+            "named_top3_mean": 0.6666666666666666,
+            "reciprocal_rank_family_delta": 0.0,
+            "reciprocal_rank_family_delta_95": [
+              0.0,
+              0.0
+            ],
+            "per_axis": {
+              "TECH": [
+                1,
+                0,
+                1
+              ],
+              "JACK": [
+                1,
+                0,
+                1
+              ],
+              "CHORD": [
+                1,
+                0,
+                0
+              ],
+              "SCRATCH": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "reference_peak": {
+          "S": {
+            "charts": 0
+          },
+          "candidate": {
+            "charts": 0
+          },
+          "mae_comparison": {
+            "charts": 0,
+            "families": 0
+          }
+        }
+      }
+    }
+  }
+}
