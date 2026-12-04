@@ -1,0 +1,15 @@
+{
+  "arms": [
+    "S",
+    "public",
+    "aligned",
+    "public_aligned"
+  ],
+  "development_charts": 2027,
+  "eligible": [],
+  "folds_per_partition": 5,
+  "hash": "d1de5d8451b66454ebce50b5dbeb3c2916079643897f6fe32ac0226ab615e515",
+  "outer_targets_read_for_evaluation": 0,
+  "partitions": 2,
+  "selected": null
+}

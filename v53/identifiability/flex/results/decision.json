@@ -1,0 +1,20 @@
+{
+  "available_rated_easy": 795,
+  "available_rated_hard": 785,
+  "charts_with_contact_during_central_hold": 128,
+  "clock_charts": 2835,
+  "clock_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+  "development_universe": 1640,
+  "eligible": false,
+  "max_absolute_legal_minus_head_gain": 0.01016923217031377,
+  "mean_legal_minus_head_gain": -2.9737760948296782e-05,
+  "model_count": 1,
+  "nested_manifest": "f9b5213d760a203d2cd30460d6b6983a85c45c7c33ed5ed110d30cbf6a0cd70b",
+  "outer_fits": 16,
+  "pass_by_partition": [
+    false,
+    false
+  ],
+  "source_list_sha256": "12717a3ca32485a85b8686de938d2e9d5a38aa3214ad9cc7586350e951430791",
+  "source_verified": 1640
+}

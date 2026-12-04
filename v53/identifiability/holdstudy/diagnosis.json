@@ -1,0 +1,41 @@
+{
+  "scope": "confirm EASY 전체 모델 사후 실패 진단",
+  "repeat_fits": 4,
+  "newly_tested_models": 0,
+  "worst_family_public_charts": 3,
+  "public_band": "25~28",
+  "worst_chart_S_error": 1.78,
+  "worst_chart_full_error": 10.54,
+  "worst_chart_signed_adjustment": -8.76376,
+  "worst_chart_top_contributors": [
+    {
+      "feature": "release_with_attack_per_head",
+      "signed_adjustment": -13.544,
+      "feature_multiple_of_training_max_per_device": [
+        16.47375,
+        16.47375
+      ]
+    },
+    {
+      "feature": "release_return_per_head",
+      "signed_adjustment": 5.77008,
+      "feature_multiple_of_training_max_per_device": [
+        22.1726,
+        22.1726
+      ]
+    },
+    {
+      "feature": "pivot_chords_per_head",
+      "signed_adjustment": -3.91623,
+      "feature_multiple_of_training_max_per_device": [
+        10.69694,
+        10.69694
+      ]
+    }
+  ],
+  "all_families_error_sum_change": 10.74,
+  "worst_family_error_sum_change": 8.76,
+  "remaining_families_error_sum_change": 1.98,
+  "train_active_charts": 70,
+  "train_active_families": 65
+}

@@ -1,0 +1,19 @@
+partition	gauge	band	charts	S_mae	S_hits	flex_mae	flex_hits
+select	easy	<4	134	0.591642	52	0.593284	52
+select	easy	4..<15	350	1.018514	85	1.0186	86
+select	easy	15..<25	284	1.072958	71	1.074401	72
+select	easy	25..28	27	0.495926	6	0.497407	6
+select	hard	<4	16	0.513125	6	0.515625	6
+select	hard	4..<15	324	0.98179	71	0.981543	72
+select	hard	15..<25	361	0.780139	106	0.782105	108
+select	hard	25..28	83	0.603012	21	0.603976	21
+select	gap	all	785	0.782127		0.782815	
+confirm	easy	<4	134	0.637985	50	0.638955	48
+confirm	easy	4..<15	350	1.0226	75	1.021771	75
+confirm	easy	15..<25	284	1.084261	75	1.085106	76
+confirm	easy	25..28	27	0.501852	8	0.486296	8
+confirm	hard	<4	16	0.50625	5	0.49625	6
+confirm	hard	4..<15	324	0.999506	69	0.99571	69
+confirm	hard	15..<25	361	0.766787	110	0.766925	110
+confirm	hard	25..28	83	0.541928	23	0.544458	23
+confirm	gap	all	785	0.78693		0.786268	
