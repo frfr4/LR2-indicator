@@ -1,0 +1,90 @@
+{
+  "controls": {
+    "fixed_and_whole_mirrors_differ": 2664,
+    "mask_device_layout_checks": 3072,
+    "real_chart_layouts": 36,
+    "synthetic_layouts": 6
+  },
+  "development": {
+    "archive_matches": 2027,
+    "available": 2027,
+    "charts": 2027,
+    "failed": 0,
+    "hold_durations": {
+      "key": {
+        "intervals": 7227,
+        "seconds_p10_median_p90_max": [
+          0.083799,
+          0.352941,
+          1.5625,
+          18.206897
+        ],
+        "tails_after_last_head": 123,
+        "tails_without_new_head": 4281
+      },
+      "scratch": {
+        "intervals": 623,
+        "seconds_p10_median_p90_max": [
+          0.12,
+          0.394737,
+          1.569257,
+          12.33871
+        ],
+        "tails_after_last_head": 18,
+        "tails_without_new_head": 503
+      }
+    },
+    "judged": 5343215,
+    "key_heads_during_key_hold": 8769,
+    "key_holds": 7227,
+    "keys_while_scratch_held": 526,
+    "missing": 0,
+    "objects": 5343215,
+    "recovered_families": 1396,
+    "release_only_rows": 3132,
+    "scratch_heads": 177169,
+    "scratch_holds": 623,
+    "suppressed_heads": 0,
+    "total_families": 1396,
+    "with_any_hold": 468,
+    "with_holds_families": 401,
+    "with_key_holds": 354,
+    "with_scratch_holds": 234
+  },
+  "external_sources": {
+    "archive_matches": 0,
+    "charts": 6,
+    "failed": 0,
+    "hold_durations": {
+      "key": {
+        "intervals": 101,
+        "seconds_p10_median_p90_max": [
+          0.169492,
+          0.47619,
+          0.979167,
+          4.8
+        ],
+        "tails_after_last_head": 4,
+        "tails_without_new_head": 32
+      },
+      "scratch": {
+        "intervals": 0,
+        "seconds_p10_median_p90_max": [],
+        "tails_after_last_head": 0,
+        "tails_without_new_head": 0
+      }
+    },
+    "judged": 16649,
+    "key_heads_during_key_hold": 172,
+    "key_holds": 101,
+    "keys_while_scratch_held": 0,
+    "objects": 16649,
+    "release_only_rows": 17,
+    "scratch_heads": 711,
+    "scratch_holds": 0,
+    "suppressed_heads": 0,
+    "with_any_hold": 4,
+    "with_key_holds": 4,
+    "with_scratch_holds": 0
+  }
+}

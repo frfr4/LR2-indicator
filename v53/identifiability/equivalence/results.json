@@ -1,0 +1,100 @@
+{
+  "all_across_family_pairs": 2052417,
+  "all_pairs": 2053351,
+  "all_within_family_pairs": 934,
+  "charts": 2027,
+  "checks": {
+    "key_count_and_scratch_only": {
+      "across_family": 0,
+      "across_fold": 0,
+      "easy_disagree": 1,
+      "easy_rated": 1,
+      "hard_disagree": 1,
+      "hard_rated": 1,
+      "pairs": 1,
+      "within_family": 1
+    },
+    "time_key_count_scratch": {
+      "across_family": 0,
+      "across_fold": 0,
+      "easy_disagree": 0,
+      "easy_rated": 0,
+      "hard_disagree": 0,
+      "hard_rated": 0,
+      "pairs": 0,
+      "within_family": 0
+    },
+    "time_lanes_scratch": {
+      "across_family": 0,
+      "across_fold": 0,
+      "easy_disagree": 0,
+      "easy_rated": 0,
+      "hard_disagree": 0,
+      "hard_rated": 0,
+      "pairs": 0,
+      "within_family": 0
+    },
+    "time_mirror_keys_scratch": {
+      "across_family": 0,
+      "across_fold": 0,
+      "easy_disagree": 0,
+      "easy_rated": 0,
+      "hard_disagree": 0,
+      "hard_rated": 0,
+      "pairs": 0,
+      "within_family": 0
+    },
+    "time_mirror_keys_scratch_gauge": {
+      "across_family": 0,
+      "across_fold": 0,
+      "easy_disagree": 0,
+      "easy_rated": 0,
+      "hard_disagree": 0,
+      "hard_rated": 0,
+      "pairs": 0,
+      "within_family": 0
+    },
+    "time_only": {
+      "across_family": 0,
+      "across_fold": 0,
+      "easy_disagree": 19,
+      "easy_rated": 19,
+      "hard_disagree": 19,
+      "hard_rated": 19,
+      "pairs": 31,
+      "within_family": 31
+    }
+  },
+  "device_maps": {
+    "controller": {
+      "checked_key_masks": 1536,
+      "layouts": 6,
+      "orientations": 2
+    },
+    "keyboard": {
+      "checked_key_masks": 1536,
+      "layouts": 6,
+      "orientations": 2
+    }
+  },
+  "easy_rated": 991,
+  "exact_collision_witnesses": 0,
+  "families": 1396,
+  "folds": 5,
+  "hard_rated": 981,
+  "input_sha256": {
+    "clocks": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+    "s_inputs.npz": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716"
+  },
+  "max_us_differences_with_equal_count_sequence": [
+    31731329
+  ],
+  "measured": {
+    "key_heads": 5166046,
+    "onsets": 2359989,
+    "scratch_charts": 2009,
+    "scratch_heads": 177169
+  },
+  "positive_error_lower_bound_proven": false,
+  "within_one_us_with_equal_count_sequence": 0
+}

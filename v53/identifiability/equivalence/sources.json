@@ -1,0 +1,46 @@
+{
+  "available_source_bytes": 147844289,
+  "clocks_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+  "components_with_mismatches": {
+    "full_times": 0,
+    "key_frame_masks": 0,
+    "key_masks": 0,
+    "key_times": 0,
+    "residual": 0,
+    "scratch": 0
+  },
+  "decoder_sha256": "262aeff5dbc4f37c6c2232b6cc283ff52f0b65390deaca87346653595432da7a",
+  "groups": {
+    "all": {
+      "clock_mismatch": 0,
+      "decode_error": 0,
+      "exact": 2027,
+      "source_md5_mismatch": 0,
+      "source_missing": 0,
+      "total": 2027
+    },
+    "no_public_rating": {
+      "clock_mismatch": 0,
+      "decode_error": 0,
+      "exact": 1036,
+      "source_md5_mismatch": 0,
+      "source_missing": 0,
+      "total": 1036
+    },
+    "public_rating": {
+      "clock_mismatch": 0,
+      "decode_error": 0,
+      "exact": 991,
+      "source_md5_mismatch": 0,
+      "source_missing": 0,
+      "total": 991
+    }
+  },
+  "provenance_sha256": "2c4140bb3c9ca6ca009054fdc009fa8968d9fe98c85bb035b65621c0e4663245",
+  "verified_keyboard_rounding": {
+    "charts_with_nonzero": 308,
+    "key_rows": 2334720,
+    "minus_one_us": 46126,
+    "plus_one_us": 46159
+  }
+}
