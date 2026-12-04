@@ -17,8 +17,9 @@ def group_tech(keys,base,model,family):
     ranks=lambda m:np.array([1+np.sum(m[k]>m[k][1]) for k in keys],dtype=float)
     a,b=ranks(base),ranks(model)
     g=[family[k] for k in keys]
-    return {'charts':len(keys),'families':len(set(g)),'rank_S':dict(Counter(map(int,a))),
-            'rank_candidate':dict(Counter(map(int,b))),'tech_first':paired(a==1,b==1,g),
+    # JSON 객체 키는 재개할 때도 문자열이므로 순위 분포도 같은 형태로 보존한다.
+    return {'charts':len(keys),'families':len(set(g)),'rank_S':dict(Counter(str(int(x)) for x in a)),
+            'rank_candidate':dict(Counter(str(int(x)) for x in b)),'tech_first':paired(a==1,b==1,g),
             'tech_top3':paired(a<=3,b<=3,g),'reciprocal_rank':paired(1/a,1/b,g)}
 
 
