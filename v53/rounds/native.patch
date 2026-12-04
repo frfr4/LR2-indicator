@@ -1,0 +1,141 @@
+diff --git a/LR2/chart_radar/model44.hpp b/LR2/chart_radar/model44.hpp
+--- a/LR2/chart_radar/model44.hpp
++++ b/LR2/chart_radar/model44.hpp
+@@ -5,7 +5,7 @@
+ #include "scoring46.hpp"
+ #include "axis47.hpp"
+ #include "clear47.hpp"
+-#include "gauge_s.hpp"
++#include "gauge_t.hpp"
+ #include "axis_r.hpp"
+ namespace chart_radar::v44 {
+ inline double scaled(double x,const parameters::Curve& c) {
+@@ -48,7 +48,7 @@
+ }
+ struct Lamps {double easy,hard;};
+ inline Lamps chartLamps(const Sections& m,int rank) {
+-    const auto values=v53::player_s::predict(m,rank);
++    const auto values=v53::player_t::predict(m,rank);
+     return {(m.gaugeFlags&8)?-1.:values[0],values[1]};
+ }
+ }
+diff --git a/LR2/chart_radar/catalog.hpp b/LR2/chart_radar/catalog.hpp
+--- a/LR2/chart_radar/catalog.hpp
++++ b/LR2/chart_radar/catalog.hpp
+@@ -49,10 +49,10 @@
+         if (status!=SQLITE_OK) {cache.reset();return;}
+         sqlite3_busy_timeout(ptr,350);
+         sqlite3_exec(ptr,"PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL",nullptr,nullptr,nullptr);
+-        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53s_11f9f99114b3356a_chart (hash TEXT,mode INTEGER,"
++        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53t_SOURCE_chart (hash TEXT,mode INTEGER,"
+                 "a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,"
+                 "end_spike INTEGER,shortfall INTEGER,hard REAL,easy REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)!=SQLITE_OK) {cache.reset();return;}
+-        readCache(ptr,"SELECT * FROM radar_v53s_11f9f99114b3356a_chart",entries);
++        readCache(ptr,"SELECT * FROM radar_v53t_SOURCE_chart",entries);
+         if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_hard_poor_v1 "
+                 "(hash TEXT,mode INTEGER,cents INTEGER,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
+             auto q=query(ptr,"SELECT hash,mode,cents FROM radar_hard_poor_v1");
+@@ -63,24 +63,27 @@
+                     poor.emplace(key(hash,sqlite3_column_int(q.get(),1)),cents);
+             }
+         }
+-        if(sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS selection_stats_v53s_11f9f99114b3356a(hash TEXT,mode INTEGER,"
++        if(sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS selection_stats_v53t_SOURCE(hash TEXT,mode INTEGER,"
+             "average REAL,maximum REAL,easy REAL,hard REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
++            auto v53sStats=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v53s_11f9f99114b3356a'");
++            if(sqlite3_step(v53sStats.get())==SQLITE_ROW)
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53t_SOURCE SELECT * FROM selection_stats_v53s_11f9f99114b3356a WHERE mode<>7",nullptr,nullptr,nullptr);
+             auto v53rStats=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v53r_5f6d3f83902870fa'");
+             if(sqlite3_step(v53rStats.get())==SQLITE_ROW)
+-                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53s_11f9f99114b3356a SELECT * FROM selection_stats_v53r_5f6d3f83902870fa WHERE mode<>7",nullptr,nullptr,nullptr);
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53t_SOURCE SELECT * FROM selection_stats_v53r_5f6d3f83902870fa WHERE mode<>7",nullptr,nullptr,nullptr);
+             auto v53qStats=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v53q_dd311408164fe7bd'");
+             if(sqlite3_step(v53qStats.get())==SQLITE_ROW)
+-                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53s_11f9f99114b3356a SELECT * FROM selection_stats_v53q_dd311408164fe7bd WHERE mode<>7",nullptr,nullptr,nullptr);
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53t_SOURCE SELECT * FROM selection_stats_v53q_dd311408164fe7bd WHERE mode<>7",nullptr,nullptr,nullptr);
+             auto previousStats=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v52'");
+             if(sqlite3_step(previousStats.get())==SQLITE_ROW)
+-                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53s_11f9f99114b3356a SELECT * FROM selection_stats_v52 WHERE mode<>7",nullptr,nullptr,nullptr);
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53t_SOURCE SELECT * FROM selection_stats_v52 WHERE mode<>7",nullptr,nullptr,nullptr);
+             auto lastStats=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v47'");
+             if(sqlite3_step(lastStats.get())==SQLITE_ROW)
+-                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53s_11f9f99114b3356a SELECT * FROM selection_stats_v47 WHERE mode<>7",nullptr,nullptr,nullptr);
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53t_SOURCE SELECT * FROM selection_stats_v47 WHERE mode<>7",nullptr,nullptr,nullptr);
+             auto old=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v44'");
+             if(sqlite3_step(old.get())==SQLITE_ROW)
+-                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53s_11f9f99114b3356a SELECT * FROM selection_stats_v44 WHERE mode<>7",nullptr,nullptr,nullptr);
+-            auto q=query(ptr,"SELECT hash,mode,average,maximum,easy,hard FROM selection_stats_v53s_11f9f99114b3356a");
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53t_SOURCE SELECT * FROM selection_stats_v44 WHERE mode<>7",nullptr,nullptr,nullptr);
++            auto q=query(ptr,"SELECT hash,mode,average,maximum,easy,hard FROM selection_stats_v53t_SOURCE");
+             while(sqlite3_step(q.get())==SQLITE_ROW) {
+                 if(sqlite3_column_bytes(q.get(),0)!=32 || sqlite3_column_type(q.get(),2)==SQLITE_NULL ||
+                     sqlite3_column_type(q.get(),3)==SQLITE_NULL)continue;
+@@ -95,6 +98,8 @@
+             while(sqlite3_step(q.get())==SQLITE_ROW && sqlite3_column_text(q.get(),0))
+                 gaugeKinds.emplace(reinterpret_cast<const char*>(sqlite3_column_text(q.get(),0)),sqlite3_column_int(q.get(),1));
+         }
++        auto v53sModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53s_11f9f99114b3356a_chart'");
++        if(sqlite3_step(v53sModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53s_11f9f99114b3356a_chart WHERE mode<>7",entries);
+         auto v53rModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53r_5f6d3f83902870fa_chart'");
+         if(sqlite3_step(v53rModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53r_5f6d3f83902870fa_chart WHERE mode<>7",entries);
+         auto v53qModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53q_dd311408164fe7bd_chart'");
+@@ -240,7 +245,7 @@
+         const auto path=std::filesystem::u8path(file);
+         readTable(path,baseline);
+         readTable(path.parent_path()/"charts-v40.tsv",legacy,&poor);
+-        readTable(path.parent_path()/"charts-v53s.tsv",entries,&poor,false);
++        readTable(path.parent_path()/"charts-v53t.tsv",entries,&poor,false);
+         readSummaries(path.parent_path()/"selection-v47.tsv");
+         std::ifstream ids(path.parent_path()/"physical-v26.tsv");
+         std::string id,hash;
+@@ -310,7 +315,7 @@
+         std::lock_guard<std::mutex> lock(mutex);
+         if(!statistics.emplace(key(hash,mode),row).second || !cache)return;
+         try {
+-            auto put=query(cache.get(),"INSERT OR REPLACE INTO selection_stats_v53s_11f9f99114b3356a VALUES(?,?,?,?,?,?)");
++            auto put=query(cache.get(),"INSERT OR REPLACE INTO selection_stats_v53t_SOURCE VALUES(?,?,?,?,?,?)");
+             sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);sqlite3_bind_int(put.get(),2,mode);
+             sqlite3_bind_double(put.get(),3,row.average);sqlite3_bind_double(put.get(),4,row.maximum);
+             if(row.easy)sqlite3_bind_double(put.get(),5,*row.easy);
+@@ -386,7 +391,7 @@
+             }
+             if (cache) {
+                 try {
+-                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53s_11f9f99114b3356a_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
++                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53t_SOURCE_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
+                     sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);
+                     sqlite3_bind_int(put.get(),2,mode);
+                     for (int i=0;i<Count;++i) sqlite3_bind_int64(put.get(),3+i,displayCents(value[i]));
+diff --git a/LR2/chart_radar/tests/v47_runtime_check.cpp b/LR2/chart_radar/tests/v47_runtime_check.cpp
+--- a/LR2/chart_radar/tests/v47_runtime_check.cpp
++++ b/LR2/chart_radar/tests/v47_runtime_check.cpp
+@@ -45,7 +45,7 @@
+     {
+         std::ofstream f(dir/"clear-v43.tsv");
+         f<<hidden<<" . 1357 . 1600\n"<<overridden<<" -102 1357 . 1600\n";
+-        std::ofstream table(dir/"charts-v53s.tsv");
++        std::ofstream table(dir/"charts-v53t.tsv");
+         for(const auto& id:{overridden,regular})
+             table<<id<<" 1 2 3 4 5 6 7 8 0 0 0 15.00 -1.00\n";
+         std::ofstream summaries(dir/"selection-v47.tsv");
+@@ -55,9 +55,9 @@
+         sqlite3* raw=nullptr;
+         check(sqlite3_open(dbFile.string().c_str(),&raw)==SQLITE_OK,"open cache");
+         Database db(raw,sqlite3_close);
+-        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53r_5f6d3f83902870fa_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,easy REAL,PRIMARY KEY(hash,mode))");
++        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53s_11f9f99114b3356a_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,easy REAL,PRIMARY KEY(hash,mode))");
+         command(raw,"CREATE TABLE IF NOT EXISTS selection_stats_v44(hash TEXT,mode INTEGER,average REAL,maximum REAL,easy REAL,hard REAL,PRIMARY KEY(hash,mode))");
+-        command(raw,"INSERT OR REPLACE INTO radar_v53r_5f6d3f83902870fa_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1,2.2),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL,NULL)");
++        command(raw,"INSERT OR REPLACE INTO radar_v53s_11f9f99114b3356a_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1,2.2),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL,NULL)");
+         command(raw,"INSERT OR REPLACE INTO selection_stats_v44 VALUES('dddddddddddddddddddddddddddddddd',7,777,778,9,10),('dddddddddddddddddddddddddddddddd',5,77,78,NULL,NULL)");
+     }
+     {
+@@ -83,7 +83,7 @@
+         ChartCatalog reopened(catalogPath.string(),dbFile.string());
+         check(reopened.find(hidden,7).has_value() && !reopened.selectionStats(hidden,7)->easy,"unreachable EASY persists on reopen");
+         const auto db=readOnly(dbFile.string());
+-        auto row=query(db.get(),"SELECT easy,hard FROM selection_stats_v53s_11f9f99114b3356a WHERE hash='aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' AND mode=7");
++        auto row=query(db.get(),"SELECT easy,hard FROM selection_stats_v53t_SOURCE WHERE hash='aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' AND mode=7");
+         check(sqlite3_step(row.get())==SQLITE_ROW && sqlite3_column_type(row.get(),0)==SQLITE_NULL
+               && sqlite3_column_type(row.get(),1)!=SQLITE_NULL,"SQLite NULL EASY and populated HARD");
+     }
