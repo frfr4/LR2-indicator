@@ -1,0 +1,65 @@
+{
+  "adopted_for_external_check": "two_tables",
+  "aliases_native": 6420,
+  "cv_fits": 32,
+  "development_pass": {
+    "four_plus_guide": [
+      false,
+      false
+    ],
+    "four_tables": [
+      false,
+      true
+    ],
+    "two_tables": [
+      true,
+      true
+    ]
+  },
+  "full_fits": 4,
+  "historical_808_targets_used": 0,
+  "independent_configurations": 4,
+  "inputs": {
+    "crosswalk.tsv": "34eda35fdafed834b95bf3da24034a94860fed217b0f96b0d4f9df8300692334",
+    "entries.json": "d351121265bb0f726811b85f6c0054cc9199f15de625436648a61a95f943fbb7",
+    "insane.json": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "learn.py": "4782301cad041192e2dbcdc780843aa95c3d61d4a4e9ee80d1be496fbaed8541",
+    "manifest.json": "f9b5213d760a203d2cd30460d6b6983a85c45c7c33ed5ed110d30cbf6a0cd70b",
+    "native.tsv": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+    "overjoy.json": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9",
+    "s_inputs.npz": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716",
+    "satellite.json": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "splits.tsv": "8923b842083cbe1b720606ddff0d006c87eab2faa5e63177c62eea57a465f611",
+    "stella.json": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6"
+  },
+  "logical_fits": 36,
+  "model_sha256": "9efec81ed3eff045dfc45655de053065b14e0429ff57f665ec781514e5017b5d",
+  "motion_features": 227,
+  "new_holdout_targets_used": 0,
+  "original_fold4_targets_used": 0,
+  "per_table_easy_overlap": {
+    "insane": 610,
+    "overjoy": 149,
+    "satellite": 28,
+    "stella": 24
+  },
+  "predictions_sha256": "0d71c78de0cd19c00771121cf103eb6323a2ebe3abe8baa21676f69d617ff581",
+  "raw_prediction_rows": 6420,
+  "table_hypotheses": 3,
+  "train_by_role": {
+    "historical_train": 4163,
+    "new_train": 141
+  },
+  "train_families": 2353,
+  "training_easy_charts": 744,
+  "training_evidence": {
+    "insane": 610,
+    "overjoy": 248,
+    "satellite": 1852,
+    "stella": 1627
+  },
+  "training_roles": [
+    "historical_train",
+    "new_train"
+  ]
+}

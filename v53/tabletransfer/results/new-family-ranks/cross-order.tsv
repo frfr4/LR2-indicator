@@ -1,0 +1,9 @@
+role	prediction	different_family_pairs	accuracy	family_order_accuracy	conflicting_pairs
+new_holdout	matched_easy	0			0
+new_holdout	two_easy	0			0
+new_holdout	four_easy	0			0
+new_holdout	guide_easy	0			0
+new_holdout	s_easy	0			0
+new_holdout	candidate_two_easy	0			0
+new_holdout	candidate_four_easy	0			0
+new_holdout	candidate_guide_easy	0			0

@@ -1,0 +1,103 @@
+{
+  "best_rows": 5047522,
+  "charts": 1568,
+  "combined_corruption_check": {
+    "altered_nontraining_best_rows": 3134992,
+    "checkpoints": 26,
+    "compared_predictions": 601,
+    "complete_outer_partitions": 2,
+    "max_abs_delta": 0.0,
+    "poison_tag": "select0-inner0",
+    "split_files": 9
+  },
+  "families": 1071,
+  "nested_refits": 26,
+  "official_easy": 744,
+  "official_hard": 735,
+  "scope": "original historical_train only",
+  "signature": "f1d0de6bcfcd23539fd017de5cc2a608ec913a219398a068aed4e7227b60498e",
+  "splits": {
+    "confirm0": {
+      "inner_train_first": 559,
+      "inner_train_second": 612,
+      "sha256": "cd698fa63812d66efeda229b20ca4e84f3f1908a749e520d2832df7c1dd382c6",
+      "train": 1171,
+      "train_families": 800,
+      "val": 397,
+      "val_families": 271
+    },
+    "confirm1": {
+      "inner_train_first": 587,
+      "inner_train_second": 596,
+      "sha256": "65e8d6be70f5fb7566094a2699ef2c148b576eaafa84240de138358fe2ca6c0f",
+      "train": 1183,
+      "train_families": 805,
+      "val": 385,
+      "val_families": 266
+    },
+    "confirm2": {
+      "inner_train_first": 544,
+      "inner_train_second": 604,
+      "sha256": "669e234b23249642ab4eb21e177fa7e00cf2acbc31e86b9397a96a4747f4326d",
+      "train": 1148,
+      "train_families": 789,
+      "val": 420,
+      "val_families": 282
+    },
+    "confirm3": {
+      "inner_train_first": 575,
+      "inner_train_second": 627,
+      "sha256": "1187c206144ef55e72f83cdd4985afb3f80ca97763a044812784234289e422a3",
+      "train": 1202,
+      "train_families": 819,
+      "val": 366,
+      "val_families": 252
+    },
+    "final": {
+      "inner_train_first": 809,
+      "inner_train_second": 759,
+      "sha256": "020530e1e5062f4537d0b82fc8d4279feb71cecf81465f0c4247f7fdb73e92a5",
+      "train": 1568,
+      "train_families": 1071,
+      "val": 0,
+      "val_families": 0
+    },
+    "select0": {
+      "inner_train_first": 601,
+      "inner_train_second": 580,
+      "sha256": "6511586ba4f79663793e8790ca6cf931d12636e292c727482592e11209028a1b",
+      "train": 1181,
+      "train_families": 797,
+      "val": 387,
+      "val_families": 274
+    },
+    "select1": {
+      "inner_train_first": 566,
+      "inner_train_second": 595,
+      "sha256": "168e6ef1820094a6b0d2cbe500e6abc091b82e9c30ae6a8d993946933a61143c",
+      "train": 1161,
+      "train_families": 791,
+      "val": 407,
+      "val_families": 280
+    },
+    "select2": {
+      "inner_train_first": 590,
+      "inner_train_second": 604,
+      "sha256": "687dff43fc9e139322cedb29e6d330e6d49ce3e4c4de5456af1c6b126d718900",
+      "train": 1194,
+      "train_families": 819,
+      "val": 374,
+      "val_families": 252
+    },
+    "select3": {
+      "inner_train_first": 571,
+      "inner_train_second": 597,
+      "sha256": "f0bbe2a13aafaf24dea5ff5d4002ccefc2ca66c942770c3d10e013556e343be4",
+      "train": 1168,
+      "train_families": 806,
+      "val": 400,
+      "val_families": 265
+    }
+  },
+  "target_poison_replays": 1
+}

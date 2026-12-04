@@ -1,0 +1,53 @@
+table	grade	total	founding_guide	reference	matched	numeric	p25	median	p75	reference_grade_counts
+satellite	0	262	통상 ☆11상~☆12	insane	1	1	1	1	1	"{""1"":1}"
+satellite	0	262	통상 ☆11상~☆12	overjoy	0	0				{}
+satellite	1	281	★1~2하	insane	12	12	1	1	1	"{""1"":10,""2"":2}"
+satellite	1	281	★1~2하	overjoy	0	0				{}
+satellite	2	276	★2중~4하	insane	6	6	2.25	3.5	4	"{""2"":2,""3"":1,""4"":2,""5"":1}"
+satellite	2	276	★2중~4하	overjoy	0	0				{}
+satellite	3	233	★4중~5	insane	6	6	4	4	4.75	"{""3"":1,""4"":3,""5"":1,""6"":1}"
+satellite	3	233	★4중~5	overjoy	0	0				{}
+satellite	4	220	★6~7	insane	2	2	7	7	7	"{""7"":2}"
+satellite	4	220	★6~7	overjoy	0	0				{}
+satellite	5	183	★8~9	insane	4	4	9	9	9	"{""9"":4}"
+satellite	5	183	★8~9	overjoy	0	0				{}
+satellite	6	152	★10~11중	insane	1	1	10	10	10	"{""10"":1}"
+satellite	6	152	★10~11중	overjoy	0	0				{}
+satellite	7	151	★11상~13하	insane	1	1	11	11	11	"{""11"":1}"
+satellite	7	151	★11상~13하	overjoy	0	0				{}
+satellite	8	165	★13중~14	insane	1	1	13	13	13	"{""13"":1}"
+satellite	8	165	★13중~14	overjoy	0	0				{}
+satellite	9	151	★15~16하	insane	3	3	13.5	14	14.5	"{""13"":1,""14"":1,""15"":1}"
+satellite	9	151	★15~16하	overjoy	0	0				{}
+satellite	10	137	★16중~17하	insane	4	4	13.5	14.5	15.25	"{""12"":1,""14"":1,""15"":1,""16"":1}"
+satellite	10	137	★16중~17하	overjoy	0	0				{}
+satellite	11	180	★17중~18중	insane	2	2	17	17	17	"{""17"":2}"
+satellite	11	180	★17중~18중	overjoy	0	0				{}
+satellite	12	193	★18상~19중	insane	3	3	18.5	19	19.5	"{""18"":1,""19"":1,""20"":1}"
+satellite	12	193	★18상~19중	overjoy	0	0				{}
+stella	0	243	발광 ★19상~★20	insane	5	5	19	19	20	"{""19"":3,""20"":2}"
+stella	0	243	발광 ★19상~★20	overjoy	0	0				{}
+stella	1	313	★★1	insane	8	8	20.75	21	21	"{""20"":2,""21"":6}"
+stella	1	313	★★1	overjoy	2	2	1	1	1	"{""1"":2}"
+stella	2	293	★★2	insane	0	0				{}
+stella	2	293	★★2	overjoy	3	3	2	2	2	"{""2"":3}"
+stella	3	322	★★3	insane	1	1	22	22	22	"{""22"":1}"
+stella	3	322	★★3	overjoy	2	2	2.25	2.5	2.75	"{""2"":1,""3"":1}"
+stella	4	286	★★3 / ★★4	insane	0	0				{}
+stella	4	286	★★3 / ★★4	overjoy	2	2	4	4	4	"{""4"":2}"
+stella	5	270	★★4	insane	1	1	24	24	24	"{""24"":1}"
+stella	5	270	★★4	overjoy	6	6	4	4	4	"{""3"":1,""4"":5}"
+stella	6	186	★★5	insane	0	0				{}
+stella	6	186	★★5	overjoy	7	7	4	4	5	"{""4"":4,""5"":3}"
+stella	7	157	★★5	insane	0	0				{}
+stella	7	157	★★5	overjoy	1	1	5	5	5	"{""5"":1}"
+stella	8	141	★★5	insane	1	1	25	25	25	"{""25"":1}"
+stella	8	141	★★5	overjoy	4	4	5	5	5	"{""5"":4}"
+stella	9	107	★★5 / ★★6	insane	0	0				{}
+stella	9	107	★★5 / ★★6	overjoy	3	3	5	5	5.5	"{""5"":2,""6"":1}"
+stella	10	70	★★6	insane	0	0				{}
+stella	10	70	★★6	overjoy	0	0				{}
+stella	11	38	★★7	insane	0	0				{}
+stella	11	38	★★7	overjoy	1	1	6	6	6	"{""6"":1}"
+stella	12	21	★★7	insane	0	0				{}
+stella	12	21	★★7	overjoy	0	0				{}

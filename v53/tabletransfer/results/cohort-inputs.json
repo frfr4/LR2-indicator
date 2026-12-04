@@ -1,0 +1,19 @@
+{
+  "table_sha256": {
+    "satellite": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "stella": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6",
+    "insane": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "overjoy": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9"
+  },
+  "native": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+  "native_rows": 6420,
+  "split_sha256": "8923b842083cbe1b720606ddff0d006c87eab2faa5e63177c62eea57a465f611",
+  "dev_charts": 1568,
+  "dev_families": 1071,
+  "dev_public": [
+    744,
+    735
+  ],
+  "walkure_scope": "retained_historical_train",
+  "best_scope": "retained_historical_train"
+}

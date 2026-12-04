@@ -1,0 +1,364 @@
+{
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "frozen": "f83d0c7fa97260bc57fc199dee2920f44f0fbb29d97169228648bd5a837396dd",
+  "input_sha": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+  "native_code": "5f3ae39bd6a5dfda2ce9e343235bd50c215162f4575aaddc5e538215cb25e362",
+  "new_fits": 0,
+  "protected_charts": 0,
+  "replications": {
+    "confirm": {
+      "charts": 1568,
+      "gauges": {
+        "easy": {
+          "bands": {
+            "25to28": {
+              "model": {
+                "S": {
+                  "mae": 0.5642857142857143,
+                  "median": 0.37,
+                  "p90": 1.28,
+                  "strict": 7,
+                  "worst": 2.3
+                },
+                "candidate": {
+                  "mae": 0.7295238095238096,
+                  "median": 0.44,
+                  "p90": 1.61,
+                  "strict": 5,
+                  "worst": 3.18
+                },
+                "matched": {
+                  "mae": 0.55,
+                  "median": 0.33,
+                  "p90": 1.2,
+                  "strict": 5,
+                  "worst": 2.31
+                }
+              },
+              "n": 21
+            },
+            "above28": {
+              "model": {
+                "S": null,
+                "candidate": null,
+                "matched": null
+              },
+              "n": 0
+            },
+            "below25": {
+              "model": {
+                "S": {
+                  "mae": 0.972600276625173,
+                  "median": 0.66,
+                  "p90": 2.21,
+                  "strict": 193,
+                  "worst": 7.76
+                },
+                "candidate": {
+                  "mae": 0.9601936376210235,
+                  "median": 0.65,
+                  "p90": 2.198000000000001,
+                  "strict": 189,
+                  "worst": 7.3
+                },
+                "matched": {
+                  "mae": 0.9727247579529736,
+                  "median": 0.66,
+                  "p90": 2.198000000000001,
+                  "strict": 189,
+                  "worst": 7.74
+                }
+              },
+              "n": 723
+            }
+          },
+          "display_mismatches": {
+            "candidate": 0,
+            "matched": 0,
+            "teacher_komasan": 0,
+            "teacher_walkure2020": 0
+          },
+          "max_abs": {
+            "candidate": 3.552713678800501e-15,
+            "matched": 3.552713678800501e-15,
+            "teacher_komasan": 4.263256414560601e-14,
+            "teacher_walkure2020": 4.973799150320701e-14
+          },
+          "valid": 1568
+        },
+        "hard": {
+          "bands": {
+            "25to28": {
+              "model": {
+                "S": {
+                  "mae": 0.6077777777777778,
+                  "median": 0.37,
+                  "p90": 1.2149999999999999,
+                  "strict": 23,
+                  "worst": 6.74
+                },
+                "candidate": {
+                  "mae": 0.6122222222222222,
+                  "median": 0.37,
+                  "p90": 1.2709999999999997,
+                  "strict": 22,
+                  "worst": 6.79
+                },
+                "matched": {
+                  "mae": 0.6176388888888888,
+                  "median": 0.375,
+                  "p90": 1.257,
+                  "strict": 18,
+                  "worst": 6.8
+                }
+              },
+              "n": 72
+            },
+            "above28": {
+              "model": {
+                "S": {
+                  "mae": 0.13,
+                  "median": 0.13,
+                  "p90": 0.13,
+                  "strict": null,
+                  "worst": 0.13
+                },
+                "candidate": {
+                  "mae": 0.06,
+                  "median": 0.06,
+                  "p90": 0.06,
+                  "strict": null,
+                  "worst": 0.06
+                },
+                "matched": {
+                  "mae": 0.23,
+                  "median": 0.23,
+                  "p90": 0.23,
+                  "strict": null,
+                  "worst": 0.23
+                }
+              },
+              "n": 1
+            },
+            "below25": {
+              "model": {
+                "S": {
+                  "mae": 0.8610120845921451,
+                  "median": 0.6,
+                  "p90": 1.8879999999999995,
+                  "strict": 186,
+                  "worst": 7.31
+                },
+                "candidate": {
+                  "mae": 0.8557099697885197,
+                  "median": 0.59,
+                  "p90": 1.8779999999999994,
+                  "strict": 181,
+                  "worst": 7.29
+                },
+                "matched": {
+                  "mae": 0.8566616314199396,
+                  "median": 0.605,
+                  "p90": 1.87,
+                  "strict": 183,
+                  "worst": 7.31
+                }
+              },
+              "n": 662
+            }
+          },
+          "display_mismatches": {
+            "candidate": 0,
+            "matched": 0,
+            "teacher_komasan": 0,
+            "teacher_walkure2020": 0
+          },
+          "max_abs": {
+            "candidate": 7.105427357601002e-15,
+            "matched": 3.552713678800501e-15,
+            "teacher_komasan": 4.973799150320701e-14,
+            "teacher_walkure2020": 2.842170943040401e-14
+          },
+          "valid": 1568
+        }
+      }
+    },
+    "select": {
+      "charts": 1568,
+      "gauges": {
+        "easy": {
+          "bands": {
+            "25to28": {
+              "model": {
+                "S": {
+                  "mae": 0.6071428571428572,
+                  "median": 0.46,
+                  "p90": 1.92,
+                  "strict": 6,
+                  "worst": 2.02
+                },
+                "candidate": {
+                  "mae": 0.6395238095238095,
+                  "median": 0.44,
+                  "p90": 1.52,
+                  "strict": 6,
+                  "worst": 2.77
+                },
+                "matched": {
+                  "mae": 0.6242857142857144,
+                  "median": 0.45,
+                  "p90": 1.8,
+                  "strict": 3,
+                  "worst": 2.06
+                }
+              },
+              "n": 21
+            },
+            "above28": {
+              "model": {
+                "S": null,
+                "candidate": null,
+                "matched": null
+              },
+              "n": 0
+            },
+            "below25": {
+              "model": {
+                "S": {
+                  "mae": 0.9761964038727524,
+                  "median": 0.64,
+                  "p90": 2.2260000000000013,
+                  "strict": 199,
+                  "worst": 11.22
+                },
+                "candidate": {
+                  "mae": 0.9670124481327801,
+                  "median": 0.65,
+                  "p90": 2.1880000000000006,
+                  "strict": 188,
+                  "worst": 10.79
+                },
+                "matched": {
+                  "mae": 0.9762378976486861,
+                  "median": 0.64,
+                  "p90": 2.25,
+                  "strict": 192,
+                  "worst": 11.21
+                }
+              },
+              "n": 723
+            }
+          },
+          "display_mismatches": {
+            "candidate": 0,
+            "matched": 0,
+            "teacher_komasan": 0,
+            "teacher_walkure2020": 0
+          },
+          "max_abs": {
+            "candidate": 7.105427357601002e-15,
+            "matched": 3.552713678800501e-15,
+            "teacher_komasan": 4.263256414560601e-14,
+            "teacher_walkure2020": 5.684341886080802e-14
+          },
+          "valid": 1568
+        },
+        "hard": {
+          "bands": {
+            "25to28": {
+              "model": {
+                "S": {
+                  "mae": 0.6227777777777779,
+                  "median": 0.355,
+                  "p90": 1.0,
+                  "strict": 19,
+                  "worst": 8.51
+                },
+                "candidate": {
+                  "mae": 0.63875,
+                  "median": 0.35,
+                  "p90": 1.142,
+                  "strict": 19,
+                  "worst": 8.56
+                },
+                "matched": {
+                  "mae": 0.6277777777777778,
+                  "median": 0.36,
+                  "p90": 1.059,
+                  "strict": 24,
+                  "worst": 8.54
+                }
+              },
+              "n": 72
+            },
+            "above28": {
+              "model": {
+                "S": {
+                  "mae": 0.4,
+                  "median": 0.4,
+                  "p90": 0.4,
+                  "strict": null,
+                  "worst": 0.4
+                },
+                "candidate": {
+                  "mae": 0.02,
+                  "median": 0.02,
+                  "p90": 0.02,
+                  "strict": null,
+                  "worst": 0.02
+                },
+                "matched": {
+                  "mae": 0.47,
+                  "median": 0.47,
+                  "p90": 0.47,
+                  "strict": null,
+                  "worst": 0.47
+                }
+              },
+              "n": 1
+            },
+            "below25": {
+              "model": {
+                "S": {
+                  "mae": 0.8772054380664653,
+                  "median": 0.615,
+                  "p90": 1.9,
+                  "strict": 179,
+                  "worst": 7.29
+                },
+                "candidate": {
+                  "mae": 0.8748489425981875,
+                  "median": 0.61,
+                  "p90": 1.9089999999999996,
+                  "strict": 184,
+                  "worst": 7.21
+                },
+                "matched": {
+                  "mae": 0.8746525679758308,
+                  "median": 0.615,
+                  "p90": 1.9169999999999991,
+                  "strict": 185,
+                  "worst": 7.27
+                }
+              },
+              "n": 662
+            }
+          },
+          "display_mismatches": {
+            "candidate": 0,
+            "matched": 0,
+            "teacher_komasan": 0,
+            "teacher_walkure2020": 0
+          },
+          "max_abs": {
+            "candidate": 7.105427357601002e-15,
+            "matched": 3.552713678800501e-15,
+            "teacher_komasan": 2.842170943040401e-14,
+            "teacher_walkure2020": 2.842170943040401e-14
+          },
+          "valid": 1568
+        }
+      }
+    }
+  }
+}

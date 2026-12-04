@@ -1,0 +1,21 @@
+level	source	gauge	table_charts	known	at_or_below_25_5	min	max	walkure_entry_md5_anywhere	low_with_walkure_entry_anywhere	low_with_public_value_dev	low_public_confirmed_dev
+11	walkure_dev	easy	38	0	0			1	0	0	0
+11	walkure_dev	hard	38	0	0			1	0	0	0
+11	S_catalog_timed	easy	38	32	0	25.56000	27.02000	1	0	0	0
+11	S_catalog_timed	hard	38	32	0	26.19000	28.53000	1	0	0	0
+11	S_catalog_legacy_only	easy	38	2	2	24.31000	24.83000	1	0	0	0
+11	S_catalog_legacy_only	hard	38	2	1	25.23000	26.33000	1	0	0	0
+11	S_native	easy	38	38	2	25.36310	27.01627	1	0	0	0
+11	S_native	hard	38	38	0	26.19426	28.52637	1	0	0	0
+11	S_native_new_to_catalog	easy	38	4	0	25.63067	26.62732	1	0	0	0
+11	S_native_new_to_catalog	hard	38	4	0	26.74201	27.91982	1	0	0	0
+12	walkure_dev	easy	21	0	0			0	0	0	0
+12	walkure_dev	hard	21	0	0			0	0	0	0
+12	S_catalog_timed	easy	21	21	0	25.69000	27.48000	0	0	0	0
+12	S_catalog_timed	hard	21	21	0	27.12000	29.11000	0	0	0	0
+12	S_catalog_legacy_only	easy	21	0	0			0	0	0	0
+12	S_catalog_legacy_only	hard	21	0	0			0	0	0	0
+12	S_native	easy	21	21	0	25.68978	27.47731	0	0	0	0
+12	S_native	hard	21	21	0	27.11801	29.11503	0	0	0	0
+12	S_native_new_to_catalog	easy	21	0	0			0	0	0	0
+12	S_native_new_to_catalog	hard	21	0	0			0	0	0	0

@@ -1,0 +1,62 @@
+{
+  "confirm": {
+    "komasan": {
+      "easy": {
+        "charts": 732,
+        "correlation": 0.10695886291843594,
+        "mean_abs_change": 0.4203469530026976,
+        "raw_error_reduced": 312
+      },
+      "hard": {
+        "charts": 723,
+        "correlation": -0.011738872749985274,
+        "mean_abs_change": 0.5724619876334721,
+        "raw_error_reduced": 255
+      }
+    },
+    "walkure2020": {
+      "easy": {
+        "charts": 732,
+        "correlation": 0.006261228466295482,
+        "mean_abs_change": 0.5471632746093773,
+        "raw_error_reduced": 286
+      },
+      "hard": {
+        "charts": 723,
+        "correlation": -0.0034550157196545418,
+        "mean_abs_change": 0.8622215600297636,
+        "raw_error_reduced": 217
+      }
+    }
+  },
+  "select": {
+    "komasan": {
+      "easy": {
+        "charts": 732,
+        "correlation": 0.10564236707300322,
+        "mean_abs_change": 0.400549213066054,
+        "raw_error_reduced": 310
+      },
+      "hard": {
+        "charts": 723,
+        "correlation": -0.016956612474132153,
+        "mean_abs_change": 0.5478162358662001,
+        "raw_error_reduced": 260
+      }
+    },
+    "walkure2020": {
+      "easy": {
+        "charts": 732,
+        "correlation": 0.009706571901666527,
+        "mean_abs_change": 0.5462717831420694,
+        "raw_error_reduced": 286
+      },
+      "hard": {
+        "charts": 723,
+        "correlation": 0.008906089539714284,
+        "mean_abs_change": 0.858526063606113,
+        "raw_error_reduced": 236
+      }
+    }
+  }
+}

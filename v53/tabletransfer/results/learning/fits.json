@@ -1,0 +1,605 @@
+[
+  {
+    "anchors": 585,
+    "families": 1775,
+    "fold": 0,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.20011317667813786,
+          "insane": 0.20009860114859276,
+          "overjoy": 0.19944731149449726,
+          "satellite": 0.20018058619889115,
+          "stella": 0.20016032447988094
+        },
+        "per_table_unique": {
+          "cross_founding": 16639,
+          "insane": 3420,
+          "overjoy": 1253,
+          "satellite": 9560,
+          "stella": 8872
+        },
+        "repeated_pairs": 18,
+        "table_pair_memberships": 39744,
+        "unique_pairs": 39726
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.24997899142792598,
+          "overjoy": 0.24986482070518776,
+          "satellite": 0.25007809393344066,
+          "stella": 0.25007809393344566
+        },
+        "per_table_unique": {
+          "insane": 3420,
+          "overjoy": 1253,
+          "satellite": 9560,
+          "stella": 8872
+        },
+        "repeated_pairs": 2,
+        "table_pair_memberships": 23105,
+        "unique_pairs": 23103
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.499999999999995,
+          "stella": 0.500000000000005
+        },
+        "per_table_unique": {
+          "satellite": 9560,
+          "stella": 8872
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 18432,
+        "unique_pairs": 18432
+      }
+    },
+    "iterations": {
+      "absolute": 85,
+      "four_plus_guide": 68,
+      "four_tables": 68,
+      "two_tables": 70
+    },
+    "partition": 0,
+    "training_charts": 3281
+  },
+  {
+    "anchors": 564,
+    "families": 1732,
+    "fold": 1,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.20014710370203523,
+          "insane": 0.20017238094758993,
+          "overjoy": 0.19915749966145704,
+          "satellite": 0.20026015486495025,
+          "stella": 0.20026286082396758
+        },
+        "per_table_unique": {
+          "cross_founding": 16047,
+          "insane": 3262,
+          "overjoy": 1177,
+          "satellite": 9303,
+          "stella": 8524
+        },
+        "repeated_pairs": 21,
+        "table_pair_memberships": 38313,
+        "unique_pairs": 38292
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.2500077986548267,
+          "overjoy": 0.2498695572367067,
+          "satellite": 0.2500613220542368,
+          "stella": 0.2500613220542299
+        },
+        "per_table_unique": {
+          "insane": 3262,
+          "overjoy": 1177,
+          "satellite": 9303,
+          "stella": 8524
+        },
+        "repeated_pairs": 2,
+        "table_pair_memberships": 22266,
+        "unique_pairs": 22264
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.500000000000007,
+          "stella": 0.49999999999999306
+        },
+        "per_table_unique": {
+          "satellite": 9303,
+          "stella": 8524
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 17827,
+        "unique_pairs": 17827
+      }
+    },
+    "iterations": {
+      "absolute": 90,
+      "four_plus_guide": 69,
+      "four_tables": 67,
+      "two_tables": 74
+    },
+    "partition": 0,
+    "training_charts": 3165
+  },
+  {
+    "anchors": 527,
+    "families": 1775,
+    "fold": 2,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.2001683621307282,
+          "insane": 0.20009845363658366,
+          "overjoy": 0.19929960375305283,
+          "satellite": 0.20022188309472957,
+          "stella": 0.20021169738490574
+        },
+        "per_table_unique": {
+          "cross_founding": 16078,
+          "insane": 3005,
+          "overjoy": 1104,
+          "satellite": 9484,
+          "stella": 8786
+        },
+        "repeated_pairs": 18,
+        "table_pair_memberships": 38457,
+        "unique_pairs": 38439
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.2500185858598752,
+          "overjoy": 0.24981793851237472,
+          "satellite": 0.2500817378138841,
+          "stella": 0.2500817378138659
+        },
+        "per_table_unique": {
+          "insane": 3005,
+          "overjoy": 1104,
+          "satellite": 9484,
+          "stella": 8786
+        },
+        "repeated_pairs": 2,
+        "table_pair_memberships": 22379,
+        "unique_pairs": 22377
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.5000000000000182,
+          "stella": 0.4999999999999818
+        },
+        "per_table_unique": {
+          "satellite": 9484,
+          "stella": 8786
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 18270,
+        "unique_pairs": 18270
+      }
+    },
+    "iterations": {
+      "absolute": 90,
+      "four_plus_guide": 70,
+      "four_tables": 73,
+      "two_tables": 69
+    },
+    "partition": 0,
+    "training_charts": 3204
+  },
+  {
+    "anchors": 556,
+    "families": 1777,
+    "fold": 3,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 1,
+        "per_table_effective_weight": {
+          "cross_founding": 0.2002328021835334,
+          "insane": 0.2002533133496605,
+          "overjoy": 0.1987759907097556,
+          "satellite": 0.20036675353756994,
+          "stella": 0.20037114021948055
+        },
+        "per_table_unique": {
+          "cross_founding": 16550,
+          "insane": 3182,
+          "overjoy": 1275,
+          "satellite": 9668,
+          "stella": 8740
+        },
+        "repeated_pairs": 28,
+        "table_pair_memberships": 39415,
+        "unique_pairs": 39387
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.25000518397645843,
+          "overjoy": 0.24993941426281774,
+          "satellite": 0.25002770088036574,
+          "stella": 0.2500277008803581
+        },
+        "per_table_unique": {
+          "insane": 3182,
+          "overjoy": 1275,
+          "satellite": 9668,
+          "stella": 8740
+        },
+        "repeated_pairs": 1,
+        "table_pair_memberships": 22865,
+        "unique_pairs": 22864
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.5000000000000077,
+          "stella": 0.4999999999999923
+        },
+        "per_table_unique": {
+          "satellite": 9668,
+          "stella": 8740
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 18408,
+        "unique_pairs": 18408
+      }
+    },
+    "iterations": {
+      "absolute": 93,
+      "four_plus_guide": 72,
+      "four_tables": 76,
+      "two_tables": 71
+    },
+    "partition": 0,
+    "training_charts": 3262
+  },
+  {
+    "anchors": 571,
+    "families": 1763,
+    "fold": 0,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.20026112208329924,
+          "insane": 0.20010572063590232,
+          "overjoy": 0.1989564248476303,
+          "satellite": 0.20032762373389726,
+          "stella": 0.20034910869927094
+        },
+        "per_table_unique": {
+          "cross_founding": 16308,
+          "insane": 3289,
+          "overjoy": 1187,
+          "satellite": 9583,
+          "stella": 8764
+        },
+        "repeated_pairs": 24,
+        "table_pair_memberships": 39131,
+        "unique_pairs": 39107
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.25002251600450554,
+          "overjoy": 0.24968616555630085,
+          "satellite": 0.25015426860384526,
+          "stella": 0.25013704983534835
+        },
+        "per_table_unique": {
+          "insane": 3289,
+          "overjoy": 1187,
+          "satellite": 9583,
+          "stella": 8764
+        },
+        "repeated_pairs": 3,
+        "table_pair_memberships": 22823,
+        "unique_pairs": 22820
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.5000000000000082,
+          "stella": 0.4999999999999918
+        },
+        "per_table_unique": {
+          "satellite": 9583,
+          "stella": 8764
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 18347,
+        "unique_pairs": 18347
+      }
+    },
+    "iterations": {
+      "absolute": 80,
+      "four_plus_guide": 75,
+      "four_tables": 69,
+      "two_tables": 71
+    },
+    "partition": 1,
+    "training_charts": 3239
+  },
+  {
+    "anchors": 560,
+    "families": 1778,
+    "fold": 1,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.20021936883937086,
+          "insane": 0.20002537590847755,
+          "overjoy": 0.1991199100444553,
+          "satellite": 0.2003257180750468,
+          "stella": 0.2003096271326494
+        },
+        "per_table_unique": {
+          "cross_founding": 16154,
+          "insane": 3277,
+          "overjoy": 1181,
+          "satellite": 9468,
+          "stella": 8654
+        },
+        "repeated_pairs": 19,
+        "table_pair_memberships": 38734,
+        "unique_pairs": 38715
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.24999235129896216,
+          "overjoy": 0.2496980732156686,
+          "satellite": 0.2501634069339367,
+          "stella": 0.2501461685514326
+        },
+        "per_table_unique": {
+          "insane": 3277,
+          "overjoy": 1181,
+          "satellite": 9468,
+          "stella": 8654
+        },
+        "repeated_pairs": 4,
+        "table_pair_memberships": 22580,
+        "unique_pairs": 22576
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.49999999999999756,
+          "stella": 0.5000000000000024
+        },
+        "per_table_unique": {
+          "satellite": 9468,
+          "stella": 8654
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 18122,
+        "unique_pairs": 18122
+      }
+    },
+    "iterations": {
+      "absolute": 87,
+      "four_plus_guide": 67,
+      "four_tables": 69,
+      "two_tables": 80
+    },
+    "partition": 1,
+    "training_charts": 3219
+  },
+  {
+    "anchors": 536,
+    "families": 1754,
+    "fold": 2,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.20021435643339813,
+          "insane": 0.2001162806754056,
+          "overjoy": 0.19904713064802612,
+          "satellite": 0.2003131742229346,
+          "stella": 0.20030905802023552
+        },
+        "per_table_unique": {
+          "cross_founding": 16364,
+          "insane": 3077,
+          "overjoy": 1259,
+          "satellite": 9324,
+          "stella": 8809
+        },
+        "repeated_pairs": 24,
+        "table_pair_memberships": 38833,
+        "unique_pairs": 38809
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.24997652006838716,
+          "overjoy": 0.24987123700200023,
+          "satellite": 0.250076121464803,
+          "stella": 0.2500761214648095
+        },
+        "per_table_unique": {
+          "insane": 3077,
+          "overjoy": 1259,
+          "satellite": 9324,
+          "stella": 8809
+        },
+        "repeated_pairs": 2,
+        "table_pair_memberships": 22469,
+        "unique_pairs": 22467
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.4999999999999935,
+          "stella": 0.5000000000000066
+        },
+        "per_table_unique": {
+          "satellite": 9324,
+          "stella": 8809
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 18133,
+        "unique_pairs": 18133
+      }
+    },
+    "iterations": {
+      "absolute": 94,
+      "four_plus_guide": 74,
+      "four_tables": 69,
+      "two_tables": 67
+    },
+    "partition": 1,
+    "training_charts": 3204
+  },
+  {
+    "anchors": 565,
+    "families": 1764,
+    "fold": 3,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.20021929687360215,
+          "insane": 0.20022108442982361,
+          "overjoy": 0.1989941180066541,
+          "satellite": 0.20027408921957437,
+          "stella": 0.20029141147034582
+        },
+        "per_table_unique": {
+          "cross_founding": 16491,
+          "insane": 3224,
+          "overjoy": 1139,
+          "satellite": 9613,
+          "stella": 8723
+        },
+        "repeated_pairs": 15,
+        "table_pair_memberships": 39190,
+        "unique_pairs": 39175
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.2499921210920731,
+          "overjoy": 0.2499358431782271,
+          "satellite": 0.2500360178648765,
+          "stella": 0.2500360178648233
+        },
+        "per_table_unique": {
+          "insane": 3224,
+          "overjoy": 1139,
+          "satellite": 9613,
+          "stella": 8723
+        },
+        "repeated_pairs": 1,
+        "table_pair_memberships": 22699,
+        "unique_pairs": 22698
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.5000000000000532,
+          "stella": 0.4999999999999468
+        },
+        "per_table_unique": {
+          "satellite": 9613,
+          "stella": 8723
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 18336,
+        "unique_pairs": 18336
+      }
+    },
+    "iterations": {
+      "absolute": 73,
+      "four_plus_guide": 72,
+      "four_tables": 74,
+      "two_tables": 71
+    },
+    "partition": 1,
+    "training_charts": 3250
+  },
+  {
+    "anchors": 744,
+    "families": 2353,
+    "fold": -1,
+    "graphs": {
+      "four_plus_guide": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "cross_founding": 0.2001309409545309,
+          "insane": 0.20010783047293215,
+          "overjoy": 0.19931990024235222,
+          "satellite": 0.2002133691552115,
+          "stella": 0.20022795917497324
+        },
+        "per_table_unique": {
+          "cross_founding": 22066,
+          "insane": 4354,
+          "overjoy": 1638,
+          "satellite": 12705,
+          "stella": 11697
+        },
+        "repeated_pairs": 25,
+        "table_pair_memberships": 52460,
+        "unique_pairs": 52435
+      },
+      "four_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "insane": 0.24999999999999944,
+          "overjoy": 0.24999999999997752,
+          "satellite": 0.24999999999998312,
+          "stella": 0.25000000000003997
+        },
+        "per_table_unique": {
+          "insane": 4354,
+          "overjoy": 1638,
+          "satellite": 12705,
+          "stella": 11697
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 30394,
+        "unique_pairs": 30394
+      },
+      "two_tables": {
+        "opposed_pairs": 0,
+        "per_table_effective_weight": {
+          "satellite": 0.49999999999994316,
+          "stella": 0.5000000000000568
+        },
+        "per_table_unique": {
+          "satellite": 12705,
+          "stella": 11697
+        },
+        "repeated_pairs": 0,
+        "table_pair_memberships": 24402,
+        "unique_pairs": 24402
+      }
+    },
+    "iterations": {
+      "absolute": 85,
+      "four_plus_guide": 71,
+      "four_tables": 68,
+      "two_tables": 67
+    },
+    "partition": -1,
+    "training_charts": 4304
+  }
+]

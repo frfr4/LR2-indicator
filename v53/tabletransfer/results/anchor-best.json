@@ -1,0 +1,487 @@
+{
+  "ability_fits": 16,
+  "charts": 1568,
+  "families": 1071,
+  "identity": "c7b62a33bb9d04886bfc8a1a1435c6d475875c5d122b25e5ef0518b7b2e25248",
+  "minimum_anchor_history": 8,
+  "parameter_searches": 0,
+  "partitions": {
+    "confirm": {
+      "easy": {
+        "by_scope": {
+          "public_chart_slope": {
+            "candidate_minus_s_chart_ci95": [
+              -0.00044756511588952397,
+              5.217337199917267e-06
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.00041058775459957794,
+              -7.374330782471509e-05
+            ],
+            "chart_brier": {
+              "S": 0.10065489735413204,
+              "candidate": 0.10043910297655459,
+              "matched": 0.10066017676210695
+            },
+            "charts": 744,
+            "families": 534,
+            "observed_pass": 0.8043544147951334,
+            "players": 32712,
+            "record_brier": {
+              "S": 0.0842550810725,
+              "candidate": 0.08400673852811048,
+              "matched": 0.08418281057952054
+            },
+            "records": 4665426
+          },
+          "public_common": {
+            "candidate_minus_s_chart_ci95": [
+              -0.0004773008790965302,
+              0.00010502892626951143
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.00039784087183794776,
+              -5.585219457812989e-05
+            ],
+            "chart_brier": {
+              "S": 0.10362933749018473,
+              "candidate": 0.10345274158188258,
+              "matched": 0.10367355292702167
+            },
+            "charts": 744,
+            "families": 534,
+            "observed_pass": 0.8043544147951334,
+            "players": 32712,
+            "record_brier": {
+              "S": 0.0853256091214835,
+              "candidate": 0.08509099375788089,
+              "matched": 0.08526107830585046
+            },
+            "records": 4665426
+          },
+          "unpublished_common": {
+            "candidate_minus_s_chart_ci95": [
+              -0.0005457719397024063,
+              0.0009586511369052066
+            ],
+            "candidate_minus_s_record_ci95": [
+              -4.1898179219362655e-05,
+              0.0004208115857022304
+            ],
+            "chart_brier": {
+              "S": 0.16941913303983616,
+              "candidate": 0.16965303215859356,
+              "matched": 0.1694871505790714
+            },
+            "charts": 823,
+            "families": 674,
+            "observed_pass": 0.752496883478771,
+            "players": 12233,
+            "record_brier": {
+              "S": 0.14072820056933455,
+              "candidate": 0.14090332690176982,
+              "matched": 0.14067054917660482
+            },
+            "records": 272740
+          }
+        },
+        "folds": [
+          {
+            "anchor_families": 401,
+            "anchor_records": 3581217,
+            "anchors": 561,
+            "common_slope": 3.388383,
+            "eligible_before_history": 1252841,
+            "poison": false,
+            "users_eligible": 30881
+          },
+          {
+            "anchor_families": 406,
+            "anchor_records": 3630852,
+            "anchors": 569,
+            "common_slope": 3.358015,
+            "eligible_before_history": 1208546,
+            "poison": false,
+            "users_eligible": 31954
+          },
+          {
+            "anchor_families": 386,
+            "anchor_records": 3462280,
+            "anchors": 535,
+            "common_slope": 3.33151,
+            "eligible_before_history": 1381779,
+            "poison": false,
+            "users_eligible": 31856
+          },
+          {
+            "anchor_families": 409,
+            "anchor_records": 3631556,
+            "anchors": 567,
+            "common_slope": 3.307981,
+            "eligible_before_history": 1204356,
+            "poison": false,
+            "users_eligible": 31818
+          }
+        ]
+      },
+      "hard": {
+        "by_scope": {
+          "public_chart_slope": {
+            "candidate_minus_s_chart_ci95": [
+              -5.663317727285993e-05,
+              0.0002252055706094848
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.00013382021446280693,
+              1.5562216654054798e-05
+            ],
+            "chart_brier": {
+              "S": 0.08290983576985204,
+              "candidate": 0.08299428317283453,
+              "matched": 0.08302418138760893
+            },
+            "charts": 735,
+            "families": 531,
+            "observed_pass": 0.5995205298769472,
+            "players": 32681,
+            "record_brier": {
+              "S": 0.0789096089651229,
+              "candidate": 0.07885140095958425,
+              "matched": 0.07887204891933308
+            },
+            "records": 4658893
+          },
+          "public_common": {
+            "candidate_minus_s_chart_ci95": [
+              -6.189327511885534e-05,
+              0.0002515665489685865
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.00013604727265303706,
+              2.1225062024355007e-05
+            ],
+            "chart_brier": {
+              "S": 0.08432956095473035,
+              "candidate": 0.08442161051400549,
+              "matched": 0.08441238875291944
+            },
+            "charts": 735,
+            "families": 531,
+            "observed_pass": 0.5995205298769472,
+            "players": 32681,
+            "record_brier": {
+              "S": 0.080079453657285,
+              "candidate": 0.08002268777299694,
+              "matched": 0.08003822207706737
+            },
+            "records": 4658893
+          },
+          "unpublished_common": {
+            "candidate_minus_s_chart_ci95": [
+              0.000213530620324651,
+              0.0007043744496245781
+            ],
+            "candidate_minus_s_record_ci95": [
+              0.0002561321598277821,
+              0.0007253813129884899
+            ],
+            "chart_brier": {
+              "S": 0.12227458549126166,
+              "candidate": 0.12273303871883263,
+              "matched": 0.12323930530977045
+            },
+            "charts": 832,
+            "families": 683,
+            "observed_pass": 0.47281848629807866,
+            "players": 13101,
+            "record_brier": {
+              "S": 0.11951665634051299,
+              "candidate": 0.12001398767357474,
+              "matched": 0.12028472011211365
+            },
+            "records": 278866
+          }
+        },
+        "folds": [
+          {
+            "anchor_families": 398,
+            "anchor_records": 3576381,
+            "anchors": 554,
+            "common_slope": 3.398238,
+            "eligible_before_history": 1252841,
+            "poison": false,
+            "users_eligible": 30850
+          },
+          {
+            "anchor_families": 403,
+            "anchor_records": 3624708,
+            "anchors": 561,
+            "common_slope": 3.372526,
+            "eligible_before_history": 1208546,
+            "poison": false,
+            "users_eligible": 31908
+          },
+          {
+            "anchor_families": 383,
+            "anchor_records": 3455384,
+            "anchors": 526,
+            "common_slope": 3.3479475,
+            "eligible_before_history": 1381779,
+            "poison": false,
+            "users_eligible": 31812
+          },
+          {
+            "anchor_families": 409,
+            "anchor_records": 3628744,
+            "anchors": 564,
+            "common_slope": 3.310187,
+            "eligible_before_history": 1204356,
+            "poison": false,
+            "users_eligible": 31802
+          }
+        ]
+      }
+    },
+    "select": {
+      "easy": {
+        "by_scope": {
+          "public_chart_slope": {
+            "candidate_minus_s_chart_ci95": [
+              -0.0005101387493034399,
+              7.284154787794268e-05
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.0003971606468503346,
+              -0.00011467884303992887
+            ],
+            "chart_brier": {
+              "S": 0.10056508171401951,
+              "candidate": 0.1003545008143304,
+              "matched": 0.10061439727039619
+            },
+            "charts": 744,
+            "families": 534,
+            "observed_pass": 0.80429428958969,
+            "players": 32697,
+            "record_brier": {
+              "S": 0.08401908644669237,
+              "candidate": 0.08376495780891757,
+              "matched": 0.08394140311132227
+            },
+            "records": 4666057
+          },
+          "public_common": {
+            "candidate_minus_s_chart_ci95": [
+              -0.0005590711579329387,
+              0.00021285667436890608
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.0003980006551602215,
+              -0.00010012665061623978
+            ],
+            "chart_brier": {
+              "S": 0.10355618288818819,
+              "candidate": 0.10340250519157682,
+              "matched": 0.1036765204624178
+            },
+            "charts": 744,
+            "families": 534,
+            "observed_pass": 0.80429428958969,
+            "players": 32697,
+            "record_brier": {
+              "S": 0.08512483846012332,
+              "candidate": 0.08487744789201696,
+              "matched": 0.08505346452032445
+            },
+            "records": 4666057
+          },
+          "unpublished_common": {
+            "candidate_minus_s_chart_ci95": [
+              -0.00043194229754950537,
+              0.0007571499892415233
+            ],
+            "candidate_minus_s_record_ci95": [
+              -9.933026969564699e-05,
+              0.00031619882967530584
+            ],
+            "chart_brier": {
+              "S": 0.1698528662967351,
+              "candidate": 0.17002264908059225,
+              "matched": 0.1701851237831518
+            },
+            "charts": 823,
+            "families": 674,
+            "observed_pass": 0.7525148249065765,
+            "players": 12235,
+            "record_brier": {
+              "S": 0.14091784476730826,
+              "candidate": 0.14102337886192298,
+              "matched": 0.1409038542424778
+            },
+            "records": 272683
+          }
+        },
+        "folds": [
+          {
+            "anchor_families": 393,
+            "anchor_records": 3559022,
+            "anchors": 554,
+            "common_slope": 3.3049665,
+            "eligible_before_history": 1273648,
+            "poison": true,
+            "users_eligible": 31353
+          },
+          {
+            "anchor_families": 407,
+            "anchor_records": 3666775,
+            "anchors": 558,
+            "common_slope": 3.4088485000000004,
+            "eligible_before_history": 1173374,
+            "poison": false,
+            "users_eligible": 31930
+          },
+          {
+            "anchor_families": 408,
+            "anchor_records": 3568273,
+            "anchors": 566,
+            "common_slope": 3.3731765,
+            "eligible_before_history": 1257400,
+            "poison": false,
+            "users_eligible": 31881
+          },
+          {
+            "anchor_families": 394,
+            "anchor_records": 3511835,
+            "anchors": 554,
+            "common_slope": 3.310187,
+            "eligible_before_history": 1343100,
+            "poison": false,
+            "users_eligible": 31336
+          }
+        ]
+      },
+      "hard": {
+        "by_scope": {
+          "public_chart_slope": {
+            "candidate_minus_s_chart_ci95": [
+              -0.00015247889532702479,
+              0.000226134176077486
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.0001731899272334966,
+              7.738431476358315e-05
+            ],
+            "chart_brier": {
+              "S": 0.08305427185136287,
+              "candidate": 0.08309177790995367,
+              "matched": 0.08311418357623661
+            },
+            "charts": 735,
+            "families": 531,
+            "observed_pass": 0.5994189591354908,
+            "players": 32654,
+            "record_brier": {
+              "S": 0.07911094512416801,
+              "candidate": 0.07906027093853461,
+              "matched": 0.07907022269137025
+            },
+            "records": 4659569
+          },
+          "public_common": {
+            "candidate_minus_s_chart_ci95": [
+              -0.0001383854505237423,
+              0.00029361094287400557
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.00017010532822905655,
+              9.021598250036777e-05
+            ],
+            "chart_brier": {
+              "S": 0.0845377613577715,
+              "candidate": 0.08461750553363452,
+              "matched": 0.08457392353750683
+            },
+            "charts": 735,
+            "families": 531,
+            "observed_pass": 0.5994189591354908,
+            "players": 32654,
+            "record_brier": {
+              "S": 0.08026387257234166,
+              "candidate": 0.08022050106475286,
+              "matched": 0.08021975773928243
+            },
+            "records": 4659569
+          },
+          "unpublished_common": {
+            "candidate_minus_s_chart_ci95": [
+              -0.00010060958592227385,
+              0.0005021246315044792
+            ],
+            "candidate_minus_s_record_ci95": [
+              -0.00019050218073880104,
+              0.0006330084920730066
+            ],
+            "chart_brier": {
+              "S": 0.12192003725096213,
+              "candidate": 0.12212340793661357,
+              "matched": 0.12275603480615227
+            },
+            "charts": 832,
+            "families": 683,
+            "observed_pass": 0.47289115573059015,
+            "players": 13093,
+            "record_brier": {
+              "S": 0.11957576072072762,
+              "candidate": 0.11986459554073796,
+              "matched": 0.12018106887063125
+            },
+            "records": 278802
+          }
+        },
+        "folds": [
+          {
+            "anchor_families": 391,
+            "anchor_records": 3555045,
+            "anchors": 548,
+            "common_slope": 3.316183,
+            "eligible_before_history": 1273648,
+            "poison": true,
+            "users_eligible": 31325
+          },
+          {
+            "anchor_families": 404,
+            "anchor_records": 3660821,
+            "anchors": 551,
+            "common_slope": 3.438727,
+            "eligible_before_history": 1173374,
+            "poison": false,
+            "users_eligible": 31890
+          },
+          {
+            "anchor_families": 405,
+            "anchor_records": 3563124,
+            "anchors": 559,
+            "common_slope": 3.387831,
+            "eligible_before_history": 1257400,
+            "poison": false,
+            "users_eligible": 31847
+          },
+          {
+            "anchor_families": 393,
+            "anchor_records": 3506227,
+            "anchors": 547,
+            "common_slope": 3.320144,
+            "eligible_before_history": 1343100,
+            "poison": false,
+            "users_eligible": 31293
+          }
+        ]
+      }
+    }
+  },
+  "probability": "expit(slope * (ability - latent(predicted_star)))",
+  "protected_charts_used": 0,
+  "raw_development_best_records": 5047522,
+  "replications": 2,
+  "source_candidate": "f83d0c7fa97260bc57fc199dee2920f44f0fbb29d97169228648bd5a837396dd"
+}

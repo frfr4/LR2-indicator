@@ -1,0 +1,33 @@
+role	prediction	table	charts	different_family_pairs	accuracy	family_order_accuracy	ties	adjacent_pairs	adjacent_family_accuracy
+new_holdout	matched_easy	satellite	16	110	0.9545454545454546	0.9585492227979274	0	21	0.7948717948717948
+new_holdout	matched_easy	stella	15	94	0.9042553191489362	0.9042553191489362	0	16	0.4375
+new_holdout	matched_easy	insane	0	0			0	0	
+new_holdout	matched_easy	overjoy	0	0			0	0	
+new_holdout	two_easy	satellite	16	110	0.9545454545454546	0.9585492227979274	0	21	0.7948717948717948
+new_holdout	two_easy	stella	15	94	0.925531914893617	0.925531914893617	0	16	0.5625
+new_holdout	two_easy	insane	0	0			0	0	
+new_holdout	two_easy	overjoy	0	0			0	0	
+new_holdout	four_easy	satellite	16	110	0.9545454545454546	0.9585492227979274	0	21	0.7948717948717948
+new_holdout	four_easy	stella	15	94	0.925531914893617	0.925531914893617	0	16	0.5625
+new_holdout	four_easy	insane	0	0			0	0	
+new_holdout	four_easy	overjoy	0	0			0	0	
+new_holdout	guide_easy	satellite	16	110	0.9545454545454546	0.9585492227979274	0	21	0.7948717948717948
+new_holdout	guide_easy	stella	15	94	0.925531914893617	0.925531914893617	0	16	0.5625
+new_holdout	guide_easy	insane	0	0			0	0	
+new_holdout	guide_easy	overjoy	0	0			0	0	
+new_holdout	s_easy	satellite	16	110	0.9727272727272728	0.9740932642487045	0	21	0.8717948717948718
+new_holdout	s_easy	stella	15	94	0.9574468085106383	0.9574468085106383	0	16	0.75
+new_holdout	s_easy	insane	0	0			0	0	
+new_holdout	s_easy	overjoy	0	0			0	0	
+new_holdout	candidate_two_easy	satellite	16	110	0.9727272727272728	0.9689119170984454	0	21	0.8461538461538461
+new_holdout	candidate_two_easy	stella	15	94	0.9574468085106383	0.9574468085106383	0	16	0.875
+new_holdout	candidate_two_easy	insane	0	0			0	0	
+new_holdout	candidate_two_easy	overjoy	0	0			0	0	
+new_holdout	candidate_four_easy	satellite	16	110	0.9636363636363636	0.9585492227979274	0	21	0.7948717948717948
+new_holdout	candidate_four_easy	stella	15	94	0.9680851063829787	0.9680851063829787	0	16	0.9375
+new_holdout	candidate_four_easy	insane	0	0			0	0	
+new_holdout	candidate_four_easy	overjoy	0	0			0	0	
+new_holdout	candidate_guide_easy	satellite	16	110	0.9636363636363636	0.9585492227979274	0	21	0.7948717948717948
+new_holdout	candidate_guide_easy	stella	15	94	0.9787234042553191	0.9787234042553191	0	16	0.9375
+new_holdout	candidate_guide_easy	insane	0	0			0	0	
+new_holdout	candidate_guide_easy	overjoy	0	0			0	0	
