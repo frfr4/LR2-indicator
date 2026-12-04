@@ -1,0 +1,3 @@
+model	n	mae	median	p90	gt100	review	specialist	returns	changed_lead
+S	428	55.23181	41.87049	118.63599	58	97	293	381	0
+candidate	428	55.34598	42.82855	116.54922	59	97	296	377	63
