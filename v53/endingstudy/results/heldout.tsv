@@ -1,0 +1,4 @@
+model	easy_n	easy_mae	easy_median	easy_p90	easy_rmse	easy_strict	hard_n	hard_mae	hard_median	hard_p90	hard_rmse	hard_strict	gap_n	gap_mae	gap_median	gap_p90	gap_rmse
+S	258	0.96209	0.665	2.236	1.33737	66	255	0.83478	0.63	1.762	1.14974	58	255	0.74294	0.55	1.616	1.01877
+uniform	258	0.96659	0.685	2.222	1.34191	65	255	0.83478	0.63	1.762	1.14974	58	255	0.75231	0.57	1.66	1.02907
+chronological	258	0.95961	0.64	2.173	1.33526	64	255	0.83478	0.63	1.762	1.14974	58	255	0.74467	0.57	1.604	1.02035

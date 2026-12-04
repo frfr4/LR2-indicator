@@ -1,0 +1,38 @@
+{
+  "baseline": "S",
+  "candidate": "chronological",
+  "comparison": {
+    "EASY_mae": [
+      0.96209,
+      0.95961
+    ],
+    "HARD-EASY_mae": [
+      0.74294,
+      0.74467
+    ],
+    "HARD_mae": [
+      0.83478,
+      0.83478
+    ],
+    "easy_brier": [
+      0.0863208,
+      0.0862546
+    ],
+    "easy_unrated_brier": [
+      0.1017568,
+      0.1017247
+    ],
+    "hard_brier": [
+      0.0779297,
+      0.0779297
+    ],
+    "hard_unrated_brier": [
+      0.1069191,
+      0.1069191
+    ]
+  },
+  "keep": "S",
+  "larger_errors": [
+    "HARD-EASY_mae"
+  ]
+}

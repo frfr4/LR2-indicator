@@ -1,0 +1,10 @@
+{
+  "controls": [
+    "S",
+    "uniform"
+  ],
+  "coordinate_weight": 0.35,
+  "id": "chronological",
+  "input_sha256": "649e30545a4eea6eb89ea61a28bac7a56a33f43ccdf77e72ebfd47df81d6f645",
+  "selection": "prespecified"
+}

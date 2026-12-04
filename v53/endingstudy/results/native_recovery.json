@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "all_adjacent": 1401,
+    "finite_EASY_pairs": 1323,
+    "impossible_rows": 52,
+    "perfect_only_rows": 26,
+    "same_damage": 1269
+  },
+  "dev_charts": 2027,
+  "easy_part_max_abs_difference": 2.7124968937641825e-12,
+  "fixtures": 26,
+  "rows": 1427,
+  "source": "S_recovery",
+  "weights_sha256": "c317274ad10c730127c234b79edc113851737bca5e1535bb15cb7ceaf33f80ab"
+}

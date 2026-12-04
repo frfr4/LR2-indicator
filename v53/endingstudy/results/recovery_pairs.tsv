@@ -1,0 +1,17 @@
+comparison	families	target	subset	pairs	charts	family_count	uniform_agree	chronological_agree	actual_TOTAL_agree
+all	all_families	public_EASY	all_pairs	32979	258	194	28041	28312	28781
+all	all_families	public_EASY	reversed_pairs	2775	255	192	1503	1153	1622
+all	all_families	BEST	all_pairs	32994	258	194	28041	28321	28547
+all	all_families	BEST	reversed_pairs	2778	255	192	1569	1276	1502
+all	omit_requested_families	public_EASY	all_pairs	31459	252	192	26835	27195	27648
+all	omit_requested_families	public_EASY	reversed_pairs	2695	249	190	1453	1121	1574
+all	omit_requested_families	BEST	all_pairs	31474	252	192	26829	27198	27410
+all	omit_requested_families	BEST	reversed_pairs	2698	249	190	1518	1243	1455
+near_S_HARD	all_families	public_EASY	all_pairs	2753	256	192	1512	1705	1928
+near_S_HARD	all_families	public_EASY	reversed_pairs	447	235	182	171	112	335
+near_S_HARD	all_families	BEST	all_pairs	2758	256	192	1477	1677	1904
+near_S_HARD	all_families	BEST	reversed_pairs	449	235	182	167	111	338
+near_S_HARD	omit_requested_families	public_EASY	all_pairs	2614	250	190	1464	1659	1875
+near_S_HARD	omit_requested_families	public_EASY	reversed_pairs	440	227	179	170	112	328
+near_S_HARD	omit_requested_families	BEST	all_pairs	2619	250	190	1427	1629	1849
+near_S_HARD	omit_requested_families	BEST	reversed_pairs	442	227	179	166	111	331
