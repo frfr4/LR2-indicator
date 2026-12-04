@@ -1,0 +1,11 @@
+fold	gauge	available_aux	reweighted_aux	mean_factor_reweighted
+0	easy	574	223	0.686402
+0	hard	557	222	0.910165
+1	easy	591	226	0.704393
+1	hard	582	226	0.924399
+2	easy	547	236	0.742086
+2	hard	541	243	0.928791
+3	easy	563	262	0.745806
+3	hard	552	253	0.914343
+4	easy	600	274	0.765928
+4	hard	594	270	0.916446

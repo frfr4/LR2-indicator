@@ -1,0 +1,143 @@
+{
+  "input_sha256": {
+    "support.tsv": "39cba6e184ff27c7ca1964024e9c27091d0879813cb965ed3c7fd34bac9bf789",
+    "proxy_check.tsv": "0f2b866f7fb689004db0e0eecb5bbbe471f293d552ed3b782f2efd11fdb4cde4"
+  },
+  "records_per_chart_bands": [
+    "1-499",
+    "500-1499",
+    "1500+"
+  ],
+  "support": {
+    "easy": {
+      "cells": {
+        "rated": [
+          {
+            "charts": 9,
+            "records": 3223,
+            "record_share": 0.00197
+          },
+          {
+            "charts": 19,
+            "records": 16052,
+            "record_share": 0.0098113
+          },
+          {
+            "charts": 230,
+            "records": 1616791,
+            "record_share": 0.9882187
+          }
+        ],
+        "unrated": [
+          {
+            "charts": 391,
+            "records": 62884,
+            "record_share": 0.2813677
+          },
+          {
+            "charts": 141,
+            "records": 124189,
+            "record_share": 0.5556704
+          },
+          {
+            "charts": 18,
+            "records": 36421,
+            "record_share": 0.1629619
+          }
+        ]
+      },
+      "delta_brier_by_target_weights": {
+        "rated": {
+          "rated": 0.0002736,
+          "unrated": -4.27e-05
+        },
+        "unrated": {
+          "rated": -0.0001095,
+          "unrated": -7.14e-05
+        }
+      }
+    },
+    "hard": {
+      "cells": {
+        "rated": [
+          {
+            "charts": 8,
+            "records": 3070,
+            "record_share": 0.0018789
+          },
+          {
+            "charts": 17,
+            "records": 14092,
+            "record_share": 0.0086247
+          },
+          {
+            "charts": 230,
+            "records": 1616746,
+            "record_share": 0.9894963
+          }
+        ],
+        "unrated": [
+          {
+            "charts": 392,
+            "records": 63034,
+            "record_share": 0.2794333
+          },
+          {
+            "charts": 143,
+            "records": 126127,
+            "record_share": 0.5591281
+          },
+          {
+            "charts": 18,
+            "records": 36417,
+            "record_share": 0.1614386
+          }
+        ]
+      },
+      "delta_brier_by_target_weights": {
+        "rated": {
+          "rated": 5.37e-05,
+          "unrated": 4.61e-05
+        },
+        "unrated": {
+          "rated": 0.0004424,
+          "unrated": -0.0004059
+        }
+      }
+    }
+  },
+  "masked_proxy": {
+    "paired_charts_per_draw": [
+      248,
+      247,
+      248,
+      247,
+      246,
+      248,
+      249,
+      250,
+      250,
+      249
+    ],
+    "draw_means": {
+      "easy": {
+        "full_bias": -0.2828888,
+        "sample200_bias": -0.2373241,
+        "full_mae": 0.3293043,
+        "sample200_mae": 0.4899321
+      },
+      "hard": {
+        "full_bias": 0.009717,
+        "sample200_bias": -0.005353,
+        "full_mae": 0.151295,
+        "sample200_mae": 0.3159605
+      },
+      "gap": {
+        "full_bias": 0.2926056,
+        "sample200_bias": 0.2319713,
+        "full_mae": 0.3648082,
+        "sample200_mae": 0.5362313
+      }
+    }
+  }
+}
