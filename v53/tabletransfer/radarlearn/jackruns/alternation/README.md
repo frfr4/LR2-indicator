@@ -24,3 +24,9 @@ python -BS "$A/controls.py" "$D/native" "$D/contrasts.tsv"
 OPENBLAS_NUM_THREADS=1 python -B "$A/fit.py" "$PRIVATE"
 python -BS "$A/audit.py" "$PRIVATE"
 ```
+
+기존 원곡군을 보호한 전곡 대조에서 TECH 후보는 22번 790.18→798.86, 23번 276.85→289.05로 올렸다. 두 곡의 S JACK은 각각 993.27, 376.96으로 여전히 높았다. 사용자가 정정한 블라인드 평가의 주축은 21/27 그대로였다. 기존 보호 원곡에서 분리한 외부 205차분의 명시 축 최고 포착이 81→77로 하락해 제품에 채택하지 않았다. 새 원본 목록에는 아래처럼 동결 계수와 C++ 추출기를 사용할 수 있다. MD5·파일 경로만 담은 TSV이고 출력은 비공개 위치에 보존한다.
+
+```sh
+python -BS "$A/apply.py" "$MANIFEST" "$PRIVATE/tabletransfer/native-cache/probe" "$D/native" "$D/additional"
+```

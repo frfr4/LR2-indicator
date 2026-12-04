@@ -1,0 +1,117 @@
+{
+  "before_frozen_sha": "53e814a1322e66ba9c4c1f055d3a374eda42becfaff035ea067c87b2fa6fe06c",
+  "after_frozen_sha": "849bd2448332893cc7b95880d379192219e4ba9237484ffb2ce236b398d53f28",
+  "before_source": {
+    "jackruns-20261204/features.tsv": "7ab2feae87520008e9cd8b72ec6adf553aa815239f9fabc8ee6e10bd05261720",
+    "jackruns-20261204/shuffle.tsv": "aecfcdca7817407b0bf21004acc43c5c0482fd8d8124caa6cdc776eb8ff5db1f"
+  },
+  "after_source": {
+    "jackruns-20261204/features.tsv": "60b3b0baf06f4abe775b00cb6cda1e085a981bcb7743a743e612ba37beea2c7c",
+    "jackruns-20261204/shuffle.tsv": "4e619b03775df8aa7415af5d84819f52b725db5b8cb1697f2050b730b30cd34b"
+  },
+  "retained_rule_sha": "848162bc1ad114e35d61db51de95226274df81baa6ccbe6f0dc3f15fb7f8d276",
+  "prior_configurations": 96,
+  "previous_actual_fits": 480,
+  "new_hypotheses": 0,
+  "updated_input_configurations": 72,
+  "corrected_actual_refits": 360,
+  "reused_original_configurations": 24,
+  "by_mode_input_changes": {
+    "length": {
+      "all_rows": 523,
+      "historical": 476,
+      "external": 47,
+      "train": 158,
+      "select": 27,
+      "train_changed_by_fold": [
+        119,
+        125,
+        110,
+        120
+      ]
+    },
+    "pooled": {
+      "all_rows": 523,
+      "historical": 476,
+      "external": 47,
+      "train": 158,
+      "select": 27,
+      "train_changed_by_fold": [
+        119,
+        125,
+        110,
+        120
+      ]
+    },
+    "shuffle": {
+      "all_rows": 937,
+      "historical": 862,
+      "external": 75,
+      "train": 261,
+      "select": 67,
+      "train_changed_by_fold": [
+        202,
+        191,
+        196,
+        194
+      ]
+    },
+    "scale": {
+      "all_rows": 0,
+      "historical": 0,
+      "external": 0,
+      "train": 0,
+      "select": 0,
+      "train_changed_by_fold": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "checkpoint_actions": {
+    "length": {
+      "refit_configurations": 24,
+      "refit_fold_or_full": 120,
+      "unchanged_configurations": 0,
+      "selection_only": 0
+    },
+    "pooled": {
+      "refit_configurations": 24,
+      "refit_fold_or_full": 120,
+      "unchanged_configurations": 0,
+      "selection_only": 0
+    },
+    "shuffle": {
+      "refit_configurations": 24,
+      "refit_fold_or_full": 120,
+      "unchanged_configurations": 0,
+      "selection_only": 0
+    },
+    "scale": {
+      "refit_configurations": 0,
+      "refit_fold_or_full": 0,
+      "unchanged_configurations": 24,
+      "selection_only": 0
+    }
+  },
+  "previous_selected": {
+    "length": 0,
+    "pooled": 6,
+    "shuffle": 12,
+    "scale": 6
+  },
+  "corrected_selected": {
+    "length": 0,
+    "pooled": 6,
+    "shuffle": 12,
+    "scale": 6
+  },
+  "previous_development_pass": false,
+  "corrected_development_pass": false,
+  "changed_raw_predictions": 7188,
+  "changed_display_predictions": 935,
+  "maximum_absolute_raw_prediction_change": 2.988661211870067,
+  "other_axes_changed": 0
+}

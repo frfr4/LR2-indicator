@@ -1,0 +1,3272 @@
+{
+  "source_sha256": "a15d054ada6532fa6b12d993a567b7f198c8c3f68a5edd954207d2390a77aebf",
+  "common_sha256": "c093e395de3882b935d63538b79160f4fd60337300b8eeef9aa389bcc010e947",
+  "events_sha256": "5d469fb9f82ce11f819971dbfcdf607a1cfb49b756be5d63a7ba4526d35ee017",
+  "cases": [
+    {
+      "id": 12,
+      "title": "Jack-the-Ripper◆ [29Another]",
+      "md5": "eda30df9fd5410e25dce7ae76c5a594d",
+      "original_sha256": "de4436844eaed8361bf8779fa994017070c3dfd5c49ed4494cbef180b2e97960",
+      "key_rows": 888,
+      "lane_heads": 1746,
+      "chain": {
+        "bins": {
+          "2": {
+            "runs": 88,
+            "steps": 88,
+            "median_step_ms": 142.8571428570038,
+            "min_step_ms": 125.0,
+            "max_step_ms": 1714.2857142859996,
+            "steps_ge_500ms": 5,
+            "hz_fourth_sum": 153322.65335825633,
+            "noncyclic_hz_fourth_sum": 134292.67329154327,
+            "keyboard_samehand_mean": 0.4540787878308555,
+            "controller_samehand_mean": 0.4608969696490373,
+            "cyclic_steps_in_common_chain": 16,
+            "changed_steps": 67,
+            "companion_steps": 82,
+            "with_intermediate_key_row": 42
+          },
+          "3": {
+            "runs": 26,
+            "steps": 52,
+            "median_step_ms": 250.0,
+            "min_step_ms": 131.57894736799847,
+            "max_step_ms": 677.0833333329875,
+            "steps_ge_500ms": 2,
+            "hz_fourth_sum": 60548.03788866427,
+            "noncyclic_hz_fourth_sum": 60036.03788866427,
+            "keyboard_samehand_mean": 0.685522555212226,
+            "controller_samehand_mean": 0.6579584526481236,
+            "cyclic_steps_in_common_chain": 2,
+            "changed_steps": 45,
+            "companion_steps": 50,
+            "with_intermediate_key_row": 29
+          },
+          "4": {
+            "runs": 19,
+            "steps": 57,
+            "median_step_ms": 263.1578947369917,
+            "min_step_ms": 125.0,
+            "max_step_ms": 1041.6666666669983,
+            "steps_ge_500ms": 8,
+            "hz_fourth_sum": 17850.475882689312,
+            "noncyclic_hz_fourth_sum": 17850.475882689312,
+            "keyboard_samehand_mean": 0.7822424325572549,
+            "controller_samehand_mean": 0.7793184559490678,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 35,
+            "companion_steps": 50,
+            "with_intermediate_key_row": 45
+          },
+          "5+": {
+            "runs": 113,
+            "steps": 1300,
+            "median_step_ms": 375.0,
+            "min_step_ms": 119.0476190480041,
+            "max_step_ms": 3500.0,
+            "steps_ge_500ms": 387,
+            "hz_fourth_sum": 631530.8002603239,
+            "noncyclic_hz_fourth_sum": 631530.8002603239,
+            "keyboard_samehand_mean": 0.5459271536520782,
+            "controller_samehand_mean": 0.5488245895495141,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 776,
+            "companion_steps": 1209,
+            "with_intermediate_key_row": 1082
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 47,
+            "steps_4plus": 176,
+            "key_heads": 287
+          },
+          {
+            "steps_2_3": 31,
+            "steps_4plus": 392,
+            "key_heads": 501
+          },
+          {
+            "steps_2_3": 11,
+            "steps_4plus": 347,
+            "key_heads": 395
+          },
+          {
+            "steps_2_3": 51,
+            "steps_4plus": 442,
+            "key_heads": 563
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.7522499810877181,
+        "long_step_fraction": 0.9064796259185037,
+        "steps": 1497,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 863,
+          "2": 247,
+          "3": 32,
+          "4": 11
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 326,
+          "2": 343,
+          "3": 139,
+          "4": 17
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "bins": {
+          "2": {
+            "runs": 89,
+            "steps": 89,
+            "median_step_ms": 142.85714285700024,
+            "min_step_ms": 125.0,
+            "max_step_ms": 333.33333333298754,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 179970.74109978924,
+            "noncyclic_hz_fourth_sum": 179970.74109978924,
+            "keyboard_samehand_mean": 0.6011763661463381,
+            "controller_samehand_mean": 0.606794343674428,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 85,
+            "companion_steps": 89,
+            "with_intermediate_key_row": 0
+          },
+          "3": {
+            "runs": 37,
+            "steps": 74,
+            "median_step_ms": 142.85714285799855,
+            "min_step_ms": 131.57894736799847,
+            "max_step_ms": 285.7142857140005,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 109434.76219971047,
+            "noncyclic_hz_fourth_sum": 109434.76219971047,
+            "keyboard_samehand_mean": 0.5021087112452347,
+            "controller_samehand_mean": 0.5070636662001897,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 65,
+            "companion_steps": 74,
+            "with_intermediate_key_row": 0
+          },
+          "4": {
+            "runs": 8,
+            "steps": 24,
+            "median_step_ms": 250.0,
+            "min_step_ms": 142.8571428569967,
+            "max_step_ms": 250.0,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 12578.999999961648,
+            "noncyclic_hz_fourth_sum": 12578.999999961648,
+            "keyboard_samehand_mean": 0.5924563090207274,
+            "controller_samehand_mean": 0.5924563090207274,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 17,
+            "companion_steps": 24,
+            "with_intermediate_key_row": 0
+          },
+          "5+": {
+            "runs": 17,
+            "steps": 112,
+            "median_step_ms": 142.8571428569967,
+            "min_step_ms": 125.0,
+            "max_step_ms": 285.71428571500235,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 286954.9624003283,
+            "noncyclic_hz_fourth_sum": 286954.9624003283,
+            "keyboard_samehand_mean": 0.843824140076918,
+            "controller_samehand_mean": 0.8482884257912037,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 68,
+            "companion_steps": 112,
+            "with_intermediate_key_row": 0
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 50,
+            "steps_4plus": 10,
+            "key_heads": 287
+          },
+          {
+            "steps_2_3": 53,
+            "steps_4plus": 57,
+            "key_heads": 501
+          },
+          {
+            "steps_2_3": 34,
+            "steps_4plus": 69,
+            "key_heads": 395
+          },
+          {
+            "steps_2_3": 26,
+            "steps_4plus": 0,
+            "key_heads": 563
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.50859889656805,
+        "long_step_fraction": 0.45484949832775917,
+        "steps": 299,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 107,
+          "2": 74,
+          "4": 11
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 107,
+          "2": 74,
+          "4": 11
+        }
+      },
+      "locally_regular_nonoverlap_triples": 0,
+      "max_locally_regular_short_blocks": 0,
+      "nonoverlap_short_alternating_triples": 0,
+      "max_alternating_short_blocks": 0,
+      "projected_regular_triples": {
+        "nonoverlap_in_time_across_21_pairs": 0,
+        "all_lane_pair_triples": 0
+      },
+      "disjoint_snippets": {
+        "longest_consecutive_4plus": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "min_chord_keys": 4,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 2750.0,
+            "prior_any_key_or_scratch_head_ms": 406.25,
+            "hits": 12,
+            "start_s": 94.986842105263,
+            "end_s": 96.361842105263,
+            "median_ms": 125.0,
+            "min_ms": 125.0,
+            "max_ms": 125.0,
+            "grip_changed": 0,
+            "grip_at_either_end": 11,
+            "intervening_key_rows": 0
+          }
+        ],
+        "fastest_nonconsecutive_allowed_4plus": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 285.7142857140005,
+            "prior_any_key_or_scratch_head_ms": 285.7142857140005,
+            "hits": 9,
+            "start_s": 44.714285714286,
+            "end_s": 46.142857142857,
+            "median_ms": 142.85714285700024,
+            "min_ms": 142.8571428569967,
+            "max_ms": 285.71428571500235,
+            "grip_changed": 8,
+            "grip_at_either_end": 8,
+            "intervening_key_rows": 0
+          }
+        ],
+        "widest_simultaneous_restrike": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 428.57142857199904,
+            "prior_any_key_or_scratch_head_ms": 142.85714285700024,
+            "hits": 2,
+            "start_s": 30.714285714286,
+            "end_s": 31,
+            "median_ms": 285.7142857140005,
+            "min_ms": 285.7142857140005,
+            "max_ms": 285.7142857140005,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 7,
+            "persistent_lanes": [
+              1,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 285.7142857149988,
+            "prior_any_key_or_scratch_head_ms": 142.85714285700024,
+            "hits": 2,
+            "start_s": 30.714285714286,
+            "end_s": 31,
+            "median_ms": 285.7142857140005,
+            "min_ms": 285.7142857140005,
+            "max_ms": 285.7142857140005,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "key_return_after_lane_rest": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1,
+              7
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 285.7142857140005,
+            "prior_any_key_or_scratch_head_ms": 142.8571428569967,
+            "hits": 6,
+            "start_s": 40,
+            "end_s": 41,
+            "median_ms": 142.8571428570038,
+            "min_ms": 142.8571428569967,
+            "max_ms": 285.71428571500235,
+            "grip_changed": 5,
+            "grip_at_either_end": 5,
+            "intervening_key_rows": 0
+          }
+        ]
+      },
+      "displayed_s_axes": {
+        "NOTES": 248.83,
+        "TECH": 211.3,
+        "DELAY": 161.19,
+        "JACK": 274.25,
+        "CHORD": 205.35,
+        "STAMINA": 54.08,
+        "SCRATCH": 223.29,
+        "SOF-LAN": 33.47
+      },
+      "displayed_s_axes_within_80pct": 3
+    },
+    {
+      "id": 14,
+      "title": "kyrka [MANIAC]",
+      "md5": "0a4a1c8f3573336b246e0fa0827ded8c",
+      "original_sha256": "ac813626d29f80014aaeb4cb632f7ec7d0d126e298186d3d05a8ba07411f3742",
+      "key_rows": 666,
+      "lane_heads": 1212,
+      "chain": {
+        "bins": {
+          "2": {
+            "runs": 30,
+            "steps": 30,
+            "median_step_ms": 211.26760563399216,
+            "min_step_ms": 105.63380281600132,
+            "max_step_ms": 3380.281690141004,
+            "steps_ge_500ms": 4,
+            "hz_fourth_sum": 116857.35030413022,
+            "noncyclic_hz_fourth_sum": 116851.14561853473,
+            "keyboard_samehand_mean": 0.763683406152454,
+            "controller_samehand_mean": 0.8170167394857872,
+            "cyclic_steps_in_common_chain": 2,
+            "changed_steps": 23,
+            "companion_steps": 24,
+            "with_intermediate_key_row": 9
+          },
+          "3": {
+            "runs": 30,
+            "steps": 60,
+            "median_step_ms": 105.63380281701029,
+            "min_step_ms": 105.63380281599777,
+            "max_step_ms": 1690.1408450710003,
+            "steps_ge_500ms": 2,
+            "hz_fourth_sum": 260108.03027945093,
+            "noncyclic_hz_fourth_sum": 260108.03027945093,
+            "keyboard_samehand_mean": 0.694701496105747,
+            "controller_samehand_mean": 0.7213681627724137,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 52,
+            "companion_steps": 52,
+            "with_intermediate_key_row": 22
+          },
+          "4": {
+            "runs": 2,
+            "steps": 6,
+            "median_step_ms": 1795.7746478874997,
+            "min_step_ms": 105.63380281700319,
+            "max_step_ms": 3802.816901408001,
+            "steps_ge_500ms": 4,
+            "hz_fourth_sum": 8533.741520184956,
+            "noncyclic_hz_fourth_sum": 8533.741520184956,
+            "keyboard_samehand_mean": 0.4291495274826757,
+            "controller_samehand_mean": 0.462482860816009,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 3,
+            "companion_steps": 3,
+            "with_intermediate_key_row": 5
+          },
+          "5+": {
+            "runs": 73,
+            "steps": 979,
+            "median_step_ms": 316.90140845100245,
+            "min_step_ms": 105.63380281598711,
+            "max_step_ms": 7183.09859155,
+            "steps_ge_500ms": 184,
+            "hz_fourth_sum": 949036.0955399426,
+            "noncyclic_hz_fourth_sum": 949036.0955399426,
+            "keyboard_samehand_mean": 0.7952992225460166,
+            "controller_samehand_mean": 0.802057819754052,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 853,
+            "companion_steps": 893,
+            "with_intermediate_key_row": 857
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 4,
+            "steps_4plus": 240,
+            "key_heads": 267
+          },
+          {
+            "steps_2_3": 21,
+            "steps_4plus": 221,
+            "key_heads": 274
+          },
+          {
+            "steps_2_3": 28,
+            "steps_4plus": 230,
+            "key_heads": 293
+          },
+          {
+            "steps_2_3": 37,
+            "steps_4plus": 294,
+            "key_heads": 378
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.7175305862297426,
+        "long_step_fraction": 0.9162790697674419,
+        "steps": 1075,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 851,
+          "2": 74,
+          "3": 20,
+          "4": 4
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 291,
+          "2": 197,
+          "3": 80,
+          "4": 35,
+          "5": 2
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "bins": {
+          "2": {
+            "runs": 92,
+            "steps": 92,
+            "median_step_ms": 105.63380281699963,
+            "min_step_ms": 105.63380281599422,
+            "max_step_ms": 2535.2112676049996,
+            "steps_ge_500ms": 1,
+            "hz_fourth_sum": 568768.7485787317,
+            "noncyclic_hz_fourth_sum": 568768.7485787317,
+            "keyboard_samehand_mean": 0.9971377223345479,
+            "controller_samehand_mean": 1.0340942440736782,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 84,
+            "companion_steps": 84,
+            "with_intermediate_key_row": 0
+          },
+          "3": {
+            "runs": 17,
+            "steps": 34,
+            "median_step_ms": 105.63380281700674,
+            "min_step_ms": 105.63380281599422,
+            "max_step_ms": 422.53521126799853,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 178681.18339415776,
+            "noncyclic_hz_fourth_sum": 178681.18339415776,
+            "keyboard_samehand_mean": 0.5467497160684063,
+            "controller_samehand_mean": 0.5496908925389946,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 24,
+            "companion_steps": 24,
+            "with_intermediate_key_row": 0
+          },
+          "4": {
+            "runs": 4,
+            "steps": 12,
+            "median_step_ms": 105.63380281699608,
+            "min_step_ms": 105.63380281600132,
+            "max_step_ms": 105.63380281701029,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 96376.15312617253,
+            "noncyclic_hz_fourth_sum": 96376.15312617253,
+            "keyboard_samehand_mean": 0.09483926562147486,
+            "controller_samehand_mean": 0.09483926562147486,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 12,
+            "companion_steps": 12,
+            "with_intermediate_key_row": 0
+          },
+          "5+": {
+            "runs": 7,
+            "steps": 44,
+            "median_step_ms": 105.63380281699608,
+            "min_step_ms": 105.63380281598711,
+            "max_step_ms": 105.63380281701029,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 353379.2281292071,
+            "noncyclic_hz_fourth_sum": 353379.2281292071,
+            "keyboard_samehand_mean": 1.0008289247109283,
+            "controller_samehand_mean": 1.0031016519836555,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 43,
+            "companion_steps": 43,
+            "with_intermediate_key_row": 0
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 5,
+            "steps_4plus": 0,
+            "key_heads": 267
+          },
+          {
+            "steps_2_3": 33,
+            "steps_4plus": 0,
+            "key_heads": 274
+          },
+          {
+            "steps_2_3": 28,
+            "steps_4plus": 12,
+            "key_heads": 293
+          },
+          {
+            "steps_2_3": 60,
+            "steps_4plus": 44,
+            "key_heads": 378
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.37567105348255797,
+        "long_step_fraction": 0.3076923076923077,
+        "steps": 182,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 146,
+          "2": 4,
+          "3": 4,
+          "4": 4
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 146,
+          "2": 4,
+          "3": 4,
+          "4": 4
+        }
+      },
+      "locally_regular_nonoverlap_triples": 0,
+      "max_locally_regular_short_blocks": 0,
+      "nonoverlap_short_alternating_triples": 4,
+      "max_alternating_short_blocks": 4,
+      "projected_regular_triples": {
+        "nonoverlap_in_time_across_21_pairs": 0,
+        "all_lane_pair_triples": 0
+      },
+      "disjoint_snippets": {
+        "first_three_of_longest_alternation": [
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              3
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 1,
+            "prior_same_lane_head_ms": 1373.239436619997,
+            "prior_any_key_or_scratch_head_ms": 669.0140845069976,
+            "hits": 2,
+            "start_s": 107.323943661971,
+            "end_s": 107.640845070422,
+            "median_ms": 316.90140845100245,
+            "min_ms": 316.90140845100245,
+            "max_ms": 316.90140845100245,
+            "grip_changed": 0,
+            "grip_at_either_end": 0,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              4
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 1,
+            "prior_same_lane_head_ms": 1478.8732394359981,
+            "prior_any_key_or_scratch_head_ms": 211.2676056329974,
+            "hits": 3,
+            "start_s": 107.852112676055,
+            "end_s": 108.063380281689,
+            "median_ms": 105.63380281700319,
+            "min_ms": 105.63380281699608,
+            "max_ms": 105.63380281701029,
+            "grip_changed": 0,
+            "grip_at_either_end": 0,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 7,
+            "persistent_lanes": [
+              7
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 1,
+            "prior_same_lane_head_ms": 11830.985915493002,
+            "prior_any_key_or_scratch_head_ms": 26.408450703996778,
+            "hits": 2,
+            "start_s": 108.169014084506,
+            "end_s": 108.591549295774,
+            "median_ms": 422.53521126799853,
+            "min_ms": 422.53521126799853,
+            "max_ms": 422.53521126799853,
+            "grip_changed": 0,
+            "grip_at_either_end": 0,
+            "intervening_key_rows": 0
+          }
+        ],
+        "longest_consecutive_4plus": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 211.26760563399216,
+            "prior_any_key_or_scratch_head_ms": 105.63380281699608,
+            "hits": 9,
+            "start_s": 94.647887323943,
+            "end_s": 95.492957746478,
+            "median_ms": 105.63380281699608,
+            "min_ms": 105.63380281600132,
+            "max_ms": 105.63380281701029,
+            "grip_changed": 8,
+            "grip_at_either_end": 8,
+            "intervening_key_rows": 0
+          }
+        ],
+        "fastest_nonconsecutive_allowed_4plus": [
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              6,
+              7
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 1056.3380281689945,
+            "prior_any_key_or_scratch_head_ms": 105.63380281699608,
+            "hits": 7,
+            "start_s": 95.598591549295,
+            "end_s": 96.232394366196,
+            "median_ms": 105.63380281700319,
+            "min_ms": 105.63380281598711,
+            "max_ms": 105.63380281701029,
+            "grip_changed": 6,
+            "grip_at_either_end": 6,
+            "intervening_key_rows": 0
+          }
+        ],
+        "key_return_after_lane_rest": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 2957.7464788730053,
+            "prior_any_key_or_scratch_head_ms": 211.26760563400637,
+            "hits": 9,
+            "start_s": 109.014084507041,
+            "end_s": 109.859154929576,
+            "median_ms": 105.63380281699608,
+            "min_ms": 105.63380281598711,
+            "max_ms": 105.63380281701029,
+            "grip_changed": 7,
+            "grip_at_either_end": 7,
+            "intervening_key_rows": 0
+          }
+        ]
+      },
+      "displayed_s_axes": {
+        "NOTES": 208.85,
+        "TECH": 184.1,
+        "DELAY": 81.58,
+        "JACK": 539.7,
+        "CHORD": 432.28,
+        "STAMINA": 70.75,
+        "SCRATCH": 395.67,
+        "SOF-LAN": 0.0
+      },
+      "displayed_s_axes_within_80pct": 2
+    },
+    {
+      "id": 16,
+      "title": "G e n g a o z o _ F U C",
+      "md5": "517791cedc3793c7475014dfbbf47a05",
+      "original_sha256": "aed4b8704e2ce208e154d1bbe47c3aeffaf2d9ea0fbcc78b7b0eaaa498854e84",
+      "key_rows": 1769,
+      "lane_heads": 5160,
+      "chain": {
+        "bins": {
+          "2": {
+            "runs": 21,
+            "steps": 21,
+            "median_step_ms": 98.03921568700247,
+            "min_step_ms": 98.0392156860006,
+            "max_step_ms": 294.11764705899657,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 135437.65359925397,
+            "noncyclic_hz_fourth_sum": 133408.09329924503,
+            "keyboard_samehand_mean": 1.8454084983032022,
+            "controller_samehand_mean": 1.83350373639844,
+            "cyclic_steps_in_common_chain": 3,
+            "changed_steps": 15,
+            "companion_steps": 21,
+            "with_intermediate_key_row": 9
+          },
+          "3": {
+            "runs": 104,
+            "steps": 208,
+            "median_step_ms": 98.03921568601481,
+            "min_step_ms": 98.03921568598639,
+            "max_step_ms": 196.07843137299596,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 2231163.2898002183,
+            "noncyclic_hz_fourth_sum": 2231163.2898002183,
+            "keyboard_samehand_mean": 3.0243742101746878,
+            "controller_samehand_mean": 2.8920424794054567,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 208,
+            "companion_steps": 208,
+            "with_intermediate_key_row": 1
+          },
+          "4": {
+            "runs": 14,
+            "steps": 42,
+            "median_step_ms": 294.11764705899657,
+            "min_step_ms": 98.03921568598639,
+            "max_step_ms": 490.19607843200674,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 84153.79852689565,
+            "noncyclic_hz_fourth_sum": 84153.79852689565,
+            "keyboard_samehand_mean": 0.9313154559721282,
+            "controller_samehand_mean": 0.881315455972128,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 30,
+            "companion_steps": 42,
+            "with_intermediate_key_row": 35
+          },
+          "5+": {
+            "runs": 72,
+            "steps": 4676,
+            "median_step_ms": 196.07843137299596,
+            "min_step_ms": 49.019607842978985,
+            "max_step_ms": 980.392156863001,
+            "steps_ge_500ms": 179,
+            "hz_fourth_sum": 12938484.21970493,
+            "noncyclic_hz_fourth_sum": 12938484.21970493,
+            "keyboard_samehand_mean": 1.0286509061277318,
+            "controller_samehand_mean": 1.0253557108040934,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 3365,
+            "companion_steps": 4578,
+            "with_intermediate_key_row": 4027
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 2,
+            "steps_4plus": 889,
+            "key_heads": 910
+          },
+          {
+            "steps_2_3": 15,
+            "steps_4plus": 1280,
+            "key_heads": 1338
+          },
+          {
+            "steps_2_3": 1,
+            "steps_4plus": 1205,
+            "key_heads": 1224
+          },
+          {
+            "steps_2_3": 211,
+            "steps_4plus": 1344,
+            "key_heads": 1688
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.8462171554227003,
+        "long_step_fraction": 0.9537093187790581,
+        "steps": 4947,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 1213,
+          "2": 990,
+          "3": 418,
+          "4": 125
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 159,
+          "2": 441,
+          "3": 825,
+          "4": 282,
+          "5": 27,
+          "6": 28
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "bins": {
+          "2": {
+            "runs": 115,
+            "steps": 115,
+            "median_step_ms": 98.0392156860006,
+            "min_step_ms": 98.03921568598639,
+            "max_step_ms": 196.07843137299596,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 1224501.3809995593,
+            "noncyclic_hz_fourth_sum": 1224501.3809995593,
+            "keyboard_samehand_mean": 1.6095648632784982,
+            "controller_samehand_mean": 1.602318486466904,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 106,
+            "companion_steps": 115,
+            "with_intermediate_key_row": 0
+          },
+          "3": {
+            "runs": 119,
+            "steps": 238,
+            "median_step_ms": 98.03921568601481,
+            "min_step_ms": 98.03921568598639,
+            "max_step_ms": 98.03921568700957,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 2576188.5408001337,
+            "noncyclic_hz_fourth_sum": 2576188.5408001337,
+            "keyboard_samehand_mean": 3.0187614013828465,
+            "controller_samehand_mean": 2.88178661146688,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 238,
+            "companion_steps": 238,
+            "with_intermediate_key_row": 0
+          },
+          "4": {
+            "runs": 3,
+            "steps": 9,
+            "median_step_ms": 98.03921568601481,
+            "min_step_ms": 98.03921568598639,
+            "max_step_ms": 98.03921568698115,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 97418.89440022889,
+            "noncyclic_hz_fourth_sum": 97418.89440022889,
+            "keyboard_samehand_mean": 2.1722961683489754,
+            "controller_samehand_mean": 2.2334072794600868,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 9,
+            "companion_steps": 9,
+            "with_intermediate_key_row": 0
+          },
+          "5+": {
+            "runs": 14,
+            "steps": 513,
+            "median_step_ms": 98.03921568601481,
+            "min_step_ms": 49.019607842978985,
+            "max_step_ms": 196.0784313720012,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 9439484.95529069,
+            "noncyclic_hz_fourth_sum": 9439484.95529069,
+            "keyboard_samehand_mean": 1.249836247750307,
+            "controller_samehand_mean": 1.248699145736012,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 494,
+            "companion_steps": 504,
+            "with_intermediate_key_row": 0
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 14,
+            "steps_4plus": 0,
+            "key_heads": 910
+          },
+          {
+            "steps_2_3": 73,
+            "steps_4plus": 0,
+            "key_heads": 1338
+          },
+          {
+            "steps_2_3": 13,
+            "steps_4plus": 0,
+            "key_heads": 1224
+          },
+          {
+            "steps_2_3": 253,
+            "steps_4plus": 522,
+            "key_heads": 1688
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.7150393101697439,
+        "long_step_fraction": 0.5965714285714285,
+        "steps": 875,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 82,
+          "2": 152,
+          "3": 15,
+          "4": 111
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 82,
+          "2": 152,
+          "3": 15,
+          "4": 111
+        }
+      },
+      "locally_regular_nonoverlap_triples": 10,
+      "max_locally_regular_short_blocks": 8,
+      "nonoverlap_short_alternating_triples": 10,
+      "max_alternating_short_blocks": 8,
+      "projected_regular_triples": {
+        "nonoverlap_in_time_across_21_pairs": 0,
+        "all_lane_pair_triples": 0
+      },
+      "disjoint_snippets": {
+        "first_three_of_longest_regular_alternation": [
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              3
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 392.15686274599904,
+            "prior_any_key_or_scratch_head_ms": 98.03921568699536,
+            "hits": 2,
+            "start_s": 62.745098039217,
+            "end_s": 62.843137254903,
+            "median_ms": 98.0392156860006,
+            "min_ms": 98.0392156860006,
+            "max_ms": 98.0392156860006,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              4
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 294.11764705899657,
+            "prior_any_key_or_scratch_head_ms": 98.0392156860006,
+            "hits": 2,
+            "start_s": 62.941176470589,
+            "end_s": 63.039215686275,
+            "median_ms": 98.0392156860006,
+            "min_ms": 98.0392156860006,
+            "max_ms": 98.0392156860006,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              5
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 588.2352941180002,
+            "prior_any_key_or_scratch_head_ms": 98.03921568700247,
+            "hits": 2,
+            "start_s": 63.137254901962,
+            "end_s": 63.235294117648,
+            "median_ms": 98.0392156860006,
+            "min_ms": 98.0392156860006,
+            "max_ms": 98.0392156860006,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "longest_consecutive_4plus": [
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              3
+            ],
+            "min_chord_keys": 4,
+            "max_chord_keys": 6,
+            "prior_same_lane_head_ms": 196.0784313720012,
+            "prior_any_key_or_scratch_head_ms": 98.03921568598639,
+            "hits": 118,
+            "start_s": 164.607843137252,
+            "end_s": 176.078431372546,
+            "median_ms": 98.03921568601481,
+            "min_ms": 98.03921568598639,
+            "max_ms": 98.03921568700957,
+            "grip_changed": 117,
+            "grip_at_either_end": 117,
+            "intervening_key_rows": 0
+          }
+        ],
+        "fastest_nonconsecutive_allowed_4plus": [
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              3
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 539.215686273991,
+            "prior_any_key_or_scratch_head_ms": 49.019607842978985,
+            "hits": 10,
+            "start_s": 151.715686274507,
+            "end_s": 152.352941176468,
+            "median_ms": 49.01960784300741,
+            "min_ms": 49.019607842978985,
+            "max_ms": 147.05882352998856,
+            "grip_changed": 5,
+            "grip_at_either_end": 5,
+            "intervening_key_rows": 1
+          }
+        ],
+        "widest_simultaneous_restrike": [
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 196.0784313720012,
+            "prior_any_key_or_scratch_head_ms": 98.0392156860006,
+            "hits": 2,
+            "start_s": 79.901960784314,
+            "end_s": 80,
+            "median_ms": 98.0392156860006,
+            "min_ms": 98.0392156860006,
+            "max_ms": 98.0392156860006,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 196.0784313720012,
+            "prior_any_key_or_scratch_head_ms": 98.0392156860006,
+            "hits": 2,
+            "start_s": 79.901960784314,
+            "end_s": 80,
+            "median_ms": 98.0392156860006,
+            "min_ms": 98.0392156860006,
+            "max_ms": 98.0392156860006,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 7,
+            "persistent_lanes": [
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 294.11764705899657,
+            "prior_any_key_or_scratch_head_ms": 98.0392156860006,
+            "hits": 2,
+            "start_s": 79.901960784314,
+            "end_s": 80,
+            "median_ms": 98.0392156860006,
+            "min_ms": 98.0392156860006,
+            "max_ms": 98.0392156860006,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "key_return_after_lane_rest": [
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              6
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 735.2941176470154,
+            "prior_any_key_or_scratch_head_ms": 49.01960784300741,
+            "hits": 7,
+            "start_s": 151.225490196076,
+            "end_s": 151.666666666664,
+            "median_ms": 49.01960784300741,
+            "min_ms": 49.019607842978985,
+            "max_ms": 196.0784313720012,
+            "grip_changed": 1,
+            "grip_at_either_end": 6,
+            "intervening_key_rows": 0
+          }
+        ]
+      },
+      "displayed_s_axes": {
+        "NOTES": 831.91,
+        "TECH": 247.36,
+        "DELAY": 305.03,
+        "JACK": 1117.44,
+        "CHORD": 957.83,
+        "STAMINA": 824.36,
+        "SCRATCH": 581.03,
+        "SOF-LAN": 0.0
+      },
+      "displayed_s_axes_within_80pct": 2
+    },
+    {
+      "id": 18,
+      "title": "夕凪の丘 [yumether]",
+      "md5": "25f999ede40b7509e073fab4cc8b3439",
+      "original_sha256": "4e89adcf3871667b91096eb549a6cbcbd5dba69bc9a89bb9fc12f7c58e804a66",
+      "key_rows": 845,
+      "lane_heads": 2758,
+      "chain": {
+        "bins": {
+          "2": {
+            "runs": 48,
+            "steps": 48,
+            "median_step_ms": 135.13513513500186,
+            "min_step_ms": 135.13513513498765,
+            "max_step_ms": 1756.7567567560047,
+            "steps_ge_500ms": 3,
+            "hz_fourth_sum": 112163.00100498927,
+            "noncyclic_hz_fourth_sum": 111785.75003464034,
+            "keyboard_samehand_mean": 1.496997591298353,
+            "controller_samehand_mean": 1.5443934246316866,
+            "cyclic_steps_in_common_chain": 4,
+            "changed_steps": 41,
+            "companion_steps": 43,
+            "with_intermediate_key_row": 10
+          },
+          "3": {
+            "runs": 21,
+            "steps": 42,
+            "median_step_ms": 135.13513513549924,
+            "min_step_ms": 135.13513513498765,
+            "max_step_ms": 1216.2162162160116,
+            "steps_ge_500ms": 3,
+            "hz_fourth_sum": 79964.8043204852,
+            "noncyclic_hz_fourth_sum": 79964.8043204852,
+            "keyboard_samehand_mean": 1.3163837184340335,
+            "controller_samehand_mean": 1.3294789565292715,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 38,
+            "companion_steps": 42,
+            "with_intermediate_key_row": 14
+          },
+          "4": {
+            "runs": 7,
+            "steps": 21,
+            "median_step_ms": 135.13513513500186,
+            "min_step_ms": 135.13513513498765,
+            "max_step_ms": 1216.2162162159973,
+            "steps_ge_500ms": 4,
+            "hz_fourth_sum": 42553.33715303249,
+            "noncyclic_hz_fourth_sum": 42553.33715303249,
+            "keyboard_samehand_mean": 1.1848616056047614,
+            "controller_samehand_mean": 1.1800997008428564,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 17,
+            "companion_steps": 18,
+            "with_intermediate_key_row": 7
+          },
+          "5+": {
+            "runs": 59,
+            "steps": 2510,
+            "median_step_ms": 180.18018017999538,
+            "min_step_ms": 45.04504504500062,
+            "max_step_ms": 5225.225225224989,
+            "steps_ge_500ms": 245,
+            "hz_fourth_sum": 4170387.045264129,
+            "noncyclic_hz_fourth_sum": 4170387.045264129,
+            "keyboard_samehand_mean": 1.347096148824813,
+            "controller_samehand_mean": 1.3286698540040958,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 2178,
+            "companion_steps": 2436,
+            "with_intermediate_key_row": 1246
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 7,
+            "steps_4plus": 670,
+            "key_heads": 702
+          },
+          {
+            "steps_2_3": 9,
+            "steps_4plus": 763,
+            "key_heads": 786
+          },
+          {
+            "steps_2_3": 18,
+            "steps_4plus": 656,
+            "key_heads": 704
+          },
+          {
+            "steps_2_3": 56,
+            "steps_4plus": 442,
+            "key_heads": 566
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.9563848283075207,
+        "long_step_fraction": 0.9656619610835558,
+        "steps": 2621,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 1167,
+          "2": 492,
+          "3": 120,
+          "4": 16,
+          "5": 8,
+          "6": 1
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 122,
+          "2": 81,
+          "3": 279,
+          "4": 196,
+          "5": 126,
+          "6": 12,
+          "7": 2
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "bins": {
+          "2": {
+            "runs": 95,
+            "steps": 95,
+            "median_step_ms": 135.13513513500186,
+            "min_step_ms": 45.04504504500062,
+            "max_step_ms": 1081.0810810810026,
+            "steps_ge_500ms": 1,
+            "hz_fourth_sum": 504899.7054950713,
+            "noncyclic_hz_fourth_sum": 504899.7054950713,
+            "keyboard_samehand_mean": 1.56804010626221,
+            "controller_samehand_mean": 1.6005839659113328,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 90,
+            "companion_steps": 91,
+            "with_intermediate_key_row": 0
+          },
+          "3": {
+            "runs": 22,
+            "steps": 44,
+            "median_step_ms": 135.13513513500186,
+            "min_step_ms": 135.13513513498765,
+            "max_step_ms": 1081.0810810810026,
+            "steps_ge_500ms": 1,
+            "hz_fourth_sum": 123170.13025821006,
+            "noncyclic_hz_fourth_sum": 123170.13025821006,
+            "keyboard_samehand_mean": 1.541402229270494,
+            "controller_samehand_mean": 1.5431067747250395,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 42,
+            "companion_steps": 42,
+            "with_intermediate_key_row": 0
+          },
+          "4": {
+            "runs": 13,
+            "steps": 39,
+            "median_step_ms": 135.13513513500186,
+            "min_step_ms": 135.13513513498765,
+            "max_step_ms": 270.270270271,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 74779.02390019839,
+            "noncyclic_hz_fourth_sum": 74779.02390019839,
+            "keyboard_samehand_mean": 1.4862711837586675,
+            "controller_samehand_mean": 1.4670404145278984,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 32,
+            "companion_steps": 33,
+            "with_intermediate_key_row": 0
+          },
+          "5+": {
+            "runs": 31,
+            "steps": 1166,
+            "median_step_ms": 135.13513513500186,
+            "min_step_ms": 135.13513513498765,
+            "max_step_ms": 540.5405405410022,
+            "steps_ge_500ms": 12,
+            "hz_fourth_sum": 3460591.432475529,
+            "noncyclic_hz_fourth_sum": 3460591.432475529,
+            "keyboard_samehand_mean": 1.596097256092297,
+            "controller_samehand_mean": 1.5584042886823484,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 1155,
+            "companion_steps": 1155,
+            "with_intermediate_key_row": 0
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 2,
+            "steps_4plus": 302,
+            "key_heads": 702
+          },
+          {
+            "steps_2_3": 22,
+            "steps_4plus": 338,
+            "key_heads": 786
+          },
+          {
+            "steps_2_3": 36,
+            "steps_4plus": 326,
+            "key_heads": 704
+          },
+          {
+            "steps_2_3": 79,
+            "steps_4plus": 239,
+            "key_heads": 566
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.8491464289903116,
+        "long_step_fraction": 0.8965773809523809,
+        "steps": 1344,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 261,
+          "2": 326,
+          "3": 107,
+          "4": 16,
+          "5": 8,
+          "6": 1
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 261,
+          "2": 326,
+          "3": 107,
+          "4": 16,
+          "5": 8,
+          "6": 1
+        }
+      },
+      "locally_regular_nonoverlap_triples": 0,
+      "max_locally_regular_short_blocks": 0,
+      "nonoverlap_short_alternating_triples": 0,
+      "max_alternating_short_blocks": 0,
+      "projected_regular_triples": {
+        "nonoverlap_in_time_across_21_pairs": 0,
+        "all_lane_pair_triples": 0
+      },
+      "disjoint_snippets": {
+        "longest_consecutive_4plus": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 6,
+            "prior_same_lane_head_ms": 270.2702702700002,
+            "prior_any_key_or_scratch_head_ms": 135.1351351349983,
+            "hits": 68,
+            "start_s": 28.783783783784,
+            "end_s": 37.837837837838,
+            "median_ms": 135.13513513500186,
+            "min_ms": 135.13513513499475,
+            "max_ms": 135.13513513600373,
+            "grip_changed": 67,
+            "grip_at_either_end": 67,
+            "intervening_key_rows": 0
+          }
+        ],
+        "fastest_nonconsecutive_allowed_4plus": [
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              6
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 7,
+            "prior_same_lane_head_ms": 17342.34234234199,
+            "prior_any_key_or_scratch_head_ms": 45.04504504500062,
+            "hits": 5,
+            "start_s": 123.828828828828,
+            "end_s": 124.324324324323,
+            "median_ms": 135.13513513500186,
+            "min_ms": 90.09009009000124,
+            "max_ms": 135.13513513500186,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 7
+          }
+        ],
+        "widest_simultaneous_restrike": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 6,
+            "max_chord_keys": 7,
+            "prior_same_lane_head_ms": 135.13513513500186,
+            "prior_any_key_or_scratch_head_ms": 135.13513513500186,
+            "hits": 2,
+            "start_s": 106.35135135135,
+            "end_s": 106.486486486486,
+            "median_ms": 135.13513513599662,
+            "min_ms": 135.13513513599662,
+            "max_ms": 135.13513513599662,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 2,
+            "persistent_lanes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 6,
+            "max_chord_keys": 7,
+            "prior_same_lane_head_ms": 135.13513513500186,
+            "prior_any_key_or_scratch_head_ms": 135.13513513500186,
+            "hits": 2,
+            "start_s": 106.35135135135,
+            "end_s": 106.486486486486,
+            "median_ms": 135.13513513599662,
+            "min_ms": 135.13513513599662,
+            "max_ms": 135.13513513599662,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 6,
+            "max_chord_keys": 7,
+            "prior_same_lane_head_ms": 270.2702702700037,
+            "prior_any_key_or_scratch_head_ms": 135.13513513500186,
+            "hits": 2,
+            "start_s": 106.35135135135,
+            "end_s": 106.486486486486,
+            "median_ms": 135.13513513599662,
+            "min_ms": 135.13513513599662,
+            "max_ms": 135.13513513599662,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 6,
+            "max_chord_keys": 7,
+            "prior_same_lane_head_ms": 270.2702702700037,
+            "prior_any_key_or_scratch_head_ms": 135.13513513500186,
+            "hits": 2,
+            "start_s": 106.35135135135,
+            "end_s": 106.486486486486,
+            "median_ms": 135.13513513599662,
+            "min_ms": 135.13513513599662,
+            "max_ms": 135.13513513599662,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 6,
+            "max_chord_keys": 7,
+            "prior_same_lane_head_ms": 135.13513513500186,
+            "prior_any_key_or_scratch_head_ms": 135.13513513500186,
+            "hits": 2,
+            "start_s": 106.35135135135,
+            "end_s": 106.486486486486,
+            "median_ms": 135.13513513599662,
+            "min_ms": 135.13513513599662,
+            "max_ms": 135.13513513599662,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 7,
+            "persistent_lanes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "min_chord_keys": 6,
+            "max_chord_keys": 7,
+            "prior_same_lane_head_ms": 135.13513513500186,
+            "prior_any_key_or_scratch_head_ms": 135.13513513500186,
+            "hits": 2,
+            "start_s": 106.35135135135,
+            "end_s": 106.486486486486,
+            "median_ms": 135.13513513599662,
+            "min_ms": 135.13513513599662,
+            "max_ms": 135.13513513599662,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "key_return_after_lane_rest": [
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              4
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 4594.594594595002,
+            "prior_any_key_or_scratch_head_ms": 135.13513513500186,
+            "hits": 64,
+            "start_s": 46.486486486487,
+            "end_s": 55,
+            "median_ms": 135.13513513500186,
+            "min_ms": 135.13513513499475,
+            "max_ms": 135.13513513600373,
+            "grip_changed": 63,
+            "grip_at_either_end": 63,
+            "intervening_key_rows": 0
+          }
+        ]
+      },
+      "displayed_s_axes": {
+        "NOTES": 232.62,
+        "TECH": 260.8,
+        "DELAY": 101.36,
+        "JACK": 663.81,
+        "CHORD": 736.71,
+        "STAMINA": 455.0,
+        "SCRATCH": 149.92,
+        "SOF-LAN": 0.0
+      },
+      "displayed_s_axes_within_80pct": 2
+    },
+    {
+      "id": 22,
+      "title": "tenkiame [SUPER SQUALL]",
+      "md5": "772b2e6689633d345d4961afd2b0db79",
+      "original_sha256": "df86af03e19aa6fe5a680181088ad14b162e6edd8c8b4e523ebc4b5f38a0473d",
+      "key_rows": 1085,
+      "lane_heads": 2496,
+      "chain": {
+        "bins": {
+          "2": {
+            "runs": 75,
+            "steps": 75,
+            "median_step_ms": 76.53061224500846,
+            "min_step_ms": 63.77551020399963,
+            "max_step_ms": 918.3673469390001,
+            "steps_ge_500ms": 8,
+            "hz_fourth_sum": 1279785.178674549,
+            "noncyclic_hz_fourth_sum": 1277948.9828004849,
+            "keyboard_samehand_mean": 0.8934529696200133,
+            "controller_samehand_mean": 0.8860085251755688,
+            "cyclic_steps_in_common_chain": 3,
+            "changed_steps": 70,
+            "companion_steps": 72,
+            "with_intermediate_key_row": 40
+          },
+          "3": {
+            "runs": 31,
+            "steps": 62,
+            "median_step_ms": 153.06122448999915,
+            "min_step_ms": 63.77551020399608,
+            "max_step_ms": 1224.4897959189984,
+            "steps_ge_500ms": 9,
+            "hz_fourth_sum": 681232.2230526838,
+            "noncyclic_hz_fourth_sum": 681232.2230526838,
+            "keyboard_samehand_mean": 1.0065976919150383,
+            "controller_samehand_mean": 1.000011670409662,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 54,
+            "companion_steps": 58,
+            "with_intermediate_key_row": 47
+          },
+          "4": {
+            "runs": 23,
+            "steps": 69,
+            "median_step_ms": 153.0612244900027,
+            "min_step_ms": 38.26530612300161,
+            "max_step_ms": 1836.7346938770056,
+            "steps_ge_500ms": 19,
+            "hz_fourth_sum": 915498.0054626708,
+            "noncyclic_hz_fourth_sum": 915498.0054626708,
+            "keyboard_samehand_mean": 0.8920487656272649,
+            "controller_samehand_mean": 0.9117347559654292,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 60,
+            "companion_steps": 61,
+            "with_intermediate_key_row": 47
+          },
+          "5+": {
+            "runs": 166,
+            "steps": 1991,
+            "median_step_ms": 153.0612244900027,
+            "min_step_ms": 38.2653061229945,
+            "max_step_ms": 2908.1632653060005,
+            "steps_ge_500ms": 265,
+            "hz_fourth_sum": 12872508.840402514,
+            "noncyclic_hz_fourth_sum": 12872508.840402514,
+            "keyboard_samehand_mean": 1.0524889507918467,
+            "controller_samehand_mean": 1.0456665834722418,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 1840,
+            "companion_steps": 1908,
+            "with_intermediate_key_row": 1655
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 36,
+            "steps_4plus": 300,
+            "key_heads": 397
+          },
+          {
+            "steps_2_3": 28,
+            "steps_4plus": 320,
+            "key_heads": 407
+          },
+          {
+            "steps_2_3": 52,
+            "steps_4plus": 990,
+            "key_heads": 1168
+          },
+          {
+            "steps_2_3": 21,
+            "steps_4plus": 450,
+            "key_heads": 524
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.875483244491987,
+        "long_step_fraction": 0.9376422394173873,
+        "steps": 2197,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 1273,
+          "2": 313,
+          "3": 78,
+          "4": 16
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 403,
+          "2": 290,
+          "3": 185,
+          "4": 118,
+          "5": 20,
+          "6": 11,
+          "7": 3
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "bins": {
+          "2": {
+            "runs": 306,
+            "steps": 306,
+            "median_step_ms": 76.53061224500846,
+            "min_step_ms": 38.2653061229945,
+            "max_step_ms": 612.2448979600001,
+            "steps_ge_500ms": 3,
+            "hz_fourth_sum": 7384216.067383086,
+            "noncyclic_hz_fourth_sum": 7384216.067383086,
+            "keyboard_samehand_mean": 1.1398939313060097,
+            "controller_samehand_mean": 1.1391586371883626,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 296,
+            "companion_steps": 306,
+            "with_intermediate_key_row": 0
+          },
+          "3": {
+            "runs": 20,
+            "steps": 40,
+            "median_step_ms": 153.0612244890044,
+            "min_step_ms": 63.77551020399608,
+            "max_step_ms": 612.2448979590018,
+            "steps_ge_500ms": 2,
+            "hz_fourth_sum": 590767.309501811,
+            "noncyclic_hz_fourth_sum": 590767.309501811,
+            "keyboard_samehand_mean": 1.0533612395318903,
+            "controller_samehand_mean": 1.050652906198557,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 35,
+            "companion_steps": 40,
+            "with_intermediate_key_row": 0
+          },
+          "4": {
+            "runs": 17,
+            "steps": 51,
+            "median_step_ms": 76.53061224500846,
+            "min_step_ms": 63.77551020399608,
+            "max_step_ms": 1224.4897959179966,
+            "steps_ge_500ms": 5,
+            "hz_fourth_sum": 935018.8955184617,
+            "noncyclic_hz_fourth_sum": 935018.8955184617,
+            "keyboard_samehand_mean": 1.0808415499149515,
+            "controller_samehand_mean": 1.062050700241749,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 46,
+            "companion_steps": 51,
+            "with_intermediate_key_row": 0
+          },
+          "5+": {
+            "runs": 2,
+            "steps": 11,
+            "median_step_ms": 76.53061224500135,
+            "min_step_ms": 76.53061224399949,
+            "max_step_ms": 76.53061224500135,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 320665.276366763,
+            "noncyclic_hz_fourth_sum": 320665.276366763,
+            "keyboard_samehand_mean": 0.7564802752558663,
+            "controller_samehand_mean": 0.7686014873770785,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 5,
+            "companion_steps": 11,
+            "with_intermediate_key_row": 0
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 54,
+            "steps_4plus": 9,
+            "key_heads": 397
+          },
+          {
+            "steps_2_3": 52,
+            "steps_4plus": 27,
+            "key_heads": 407
+          },
+          {
+            "steps_2_3": 189,
+            "steps_4plus": 20,
+            "key_heads": 1168
+          },
+          {
+            "steps_2_3": 51,
+            "steps_4plus": 6,
+            "key_heads": 524
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.13603395044300234,
+        "long_step_fraction": 0.15196078431372548,
+        "steps": 408,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 170,
+          "2": 95,
+          "3": 8,
+          "4": 6
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 170,
+          "2": 95,
+          "3": 8,
+          "4": 6
+        }
+      },
+      "locally_regular_nonoverlap_triples": 2,
+      "max_locally_regular_short_blocks": 4,
+      "nonoverlap_short_alternating_triples": 6,
+      "max_alternating_short_blocks": 4,
+      "projected_regular_triples": {
+        "nonoverlap_in_time_across_21_pairs": 6,
+        "all_lane_pair_triples": 15,
+        "selected_snippet": {
+          "omitted_rows_with_only_other_keys": 1,
+          "original_common_run_lengths_for_within_block_steps": [
+            5,
+            7,
+            9
+          ],
+          "lanes_on_every_unprojected_row": []
+        }
+      },
+      "disjoint_snippets": {
+        "first_three_of_longest_regular_alternation": [
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              5
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 153.06122448899373,
+            "prior_any_key_or_scratch_head_ms": 76.53061224499424,
+            "hits": 2,
+            "start_s": 81.964285714285,
+            "end_s": 82.04081632653,
+            "median_ms": 76.53061224500846,
+            "min_ms": 76.53061224500846,
+            "max_ms": 76.53061224500846,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 2,
+            "persistent_lanes": [
+              2
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 153.0612244900027,
+            "prior_any_key_or_scratch_head_ms": 76.53061224499424,
+            "hits": 2,
+            "start_s": 82.117346938775,
+            "end_s": 82.19387755102,
+            "median_ms": 76.53061224499424,
+            "min_ms": 76.53061224499424,
+            "max_ms": 76.53061224499424,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 229.59183673499695,
+            "prior_any_key_or_scratch_head_ms": 76.53061224500846,
+            "hits": 2,
+            "start_s": 82.270408163265,
+            "end_s": 82.34693877551,
+            "median_ms": 76.53061224499424,
+            "min_ms": 76.53061224499424,
+            "max_ms": 76.53061224499424,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "longest_consecutive_4plus": [
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              4
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 6,
+            "prior_same_lane_head_ms": 306.1224489799983,
+            "prior_any_key_or_scratch_head_ms": 63.77551020400318,
+            "hits": 8,
+            "start_s": 40.408163265306,
+            "end_s": 40.94387755102,
+            "median_ms": 76.53061224500135,
+            "min_ms": 76.53061224399949,
+            "max_ms": 76.53061224500135,
+            "grip_changed": 3,
+            "grip_at_either_end": 7,
+            "intervening_key_rows": 0
+          }
+        ],
+        "fastest_nonconsecutive_allowed_4plus": [
+          {
+            "lane": 2,
+            "persistent_lanes": [
+              2,
+              6
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 459.183673470001,
+            "prior_any_key_or_scratch_head_ms": 153.0612244900027,
+            "hits": 4,
+            "start_s": 34.744897959184,
+            "end_s": 34.974489795918,
+            "median_ms": 76.53061224499424,
+            "min_ms": 76.53061224399949,
+            "max_ms": 76.53061224500135,
+            "grip_changed": 2,
+            "grip_at_either_end": 3,
+            "intervening_key_rows": 0
+          }
+        ],
+        "widest_simultaneous_restrike": [
+          {
+            "lane": 2,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 1836.7346938780001,
+            "prior_any_key_or_scratch_head_ms": 1224.4897959179966,
+            "hits": 2,
+            "start_s": 60,
+            "end_s": 60.612244897959,
+            "median_ms": 612.2448979590018,
+            "min_ms": 612.2448979590018,
+            "max_ms": 612.2448979590018,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 1224.4897959179966,
+            "prior_any_key_or_scratch_head_ms": 1224.4897959179966,
+            "hits": 2,
+            "start_s": 60,
+            "end_s": 60.612244897959,
+            "median_ms": 612.2448979590018,
+            "min_ms": 612.2448979590018,
+            "max_ms": 612.2448979590018,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 1530.612244898002,
+            "prior_any_key_or_scratch_head_ms": 1224.4897959179966,
+            "hits": 2,
+            "start_s": 60,
+            "end_s": 60.612244897959,
+            "median_ms": 612.2448979590018,
+            "min_ms": 612.2448979590018,
+            "max_ms": 612.2448979590018,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 1224.4897959179966,
+            "prior_any_key_or_scratch_head_ms": 1224.4897959179966,
+            "hits": 2,
+            "start_s": 60,
+            "end_s": 60.612244897959,
+            "median_ms": 612.2448979590018,
+            "min_ms": 612.2448979590018,
+            "max_ms": 612.2448979590018,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "key_return_after_lane_rest": [
+          {
+            "lane": 2,
+            "persistent_lanes": [
+              2
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 459.18367346899913,
+            "prior_any_key_or_scratch_head_ms": 63.77551020399963,
+            "hits": 4,
+            "start_s": 30.459183673469,
+            "end_s": 30.765306122449,
+            "median_ms": 76.53061224500135,
+            "min_ms": 76.5306122449978,
+            "max_ms": 153.0612244900027,
+            "grip_changed": 2,
+            "grip_at_either_end": 3,
+            "intervening_key_rows": 0
+          }
+        ],
+        "two_lane_projection_locally_regular_triple": [
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              3,
+              4
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 153.0612244900027,
+            "prior_any_key_or_scratch_head_ms": 76.53061224500846,
+            "hits": 2,
+            "start_s": 84.183673469387,
+            "end_s": 84.260204081632,
+            "median_ms": 76.53061224499424,
+            "min_ms": 76.53061224499424,
+            "max_ms": 76.53061224499424,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 1
+          },
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1,
+              2
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 229.59183673501116,
+            "prior_any_key_or_scratch_head_ms": 76.53061224500846,
+            "hits": 2,
+            "start_s": 84.336734693877,
+            "end_s": 84.413265306122,
+            "median_ms": 76.53061224499424,
+            "min_ms": 76.53061224499424,
+            "max_ms": 76.53061224499424,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              4,
+              5
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 229.59183673499695,
+            "prior_any_key_or_scratch_head_ms": 76.53061224499424,
+            "hits": 2,
+            "start_s": 84.489795918367,
+            "end_s": 84.566326530612,
+            "median_ms": 76.53061224500846,
+            "min_ms": 76.53061224500846,
+            "max_ms": 76.53061224500846,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ]
+      },
+      "displayed_s_axes": {
+        "NOTES": 801.96,
+        "TECH": 790.18,
+        "DELAY": 633.15,
+        "JACK": 993.27,
+        "CHORD": 844.09,
+        "STAMINA": 785.01,
+        "SCRATCH": 24.33,
+        "SOF-LAN": 0.0
+      },
+      "displayed_s_axes_within_80pct": 3
+    },
+    {
+      "id": 23,
+      "title": "Back 2 Oldskool [Dead Or Alive]",
+      "md5": "cecc71ad38606af7f5282859d4be2287",
+      "original_sha256": "3c9a8fbc662b99ff818ca12bc068c4b086366c4bb9cf2b31d2a5f9be4c13d9c8",
+      "key_rows": 816,
+      "lane_heads": 1739,
+      "chain": {
+        "bins": {
+          "2": {
+            "runs": 39,
+            "steps": 39,
+            "median_step_ms": 199.99999999999994,
+            "min_step_ms": 99.99999999999432,
+            "max_step_ms": 799.9999999999998,
+            "steps_ge_500ms": 2,
+            "hz_fourth_sum": 114802.8742766294,
+            "noncyclic_hz_fourth_sum": 107927.87427662937,
+            "keyboard_samehand_mean": 0.4665382296489464,
+            "controller_samehand_mean": 0.4669655800762969,
+            "cyclic_steps_in_common_chain": 11,
+            "changed_steps": 18,
+            "companion_steps": 33,
+            "with_intermediate_key_row": 17
+          },
+          "3": {
+            "runs": 18,
+            "steps": 36,
+            "median_step_ms": 200.00000000000284,
+            "min_step_ms": 99.99999999999964,
+            "max_step_ms": 800.0000000000043,
+            "steps_ge_500ms": 9,
+            "hz_fourth_sum": 60140.05555627376,
+            "noncyclic_hz_fourth_sum": 58890.055556273735,
+            "keyboard_samehand_mean": 0.5852078299554908,
+            "controller_samehand_mean": 0.5935411632888241,
+            "cyclic_steps_in_common_chain": 2,
+            "changed_steps": 19,
+            "companion_steps": 32,
+            "with_intermediate_key_row": 26
+          },
+          "4": {
+            "runs": 17,
+            "steps": 51,
+            "median_step_ms": 200.00000000000284,
+            "min_step_ms": 99.99999999999432,
+            "max_step_ms": 800.0000000000007,
+            "steps_ge_500ms": 2,
+            "hz_fourth_sum": 90751.4660976132,
+            "noncyclic_hz_fourth_sum": 90751.4660976132,
+            "keyboard_samehand_mean": 0.5829002539064012,
+            "controller_samehand_mean": 0.5716257441024797,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 27,
+            "companion_steps": 43,
+            "with_intermediate_key_row": 23
+          },
+          "5+": {
+            "runs": 124,
+            "steps": 1413,
+            "median_step_ms": 299.99999999999716,
+            "min_step_ms": 99.99999999999432,
+            "max_step_ms": 3200.0000000000027,
+            "steps_ge_500ms": 272,
+            "hz_fourth_sum": 1398939.9176918778,
+            "noncyclic_hz_fourth_sum": 1398939.9176918778,
+            "keyboard_samehand_mean": 0.8335562426437425,
+            "controller_samehand_mean": 0.8299115151136648,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 1031,
+            "companion_steps": 1328,
+            "with_intermediate_key_row": 1047
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 24,
+            "steps_4plus": 335,
+            "key_heads": 422
+          },
+          {
+            "steps_2_3": 8,
+            "steps_4plus": 287,
+            "key_heads": 320
+          },
+          {
+            "steps_2_3": 24,
+            "steps_4plus": 388,
+            "key_heads": 469
+          },
+          {
+            "steps_2_3": 19,
+            "steps_4plus": 454,
+            "key_heads": 528
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.8949060893427028,
+        "long_step_fraction": 0.9512670565302144,
+        "steps": 1539,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 819,
+          "2": 269,
+          "3": 33,
+          "4": 17,
+          "5": 3
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 283,
+          "2": 299,
+          "3": 129,
+          "4": 50,
+          "5": 13,
+          "6": 1
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "bins": {
+          "2": {
+            "runs": 157,
+            "steps": 157,
+            "median_step_ms": 199.99999999998863,
+            "min_step_ms": 99.99999999999432,
+            "max_step_ms": 1599.9999999999943,
+            "steps_ge_500ms": 4,
+            "hz_fourth_sum": 749887.5737425296,
+            "noncyclic_hz_fourth_sum": 749887.5737425296,
+            "keyboard_samehand_mean": 0.7535600729579662,
+            "controller_samehand_mean": 0.7388042343167773,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 107,
+            "companion_steps": 149,
+            "with_intermediate_key_row": 0
+          },
+          "3": {
+            "runs": 63,
+            "steps": 126,
+            "median_step_ms": 199.9999999999993,
+            "min_step_ms": 99.99999999999432,
+            "max_step_ms": 600.0000000000014,
+            "steps_ge_500ms": 2,
+            "hz_fourth_sum": 423223.37962961086,
+            "noncyclic_hz_fourth_sum": 423223.37962961086,
+            "keyboard_samehand_mean": 0.7631393674862873,
+            "controller_samehand_mean": 0.7722002140471338,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 68,
+            "companion_steps": 126,
+            "with_intermediate_key_row": 0
+          },
+          "4": {
+            "runs": 19,
+            "steps": 57,
+            "median_step_ms": 200.00000000000284,
+            "min_step_ms": 99.99999999999432,
+            "max_step_ms": 400.0000000000057,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 112467.20679012952,
+            "noncyclic_hz_fourth_sum": 112467.20679012952,
+            "keyboard_samehand_mean": 0.8866464058261128,
+            "controller_samehand_mean": 0.8807984526097384,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 38,
+            "companion_steps": 56,
+            "with_intermediate_key_row": 0
+          },
+          "5+": {
+            "runs": 13,
+            "steps": 86,
+            "median_step_ms": 200.00000000000284,
+            "min_step_ms": 99.99999999999432,
+            "max_step_ms": 400.0000000000057,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 143984.3750000082,
+            "noncyclic_hz_fourth_sum": 143984.3750000082,
+            "keyboard_samehand_mean": 1.2152603573734393,
+            "controller_samehand_mean": 1.2110936907067726,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 38,
+            "companion_steps": 86,
+            "with_intermediate_key_row": 0
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 72,
+            "steps_4plus": 47,
+            "key_heads": 422
+          },
+          {
+            "steps_2_3": 39,
+            "steps_4plus": 23,
+            "key_heads": 320
+          },
+          {
+            "steps_2_3": 102,
+            "steps_4plus": 14,
+            "key_heads": 469
+          },
+          {
+            "steps_2_3": 70,
+            "steps_4plus": 59,
+            "key_heads": 528
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.17939164988051845,
+        "long_step_fraction": 0.33568075117370894,
+        "steps": 426,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 86,
+          "2": 96,
+          "3": 23,
+          "4": 16,
+          "5": 3
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 86,
+          "2": 96,
+          "3": 23,
+          "4": 16,
+          "5": 3
+        }
+      },
+      "locally_regular_nonoverlap_triples": 0,
+      "max_locally_regular_short_blocks": 0,
+      "nonoverlap_short_alternating_triples": 0,
+      "max_alternating_short_blocks": 0,
+      "projected_regular_triples": {
+        "nonoverlap_in_time_across_21_pairs": 1,
+        "all_lane_pair_triples": 1,
+        "selected_snippet": {
+          "omitted_rows_with_only_other_keys": 2,
+          "original_common_run_lengths_for_within_block_steps": [
+            2,
+            14,
+            13
+          ],
+          "lanes_on_every_unprojected_row": []
+        }
+      },
+      "disjoint_snippets": {
+        "longest_consecutive_4plus": [
+          {
+            "lane": 7,
+            "persistent_lanes": [
+              7
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 1000.0,
+            "prior_any_key_or_scratch_head_ms": 99.99999999999787,
+            "hits": 11,
+            "start_s": 25.4,
+            "end_s": 27.2,
+            "median_ms": 199.9999999999993,
+            "min_ms": 100.00000000000142,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 6,
+            "grip_at_either_end": 10,
+            "intervening_key_rows": 0
+          }
+        ],
+        "fastest_nonconsecutive_allowed_4plus": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1,
+              7
+            ],
+            "min_chord_keys": 4,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 2199.9999999999886,
+            "prior_any_key_or_scratch_head_ms": 199.99999999998863,
+            "hits": 7,
+            "start_s": 115.199999999999,
+            "end_s": 116.199999999999,
+            "median_ms": 200.00000000000284,
+            "min_ms": 99.99999999999432,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 5,
+            "grip_at_either_end": 6,
+            "intervening_key_rows": 0
+          }
+        ],
+        "widest_simultaneous_restrike": [
+          {
+            "lane": 2,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 299.99999999999716,
+            "prior_any_key_or_scratch_head_ms": 200.00000000000284,
+            "hits": 2,
+            "start_s": 80,
+            "end_s": 80.2,
+            "median_ms": 200.00000000000284,
+            "min_ms": 200.00000000000284,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 200.00000000000284,
+            "prior_any_key_or_scratch_head_ms": 200.00000000000284,
+            "hits": 2,
+            "start_s": 80,
+            "end_s": 80.2,
+            "median_ms": 200.00000000000284,
+            "min_ms": 200.00000000000284,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 299.99999999999716,
+            "prior_any_key_or_scratch_head_ms": 200.00000000000284,
+            "hits": 2,
+            "start_s": 80,
+            "end_s": 80.2,
+            "median_ms": 200.00000000000284,
+            "min_ms": 200.00000000000284,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 200.00000000000284,
+            "prior_any_key_or_scratch_head_ms": 200.00000000000284,
+            "hits": 2,
+            "start_s": 80,
+            "end_s": 80.2,
+            "median_ms": 200.00000000000284,
+            "min_ms": 200.00000000000284,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "min_chord_keys": 5,
+            "max_chord_keys": 5,
+            "prior_same_lane_head_ms": 299.99999999999716,
+            "prior_any_key_or_scratch_head_ms": 200.00000000000284,
+            "hits": 2,
+            "start_s": 80,
+            "end_s": 80.2,
+            "median_ms": 200.00000000000284,
+            "min_ms": 200.00000000000284,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "key_return_after_lane_rest": [
+          {
+            "lane": 1,
+            "persistent_lanes": [
+              1
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 4,
+            "prior_same_lane_head_ms": 2600.0000000000014,
+            "prior_any_key_or_scratch_head_ms": 200.00000000000284,
+            "hits": 4,
+            "start_s": 49,
+            "end_s": 49.6,
+            "median_ms": 200.00000000000284,
+            "min_ms": 199.99999999999574,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 3,
+            "grip_at_either_end": 3,
+            "intervening_key_rows": 0
+          }
+        ],
+        "two_lane_projection_locally_regular_triple": [
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              3,
+              5
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 500.0,
+            "prior_any_key_or_scratch_head_ms": 99.99999999999787,
+            "hits": 2,
+            "start_s": 18.4,
+            "end_s": 18.6,
+            "median_ms": 200.00000000000284,
+            "min_ms": 200.00000000000284,
+            "max_ms": 200.00000000000284,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 7,
+            "persistent_lanes": [
+              7
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 2,
+            "prior_same_lane_head_ms": 800.0000000000007,
+            "prior_any_key_or_scratch_head_ms": 100.00000000000142,
+            "hits": 2,
+            "start_s": 18.8,
+            "end_s": 19,
+            "median_ms": 199.9999999999993,
+            "min_ms": 199.9999999999993,
+            "max_ms": 199.9999999999993,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 1
+          },
+          {
+            "lane": 3,
+            "persistent_lanes": [
+              3,
+              5
+            ],
+            "min_chord_keys": 2,
+            "max_chord_keys": 2,
+            "prior_same_lane_head_ms": 599.9999999999978,
+            "prior_any_key_or_scratch_head_ms": 199.9999999999993,
+            "hits": 2,
+            "start_s": 19.2,
+            "end_s": 19.4,
+            "median_ms": 199.9999999999993,
+            "min_ms": 199.9999999999993,
+            "max_ms": 199.9999999999993,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ]
+      },
+      "displayed_s_axes": {
+        "NOTES": 216.23,
+        "TECH": 276.85,
+        "DELAY": 87.74,
+        "JACK": 376.96,
+        "CHORD": 255.39,
+        "STAMINA": 66.77,
+        "SCRATCH": 299.4,
+        "SOF-LAN": 0.0
+      },
+      "displayed_s_axes_within_80pct": 1
+    },
+    {
+      "id": 25,
+      "title": "squartatrice",
+      "md5": "2cb7ca662fa47655ac21421ed7b8aea3",
+      "original_sha256": "c4dde0e387d0016fa5a17b896fbdb669765fc323dda5f6422a8ac296bec93234",
+      "key_rows": 1075,
+      "lane_heads": 1929,
+      "chain": {
+        "bins": {
+          "2": {
+            "runs": 43,
+            "steps": 43,
+            "median_step_ms": 166.66666666699825,
+            "min_step_ms": 55.55555555500291,
+            "max_step_ms": 333.3333333339965,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 527498.0000002622,
+            "noncyclic_hz_fourth_sum": 305395.99999967957,
+            "keyboard_samehand_mean": 0.5797377341063131,
+            "controller_samehand_mean": 0.5665594395326697,
+            "cyclic_steps_in_common_chain": 12,
+            "changed_steps": 23,
+            "companion_steps": 29,
+            "with_intermediate_key_row": 22
+          },
+          "3": {
+            "runs": 28,
+            "steps": 56,
+            "median_step_ms": 166.66666666699913,
+            "min_step_ms": 55.5555555549887,
+            "max_step_ms": 500.0,
+            "steps_ge_500ms": 1,
+            "hz_fourth_sum": 510876.1489344965,
+            "noncyclic_hz_fourth_sum": 510876.1489344965,
+            "keyboard_samehand_mean": 0.5945681300030591,
+            "controller_samehand_mean": 0.5875740823840114,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 25,
+            "companion_steps": 40,
+            "with_intermediate_key_row": 37
+          },
+          "4": {
+            "runs": 13,
+            "steps": 39,
+            "median_step_ms": 166.66666666700002,
+            "min_step_ms": 83.33333333300175,
+            "max_step_ms": 1333.3333333340001,
+            "steps_ge_500ms": 5,
+            "hz_fourth_sum": 159851.03818889984,
+            "noncyclic_hz_fourth_sum": 159851.03818889984,
+            "keyboard_samehand_mean": 0.6402956822603469,
+            "controller_samehand_mean": 0.6360221779868426,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 32,
+            "companion_steps": 34,
+            "with_intermediate_key_row": 23
+          },
+          "5+": {
+            "runs": 133,
+            "steps": 1571,
+            "median_step_ms": 333.33333333300175,
+            "min_step_ms": 55.55555555599767,
+            "max_step_ms": 5333.333333334011,
+            "steps_ge_500ms": 290,
+            "hz_fourth_sum": 2148098.1660562,
+            "noncyclic_hz_fourth_sum": 2148098.1660562,
+            "keyboard_samehand_mean": 0.6741098866547923,
+            "controller_samehand_mean": 0.669956481180572,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 1085,
+            "companion_steps": 1296,
+            "with_intermediate_key_row": 1320
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 17,
+            "steps_4plus": 388,
+            "key_heads": 454
+          },
+          {
+            "steps_2_3": 31,
+            "steps_4plus": 524,
+            "key_heads": 620
+          },
+          {
+            "steps_2_3": 28,
+            "steps_4plus": 400,
+            "key_heads": 494
+          },
+          {
+            "steps_2_3": 23,
+            "steps_4plus": 298,
+            "key_heads": 361
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.6896970079272109,
+        "long_step_fraction": 0.9420713867758923,
+        "steps": 1709,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 1196,
+          "2": 188,
+          "3": 43,
+          "4": 2
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 547,
+          "2": 229,
+          "3": 193,
+          "4": 30,
+          "5": 1
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "bins": {
+          "2": {
+            "runs": 97,
+            "steps": 97,
+            "median_step_ms": 166.66666666699825,
+            "min_step_ms": 83.33333333300175,
+            "max_step_ms": 1333.3333333330017,
+            "steps_ge_500ms": 4,
+            "hz_fourth_sum": 459561.316405166,
+            "noncyclic_hz_fourth_sum": 459561.316405166,
+            "keyboard_samehand_mean": 1.0235820764355759,
+            "controller_samehand_mean": 0.9899910111434795,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 86,
+            "companion_steps": 90,
+            "with_intermediate_key_row": 0
+          },
+          "3": {
+            "runs": 13,
+            "steps": 26,
+            "median_step_ms": 125.0,
+            "min_step_ms": 83.33333333300175,
+            "max_step_ms": 333.3333333339965,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 282771.0000013398,
+            "noncyclic_hz_fourth_sum": 282771.0000013398,
+            "keyboard_samehand_mean": 0.8501860283797364,
+            "controller_samehand_mean": 0.8630065412002492,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 13,
+            "companion_steps": 25,
+            "with_intermediate_key_row": 0
+          },
+          "4": {
+            "runs": 20,
+            "steps": 60,
+            "median_step_ms": 166.66666666699825,
+            "min_step_ms": 83.33333333300175,
+            "max_step_ms": 166.66666666700002,
+            "steps_ge_500ms": 0,
+            "hz_fourth_sum": 252720.0,
+            "noncyclic_hz_fourth_sum": 252720.0,
+            "keyboard_samehand_mean": 0.8990979474695829,
+            "controller_samehand_mean": 0.8856257252473606,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 53,
+            "companion_steps": 54,
+            "with_intermediate_key_row": 0
+          },
+          "5+": {
+            "runs": 23,
+            "steps": 124,
+            "median_step_ms": 111.11111111199534,
+            "min_step_ms": 83.33333333300175,
+            "max_step_ms": 500.0,
+            "steps_ge_500ms": 3,
+            "hz_fourth_sum": 1166933.9999968342,
+            "noncyclic_hz_fourth_sum": 1166933.9999968342,
+            "keyboard_samehand_mean": 0.7082537274242522,
+            "controller_samehand_mean": 0.7034822220479081,
+            "cyclic_steps_in_common_chain": 0,
+            "changed_steps": 37,
+            "companion_steps": 101,
+            "with_intermediate_key_row": 0
+          }
+        },
+        "elapsed_time_quarters": [
+          {
+            "steps_2_3": 15,
+            "steps_4plus": 63,
+            "key_heads": 454
+          },
+          {
+            "steps_2_3": 41,
+            "steps_4plus": 71,
+            "key_heads": 620
+          },
+          {
+            "steps_2_3": 32,
+            "steps_4plus": 47,
+            "key_heads": 494
+          },
+          {
+            "steps_2_3": 35,
+            "steps_4plus": 3,
+            "key_heads": 361
+          }
+        ],
+        "long_fraction_of_hz_fourth": 0.6566433789269106,
+        "long_step_fraction": 0.5993485342019544,
+        "steps": 307,
+        "same_start_and_end_rows_by_number_of_lanes": {
+          "1": 144,
+          "2": 41,
+          "3": 27
+        },
+        "same_end_rows_by_number_of_lanes": {
+          "1": 144,
+          "2": 41,
+          "3": 27
+        }
+      },
+      "locally_regular_nonoverlap_triples": 2,
+      "max_locally_regular_short_blocks": 6,
+      "nonoverlap_short_alternating_triples": 3,
+      "max_alternating_short_blocks": 9,
+      "projected_regular_triples": {
+        "nonoverlap_in_time_across_21_pairs": 1,
+        "all_lane_pair_triples": 1
+      },
+      "disjoint_snippets": {
+        "first_three_of_longest_regular_alternation": [
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              6
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 2,
+            "prior_same_lane_head_ms": 583.3333333330017,
+            "prior_any_key_or_scratch_head_ms": 83.33333333300175,
+            "hits": 2,
+            "start_s": 76.333333333333,
+            "end_s": 76.416666666667,
+            "median_ms": 83.3333333339965,
+            "min_ms": 83.3333333339965,
+            "max_ms": 83.3333333339965,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              5
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 1,
+            "prior_same_lane_head_ms": 583.3333333330017,
+            "prior_any_key_or_scratch_head_ms": 83.33333333300175,
+            "hits": 2,
+            "start_s": 76.5,
+            "end_s": 76.583333333333,
+            "median_ms": 83.33333333300175,
+            "min_ms": 83.33333333300175,
+            "max_ms": 83.33333333300175,
+            "grip_changed": 0,
+            "grip_at_either_end": 0,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              6
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 1,
+            "prior_same_lane_head_ms": 250.0,
+            "prior_any_key_or_scratch_head_ms": 83.3333333339965,
+            "hits": 2,
+            "start_s": 76.666666666667,
+            "end_s": 76.75,
+            "median_ms": 83.33333333300175,
+            "min_ms": 83.33333333300175,
+            "max_ms": 83.33333333300175,
+            "grip_changed": 0,
+            "grip_at_either_end": 0,
+            "intervening_key_rows": 0
+          }
+        ],
+        "longest_consecutive_4plus": [
+          {
+            "lane": 2,
+            "persistent_lanes": [
+              2,
+              4,
+              6
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 166.66666666699825,
+            "prior_any_key_or_scratch_head_ms": 83.33333333300175,
+            "hits": 10,
+            "start_s": 54.666666666667,
+            "end_s": 56.666666666667,
+            "median_ms": 166.66666666699825,
+            "min_ms": 83.33333333300175,
+            "max_ms": 500.0,
+            "grip_changed": 0,
+            "grip_at_either_end": 9,
+            "intervening_key_rows": 0
+          }
+        ],
+        "fastest_nonconsecutive_allowed_4plus": [
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              4
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 2,
+            "prior_same_lane_head_ms": 416.66666666699825,
+            "prior_any_key_or_scratch_head_ms": 83.3333333339965,
+            "hits": 5,
+            "start_s": 74.666666666667,
+            "end_s": 75,
+            "median_ms": 83.33333333300175,
+            "min_ms": 83.33333333300175,
+            "max_ms": 83.3333333339965,
+            "grip_changed": 2,
+            "grip_at_either_end": 2,
+            "intervening_key_rows": 0
+          }
+        ],
+        "widest_simultaneous_restrike": [
+          {
+            "lane": 4,
+            "persistent_lanes": [
+              4,
+              5,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 333.33333333300175,
+            "prior_any_key_or_scratch_head_ms": 166.66666666699825,
+            "hits": 2,
+            "start_s": 17,
+            "end_s": 17.166666666667,
+            "median_ms": 166.66666666699825,
+            "min_ms": 166.66666666699825,
+            "max_ms": 166.66666666699825,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 5,
+            "persistent_lanes": [
+              4,
+              5,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 333.33333333300175,
+            "prior_any_key_or_scratch_head_ms": 166.66666666699825,
+            "hits": 2,
+            "start_s": 17,
+            "end_s": 17.166666666667,
+            "median_ms": 166.66666666699825,
+            "min_ms": 166.66666666699825,
+            "max_ms": 166.66666666699825,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          },
+          {
+            "lane": 7,
+            "persistent_lanes": [
+              4,
+              5,
+              7
+            ],
+            "min_chord_keys": 3,
+            "max_chord_keys": 3,
+            "prior_same_lane_head_ms": 333.33333333300175,
+            "prior_any_key_or_scratch_head_ms": 166.66666666699825,
+            "hits": 2,
+            "start_s": 17,
+            "end_s": 17.166666666667,
+            "median_ms": 166.66666666699825,
+            "min_ms": 166.66666666699825,
+            "max_ms": 166.66666666699825,
+            "grip_changed": 0,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ],
+        "key_return_after_lane_rest": [
+          {
+            "lane": 6,
+            "persistent_lanes": [
+              6
+            ],
+            "min_chord_keys": 1,
+            "max_chord_keys": 2,
+            "prior_same_lane_head_ms": 3250.0,
+            "prior_any_key_or_scratch_head_ms": 166.66666666699825,
+            "hits": 5,
+            "start_s": 80,
+            "end_s": 80.333333333333,
+            "median_ms": 83.33333333300175,
+            "min_ms": 83.33333333300175,
+            "max_ms": 83.3333333339965,
+            "grip_changed": 1,
+            "grip_at_either_end": 1,
+            "intervening_key_rows": 0
+          }
+        ]
+      },
+      "displayed_s_axes": {
+        "NOTES": 413.07,
+        "TECH": 277.02,
+        "DELAY": 262.78,
+        "JACK": 622.93,
+        "CHORD": 418.11,
+        "STAMINA": 120.86,
+        "SCRATCH": 232.21,
+        "SOF-LAN": 0.0
+      },
+      "displayed_s_axes_within_80pct": 1
+    }
+  ],
+  "protected_panels": {
+    "original30": {
+      "eligible": 27,
+      "counts": {
+        "tech_without_jack": 4,
+        "jack_without_tech": 4,
+        "joint": 2
+      },
+      "expanded_families": {
+        "tech_without_jack": 4,
+        "jack_without_tech": 4,
+        "joint": 2
+      },
+      "chain": {
+        "median_4plus_hz_fourth_fraction": {
+          "tech_without_jack": 0.8851946669173449,
+          "jack_without_tech": 0.8369577072686316,
+          "joint": null
+        },
+        "nonzero_step_charts": {
+          "tech_without_jack": 4,
+          "jack_without_tech": 4,
+          "joint": 2
+        },
+        "median_4plus_step_fraction": {
+          "tech_without_jack": 0.9444546479738009,
+          "jack_without_tech": 0.9294098363850078,
+          "joint": null
+        },
+        "cross_chart_pairs_distinct_family": 16,
+        "jack_greater": 7,
+        "equal": 0,
+        "opposite": 9,
+        "family_median_pairs": {
+          "pair_count": 16,
+          "jack_greater": 7,
+          "equal": 0,
+          "opposite": 9
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "median_4plus_hz_fourth_fraction": {
+          "tech_without_jack": 0.1577128001617604,
+          "jack_without_tech": 0.5849798656393885,
+          "joint": null
+        },
+        "nonzero_step_charts": {
+          "tech_without_jack": 4,
+          "jack_without_tech": 4,
+          "joint": 2
+        },
+        "median_4plus_step_fraction": {
+          "tech_without_jack": 0.2438207677437172,
+          "jack_without_tech": 0.6119865794132895,
+          "joint": null
+        },
+        "cross_chart_pairs_distinct_family": 16,
+        "jack_greater": 14,
+        "equal": 0,
+        "opposite": 2,
+        "family_median_pairs": {
+          "pair_count": 16,
+          "jack_greater": 14,
+          "equal": 0,
+          "opposite": 2
+        }
+      },
+      "has_three_alternating_short_blocks": {
+        "tech_without_jack": 2,
+        "jack_without_tech": 3,
+        "joint": null
+      }
+    },
+    "revised30": {
+      "eligible": 27,
+      "counts": {
+        "tech_without_jack": 4,
+        "jack_without_tech": 5,
+        "joint": 2
+      },
+      "expanded_families": {
+        "tech_without_jack": 4,
+        "jack_without_tech": 5,
+        "joint": 2
+      },
+      "chain": {
+        "median_4plus_hz_fourth_fraction": {
+          "tech_without_jack": 0.8851946669173449,
+          "jack_without_tech": 0.8303627914800529,
+          "joint": null
+        },
+        "nonzero_step_charts": {
+          "tech_without_jack": 4,
+          "jack_without_tech": 5,
+          "joint": 2
+        },
+        "median_4plus_step_fraction": {
+          "tech_without_jack": 0.9444546479738009,
+          "jack_without_tech": 0.9420713867758923,
+          "joint": null
+        },
+        "cross_chart_pairs_distinct_family": 20,
+        "jack_greater": 9,
+        "equal": 0,
+        "opposite": 11,
+        "family_median_pairs": {
+          "pair_count": 20,
+          "jack_greater": 9,
+          "equal": 0,
+          "opposite": 11
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "median_4plus_hz_fourth_fraction": {
+          "tech_without_jack": 0.1577128001617604,
+          "jack_without_tech": 0.5133163523518665,
+          "joint": null
+        },
+        "nonzero_step_charts": {
+          "tech_without_jack": 4,
+          "jack_without_tech": 5,
+          "joint": 2
+        },
+        "median_4plus_step_fraction": {
+          "tech_without_jack": 0.2438207677437172,
+          "jack_without_tech": 0.5993485342019544,
+          "joint": null
+        },
+        "cross_chart_pairs_distinct_family": 20,
+        "jack_greater": 15,
+        "equal": 0,
+        "opposite": 5,
+        "family_median_pairs": {
+          "pair_count": 20,
+          "jack_greater": 15,
+          "equal": 0,
+          "opposite": 5
+        }
+      },
+      "has_three_alternating_short_blocks": {
+        "tech_without_jack": 2,
+        "jack_without_tech": 4,
+        "joint": null
+      }
+    },
+    "previous97": {
+      "eligible": 97,
+      "counts": {
+        "tech_without_jack": 1,
+        "jack_without_tech": 18,
+        "joint": 0
+      },
+      "expanded_families": {
+        "tech_without_jack": 1,
+        "jack_without_tech": 17,
+        "joint": 0
+      },
+      "chain": {
+        "median_4plus_hz_fourth_fraction": {
+          "tech_without_jack": null,
+          "jack_without_tech": 0.849194676812629,
+          "joint": null
+        },
+        "nonzero_step_charts": {
+          "tech_without_jack": 1,
+          "jack_without_tech": 18,
+          "joint": 0
+        },
+        "median_4plus_step_fraction": {
+          "tech_without_jack": null,
+          "jack_without_tech": 0.9354348841016051,
+          "joint": null
+        },
+        "cross_chart_pairs_distinct_family": 18,
+        "jack_greater": 6,
+        "equal": 0,
+        "opposite": 12,
+        "family_median_pairs": {
+          "pair_count": 17,
+          "jack_greater": 6,
+          "equal": 0,
+          "opposite": 11
+        }
+      },
+      "consecutive_keyboard_rows": {
+        "median_4plus_hz_fourth_fraction": {
+          "tech_without_jack": null,
+          "jack_without_tech": 0.2725607372807587,
+          "joint": null
+        },
+        "nonzero_step_charts": {
+          "tech_without_jack": 1,
+          "jack_without_tech": 18,
+          "joint": 0
+        },
+        "median_4plus_step_fraction": {
+          "tech_without_jack": null,
+          "jack_without_tech": 0.30521155830753355,
+          "joint": null
+        },
+        "cross_chart_pairs_distinct_family": 18,
+        "jack_greater": 7,
+        "equal": 0,
+        "opposite": 11,
+        "family_median_pairs": {
+          "pair_count": 17,
+          "jack_greater": 7,
+          "equal": 0,
+          "opposite": 10
+        }
+      },
+      "has_three_alternating_short_blocks": {
+        "tech_without_jack": null,
+        "jack_without_tech": 12,
+        "joint": null
+      }
+    }
+  },
+  "common_feature_checks": {
+    "charts": 30,
+    "scalar_checks": 600,
+    "sha256": "60b3b0baf06f4abe775b00cb6cda1e085a981bcb7743a743e612ba37beea2c7c"
+  }
+}
