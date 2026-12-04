@@ -1,0 +1,449 @@
+{
+  "md5": "eda30df9fd5410e25dce7ae76c5a594d",
+  "source_sha256": "de4436844eaed8361bf8779fa994017070c3dfd5c49ed4494cbef180b2e97960",
+  "viewer_zero_based": {
+    "README.md": {
+      "source": "https://github.com/SayakaIsBaka/bms-score-viewer/blob/fa615c15809f330df70d3bb84d397650f6f91628/README.md",
+      "sha256": "123071d1e2235b329e00d1616d828fe71b99cf75cc69c2bf4c21d2382e097807"
+    },
+    "src/components/BmsCanvas.tsx": {
+      "source": "https://github.com/SayakaIsBaka/bms-score-viewer/blob/fa615c15809f330df70d3bb84d397650f6f91628/src/components/BmsCanvas.tsx",
+      "sha256": "58cb7754b4731085615fb9e16156fbd363e2aeeff7433cc5d583f71d0279c458"
+    },
+    "src/lib/bms.ts": {
+      "source": "https://github.com/SayakaIsBaka/bms-score-viewer/blob/fa615c15809f330df70d3bb84d397650f6f91628/src/lib/bms.ts",
+      "sha256": "92f81e4180ba8c46df4932de5c32d4716cc9702344442878d562cedd8af990cc"
+    }
+  },
+  "source_range": {
+    "first_inclusive": 79,
+    "last_inclusive": 90,
+    "start_s": 94.98684210526316,
+    "end_exclusive_s": 96.48684210526316,
+    "measures_relative_to_4beat": [
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8"
+    ]
+  },
+  "native_inputs": {
+    "whole_1.0": {
+      "judgements": 2000,
+      "rank": 3,
+      "total": 300,
+      "max_clock_error": 0.0,
+      "native_s_display": {
+        "notes": 248.83,
+        "tech": 211.3,
+        "delay": 161.19,
+        "jack": 274.25,
+        "chord": 205.35,
+        "stamina": 54.08,
+        "scratch": 223.29,
+        "soflan": 33.47
+      },
+      "native_material_md5": "eda30df9fd5410e25dce7ae76c5a594d"
+    },
+    "whole_1.3": {
+      "judgements": 2000,
+      "rank": 3,
+      "total": 300,
+      "max_clock_error": 2.0605739337042905e-12,
+      "native_s_display": {
+        "notes": 537.23,
+        "tech": 429.77,
+        "delay": 345.9,
+        "jack": 682.36,
+        "chord": 412.9,
+        "stamina": 186.73,
+        "scratch": 598.64,
+        "soflan": 40.19
+      },
+      "native_material_md5": "0d5ba477ebb41bd9258cecf5c6492efc"
+    },
+    "focus_1.0": {
+      "judgements": 49,
+      "rank": 3,
+      "total": 300,
+      "max_clock_error": 1.7053025658242404e-13,
+      "native_s_display": {
+        "notes": 0.0,
+        "tech": 0.0,
+        "delay": 0.0,
+        "jack": 0.0,
+        "chord": 143.31,
+        "stamina": 0.0,
+        "scratch": 8.15,
+        "soflan": 0.0
+      },
+      "native_material_md5": "4da89ebad8aa197548524ebb1e78302b"
+    },
+    "focus_1.3": {
+      "judgements": 49,
+      "rank": 3,
+      "total": 300,
+      "max_clock_error": 5.927480728473711e-13,
+      "native_s_display": {
+        "notes": 0.0,
+        "tech": 0.0,
+        "delay": 0.0,
+        "jack": 0.0,
+        "chord": 270.72,
+        "stamina": 0.0,
+        "scratch": 10.48,
+        "soflan": 0.0
+      },
+      "native_material_md5": "3117b700293426f9d553a87f8ecce065"
+    }
+  },
+  "tempo_bpm_changes": [
+    [
+      0.0,
+      210.0,
+      0
+    ],
+    [
+      59.0,
+      228.0,
+      50
+    ],
+    [
+      76.23684210526316,
+      240.0,
+      62
+    ],
+    [
+      123.48684210526316,
+      210.0,
+      112
+    ],
+    [
+      136.9154135338346,
+      240.0,
+      127
+    ]
+  ],
+  "stops": [],
+  "focus_edges": {
+    "key_lanes": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "key_rows": 12,
+    "key_heads": 48,
+    "restrike_intervals": 44,
+    "interval_ms": [
+      125.0,
+      96.15384615384615
+    ],
+    "lane_hz": [
+      8.0,
+      10.4
+    ],
+    "scratch_head_offsets_s": [
+      0.0
+    ],
+    "ln_starts": 0,
+    "ln_ends": 0,
+    "occupied_rows": 0
+  },
+  "native_double": {
+    "whole": {
+      "1.0": [
+        274.2458229628693,
+        205.34682680312986
+      ],
+      "1.3": [
+        682.3631595444989,
+        412.8968553541391
+      ]
+    },
+    "focus": {
+      "1.0": [
+        0.0,
+        143.31244708727826
+      ],
+      "1.3": [
+        0.0,
+        270.71944854165037
+      ]
+    }
+  },
+  "equal_duration_rank": {
+    "1.0": {
+      "jack": {
+        "windows": 865,
+        "higher": 771,
+        "equal": 94,
+        "best_other": {
+          "bar": 34,
+          "original_start_s": 43.857142857143,
+          "scores": [
+            70.04445237741527,
+            63.29945827252678
+          ],
+          "rows": 10,
+          "heads": 22
+        }
+      },
+      "chord": {
+        "windows": 865,
+        "higher": 0,
+        "equal": 1,
+        "best_other": {
+          "bar": 106,
+          "original_start_s": 120.236842105263,
+          "scores": [
+            17.727005832193544,
+            88.19611503343812
+          ],
+          "rows": 12,
+          "heads": 32
+        }
+      }
+    },
+    "1.3": {
+      "jack": {
+        "windows": 865,
+        "higher": 771,
+        "equal": 94,
+        "best_other": {
+          "bar": 34,
+          "original_start_s": 43.857142857143,
+          "scores": [
+            115.34263242485825,
+            85.03037224552453
+          ],
+          "rows": 10,
+          "heads": 22
+        }
+      },
+      "chord": {
+        "windows": 865,
+        "higher": 0,
+        "equal": 1,
+        "best_other": {
+          "bar": 30,
+          "original_start_s": 36.142857142857,
+          "scores": [
+            16.86344805523063,
+            115.4544133497328
+          ],
+          "rows": 11,
+          "heads": 29
+        }
+      }
+    }
+  },
+  "hand_work_rank": {
+    "1.0": {
+      "conditions": 12,
+      "first_places": 2,
+      "higher_min": 0,
+      "higher_max": 38,
+      "standard": {
+        "1234567/keyboard/1.0": {
+          "left_right": [
+            38.30082370961403,
+            37.197309558403276
+          ],
+          "higher": 10,
+          "outside_best_bar": 126
+        },
+        "1234567/controller/1.0": {
+          "left_right": [
+            38.38726616632721,
+            37.59443750685614
+          ],
+          "higher": 33,
+          "outside_best_bar": 126
+        }
+      }
+    },
+    "1.3": {
+      "conditions": 12,
+      "first_places": 2,
+      "higher_min": 0,
+      "higher_max": 41,
+      "standard": {
+        "1234567/keyboard/1.3": {
+          "left_right": [
+            56.567343463608516,
+            55.234038007969474
+          ],
+          "higher": 10,
+          "outside_best_bar": 126
+        },
+        "1234567/controller/1.3": {
+          "left_right": [
+            56.66924508026235,
+            55.67026602939864
+          ],
+          "higher": 37,
+          "outside_best_bar": 126
+        }
+      }
+    }
+  },
+  "historical_replay_identical": true,
+  "outside_restrike_phrases": {
+    "longest_single_lane": {
+      "first_bar": 35,
+      "original_start": 44.714285714286,
+      "original_end": 46.142857142857,
+      "fixed_lanes": [
+        1
+      ],
+      "onsets": 9,
+      "distinct_grips": 7,
+      "median_gap_ms": {
+        "1.0": 142.85714285700024,
+        "1.3": 109.89010989000018
+      },
+      "median_gap_hz": {
+        "1.0": 7.000000000006988,
+        "1.3": 9.100000000009086
+      },
+      "gap_ms_range": [
+        142.8571428569967,
+        285.71428571500235
+      ],
+      "first_grips": [
+        "16",
+        "1",
+        "17",
+        "1"
+      ]
+    },
+    "slowest_uniform_multilane": {
+      "first_bar": 62,
+      "original_start": 76.986842105263,
+      "original_end": 77.736842105263,
+      "fixed_lanes": [
+        1,
+        7
+      ],
+      "onsets": 4,
+      "distinct_grips": 2,
+      "median_gap_ms": {
+        "1.0": 250.0,
+        "1.3": 192.3076923076923
+      },
+      "median_gap_hz": {
+        "1.0": 4.0,
+        "1.3": 5.2
+      },
+      "gap_ms_range": [
+        250.0,
+        250.0
+      ],
+      "first_grips": [
+        "17",
+        "17",
+        "147",
+        "17"
+      ]
+    }
+  },
+  "jackroles": {
+    "extractor_source": "v53/tabletransfer/radarlearn/jackroles/extract.cpp",
+    "extractor_sha256": "66ca604c134a81f34fe77c17a121ea5b078f5a452d08b0423373348160482fe4",
+    "source_md5": "eda30df9fd5410e25dce7ae76c5a594d",
+    "rate_source": "scale original decoded times once",
+    "v1": {
+      "1.0": {
+        "cropped": {
+          "short_handoff": 0.0,
+          "chord_core": 17.044498471495665,
+          "long_anchor": 7.4448388728167965,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36
+        },
+        "context": {
+          "short_handoff": 0.0,
+          "chord_core": 17.044498471495665,
+          "long_anchor": 7.4448388728167965,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36,
+          "key_heads": 48
+        },
+        "max_cost_delta_from_reparsed_material": 0.0
+      },
+      "1.3": {
+        "cropped": {
+          "short_handoff": 0.0,
+          "chord_core": 22.15784801294439,
+          "long_anchor": 9.678290534661807,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36
+        },
+        "context": {
+          "short_handoff": 0.0,
+          "chord_core": 22.15784801294439,
+          "long_anchor": 9.678290534661807,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36,
+          "key_heads": 48
+        },
+        "max_cost_delta_from_reparsed_material": 6.419753617592505e-12
+      }
+    },
+    "v2": {
+      "1.0": {
+        "cropped": {
+          "short_handoff": 0.0,
+          "chord_core": 17.044498471495665,
+          "long_anchor": 7.4448388728167965,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36
+        },
+        "context": {
+          "short_handoff": 0.0,
+          "chord_core": 17.044498471495665,
+          "long_anchor": 7.4448388728167965,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36,
+          "key_heads": 48
+        },
+        "max_cost_delta_from_reparsed_material": 0.0
+      },
+      "1.3": {
+        "cropped": {
+          "short_handoff": 0.0,
+          "chord_core": 22.15784801294439,
+          "long_anchor": 9.678290534661807,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36
+        },
+        "context": {
+          "short_handoff": 0.0,
+          "chord_core": 22.15784801294439,
+          "long_anchor": 9.678290534661807,
+          "short_events": 0,
+          "chord_events": 11,
+          "anchor_events": 36,
+          "key_heads": 48
+        },
+        "max_cost_delta_from_reparsed_material": 6.419753617592505e-12
+      }
+    }
+  }
+}

@@ -35,6 +35,19 @@ def verify():
     assert context[1]["within_range_transfers"] == {"5>2": 1, "2>1": 1}
     assert context[-2]["counts"] == anchor["counts"]
     assert context[-1]["within_range_transfers"] == {"6>5": 1, "5>6": 1}
+    case12 = read("cases/case12/result.json")
+    assert case12["focus_edges"]["key_lanes"] == [1, 3, 5, 7]
+    assert case12["focus_edges"]["interval_ms"][0] == 125.0
+    roles = case12["jackroles"]["v2"]
+    for rate in ("1.0", "1.3"):
+        raw = roles[rate]["context"]
+        assert (raw["short_events"], raw["chord_events"], raw["anchor_events"]) == (0, 11, 36)
+        assert case12["native_double"]["focus"][rate][0] == 0
+    for role in ("long_anchor", "chord_core"):
+        assert abs(roles["1.3"]["context"][role] / roles["1.0"]["context"][role] - 1.3) < 1e-9
+    sections = read("sections/results.json")
+    assert sections["fits"] == 0 and sections["wiki"]["wiki_exact_md5"] == 61
+    assert sections["localizations"]["directly_repeated_strokes_each"] == [2, 2]
     measures = read("measurement.json")
     assert measures["configurations"] == 12 * measures["charts"] == 86256
     assert measures["v1_anchor_windows"] - measures["v2_anchor_windows"] == measures["removed_windows"] == 2421

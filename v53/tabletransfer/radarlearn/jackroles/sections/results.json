@@ -1,0 +1,166 @@
+{
+  "train_charts": 2067,
+  "train_families": 1255,
+  "distinct_table_charts": 627,
+  "distinct_charts_with_table_fields": 483,
+  "table_and_original": {
+    "getaji": {
+      "matched_charts": 221,
+      "text_charts": 182,
+      "broadly_mentions_motion": 93,
+      "bar_candidates": 0,
+      "charts_with_bar_candidates": 0,
+      "candidate_with_motion": 0
+    },
+    "mochi": {
+      "matched_charts": 114,
+      "text_charts": 79,
+      "broadly_mentions_motion": 12,
+      "bar_candidates": 1,
+      "charts_with_bar_candidates": 1,
+      "candidate_with_motion": 0
+    },
+    "normal2": {
+      "matched_charts": 40,
+      "text_charts": 40,
+      "broadly_mentions_motion": 12,
+      "bar_candidates": 0,
+      "charts_with_bar_candidates": 0,
+      "candidate_with_motion": 0
+    },
+    "khibine": {
+      "matched_charts": 244,
+      "text_charts": 128,
+      "broadly_mentions_motion": 0,
+      "bar_candidates": 8,
+      "charts_with_bar_candidates": 8,
+      "candidate_with_motion": 0
+    },
+    "gachi": {
+      "matched_charts": 5,
+      "text_charts": 0,
+      "broadly_mentions_motion": 0,
+      "bar_candidates": 0,
+      "charts_with_bar_candidates": 0,
+      "candidate_with_motion": 0
+    },
+    "vertical": {
+      "matched_charts": 9,
+      "text_charts": 9,
+      "broadly_mentions_motion": 2,
+      "bar_candidates": 0,
+      "charts_with_bar_candidates": 0,
+      "candidate_with_motion": 0
+    },
+    "minijack": {
+      "matched_charts": 144,
+      "text_charts": 110,
+      "broadly_mentions_motion": 0,
+      "bar_candidates": 0,
+      "charts_with_bar_candidates": 0,
+      "candidate_with_motion": 0
+    },
+    "renda2": {
+      "matched_charts": 6,
+      "text_charts": 6,
+      "broadly_mentions_motion": 1,
+      "bar_candidates": 0,
+      "charts_with_bar_candidates": 0,
+      "candidate_with_motion": 0
+    },
+    "noren": {
+      "matched_charts": 1,
+      "text_charts": 1,
+      "broadly_mentions_motion": 1,
+      "bar_candidates": 0,
+      "charts_with_bar_candidates": 0,
+      "candidate_with_motion": 0
+    },
+    "bms_comments": {
+      "matched_charts": 2067,
+      "text_charts": 56,
+      "broadly_mentions_motion": 0,
+      "bar_candidates": 2,
+      "charts_with_bar_candidates": 2,
+      "candidate_with_motion": 0
+    }
+  },
+  "table_snapshots": {
+    "getaji": "2ed8213f5fc6bf5b719057182ce087efd24460d6fd21b5565510c21d99d8f559",
+    "mochi": "96f10e88789a674aebfd9b5dd214869b8949c784bea4a6e1ad9cf49fae3b99fb",
+    "normal2": "c22fda6e634256b5e734d4be07df1683219f485e58d1c724995187718faeebef",
+    "khibine": "a4ca06e833a25bab51fe5d13922dfe3ed50aab7570adc2410b3d772cdf797886",
+    "gachi": "8c0b086c855af0bf36586ffeef4b6ff8658023f8220a8d67de394830c80a1e41",
+    "vertical": "b177414b0c71dd6c9e0300c847cb2b2d8d0ad3d682d9385e9ae1d480e66c8209",
+    "minijack": "92ccb69376f79442ac987610394d4ee76e7acb92acec85c6de714d9e38e7f60f",
+    "renda2": "111663f81efcd5e957d2182ff5581fec07c0f7e8285b3a6ac662caa6514a4942",
+    "noren": "95ea6b0a87d8627fede6a95b4914348a4b3c47225cf656fdc9a25d88fcb45368"
+  },
+  "wiki": {
+    "wiki_index": 23,
+    "eligible_insane_charts": 284,
+    "matched_index": 267,
+    "retrieved": 64,
+    "wiki_exact_md5": 61,
+    "ambiguous_or_unverified_md5": 3,
+    "noren_exact_level_full_title": 7,
+    "bar_candidates": {
+      "wiki": 11
+    },
+    "also_mentions_motion": {
+      "wiki": 2
+    },
+    "plan_sha256": "070b606c6dc50d5016e1d07a80b05656e7b150d2c88221d754a523c330f8c4a3"
+  },
+  "wiki_snapshot_sha256": {
+    "index_hashes": "47a2d7a5178eac03e1ba986a122f1559fda1eb15e23c9e880a2f29dc9e52f878",
+    "chart_page_hashes": "d1d89c9369abcb7dbebb0b0b82ac5f7955f05d4b768ac032dcdcc7feca1a8a59"
+  },
+  "localizations": {
+    "single_lane_mentioned": 2,
+    "short_two_three_handoffs": 0,
+    "shared_multikey_rehits": 0,
+    "explicit_four_or_more": 0,
+    "charts": 1,
+    "families": 1,
+    "directly_repeated_strokes_each": [
+      2,
+      2
+    ],
+    "pairs_at_boundary": 2,
+    "pairs_within_last_beat": 0,
+    "pairs_within_one_based_alternative": 0,
+    "matched_controls_with_boundary_rehit": 0,
+    "physical_notes_each": [
+      22,
+      35
+    ],
+    "control_notes_each": [
+      22,
+      32
+    ],
+    "intervals_ms": [
+      105.63380281699608,
+      105.63380281699608
+    ],
+    "duration_s": [
+      1.6901408450704167,
+      1.6901408450704167
+    ],
+    "full_nonempty_bars": 84,
+    "all_bars_with_boundary_rehit": 17,
+    "clock": {
+      "max_note_clock_error_s": 2.7284841053187847e-12,
+      "nonstandard_bar_lengths": 0,
+      "bpm_changes": 0,
+      "stops": 0,
+      "judged_heads": 1703
+    }
+  },
+  "private_results_sha256": {
+    "candidates.json": "8f1dfb31ce13e54c22145c99e12b2fd1cc46c974fe202439eba147ae7e73586a",
+    "wiki-candidates.json": "ffc3c9fc249b2aedd32e43fdeaaac85637028c3f7297b7aca74b958a07dbffa2",
+    "matched.json": "4eb0690ea7c4ddab02f51b99626b7b24ead265e59e90336c5f4a6eb8c86b9595"
+  },
+  "fits": 0
+}

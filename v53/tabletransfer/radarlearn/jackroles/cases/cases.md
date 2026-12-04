@@ -58,3 +58,17 @@ python -BS "$R/cases/ranges.py" "$PRIVATE" "$ANALYZER" --chart "$BMS" --range 81
 python -BS "$R/cases/context_check.py" "$PRIVATE" "$ANALYZER" > "$PRIVATE/jackroles-sections-20261204/context/case-summary.json"
 cmp "$R/cases/context.json" "$PRIVATE/jackroles-sections-20261204/context/case-summary.json"
 ```
+
+### 가지고 있는 BMS 한 개만 조회하기
+
+원본 S를 적용한 소스 트리, C++17 컴파일러, SQLite, Python 표준 라이브러리가 있으면 개인 학습 DB 없이 쓸 수 있다. 아래는 저장소 루트에서 새 폴더에 세 계산 도구를 놓는 예다. `BMS`는 사용자가 가지고 있는 7키 채보의 경로다. 출력은 원래 파일 이름과 관계없이 같은 MD5의 분기를 사용한다.
+
+```sh
+R=v53/tabletransfer/radarlearn/jackroles
+TOOLS=$(mktemp -d)
+mkdir -p "$TOOLS/identifiability-events" "$TOOLS/jackruns-20261204"
+c++ -std=c++17 -O3 -I"$OPENLR2_S/LR2/chart_radar" -I"$OPENLR2_S/dep/sqlite" v53/identifiability/events/extract.cpp -l:libsqlite3.so.0 -o "$TOOLS/identifiability-events/extract"
+c++ -std=c++17 -O3 -I"$OPENLR2_S/LR2/chart_radar" -I"$OPENLR2_S/dep/sqlite" "$R/../jackruns/extract.cpp" -l:libsqlite3.so.0 -o "$TOOLS/jackruns-20261204/extract-final"
+c++ -std=c++17 -O3 -I"$OPENLR2_S/LR2/chart_radar" -I"$OPENLR2_S/dep/sqlite" "$R/extract.cpp" -l:libsqlite3.so.0 -o "$TOOLS/roles"
+python -BS "$R/cases/ranges.py" "$TOOLS" "$TOOLS/roles" --chart "$BMS" --range 76.333333 76.750000 --events
+```
