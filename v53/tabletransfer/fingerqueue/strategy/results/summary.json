@@ -1,0 +1,301 @@
+{
+  "adoption": "keep_v53S",
+  "fit_count": 0,
+  "observed_player_runs": 0,
+  "charts": 14,
+  "ranges": 28,
+  "table_levels": [
+    {
+      "table": "insane",
+      "level": 1,
+      "md5": "084a1c763265e85e66a9b782cc6464e5"
+    },
+    {
+      "table": "insane",
+      "level": 3,
+      "md5": "0647b0a1bd06d1a075254fa637bf5720"
+    },
+    {
+      "table": "insane",
+      "level": 5,
+      "md5": "00f1ab5a4e5af6ea457bb2435eb5a01f"
+    },
+    {
+      "table": "insane",
+      "level": 8,
+      "md5": "0676d42c5eb08932d96a941b0a0a341e"
+    },
+    {
+      "table": "insane",
+      "level": 12,
+      "md5": "0ff509c4af2533d1e7e458c8d5985c0b"
+    },
+    {
+      "table": "insane",
+      "level": 16,
+      "md5": "0077fe17f69a9db8922c16ac00df960f"
+    },
+    {
+      "table": "insane",
+      "level": 20,
+      "md5": "0bcc907d2af998f13d304f8a50ce2e52"
+    },
+    {
+      "table": "insane",
+      "level": 24,
+      "md5": "39d0732ef7fee9ad0c8b044ccbe8a396"
+    },
+    {
+      "table": "insane",
+      "level": 25,
+      "md5": "c46a81cb184f5a804c119930d6eba748"
+    },
+    {
+      "table": "overjoy",
+      "level": 2,
+      "md5": "0183b55c5829e698fdaff5ba2f2b97f0"
+    },
+    {
+      "table": "overjoy",
+      "level": 5,
+      "md5": "090b2cb30e402750c8f8a895ed3108e4"
+    },
+    {
+      "table": "overjoy",
+      "level": 8,
+      "md5": "8269c811d5fe331566baaa93c1f43baf"
+    }
+  ],
+  "measured_conditions": 1081,
+  "rejected_conditions": 11,
+  "rejected_reasons": {
+    "same key lacks a key-up polling tick": 10,
+    "context/focus share a physical polling tick": 1
+  },
+  "methods": {
+    "eighth_mid": {
+      "conditions": 249,
+      "no_jitter_pairs_with_exact": 84,
+      "hard_without_bad_or_poor": 141,
+      "hard_failed": 10,
+      "intentionally_merged_repeated_heads": 108,
+      "remainder_not_all_pg": 2,
+      "fewer_key_groups": 78,
+      "keys_effort_larger": 66,
+      "keys_effort_ratio_median": 1.054288243166217,
+      "keys_fewer_groups_but_effort_larger": 66,
+      "pad_effort_larger": 63,
+      "pad_effort_ratio_median": 1.0529569713804703,
+      "pad_fewer_groups_but_effort_larger": 63
+    },
+    "eighth_split": {
+      "conditions": 248,
+      "no_jitter_pairs_with_exact": 84,
+      "hard_without_bad_or_poor": 248,
+      "hard_failed": 0,
+      "intentionally_merged_repeated_heads": 0,
+      "remainder_not_all_pg": 0,
+      "fewer_key_groups": 78,
+      "keys_effort_larger": 78,
+      "keys_effort_ratio_median": 1.0719642290526084,
+      "keys_fewer_groups_but_effort_larger": 78,
+      "pad_effort_larger": 78,
+      "pad_effort_ratio_median": 1.065809434313802,
+      "pad_fewer_groups_but_effort_larger": 78
+    },
+    "eighth_start": {
+      "conditions": 248,
+      "no_jitter_pairs_with_exact": 84,
+      "hard_without_bad_or_poor": 130,
+      "hard_failed": 24,
+      "intentionally_merged_repeated_heads": 108,
+      "remainder_not_all_pg": 5,
+      "fewer_key_groups": 78,
+      "keys_effort_larger": 72,
+      "keys_effort_ratio_median": 1.085264467804314,
+      "keys_fewer_groups_but_effort_larger": 72,
+      "pad_effort_larger": 72,
+      "pad_effort_ratio_median": 1.0941456659146602,
+      "pad_fewer_groups_but_effort_larger": 72
+    },
+    "exact": {
+      "conditions": 84,
+      "no_jitter_pairs_with_exact": 84,
+      "hard_without_bad_or_poor": 84,
+      "hard_failed": 0,
+      "intentionally_merged_repeated_heads": 0,
+      "remainder_not_all_pg": 0,
+      "fewer_key_groups": 0,
+      "keys_effort_larger": 0,
+      "keys_effort_ratio_median": 1.0,
+      "keys_fewer_groups_but_effort_larger": 0,
+      "pad_effort_larger": 0,
+      "pad_effort_ratio_median": 1.0,
+      "pad_fewer_groups_but_effort_larger": 0
+    },
+    "window_good": {
+      "conditions": 252,
+      "no_jitter_pairs_with_exact": 84,
+      "hard_without_bad_or_poor": 192,
+      "hard_failed": 10,
+      "intentionally_merged_repeated_heads": 0,
+      "remainder_not_all_pg": 5,
+      "fewer_key_groups": 84,
+      "keys_effort_larger": 84,
+      "keys_effort_ratio_median": 1.0981457135165829,
+      "keys_fewer_groups_but_effort_larger": 84,
+      "pad_effort_larger": 84,
+      "pad_effort_ratio_median": 1.0851968177148161,
+      "pad_fewer_groups_but_effort_larger": 84
+    }
+  },
+  "paparazzi_original_rate": [
+    {
+      "section": "A",
+      "method": "exact",
+      "original_key_heads": "89",
+      "key_groups": "64",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "88.99999999999949",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "24.260421732151414",
+      "warmed_pad_effort_fourth_median": "24.856211809602875",
+      "engine_good_margin_ms": "99"
+    },
+    {
+      "section": "A",
+      "method": "eighth_start",
+      "original_key_heads": "89",
+      "key_groups": "32",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "87.39999999999958",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "28.641681082439106",
+      "warmed_pad_effort_fourth_median": "29.290149742773284",
+      "engine_good_margin_ms": "14"
+    },
+    {
+      "section": "A",
+      "method": "eighth_mid",
+      "original_key_heads": "89",
+      "key_groups": "32",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "84.54999999999974",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "27.370600854604767",
+      "warmed_pad_effort_fourth_median": "27.39325839008006",
+      "engine_good_margin_ms": "56"
+    },
+    {
+      "section": "A",
+      "method": "eighth_split",
+      "original_key_heads": "89",
+      "key_groups": "32",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "84.54999999999974",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "27.370600854604767",
+      "warmed_pad_effort_fourth_median": "27.39325839008006",
+      "engine_good_margin_ms": "56"
+    },
+    {
+      "section": "A",
+      "method": "window_good",
+      "original_key_heads": "89",
+      "key_groups": "22",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "86.04999999999966",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "29.855988029845168",
+      "warmed_pad_effort_fourth_median": "30.4739356537615",
+      "engine_good_margin_ms": "13"
+    },
+    {
+      "section": "B",
+      "method": "exact",
+      "original_key_heads": "89",
+      "key_groups": "60",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "88.8999999999995",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "24.447861101833123",
+      "warmed_pad_effort_fourth_median": "23.880002218636037",
+      "engine_good_margin_ms": "99"
+    },
+    {
+      "section": "B",
+      "method": "eighth_start",
+      "original_key_heads": "89",
+      "key_groups": "32",
+      "merged_repeated_heads": "7",
+      "hard_minimum": "0.0",
+      "hard_end": "0.0",
+      "hard_bad": "5",
+      "hard_miss_poor": "7",
+      "warmed_keys_effort_fourth_median": "26.13851422209433",
+      "warmed_pad_effort_fourth_median": "26.080500143654348",
+      "engine_good_margin_ms": "-14"
+    },
+    {
+      "section": "B",
+      "method": "eighth_mid",
+      "original_key_heads": "89",
+      "key_groups": "32",
+      "merged_repeated_heads": "7",
+      "hard_minimum": "40.64999999999985",
+      "hard_end": "42.4999999999998",
+      "hard_bad": "7",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "26.105929061611683",
+      "warmed_pad_effort_fourth_median": "26.0500135172298",
+      "engine_good_margin_ms": "29"
+    },
+    {
+      "section": "B",
+      "method": "eighth_split",
+      "original_key_heads": "89",
+      "key_groups": "39",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "87.29999999999959",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "27.395417468825244",
+      "warmed_pad_effort_fourth_median": "27.344198496867676",
+      "engine_good_margin_ms": "42"
+    },
+    {
+      "section": "B",
+      "method": "window_good",
+      "original_key_heads": "89",
+      "key_groups": "32",
+      "merged_repeated_heads": "0",
+      "hard_minimum": "80",
+      "hard_end": "86.54999999999963",
+      "hard_bad": "0",
+      "hard_miss_poor": "0",
+      "warmed_keys_effort_fourth_median": "28.622703495724025",
+      "warmed_pad_effort_fourth_median": "28.340711621740198",
+      "engine_good_margin_ms": "0"
+    }
+  ],
+  "interpretation": [
+    "These are prescribed virtual input conditions, not independent play samples.",
+    "S effort is an existing proxy, not a validated strategy-selection objective.",
+    "Fewer key groups may increase simultaneous grip cost in that proxy.",
+    "Exact-timed remainder inputs may still receive non-PG judgement after a shifted passage.",
+    "No EASY/HARD absolute-error or new radar-accuracy estimate is available."
+  ]
+}

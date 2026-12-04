@@ -1,0 +1,1006 @@
+{
+  "schema": "openlr2-physical-strategy-cohort-1",
+  "status": "complete",
+  "created_utc": "2026-12-04T17:29:56.503825+00:00",
+  "table_checksums": {
+    "insane": {
+      "source": "https://raw.githubusercontent.com/darksabun/darksabun.github.io/8e7f5e49207ee49326c0d3dc75a246506bffb48e/docs/table/archive/insane1/data.json",
+      "sha256": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+      "bytes": 461718,
+      "rows": 1035
+    },
+    "overjoy": {
+      "source": "https://rattoto10.github.io/second_table/overjoy_score.json",
+      "sha256": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9",
+      "bytes": 602153,
+      "rows": 413
+    }
+  },
+  "source_provenance": "v53/tabletransfer/results/sources.json",
+  "source_provenance_sha256": "e472896fade8ade5b6b0408fcf9b84e86b2e68235ef4435d3cd7deca2cb9e8e6",
+  "source_decoder_sha256": "095e321c8a26406c7702abcee6b042a1880da19709296d63bf6c06c6a170fd56",
+  "selection_code_sha256": "6e9503e4969c6c8f86338927acf0f0dc511634f6be9713eddf6a35ed1c21bc17",
+  "plans_code_sha256": "cf3c9bf5fefd1dd3aa34d82b82e38bbd9fc91c0e20d497937eecd5e05d2eda72",
+  "selection_rule": {
+    "levels": {
+      "insane": [
+        1,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        24,
+        25
+      ],
+      "overjoy": [
+        2,
+        5,
+        8
+      ]
+    },
+    "order": "ascending lowercase MD5, excluding already selected MD5",
+    "maximum_attempts_per_slot": 4,
+    "acceptance": "plans.load_chart support and two nonempty four-bar windows",
+    "windows": "maximum keyboard heads within each bar-count half; earliest starting bar breaks ties",
+    "first_half_end": "floor(chart.bars / 2)",
+    "reads_predictions_or_player_records": false
+  },
+  "limitations": [
+    "A small physical comparison cohort, not new player ground truth.",
+    "Prior family/train/holdout assignments are unavailable; no independence claim.",
+    "Table levels are sampling strata, not calibrated EASY/HARD or radar labels.",
+    "Raw BMS files remain outside the Git repository."
+  ],
+  "charts": [
+    {
+      "md5": "7dadc443b149a5f33d8e595dd94b66ec",
+      "sha256": "8da551e6576d68aa7e6117838f058e1d439cbafa28ba52784504c6b95add9067",
+      "rank": 2,
+      "total": 425,
+      "heads": 2629,
+      "bpm": 175.0,
+      "bars": 93,
+      "clock_error_s": 2.8705926524708048e-12,
+      "title": "東の国のFLYING PAPARAZZI！ -IR-",
+      "role": "fixed",
+      "table": "insane",
+      "level": 18,
+      "ranges": {
+        "A": [
+          10,
+          14
+        ],
+        "B": [
+          32,
+          36
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 89,
+          "scratches": 1
+        },
+        "B": {
+          "keys": 89,
+          "scratches": 0
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=7dadc443b149a5f33d8e595dd94b66ec"
+    },
+    {
+      "md5": "e5b14c4dcd1df58a047ba33caa88663a",
+      "sha256": "035ab85a5db6adf4c94305c182c400b4ff389325f0683586ae6230285e0175f6",
+      "rank": 3,
+      "total": 580,
+      "heads": 2956,
+      "bpm": 160.0,
+      "bars": 92,
+      "clock_error_s": 0.0,
+      "title": "conflict [INFELNO]",
+      "role": "fixed",
+      "table": "insane",
+      "level": 19,
+      "ranges": {
+        "A": [
+          30,
+          34
+        ],
+        "B": [
+          16,
+          20
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 121,
+          "scratches": 1
+        },
+        "B": {
+          "keys": 121,
+          "scratches": 0
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=e5b14c4dcd1df58a047ba33caa88663a"
+    },
+    {
+      "md5": "084a1c763265e85e66a9b782cc6464e5",
+      "sha256": "c2e4037fd67f8ae1036195d266541bde942909aa08a4feafc76da17faa69ce51",
+      "rank": 3,
+      "total": 400,
+      "heads": 1257,
+      "bpm": 214.0,
+      "bars": 108,
+      "clock_error_s": 1.7763568394002505e-12,
+      "title": "恋わずらい -shiny party floor- maniac",
+      "role": "comparison",
+      "table": "insane",
+      "level": 1,
+      "ranges": {
+        "A": [
+          47,
+          51
+        ],
+        "B": [
+          81,
+          85
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 50,
+          "scratches": 5
+        },
+        "B": {
+          "keys": 83,
+          "scratches": 0
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=084a1c763265e85e66a9b782cc6464e5"
+    },
+    {
+      "md5": "0647b0a1bd06d1a075254fa637bf5720",
+      "sha256": "74e05af77695411b5ae84cc37a72f727779ada867f6dc87ff33ed616a52b5b52",
+      "rank": 2,
+      "total": 450,
+      "heads": 1649,
+      "bpm": 155.0,
+      "bars": 85,
+      "clock_error_s": 1.8047785488306545e-12,
+      "title": "その斯くも美しき紅に (EX)",
+      "role": "comparison",
+      "table": "insane",
+      "level": 3,
+      "ranges": {
+        "A": [
+          14,
+          18
+        ],
+        "B": [
+          50,
+          54
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 116,
+          "scratches": 1
+        },
+        "B": {
+          "keys": 140,
+          "scratches": 0
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0647b0a1bd06d1a075254fa637bf5720"
+    },
+    {
+      "md5": "00f1ab5a4e5af6ea457bb2435eb5a01f",
+      "sha256": "d50aa0f1a4ec6b62b5700e6787227d094ba7bc36023543a104a276a6f527441d",
+      "rank": 3,
+      "total": 400,
+      "heads": 1934,
+      "bpm": 132.0,
+      "bars": 68,
+      "clock_error_s": 1.2647660696529783e-12,
+      "title": "rainy beauty [ANOTER+]",
+      "role": "comparison",
+      "table": "insane",
+      "level": 5,
+      "ranges": {
+        "A": [
+          22,
+          26
+        ],
+        "B": [
+          61,
+          65
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 126,
+          "scratches": 7
+        },
+        "B": {
+          "keys": 168,
+          "scratches": 7
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=00f1ab5a4e5af6ea457bb2435eb5a01f"
+    },
+    {
+      "md5": "0676d42c5eb08932d96a941b0a0a341e",
+      "sha256": "3d21bfaaf3b82fa02e46e95e705619395af69dcd0f1cd2cb8cd28f8d4215ca51",
+      "rank": 3,
+      "total": 325,
+      "heads": 2005,
+      "bpm": 170.0,
+      "bars": 90,
+      "clock_error_s": 1.0516032489249483e-12,
+      "title": "舞姫 ～buki～　 [7key AFOTHER]",
+      "role": "comparison",
+      "table": "insane",
+      "level": 8,
+      "ranges": {
+        "A": [
+          37,
+          41
+        ],
+        "B": [
+          70,
+          74
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 120,
+          "scratches": 6
+        },
+        "B": {
+          "keys": 129,
+          "scratches": 9
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0676d42c5eb08932d96a941b0a0a341e"
+    },
+    {
+      "md5": "0ff509c4af2533d1e7e458c8d5985c0b",
+      "sha256": "929d25d6b7dac15c1680c8f9b1be291ed4922a09aab084d3b97fff07821b134c",
+      "rank": 3,
+      "total": 420,
+      "heads": 2223,
+      "bpm": 200.0,
+      "bars": 104,
+      "clock_error_s": 2.0037305148434825e-12,
+      "title": "M-A (FOOLISH)",
+      "role": "comparison",
+      "table": "insane",
+      "level": 12,
+      "ranges": {
+        "A": [
+          38,
+          42
+        ],
+        "B": [
+          98,
+          102
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 116,
+          "scratches": 8
+        },
+        "B": {
+          "keys": 117,
+          "scratches": 10
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0ff509c4af2533d1e7e458c8d5985c0b"
+    },
+    {
+      "md5": "0077fe17f69a9db8922c16ac00df960f",
+      "sha256": "0c5878d3b2c928113e9746ec43a043a9b809c30800e651f3afb45df95dbdd486",
+      "rank": 3,
+      "total": 300,
+      "heads": 1882,
+      "bpm": 149.0,
+      "bars": 95,
+      "clock_error_s": 1.7053025658242404e-12,
+      "title": "Born [29Another]",
+      "role": "comparison",
+      "table": "insane",
+      "level": 16,
+      "ranges": {
+        "A": [
+          43,
+          47
+        ],
+        "B": [
+          70,
+          74
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 119,
+          "scratches": 4
+        },
+        "B": {
+          "keys": 120,
+          "scratches": 21
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0077fe17f69a9db8922c16ac00df960f"
+    },
+    {
+      "md5": "0bcc907d2af998f13d304f8a50ce2e52",
+      "sha256": "024c339e5977168a8ab8f0f2812ecd52abe26bd971ebe764d0368d8c5980c8d8",
+      "rank": 3,
+      "total": 650,
+      "heads": 3424,
+      "bpm": 165.0,
+      "bars": 110,
+      "clock_error_s": 3.183231456205249e-12,
+      "title": "恋の2-4-11(BMS Edit) -ケッコンカッコカリ-",
+      "role": "comparison",
+      "table": "insane",
+      "level": 20,
+      "ranges": {
+        "A": [
+          51,
+          55
+        ],
+        "B": [
+          59,
+          63
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 195,
+          "scratches": 3
+        },
+        "B": {
+          "keys": 194,
+          "scratches": 3
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0bcc907d2af998f13d304f8a50ce2e52"
+    },
+    {
+      "md5": "39d0732ef7fee9ad0c8b044ccbe8a396",
+      "sha256": "e64d9de0b8a09f6e760c30917691f659b224fe2e7e1a9e6b920c58c2a6b35db4",
+      "rank": 3,
+      "total": 630,
+      "heads": 3000,
+      "bpm": 200.0,
+      "bars": 94,
+      "clock_error_s": 2.0037305148434825e-12,
+      "title": "Love & Justice [GOD]",
+      "role": "comparison",
+      "table": "insane",
+      "level": 24,
+      "ranges": {
+        "A": [
+          11,
+          15
+        ],
+        "B": [
+          61,
+          65
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 192,
+          "scratches": 2
+        },
+        "B": {
+          "keys": 194,
+          "scratches": 3
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=39d0732ef7fee9ad0c8b044ccbe8a396"
+    },
+    {
+      "md5": "c46a81cb184f5a804c119930d6eba748",
+      "sha256": "486bab83d726b9b3dd05319278ba6c4ffdf2467f9c89afc590e738ab063304dc",
+      "rank": 3,
+      "total": 1280,
+      "heads": 4522,
+      "bpm": 222.22,
+      "bars": 129,
+      "clock_error_s": 5.115907697472721e-12,
+      "title": "FREEDOM DiVE [FOUR DIMENSIONS]",
+      "role": "comparison",
+      "table": "insane",
+      "level": 25,
+      "ranges": {
+        "A": [
+          42,
+          46
+        ],
+        "B": [
+          124,
+          128
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 196,
+          "scratches": 7
+        },
+        "B": {
+          "keys": 209,
+          "scratches": 10
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=c46a81cb184f5a804c119930d6eba748"
+    },
+    {
+      "md5": "0183b55c5829e698fdaff5ba2f2b97f0",
+      "sha256": "19ef2e1c75451d3c8afdb8c152961de94f945300061b8a2857570f2f70071987",
+      "rank": 3,
+      "total": 600,
+      "heads": 2763,
+      "bpm": 170.0,
+      "bars": 99,
+      "clock_error_s": 2.0747847884194925e-12,
+      "title": "myste`re -LAST BOSS-",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 2,
+      "ranges": {
+        "A": [
+          38,
+          42
+        ],
+        "B": [
+          79,
+          83
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 202,
+          "scratches": 0
+        },
+        "B": {
+          "keys": 196,
+          "scratches": 3
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0183b55c5829e698fdaff5ba2f2b97f0"
+    },
+    {
+      "md5": "090b2cb30e402750c8f8a895ed3108e4",
+      "sha256": "38248ea3afa15821bb1a849e88cb8b404fcf508be2a5642c66ab0bb8d6617a82",
+      "rank": 3,
+      "total": 647,
+      "heads": 2687,
+      "bpm": 430.0,
+      "bars": 204,
+      "clock_error_s": 1.9753088054130785e-12,
+      "title": "uMa [天皇賞]",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 5,
+      "ranges": {
+        "A": [
+          96,
+          100
+        ],
+        "B": [
+          193,
+          197
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 71,
+          "scratches": 7
+        },
+        "B": {
+          "keys": 120,
+          "scratches": 0
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=090b2cb30e402750c8f8a895ed3108e4"
+    },
+    {
+      "md5": "8269c811d5fe331566baaa93c1f43baf",
+      "sha256": "7795d6fec8a115dc307da73b1005f4133fb9372e7f7db60a8e98dfd2e57e2746",
+      "rank": 3,
+      "total": 999,
+      "heads": 9999,
+      "bpm": 2222.0,
+      "bars": 995,
+      "clock_error_s": 5.229594535194337e-12,
+      "title": "愛歌「ネグラドルナ」 [MODEL 8+]",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 8,
+      "ranges": {
+        "A": [
+          14,
+          18
+        ],
+        "B": [
+          675,
+          679
+        ]
+      },
+      "range_counts": {
+        "A": {
+          "keys": 300,
+          "scratches": 26
+        },
+        "B": {
+          "keys": 51,
+          "scratches": 1
+        }
+      },
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=8269c811d5fe331566baaa93c1f43baf"
+    }
+  ],
+  "slots": [
+    {
+      "table": "insane",
+      "level": 1,
+      "listed": 53,
+      "excluded_selected": [],
+      "attempted": [
+        "0108ff92119d48e0ca0e2eae1f3dffbf",
+        "084a1c763265e85e66a9b782cc6464e5"
+      ],
+      "selected": "084a1c763265e85e66a9b782cc6464e5"
+    },
+    {
+      "table": "insane",
+      "level": 3,
+      "listed": 53,
+      "excluded_selected": [],
+      "attempted": [
+        "0647b0a1bd06d1a075254fa637bf5720"
+      ],
+      "selected": "0647b0a1bd06d1a075254fa637bf5720"
+    },
+    {
+      "table": "insane",
+      "level": 5,
+      "listed": 59,
+      "excluded_selected": [],
+      "attempted": [
+        "00f1ab5a4e5af6ea457bb2435eb5a01f"
+      ],
+      "selected": "00f1ab5a4e5af6ea457bb2435eb5a01f"
+    },
+    {
+      "table": "insane",
+      "level": 8,
+      "listed": 47,
+      "excluded_selected": [],
+      "attempted": [
+        "028b622244e442ec44db82606d00c3ba",
+        "0676d42c5eb08932d96a941b0a0a341e"
+      ],
+      "selected": "0676d42c5eb08932d96a941b0a0a341e"
+    },
+    {
+      "table": "insane",
+      "level": 12,
+      "listed": 58,
+      "excluded_selected": [],
+      "attempted": [
+        "0ff509c4af2533d1e7e458c8d5985c0b"
+      ],
+      "selected": "0ff509c4af2533d1e7e458c8d5985c0b"
+    },
+    {
+      "table": "insane",
+      "level": 16,
+      "listed": 31,
+      "excluded_selected": [],
+      "attempted": [
+        "0077fe17f69a9db8922c16ac00df960f"
+      ],
+      "selected": "0077fe17f69a9db8922c16ac00df960f"
+    },
+    {
+      "table": "insane",
+      "level": 20,
+      "listed": 37,
+      "excluded_selected": [],
+      "attempted": [
+        "09e33fbf26546d9ab4219ae828b03d67",
+        "0bcc907d2af998f13d304f8a50ce2e52"
+      ],
+      "selected": "0bcc907d2af998f13d304f8a50ce2e52"
+    },
+    {
+      "table": "insane",
+      "level": 24,
+      "listed": 11,
+      "excluded_selected": [],
+      "attempted": [
+        "0da564826357204acadcab4430eef7f1",
+        "39d0732ef7fee9ad0c8b044ccbe8a396"
+      ],
+      "selected": "39d0732ef7fee9ad0c8b044ccbe8a396"
+    },
+    {
+      "table": "insane",
+      "level": 25,
+      "listed": 2,
+      "excluded_selected": [],
+      "attempted": [
+        "3a503fb4e6605b82ed3ceafe760b5c85",
+        "c46a81cb184f5a804c119930d6eba748"
+      ],
+      "selected": "c46a81cb184f5a804c119930d6eba748"
+    },
+    {
+      "table": "overjoy",
+      "level": 2,
+      "listed": 82,
+      "excluded_selected": [],
+      "attempted": [
+        "0183b55c5829e698fdaff5ba2f2b97f0"
+      ],
+      "selected": "0183b55c5829e698fdaff5ba2f2b97f0"
+    },
+    {
+      "table": "overjoy",
+      "level": 5,
+      "listed": 59,
+      "excluded_selected": [
+        "c46a81cb184f5a804c119930d6eba748"
+      ],
+      "attempted": [
+        "01c72012eb08b10a1b232ea48ff79a14",
+        "090b2cb30e402750c8f8a895ed3108e4"
+      ],
+      "selected": "090b2cb30e402750c8f8a895ed3108e4"
+    },
+    {
+      "table": "overjoy",
+      "level": 8,
+      "listed": 4,
+      "excluded_selected": [],
+      "attempted": [
+        "3dc2a8614c4ab1dad9ec9db83a9c9576",
+        "8269c811d5fe331566baaa93c1f43baf"
+      ],
+      "selected": "8269c811d5fe331566baaa93c1f43baf"
+    }
+  ],
+  "attempts": [
+    {
+      "md5": "7dadc443b149a5f33d8e595dd94b66ec",
+      "role": "fixed",
+      "table": "insane",
+      "level": 18,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=7dadc443b149a5f33d8e595dd94b66ec",
+      "checked_utc": "2026-12-04T17:29:56.504285+00:00",
+      "fetch": "cached",
+      "sha256": "8da551e6576d68aa7e6117838f058e1d439cbafa28ba52784504c6b95add9067",
+      "status": "selected"
+    },
+    {
+      "md5": "e5b14c4dcd1df58a047ba33caa88663a",
+      "role": "fixed",
+      "table": "insane",
+      "level": 19,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=e5b14c4dcd1df58a047ba33caa88663a",
+      "checked_utc": "2026-12-04T17:29:56.544994+00:00",
+      "fetch": "cached",
+      "sha256": "035ab85a5db6adf4c94305c182c400b4ff389325f0683586ae6230285e0175f6",
+      "status": "selected"
+    },
+    {
+      "md5": "0108ff92119d48e0ca0e2eae1f3dffbf",
+      "role": "comparison",
+      "table": "insane",
+      "level": 1,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0108ff92119d48e0ca0e2eae1f3dffbf",
+      "checked_utc": "2026-12-04T17:29:56.584645+00:00",
+      "fetch": "cached",
+      "sha256": "9f0e12898c9f62766e6d9ae5e666af8f6f2ba01225dfe9fdbbc8bfec0483b077",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "084a1c763265e85e66a9b782cc6464e5",
+      "role": "comparison",
+      "table": "insane",
+      "level": 1,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=084a1c763265e85e66a9b782cc6464e5",
+      "checked_utc": "2026-12-04T17:29:56.600951+00:00",
+      "fetch": "cached",
+      "sha256": "c2e4037fd67f8ae1036195d266541bde942909aa08a4feafc76da17faa69ce51",
+      "status": "selected"
+    },
+    {
+      "md5": "0647b0a1bd06d1a075254fa637bf5720",
+      "role": "comparison",
+      "table": "insane",
+      "level": 3,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0647b0a1bd06d1a075254fa637bf5720",
+      "checked_utc": "2026-12-04T17:29:56.627540+00:00",
+      "fetch": "cached",
+      "sha256": "74e05af77695411b5ae84cc37a72f727779ada867f6dc87ff33ed616a52b5b52",
+      "status": "selected"
+    },
+    {
+      "md5": "00f1ab5a4e5af6ea457bb2435eb5a01f",
+      "role": "comparison",
+      "table": "insane",
+      "level": 5,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=00f1ab5a4e5af6ea457bb2435eb5a01f",
+      "checked_utc": "2026-12-04T17:29:56.660902+00:00",
+      "fetch": "cached",
+      "sha256": "d50aa0f1a4ec6b62b5700e6787227d094ba7bc36023543a104a276a6f527441d",
+      "status": "selected"
+    },
+    {
+      "md5": "028b622244e442ec44db82606d00c3ba",
+      "role": "comparison",
+      "table": "insane",
+      "level": 8,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=028b622244e442ec44db82606d00c3ba",
+      "checked_utc": "2026-12-04T17:29:56.694323+00:00",
+      "fetch": "cached",
+      "sha256": "d8309e2fd150c1012b15528788943013a8681f4336784ae2c1faf56cff16c983",
+      "status": "unsupported",
+      "reason": "long notes unsupported"
+    },
+    {
+      "md5": "0676d42c5eb08932d96a941b0a0a341e",
+      "role": "comparison",
+      "table": "insane",
+      "level": 8,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0676d42c5eb08932d96a941b0a0a341e",
+      "checked_utc": "2026-12-04T17:29:56.705238+00:00",
+      "fetch": "cached",
+      "sha256": "3d21bfaaf3b82fa02e46e95e705619395af69dcd0f1cd2cb8cd28f8d4215ca51",
+      "status": "selected"
+    },
+    {
+      "md5": "0ff509c4af2533d1e7e458c8d5985c0b",
+      "role": "comparison",
+      "table": "insane",
+      "level": 12,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0ff509c4af2533d1e7e458c8d5985c0b",
+      "checked_utc": "2026-12-04T17:29:56.737050+00:00",
+      "fetch": "cached",
+      "sha256": "929d25d6b7dac15c1680c8f9b1be291ed4922a09aab084d3b97fff07821b134c",
+      "status": "selected"
+    },
+    {
+      "md5": "0077fe17f69a9db8922c16ac00df960f",
+      "role": "comparison",
+      "table": "insane",
+      "level": 16,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0077fe17f69a9db8922c16ac00df960f",
+      "checked_utc": "2026-12-04T17:29:56.772668+00:00",
+      "fetch": "cached",
+      "sha256": "0c5878d3b2c928113e9746ec43a043a9b809c30800e651f3afb45df95dbdd486",
+      "status": "selected"
+    },
+    {
+      "md5": "09e33fbf26546d9ab4219ae828b03d67",
+      "role": "comparison",
+      "table": "insane",
+      "level": 20,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=09e33fbf26546d9ab4219ae828b03d67",
+      "checked_utc": "2026-12-04T17:29:56.804097+00:00",
+      "fetch": "cached",
+      "sha256": "8798e1e90b953369a342d1316ff66c4b158b88eea1512cd31f62296c6ab161db",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "0bcc907d2af998f13d304f8a50ce2e52",
+      "role": "comparison",
+      "table": "insane",
+      "level": 20,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0bcc907d2af998f13d304f8a50ce2e52",
+      "checked_utc": "2026-12-04T17:29:56.826695+00:00",
+      "fetch": "cached",
+      "sha256": "024c339e5977168a8ab8f0f2812ecd52abe26bd971ebe764d0368d8c5980c8d8",
+      "status": "selected"
+    },
+    {
+      "md5": "0da564826357204acadcab4430eef7f1",
+      "role": "comparison",
+      "table": "insane",
+      "level": 24,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0da564826357204acadcab4430eef7f1",
+      "checked_utc": "2026-12-04T17:29:56.892681+00:00",
+      "fetch": "cached",
+      "sha256": "8604e68a21c4e28642f6200d504e59c015657fe9ec0b14fe3d1de26f52d34f1f",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "39d0732ef7fee9ad0c8b044ccbe8a396",
+      "role": "comparison",
+      "table": "insane",
+      "level": 24,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=39d0732ef7fee9ad0c8b044ccbe8a396",
+      "checked_utc": "2026-12-04T17:29:56.915442+00:00",
+      "fetch": "cached",
+      "sha256": "e64d9de0b8a09f6e760c30917691f659b224fe2e7e1a9e6b920c58c2a6b35db4",
+      "status": "selected"
+    },
+    {
+      "md5": "3a503fb4e6605b82ed3ceafe760b5c85",
+      "role": "comparison",
+      "table": "insane",
+      "level": 25,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=3a503fb4e6605b82ed3ceafe760b5c85",
+      "checked_utc": "2026-12-04T17:29:56.971948+00:00",
+      "fetch": "cached",
+      "sha256": "a6e9d860ce13c30c9b5041b67f6acfebf79fcb5245c9139a3c0e9b9a32c4e433",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "c46a81cb184f5a804c119930d6eba748",
+      "role": "comparison",
+      "table": "insane",
+      "level": 25,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=c46a81cb184f5a804c119930d6eba748",
+      "checked_utc": "2026-12-04T17:29:57.001538+00:00",
+      "fetch": "cached",
+      "sha256": "486bab83d726b9b3dd05319278ba6c4ffdf2467f9c89afc590e738ab063304dc",
+      "status": "selected"
+    },
+    {
+      "md5": "0183b55c5829e698fdaff5ba2f2b97f0",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 2,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0183b55c5829e698fdaff5ba2f2b97f0",
+      "checked_utc": "2026-12-04T17:29:57.082963+00:00",
+      "fetch": "cached",
+      "sha256": "19ef2e1c75451d3c8afdb8c152961de94f945300061b8a2857570f2f70071987",
+      "status": "selected"
+    },
+    {
+      "md5": "01c72012eb08b10a1b232ea48ff79a14",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 5,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=01c72012eb08b10a1b232ea48ff79a14",
+      "checked_utc": "2026-12-04T17:29:57.136754+00:00",
+      "fetch": "cached",
+      "sha256": "ef1a1eb6465fb6bed59901ea0ca63f6d48842f56449b8c903c37f490b5ad7536",
+      "status": "unsupported",
+      "reason": "DP/hold/mine/invisible-DP channel unsupported"
+    },
+    {
+      "md5": "090b2cb30e402750c8f8a895ed3108e4",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 5,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=090b2cb30e402750c8f8a895ed3108e4",
+      "checked_utc": "2026-12-04T17:29:57.143184+00:00",
+      "fetch": "cached",
+      "sha256": "38248ea3afa15821bb1a849e88cb8b404fcf508be2a5642c66ab0bb8d6617a82",
+      "status": "selected"
+    },
+    {
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 8,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "checked_utc": "2026-12-04T17:29:57.191468+00:00",
+      "fetch": "cached",
+      "sha256": "b546e546d5fa5aa27de790ddc62e10709c442fe61d9b328d2e809a8d5a853d02",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "8269c811d5fe331566baaa93c1f43baf",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 8,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=8269c811d5fe331566baaa93c1f43baf",
+      "checked_utc": "2026-12-04T17:29:57.237068+00:00",
+      "fetch": "cached",
+      "sha256": "7795d6fec8a115dc307da73b1005f4133fb9372e7f7db60a8e98dfd2e57e2746",
+      "status": "selected"
+    }
+  ],
+  "skips": [
+    {
+      "md5": "0108ff92119d48e0ca0e2eae1f3dffbf",
+      "role": "comparison",
+      "table": "insane",
+      "level": 1,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0108ff92119d48e0ca0e2eae1f3dffbf",
+      "checked_utc": "2026-12-04T17:29:56.584645+00:00",
+      "fetch": "cached",
+      "sha256": "9f0e12898c9f62766e6d9ae5e666af8f6f2ba01225dfe9fdbbc8bfec0483b077",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "028b622244e442ec44db82606d00c3ba",
+      "role": "comparison",
+      "table": "insane",
+      "level": 8,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=028b622244e442ec44db82606d00c3ba",
+      "checked_utc": "2026-12-04T17:29:56.694323+00:00",
+      "fetch": "cached",
+      "sha256": "d8309e2fd150c1012b15528788943013a8681f4336784ae2c1faf56cff16c983",
+      "status": "unsupported",
+      "reason": "long notes unsupported"
+    },
+    {
+      "md5": "09e33fbf26546d9ab4219ae828b03d67",
+      "role": "comparison",
+      "table": "insane",
+      "level": 20,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=09e33fbf26546d9ab4219ae828b03d67",
+      "checked_utc": "2026-12-04T17:29:56.804097+00:00",
+      "fetch": "cached",
+      "sha256": "8798e1e90b953369a342d1316ff66c4b158b88eea1512cd31f62296c6ab161db",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "0da564826357204acadcab4430eef7f1",
+      "role": "comparison",
+      "table": "insane",
+      "level": 24,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=0da564826357204acadcab4430eef7f1",
+      "checked_utc": "2026-12-04T17:29:56.892681+00:00",
+      "fetch": "cached",
+      "sha256": "8604e68a21c4e28642f6200d504e59c015657fe9ec0b14fe3d1de26f52d34f1f",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "3a503fb4e6605b82ed3ceafe760b5c85",
+      "role": "comparison",
+      "table": "insane",
+      "level": 25,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=3a503fb4e6605b82ed3ceafe760b5c85",
+      "checked_utc": "2026-12-04T17:29:56.971948+00:00",
+      "fetch": "cached",
+      "sha256": "a6e9d860ce13c30c9b5041b67f6acfebf79fcb5245c9139a3c0e9b9a32c4e433",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    },
+    {
+      "md5": "01c72012eb08b10a1b232ea48ff79a14",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 5,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=01c72012eb08b10a1b232ea48ff79a14",
+      "checked_utc": "2026-12-04T17:29:57.136754+00:00",
+      "fetch": "cached",
+      "sha256": "ef1a1eb6465fb6bed59901ea0ca63f6d48842f56449b8c903c37f490b5ad7536",
+      "status": "unsupported",
+      "reason": "DP/hold/mine/invisible-DP channel unsupported"
+    },
+    {
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "role": "comparison",
+      "table": "overjoy",
+      "level": 8,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "checked_utc": "2026-12-04T17:29:57.191468+00:00",
+      "fetch": "cached",
+      "sha256": "b546e546d5fa5aa27de790ddc62e10709c442fe61d9b328d2e809a8d5a853d02",
+      "status": "unsupported",
+      "reason": "constant-BPM source required"
+    }
+  ],
+  "completed_utc": "2026-12-04T17:29:57.424875+00:00"
+}

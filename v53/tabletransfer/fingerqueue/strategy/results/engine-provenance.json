@@ -1,0 +1,34 @@
+{
+  "cache": "radar_v53s_11f9f99114b3356a_chart",
+  "upstream": "09b666a9595d81a1f13126bcf1c1850afa83381b",
+  "source_sha256": {
+    "LR2/Scene04_Play.cpp": "6711a11f8462b0bd8ea4ae63f05d3ba49e551b40a47c706b2fdcea48451d7ab8",
+    "LR2/LR2_bmsload.cpp": "edb201018ef151a77563fd7a967bf87d67dcaf232f24cf8d07fbc32d1f926e72",
+    "LR2/chart_radar/gauge_reference.hpp": "d5e3a239a4583ecb7189ca679933efebaa5ecb3b306f403e4fb16f257221626c",
+    "LR2/chart_radar/catalog.hpp": "9272847d82179d019dc79bc17d63a47ec70eb684887ed39ffed1fafc03add2a8"
+  },
+  "extracted_sha256": {
+    "judge.inc": "50624ca24769283576405ffae7444112ce5c977bc0fae51bb6a18a120b1de3eb",
+    "windows.inc": "34c336b181bb6d03c60025772b5306eee0b3bd97562f4950e0fc7a7a0f6a7889",
+    "damage.inc": "d5d7508080205a8c0e2befdad121cc77beeb7eaa076648a56dde8a960f6f4010",
+    "hp.inc": "febc2c2dd71f04b4b7b5a5d0ac601c43678c369824d4cf6bd16f6186352d1de1"
+  },
+  "wrapper_sha256": "124464f57dc7bd52f35d55b27e08dca33b1ae77b73d1c16d0a8780a63a7d7b97",
+  "hand_wrapper_sha256": "eb0144eac24bc5adc16f0f202ba830dcacf4bc5bb27f1569edec5130cf6b31c2",
+  "source_wrapper_sha256": "3c2ad278f45d2c807ed06dda8a1d9d0a4959456e9991c878e417906fb71aec91",
+  "hands_s_sha256": "e5e628cf4ab739d849c308b9b5b8dd7427223bbee00f9b0394199278a0272c9b",
+  "builder_sha256": "b8ccb41ec3ed5c5a26726bd56b5721cafe803a6e75e653e617bdf87990ab0ecf",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "flags": [
+    "-std=c++17",
+    "-O2"
+  ],
+  "input": "rank full_chart_heads integer_TOTAL entry_HP gauge n k; notes: lane ms focus; inputs: tick mask",
+  "output": "tick lane target_index_within_lane grade focus selected_HP",
+  "gauges": {
+    "1": "HARD",
+    "3": "EASY"
+  },
+  "gameplay": false,
+  "fit_count": 0
+}

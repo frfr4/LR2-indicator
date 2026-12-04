@@ -1,0 +1,22 @@
+{
+  "mechanisms": {
+    "hand_reference": "comparison_cells=1092 max_absolute_error=1.4210854715202004e-14 whole_reflections=12 context_rehit_ms=50",
+    "same_key_and_distinct_key_controls": 4,
+    "fixed_rank_margin": true,
+    "context_to_focus_return_ms": 50,
+    "scheduled_exact_suffix_can_miss": true,
+    "decimal_bar_boundary_preserved": true
+  },
+  "archive": {
+    "passed": true,
+    "conditions": 1081,
+    "invalid_conditions": 11,
+    "whole_reflection_pairs": 25944,
+    "exact_plan_hand_speed_comparisons": 4032,
+    "exact_plan_hand_speed_reversals": [],
+    "hard_neighbor_changes": 9,
+    "easy_neighbor_changes": 9,
+    "fits": 0,
+    "baseline": "S"
+  }
+}
