@@ -89,11 +89,22 @@ template<class Rows> Pair measure(const Rows& keys,double total) {
 }
 }
 
+// The shipped onset archive has microsecond precision. Canonicalize
+// decoded rows once, before any rate sweep, to use the same source clock.
+namespace chart_radar::v53::tempo_q {
+template<class Frames> auto source(const Frames& frames) {
+    std::vector<Sample> keys;
+    keys.reserve(frames.size());
+    for(auto& f:frames)if(f.keys&127u)
+        keys.push_back({std::nearbyint(f.t*1.e6)*1.e-6,unsigned(f.keys)&127u});
+    return keys;
+}
+}
 namespace chart_radar::v53::returns_o {
 template<class Frames,class All>
 Observations observe(const Frames& keys,const Motion& motion,const All& full,double total) {
     auto out=observeAt(keys,motion,full,total);
-    const auto cost=tempo_q::measure(keys,total);
+    const auto cost=tempo_q::measure(tempo_q::source(keys),total);
     out[Rehit][field::Gesture+2]=cost[0];
     out[Grip][field::Gesture+2]=cost[1];
     return out;

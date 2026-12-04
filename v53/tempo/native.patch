@@ -1,0 +1,261 @@
+diff --git a/LR2/chart_radar/field.hpp b/LR2/chart_radar/field.hpp
+--- a/LR2/chart_radar/field.hpp
++++ b/LR2/chart_radar/field.hpp
+@@ -7,7 +7,7 @@
+ using articulation::Unit;
+ using fingers::Results;
+ constexpr size_t Gesture=articulation::CountFeatures;
+-using Reading=std::array<double,Gesture+2>;
++using Reading=std::array<double,Gesture+3>;
+ using Observations=std::array<Reading,Skills>;
+
+ struct Attack {
+diff --git a/LR2/chart_radar/contact.hpp b/LR2/chart_radar/contact.hpp
+--- a/LR2/chart_radar/contact.hpp
++++ b/LR2/chart_radar/contact.hpp
+@@ -123,7 +123,7 @@
+     return rows;
+ }
+ template<class Frames,class All>
+-Observations observe(const Frames& keys,const Motion& motion,const All& full,double total) {
++Observations observeAt(const Frames& keys,const Motion& motion,const All& full,double total) {
+     auto out=open_n::observe(keys,motion,full,total);
+     double support=0.;
+     const auto strokes=prepared(keys,&support);
+@@ -154,7 +154,7 @@
+     return out;
+ }
+
+-inline double measurePoints(size_t a,const Reading& x,bool priced) {
++inline double effortAt(size_t a,const Reading& x,bool priced) {
+     if(a==Deck)
+         return open_n::cents(x[Unit]*(open_n::unscaled(a,x)+(priced?4.*x[3]/cadence::deckScale[3]:0.)));
+     if(a!=Rehit && a!=Grip)return open_n::points(a,x);
+@@ -182,12 +182,16 @@
+     // The direct rate term is linear in the independently sustained
+     // workload: no ceiling and no subtraction from another skill.
+     const double directRate=(a==Rehit?105.:85.)*x[field::Gesture+1];
+-    return open_n::cents(priced?.95*baseScore+.05*x[Unit]*directRate:baseScore);
++    return priced?.95*baseScore+.05*x[Unit]*directRate:baseScore;
+ }
+-inline double points(size_t a,const Reading& x) {return measurePoints(a,x,true);}
++inline double points(size_t a,const Reading& x) {
++    if(a==Rehit || a==Grip)return open_n::cents(x[field::Gesture+2]);
++    return effortAt(a,x,true);
++}
+ inline Results score(const Observations& x) {
+     Results out{};
+     for(size_t a=0;a<Skills;++a)out[a]=points(a,x[a]);
+     return out;
+ }
+ }
++#include "tempo_q.hpp"
+diff --git a/LR2/chart_radar/sections.hpp b/LR2/chart_radar/sections.hpp
+--- a/LR2/chart_radar/sections.hpp
++++ b/LR2/chart_radar/sections.hpp
+@@ -11,6 +11,7 @@
+ #include "pressure.hpp"
+ #include "native53.hpp"
+ #include "contact.hpp"
++#include "debt_q.hpp"
+
+ namespace chart_radar::v44 {
+ struct Sections {
+@@ -20,6 +21,7 @@
+     v50::Load pattern{};
+     v52::Spectra pressure{};
+     v53::returns_o::Observations actions{};
++    v53::debt::Features recovery{};
+     int judgeRank=2;
+     std::array<double,10> mini{};
+     v47::Scratch47 scratch{};
+@@ -274,6 +276,7 @@
+     }
+     out.heads=gaugeNoteCount(chart);out.normalTotal=defaultGaugeTotal(out.heads);
+     out.total=chart.total>0?chart.total:out.normalTotal;
++    out.recovery=v53::debt::measure(frames,chart.total,int(out.heads));
+     out.poor=10.*hardDamageMultiplier(int(out.heads),int(out.total));
+     out.typicalPoor=10.*hardDamageMultiplier(int(out.heads),int(out.normalTotal));
+     if(out.total<.45*out.normalTotal)out.gaugeFlags|=1;
+diff --git a/LR2/chart_radar/model44.hpp b/LR2/chart_radar/model44.hpp
+--- a/LR2/chart_radar/model44.hpp
++++ b/LR2/chart_radar/model44.hpp
+@@ -5,6 +5,7 @@
+ #include "scoring46.hpp"
+ #include "axis47.hpp"
+ #include "clear47.hpp"
++#include "gauge_q.hpp"
+ namespace chart_radar::v44 {
+ inline double scaled(double x,const parameters::Curve& c) {
+     int i=1;
+@@ -46,14 +47,7 @@
+ }
+ struct Lamps {double easy,hard;};
+ inline Lamps chartLamps(const Sections& m,int rank) {
+-    const auto lamps=v47::chartLamps47(m,rank);
+-    const double easy=(m.gaugeFlags&8)?-1.:lamps[0];
+-    const auto physical=v47::physicalAxes(m.human,m,m.scratch,m.stagger);
+-    const auto raw=v47::patternAxes(m,physical);
+-    const auto x=v52::physicalInputs(m,physical,raw),g=v52::gaugeInputs(m);
+-    const auto axes=v52::published(m,v47::patternShape(m,physical,raw),raw,x,g,v52::physicalLoad(m,physical,raw));
+-    const double hard=v52::hardFromInputs(x,g,m.duration,m.heads,easy,lamps[1]);
+-    const auto result=v52::extendedLamps(m,axes,easy,hard);
+-    return {(m.gaugeFlags&8)?-1.:result.easy,result.hard};
++    const auto values=v53::conversion::predict(m,rank);
++    return {(m.gaugeFlags&8)?-1.:values[0],values[1]};
+ }
+ }
+diff --git a/LR2/chart_radar/catalog.hpp b/LR2/chart_radar/catalog.hpp
+--- a/LR2/chart_radar/catalog.hpp
++++ b/LR2/chart_radar/catalog.hpp
+@@ -49,10 +49,10 @@
+         if (status!=SQLITE_OK) {cache.reset();return;}
+         sqlite3_busy_timeout(ptr,350);
+         sqlite3_exec(ptr,"PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL",nullptr,nullptr,nullptr);
+-        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53p_0b0584475fa45f0b_chart (hash TEXT,mode INTEGER,"
++        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53q_SOURCE_chart (hash TEXT,mode INTEGER,"
+                 "a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,"
+-                "end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)!=SQLITE_OK) {cache.reset();return;}
+-        readCache(ptr,"SELECT * FROM radar_v53p_0b0584475fa45f0b_chart",entries);
++                "end_spike INTEGER,shortfall INTEGER,hard REAL,easy REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)!=SQLITE_OK) {cache.reset();return;}
++        readCache(ptr,"SELECT * FROM radar_v53q_SOURCE_chart",entries);
+         if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_hard_poor_v1 "
+                 "(hash TEXT,mode INTEGER,cents INTEGER,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
+             auto q=query(ptr,"SELECT hash,mode,cents FROM radar_hard_poor_v1");
+@@ -63,15 +63,18 @@
+                     poor.emplace(key(hash,sqlite3_column_int(q.get(),1)),cents);
+             }
+         }
+-        if(sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS selection_stats_v52(hash TEXT,mode INTEGER,"
++        if(sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS selection_stats_v53q_SOURCE(hash TEXT,mode INTEGER,"
+             "average REAL,maximum REAL,easy REAL,hard REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
++            auto previousStats=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v52'");
++            if(sqlite3_step(previousStats.get())==SQLITE_ROW)
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53q_SOURCE SELECT * FROM selection_stats_v52 WHERE mode<>7",nullptr,nullptr,nullptr);
+             auto lastStats=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v47'");
+             if(sqlite3_step(lastStats.get())==SQLITE_ROW)
+-                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v52 SELECT * FROM selection_stats_v47 WHERE mode<>7",nullptr,nullptr,nullptr);
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53q_SOURCE SELECT * FROM selection_stats_v47 WHERE mode<>7",nullptr,nullptr,nullptr);
+             auto old=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='selection_stats_v44'");
+             if(sqlite3_step(old.get())==SQLITE_ROW)
+-                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v52 SELECT * FROM selection_stats_v44 WHERE mode<>7",nullptr,nullptr,nullptr);
+-            auto q=query(ptr,"SELECT hash,mode,average,maximum,easy,hard FROM selection_stats_v52");
++                sqlite3_exec(ptr,"INSERT OR IGNORE INTO selection_stats_v53q_SOURCE SELECT * FROM selection_stats_v44 WHERE mode<>7",nullptr,nullptr,nullptr);
++            auto q=query(ptr,"SELECT hash,mode,average,maximum,easy,hard FROM selection_stats_v53q_SOURCE");
+             while(sqlite3_step(q.get())==SQLITE_ROW) {
+                 if(sqlite3_column_bytes(q.get(),0)!=32 || sqlite3_column_type(q.get(),2)==SQLITE_NULL ||
+                     sqlite3_column_type(q.get(),3)==SQLITE_NULL)continue;
+@@ -86,6 +89,8 @@
+             while(sqlite3_step(q.get())==SQLITE_ROW && sqlite3_column_text(q.get(),0))
+                 gaugeKinds.emplace(reinterpret_cast<const char*>(sqlite3_column_text(q.get(),0)),sqlite3_column_int(q.get(),1));
+         }
++        auto v53pModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53p_0b0584475fa45f0b_chart'");
++        if(sqlite3_step(v53pModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53p_0b0584475fa45f0b_chart WHERE mode<>7",entries);
+         auto v53oModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53o_e60e42369b29af7b_chart'");
+         if(sqlite3_step(v53oModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53o_e60e42369b29af7b_chart WHERE mode<>7",entries);
+         auto v53nModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53n_8eed42fa55543220_chart'");
+@@ -166,18 +171,19 @@
+             }
+             if(old)v[Tech]=0.;
+             const int late=sqlite3_column_int(rows.get(),10),shortfall=sqlite3_column_int(rows.get(),11);
+-            std::optional<double> hard;
++            std::optional<double> hard,easy;
++            if(sqlite3_column_count(rows.get())>13 && sqlite3_column_int(rows.get(),1)==7 &&
++               sqlite3_column_type(rows.get(),13)!=SQLITE_NULL)easy=sqlite3_column_double(rows.get(),13);
+             if(sqlite3_column_count(rows.get())>12 && sqlite3_column_int(rows.get(),1)==7 &&
+                sqlite3_column_type(rows.get(),12)==SQLITE_FLOAT)hard=sqlite3_column_double(rows.get(),12);
+             if (valid && sqlite3_column_type(rows.get(),10)==SQLITE_INTEGER &&
+                 sqlite3_column_type(rows.get(),11)==SQLITE_INTEGER && (late==0 || late==1) && shortfall>=0 && shortfall<=100)
+             {
+                 auto item=dest.emplace(key(reinterpret_cast<const char*>(h),sqlite3_column_int(rows.get(),1)),
+-                                       Entry{v,{late!=0,shortfall},hard});
++                                       Entry{v,{late!=0,shortfall},hard,easy});
+                 auto& entry=item.first->second;
+                 if(entry.provisional) {
+-                    entry.scores=v;
+-                    entry.provisional=false;
++                    entry=Entry{v,{late!=0,shortfall},hard,easy};
+                 }
+             }
+         }
+@@ -224,7 +230,7 @@
+         const auto path=std::filesystem::u8path(file);
+         readTable(path,baseline);
+         readTable(path.parent_path()/"charts-v40.tsv",legacy,&poor);
+-        readTable(path.parent_path()/"charts-v53p.tsv",entries,&poor,false);
++        readTable(path.parent_path()/"charts-v53q.tsv",entries,&poor,false);
+         readSummaries(path.parent_path()/"selection-v47.tsv");
+         std::ifstream ids(path.parent_path()/"physical-v26.tsv");
+         std::string id,hash;
+@@ -294,7 +300,7 @@
+         std::lock_guard<std::mutex> lock(mutex);
+         if(!statistics.emplace(key(hash,mode),row).second || !cache)return;
+         try {
+-            auto put=query(cache.get(),"INSERT OR REPLACE INTO selection_stats_v52 VALUES(?,?,?,?,?,?)");
++            auto put=query(cache.get(),"INSERT OR REPLACE INTO selection_stats_v53q_SOURCE VALUES(?,?,?,?,?,?)");
+             sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);sqlite3_bind_int(put.get(),2,mode);
+             sqlite3_bind_double(put.get(),3,row.average);sqlite3_bind_double(put.get(),4,row.maximum);
+             if(row.easy)sqlite3_bind_double(put.get(),5,*row.easy);
+@@ -346,6 +352,7 @@
+                 result.scores=v44::scores(*measured);
+                 const auto lamps=v44::chartLamps(*measured,decoded.judgeRank);
+                 result.hard=lamps.hard;
++                if(!(measured->gaugeFlags&8))result.easy=lamps.easy;
+                 result.traits=assessPassages(decoded.notes,7,decoded.total).traits;
+                 result.traits.endSpike|=(measured->gaugePath[gauge47::EndingSpike]!=0.);
+             } else if(auto cached=lookup(legacy,hash,mode)) {
+@@ -365,18 +372,18 @@
+             auto added=entries.emplace(key(hash,mode),result);
+             if(!added.second && !added.first->second.provisional)return added.first->second.scores;
+             if(!added.second) {
+-                added.first->second.scores=value;
+-                added.first->second.provisional=false;
++                added.first->second=result;
+             }
+             if (cache) {
+                 try {
+-                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53p_0b0584475fa45f0b_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)");
++                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53q_SOURCE_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
+                     sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);
+                     sqlite3_bind_int(put.get(),2,mode);
+                     for (int i=0;i<Count;++i) sqlite3_bind_int64(put.get(),3+i,displayCents(value[i]));
+                     sqlite3_bind_int(put.get(),11,traits.endSpike?1:0);
+                     sqlite3_bind_int(put.get(),12,traits.recoveryShortfall);
+                     if(result.hard)sqlite3_bind_double(put.get(),13,*result.hard);
++                    if(result.easy)sqlite3_bind_double(put.get(),14,*result.easy);
+                     sqlite3_step(put.get());
+                 } catch(const std::exception&) { /* The in-memory result remains available. */ }
+             }
+diff --git a/LR2/chart_radar/tests/v47_runtime_check.cpp b/LR2/chart_radar/tests/v47_runtime_check.cpp
+--- a/LR2/chart_radar/tests/v47_runtime_check.cpp
++++ b/LR2/chart_radar/tests/v47_runtime_check.cpp
+@@ -45,7 +45,7 @@
+     {
+         std::ofstream f(dir/"clear-v43.tsv");
+         f<<hidden<<" . 1357 . 1600\n"<<overridden<<" -102 1357 . 1600\n";
+-        std::ofstream table(dir/"charts-v53p.tsv");
++        std::ofstream table(dir/"charts-v53q.tsv");
+         for(const auto& id:{overridden,regular})
+             table<<id<<" 1 2 3 4 5 6 7 8 0 0 0 15.00 -1.00\n";
+         std::ofstream summaries(dir/"selection-v47.tsv");
+@@ -55,9 +55,9 @@
+         sqlite3* raw=nullptr;
+         check(sqlite3_open(dbFile.string().c_str(),&raw)==SQLITE_OK,"open cache");
+         Database db(raw,sqlite3_close);
+-        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53o_e60e42369b29af7b_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))");
++        command(raw,"CREATE TABLE IF NOT EXISTS radar_v53p_0b0584475fa45f0b_chart(hash TEXT,mode INTEGER,a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,end_spike INTEGER,shortfall INTEGER,hard REAL,PRIMARY KEY(hash,mode))");
+         command(raw,"CREATE TABLE IF NOT EXISTS selection_stats_v44(hash TEXT,mode INTEGER,average REAL,maximum REAL,easy REAL,hard REAL,PRIMARY KEY(hash,mode))");
+-        command(raw,"INSERT OR REPLACE INTO radar_v53o_e60e42369b29af7b_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL)");
++        command(raw,"INSERT OR REPLACE INTO radar_v53p_0b0584475fa45f0b_chart VALUES('dddddddddddddddddddddddddddddddd',7,1,2,3,4,5,6,7,8,0,4,5.1),('dddddddddddddddddddddddddddddddd',5,1,2,3,4,5,0,7,8,0,4,NULL)");
+         command(raw,"INSERT OR REPLACE INTO selection_stats_v44 VALUES('dddddddddddddddddddddddddddddddd',7,777,778,9,10),('dddddddddddddddddddddddddddddddd',5,77,78,NULL,NULL)");
+     }
+     {
+@@ -83,7 +83,7 @@
+         ChartCatalog reopened(catalogPath.string(),dbFile.string());
+         check(reopened.find(hidden,7).has_value() && !reopened.selectionStats(hidden,7)->easy,"unreachable EASY persists on reopen");
+         const auto db=readOnly(dbFile.string());
+-        auto row=query(db.get(),"SELECT easy,hard FROM selection_stats_v52 WHERE hash='aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' AND mode=7");
++        auto row=query(db.get(),"SELECT easy,hard FROM selection_stats_v53q_SOURCE WHERE hash='aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' AND mode=7");
+         check(sqlite3_step(row.get())==SQLITE_ROW && sqlite3_column_type(row.get(),0)==SQLITE_NULL
+               && sqlite3_column_type(row.get(),1)!=SQLITE_NULL,"SQLite NULL EASY and populated HARD");
+     }

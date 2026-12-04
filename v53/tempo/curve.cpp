@@ -1,6 +1,4 @@
 #include "model44.hpp"
-#include "tempo_q.hpp"
-#include "debt_q.hpp"
 #include <iostream>
 #include <iomanip>
 using namespace chart_radar;
@@ -20,9 +18,16 @@ void emit(const std::string& md,const Rows& keys,const Motion& hand,const Rows& 
 #elif defined(LIVE_TEST)
     std::cout<<md;
     for(double speed:{.98,1.,1.02}) {
+#ifdef REDECODE
+        if(speed==1.)continue; // Unchanged integer microseconds already checked by LIVE_TEST.
+#endif
         auto moved=keys;
         for(auto& row:moved)row.t/=speed;
+#ifdef REDECODE
+        const auto pair=tempo_q::measure(tempo_q::source(moved),total);
+#else
         const auto pair=tempo_q::measure(moved,total);
+#endif
         for(double x:pair)std::cout<<"\t"<<x;
     }
     std::cout<<"\n";
