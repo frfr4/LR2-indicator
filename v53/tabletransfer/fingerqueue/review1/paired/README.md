@@ -23,7 +23,7 @@
 - 2번 EASY의 공통 기록자 953명 중 850명이 상위 사분위였다. 3번 HARD는 하위 사분위에서 43명 중 한쪽만 통과한 사람이 없고, 상위 사분위에서는 A만 143명, B만 54명이었다. 사분위는 서로 다른 사람들의 횡단면이다. 같은 사람의 성장 전후 반전은 이 자료로 확인할 수 없다.
 - 사후에 기존 프로젝트의 ‘공개 별값 ±1.0’ 조건을 **두 차분 모두에 동시에** 적용했다. 1번 HARD와 3번 EASY에서는 해당 공통 선수가 0명이었다. 1번 EASY는 69명 중 A만 37명/B만 9명, 2번 EASY는 196명 중 52/23, 2번 HARD는 461명 중 64/41, 3번 HARD는 581명 중 143/52였다. 이 조건 역시 실제 첫 클리어 시점의 지력을 복원하지 않는다.
 
-최종적으로 두 차분의 상대순서와 게이지가 함께 확정된 개인 비교는 5개였다. 공통 기록자의 방향과 일치한 것은 1개, 반대는 4개였다. 한 차분만의 난도 또는 구간·회복 조건에 관한 정성 의견은 상대순서 분모 밖에 두었다. 개인의 판단을 공개하거나 계산식에 적합하지 않았다.
+현재 차분과 게이지가 확인된 개인 상대 비교는 두 쌍에서 3개다. 공통 기록자의 방향과 1개가 일치하고 2개가 반대였다. 3번 A는 *Imperishable Night 2006 for D*다. D+를 떠올린 이전 두 게이지 판단은 철회되어 비교에서 제외됐다. D에 대한 새 상대순서는 아직 미입력이다. 위 표의 3번 BEST는 처음부터 D의 MD5로 집계했다. 단독 난도나 특정 구간의 회복 가능성에 관한 의견도 상대순서 분모에 넣지 않았다.
 
 ## 다른 원곡 대조
 
@@ -44,7 +44,7 @@
 ```sh
 D=v53/tabletransfer/fingerqueue/review1/paired
 W="$PRIVATE/fingerqueue-20261204/review1/paired"
-python "$D/run.py" "$PRIVATE" "$W/explicit-v3.tsv" "$W/result.json"
-cmp "$D/result.json" "$W/result.json"
+python "$D/run.py" "$PRIVATE" "$W/explicit-v5.tsv" "$W/v5/result.json"
+cmp "$D/result.json" "$W/v5/result.json"
 python "$D/verify.py" "$PRIVATE/inputs/observations.zip"
 ```
