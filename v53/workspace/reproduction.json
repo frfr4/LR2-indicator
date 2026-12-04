@@ -1,0 +1,96 @@
+{
+  "실행시각_KST": "2026-12-04T13:42:15+09:00",
+  "대조_소스": "baea87e8f01c636ee8ae21d02297590e844baba1",
+  "원본": "09b666a9595d81a1f13126bcf1c1850afa83381b",
+  "과학계산_버전": [
+    "2.3.5",
+    "1.17.0"
+  ],
+  "고정_입력_SHA256": {
+    "universe.tsv": "58bdf42ad93cc6d6693f59725837d4ce33d728a52d5643ed30998681f4e0b313",
+    "observations.zip": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+    "entries.json": "d351121265bb0f726811b85f6c0054cc9199f15de625436648a61a95f943fbb7",
+    "mapping.json": "9c7fb867cf4b4403a082b1124cbab6b95a0929155e3b7175569747c5725fa737",
+    "clocks": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+    "live-complete.tsv": "6619ef45e0bc4dd24bb48f5ba83e52089473655ab18ccac70131ee5c632354ad"
+  },
+  "기준_S_카탈로그_SHA256": "0113e016ca6c3264774e7d9bdb8d0f6fa67d4f7f833ebdeaad1e7ac13a49e18b",
+  "후보_U_카탈로그_SHA256": "dfe18b61278dc818404ce5031d79f7e9ecb41ff8c00eb830601922a27afb14c6",
+  "적합_제외_곡군": 531,
+  "적합_제외_차분": 808,
+  "카탈로그_차분": 6238,
+  "실제_타건_차분": 2835,
+  "개발_차분": 2027,
+  "비교": {
+    "baseline": "S",
+    "candidate": "U15_00",
+    "comparison": {
+      "EASY_mae": [
+        0.96209,
+        0.98155
+      ],
+      "HARD-EASY_mae": [
+        0.74294,
+        0.74357
+      ],
+      "HARD_mae": [
+        0.83478,
+        0.85576
+      ],
+      "easy_brier": [
+        0.0863208,
+        0.086706
+      ],
+      "easy_unrated_brier": [
+        0.1017568,
+        0.1016855
+      ],
+      "hard_brier": [
+        0.0779297,
+        0.0780728
+      ],
+      "hard_unrated_brier": [
+        0.1069191,
+        0.1065132
+      ]
+    },
+    "keep": "S",
+    "larger_errors": [
+      "EASY_mae",
+      "HARD_mae",
+      "HARD-EASY_mae",
+      "easy_brier",
+      "hard_brier"
+    ]
+  },
+  "C++_U": {
+    "cache": "radar_v53u_ce22ff1f4939bbee_chart",
+    "catalog_sha256": "dfe18b61278dc818404ce5031d79f7e9ecb41ff8c00eb830601922a27afb14c6",
+    "charts": 6238,
+    "clocks": 2835,
+    "display_differences": 0,
+    "native_vs_original_max": 5.535553064817123e-07,
+    "native_vs_packed_max": 4.087397087459976e-12,
+    "speed_pairs": 5670,
+    "speed_reversals": 0
+  },
+  "총량_인접쌍": 1401,
+  "배치_회귀": 582,
+  "합성_가속_인접쌍": 468,
+  "추가_무작위_배치_조건": 272160,
+  "실제_속도_98_100_102": {
+    "JACK": {
+      "증가": 5670,
+      "동일": 0,
+      "감소": 0
+    },
+    "CHORD": {
+      "증가": 5668,
+      "동일": 2,
+      "감소": 0
+    }
+  },
+  "8축_기준_S_MAE": 55.23180862905593,
+  "8축_고정_후보_1805_0_MAE": 55.40456971219899,
+  "신규_탐색_학습_회차": 0
+}

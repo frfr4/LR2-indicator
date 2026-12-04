@@ -99,3 +99,6 @@ python v53/generalize/install_u.py "$OPENLR2"
 해제한 표 SHA-256 dfe18b61278dc818404ce5031d79f7e9ecb41ff8c00eb830601922a27afb14c6
 캐시 radar_v53u_ce22ff1f4939bbee_chart / selection_stats_v53u_ce22ff1f4939bbee
 기존 차트 DB를 지우지 않는다. 이 명령은 검증 후보에만 해당한다. 기준 S에 T를 미리 적용하지 않는다.
+
+2026-12-04 Codex 환경에서 이 결과를 다시 검증했다. 후속 연구·분할 재점검·동결 후보의
+최신 인수인계는 v53/workspace/인수인계.TXT, 입력 복원과 독립 실행은 v53/workspace/README.md에 있다.

@@ -3,15 +3,13 @@ import argparse
 from contextlib import redirect_stdout
 import fcntl
 import hashlib
+from importlib.metadata import version
 import json
 import os
 from pathlib import Path
 import subprocess
 import sys
 import tempfile
-
-import numpy
-import scipy
 
 from verify_inputs import verify
 
@@ -47,7 +45,9 @@ def run(inputs, source, runs, fresh_speed):
         "baseline": BASE,
         "inputs": {name: sha(inputs / name) for name in INPUTS},
         "headers": {str(p.relative_to(source)): sha(p) for p in sorted(header_files)},
-        "python": sys.version, "numpy": numpy.__version__, "scipy": scipy.__version__,
+        "python": sys.version,
+        "packages": {name: version(name) for name in
+                     ("numpy", "scipy", "scikit-learn", "joblib", "threadpoolctl")},
         "cxx": subprocess.check_output(["c++", "--version"], text=True).splitlines()[0],
         "sqlite": os.environ.get("SQLITE_LIB", "-lsqlite3"), "fresh_speed": fresh_speed,
         "runner": sha(Path(__file__)),
@@ -84,6 +84,7 @@ def run(inputs, source, runs, fresh_speed):
                     subprocess.run(["tar", "-xf", "-", "-C", export], stdin=archive, check=True)
                 env = dict(os.environ, OPENLR2=str(source), REPEAT_SEARCH="0",
                            RECOMPUTE_SPEED=str(int(fresh_speed)), PYTHONDONTWRITEBYTECODE="1",
+                           PYTHONOPTIMIZE="0",
                            PATH=str(Path(sys.executable).parent) + os.pathsep + os.environ["PATH"])
                 def execute(script, *options):
                     subprocess.run(["bash", export / "v53" / script, *options], cwd=job, env=env,
