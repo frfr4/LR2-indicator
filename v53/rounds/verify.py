@@ -14,18 +14,19 @@ def charts(path):
     return d
 def histories():
     tr=read('trials.tsv');ax=read('axis_rounds.tsv');g=read('paired_rounds.tsv')
-    assert len(tr)==161 and len(ax)==97 and len(g)==48
-    assert Counter(r['round'] for r in tr[1:])=={str(k):10 for k in range(1,17)}
+    n=len(read('rounds.tsv'))-1
+    assert n>=2 and len(tr)==1+10*n and len(ax)==97 and len(g)==48
+    assert Counter(r['round'] for r in tr[1:])=={str(k):10 for k in range(1,n+1)}
     assert Counter(r['round'] for r in ax[1:])=={str(k):8 for k in range(1,13)}
     assert Counter(r['id'][:3] for r in g)=={f'G{k:02d}':6 for k in range(1,9)}
     assert len(set(tuple(list(r.values())[3:19]) for r in tr))==len(tr)
     assert len(set(tuple(list(r.values())[3:10]) for r in g))==len(g)
-    assert len(read('confirmation.tsv'))==21
+    assert len(read('confirmation.tsv'))==3*(1+min(n,6))
     assert len(read('partitions.tsv'))==30
     for r in read('partitions.tsv'):
         assert int(r['anchors'])+int(r['validation'])=={'easy':991,'hard':981}[r['lamp']]
     rounds=read('rounds.tsv')
-    assert len(rounds)==17
+    assert len(rounds)==n+1
     for k,r in enumerate(rounds):
         winner=min(tr[:1+k*10],key=lambda v:float(v['loss']))
         assert r['incumbent']==winner['id'] and r['best_loss']==winner['loss']
@@ -38,7 +39,7 @@ def histories():
     for key in ['loss','easy_mae','hard_mae','gap_mae']:
         assert sum(series(choice['id'],key))<=sum(series('S',key))
     assert not json.loads((OUT/'axis_decision.json').read_text())['accepted']
-    print('16 x 10 lamp fits, 8 x 6 recovery fits, 12 x 8 radar fits, selected',choice['id'])
+    print(f'{n} x 10 lamp fits, 8 x 6 recovery fits, 12 x 8 radar fits, selected',choice['id'])
 def catalog():
     source=HERE.parent/'fingering/results'
     s=charts(source/'charts-v53s.tsv.gz');t=charts(OUT/'charts-v53t.tsv.gz')

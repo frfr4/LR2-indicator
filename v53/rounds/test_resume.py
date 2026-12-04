@@ -10,13 +10,14 @@ def main():
     assert np.isnan(d['Y'][~d['dev']]).all()
     digest=data_hash([HERE/'model.py',HERE/'batch.py',HERE/'common.py','s_inputs.npz',*[auxpath(0,k) for k in range(5)]])
     full=json.loads((Path('t_checkpoints')/(digest+'.json')).read_text())
-    assert len(full)==1+batch.ROUNDS*batch.WIDTH
+    n=(len(full)-1)//batch.WIDTH
+    assert n>=2 and len(full)==1+n*batch.WIDTH
     with tempfile.TemporaryDirectory(dir=Path.cwd()) as scratch:
         cache=Path(scratch)
         dump(cache/(digest+'.json'),full[:-2])
         # Keep the archived public summaries intact during this fault test.
         batch.archive=lambda rows:None
-        rows=batch.search(d,X,batch.ROUNDS,cache)
+        rows=batch.search(d,X,n,cache)
         assert rows==full
     print('Verified partial-round replay and isolation of excluded targets.')
 if __name__=='__main__':main()

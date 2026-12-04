@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Native calculation tests. Start with a disposable S source tree and private training inputs.
+# Native calculation tests. Start with an S source tree and private training inputs.
 set -euo pipefail
-: "${OPENLR2:?Set OPENLR2 to an absolute path to a disposable S source tree}"
+: "${OPENLR2:?Set OPENLR2 to an absolute path to an S source tree}"
 T=$(cd "$(dirname "$0")" && pwd)
 S="$T/../fingering"
 ROOT="$T/../.."
@@ -16,7 +16,12 @@ test ! -f "$H/gauge_t.hpp"
 unzip -q "$ROOT/v44/data.zip" 'samples/*.bms' -d "$W"
 unzip -q "$ROOT/v47/data.zip" selection-v47.tsv -d "$W"
 compile "$ROOT/v52/replay_one.cpp" -o "$W/game_s"
-python "$T/install_t.py" "$OPENLR2"
+# Only patch a private copy. A failed comparison must leave the S source intact.
+mkdir -p "$W/candidate/LR2"
+cp -RL "$H" "$W/candidate/LR2/chart_radar"
+git init -q "$W/candidate"
+H="$W/candidate/LR2/chart_radar"
+python "$T/install_t.py" "$W/candidate"
 sed 's/player_s::/player_t::/g' "$S/replay_s.cpp" > "$W/replay.cpp"
 compile "$W/replay.cpp" -o "$W/run"
 "$W/run" rich.tsv rtrace.tsv s_hands.tsv qold.tsv sequence_s.tsv live.tsv <universe.tsv >native_t.tsv

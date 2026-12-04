@@ -79,6 +79,11 @@ def main():
     d=load();X=init(d);y=d['Y'][np.isfinite(d['Y'][:,0])]
     key=data_hash([HERE/'model.py',HERE/'batch.py',HERE/'common.py','s_inputs.npz',*[auxpath(0,k) for k in range(5)]])
     history=json.loads((Path('t_checkpoints')/(key+'.json')).read_text())
+    # An extended checkpoint can also be used to replay a shorter run.
+    with (OUT/'trials.tsv').open() as f:
+        active=[r['id'] for r in csv.DictReader(f,delimiter='\t')]
+    history=history[:len(active)]
+    assert [t['id'] for t in history]==active
     first=json.loads((OUT/'choice.json').read_text())
     source=min(history[1:],key=lambda t:t['loss'])
     s=Trial(**source['params']);raw=cross(d,X,s,0);r=reference(d,0);B=blocks(d,X,s,0)

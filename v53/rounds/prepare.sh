@@ -23,7 +23,20 @@ extract() {
     compile "$@" -o "$W/read"
     "$W/read" <clocks >"$target.tsv"
 }
-extract live "$Q/curve.cpp" -DLIVE_TEST
+# Only the reference speed sweep is cached. The file contains six
+# pre-rounding measurements per public chart and no underlying events.
+if [[ ${RECOMPUTE_SPEED:-0} == 1 ]]; then
+    extract live "$Q/curve.cpp" -DLIVE_TEST
+else
+    python - "$T/results/speed_input.tsv.gz" <<'PYTHON'
+import sys,gzip,hashlib
+from pathlib import Path
+assert hashlib.sha256(Path('clocks').read_bytes()).hexdigest()=='848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7', 'Different clocks, set RECOMPUTE_SPEED=1'
+data=gzip.decompress(Path(sys.argv[1]).read_bytes())
+assert hashlib.sha256(data).hexdigest()=='6619ef45e0bc4dd24bb48f5ba83e52089473655ab18ccac70131ee5c632354ad'
+Path('live.tsv').write_bytes(data)
+PYTHON
+fi
 extract rich "$Q/curve.cpp" -DDEBT_TEST
 extract rtrace "$Z/trace.cpp"
 # Use the installed copies of the headers in both probes.
