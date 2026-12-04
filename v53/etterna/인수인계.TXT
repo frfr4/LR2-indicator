@@ -15,3 +15,11 @@ SCRATCH = 실제 턴테이블, 반복, 건반과의 병행. TECH는 설명되지
 두 축 등록 96차분 중 모두 80%선 이상 11→21, 상위 2위 23→34. 80%는 출력 비교 기준이다. 특정 구간이 몇 초 이상이어야 패턴이 된다는 규칙이 아니다. 전수는 보존한 365열로 재계산했고, 157개에서 원본 디코딩·비어 있는 게임 캐시·재기동 결과까지 8축이 전부 일치했다. 순수 Stream/JS/HS/JACK/고정 및 변경 CHORD, 스크래치 복합, 변속, 휴식, 75ms와 137초 연타를 포함한 16개 통제와 순서·시간 기반 원본 구조표도 함께 보존했다.
 홀드아웃 전문표 강축 적중 NOTES 155→205/260, JACK 33→44/56, DELAY 77→73/80. 공개 DELAY 언급 169개의 강축 적중은 148→113이다. 작업 중 검토한 holdout은 이후 맹검 자료가 아니다. CHORD의 추가 독립 양성, 다른 구간에서 나타나는 복합, 턴테이블 추가 시 건반 축의 동반 상승을 다음 과제로 남긴다. 직전 구간 실측이 있는 The Lady Is A Trump의 JACK은 138.07→153.56이나 여전히 최고점의 80% 미만이다. 3~26 절대 눈금과 56개 1천 명 이상 큰 이탈, TOTAL/장비/선수 기록 검증을 이어갈 것.
 게임 계산에 설치 가능한 D 실험 소스 및 카탈로그를 보존했다. 현재 다운로드할 Windows 게임은 후보 C다. D의 새로운 Windows ZIP은 발행하지 않았다.
+
+2026-12-04 KST · 실제 Etterna 4키의 Chordjack/JackSpeed 후속 연구
+
+fourkey/README.md와 fourkey/REPRODUCE.md를 본다. 이 연구는 원래 4키로 제작된 5팩의 325차분(324개 고유 키)에서 두 축을 직접 비교했다. 앞선 1,710개 BMS의 전체·투영 Mina 자료는 역사적 비교로 보존했다. 새 테크잭 연구에 7키 MinaCalc를 쓰지 않는다. 4키의 반복 건반 인계와 7키의 실제 손·장비별 운지를 따로 검증한다. 7키 난이도 기준 S, 플레이판 P. 실제 사례 검증이며 신규 모델 적합은 0회다.
+
+515 공식 소스는 fourkey/reproduce_515.md, 외부 Prism의 구현·원본 차이와 제외 8개는 fourkey/PRISM.md에 있다. 선별은 527에서 고유 164개, 515와 527 공통 고유 147개다. 공개 검사는 python -BS v53/etterna/fourkey/verify.py, verify_eo.py, verify_prism.py. 공통 7키 회귀 공개 검사는 종전 명령을 쓴다.
+
+비공개 복구 묶음 openlr2-etterna-fourkey-20261204.tar.gz는 3,783,553바이트, 1,045파일, SHA-256 04cf47cb6709dbac5759d190952f97be817d444e3a04e460f72f680d44c7a8a1다. 저장소 밖 빈 경로 REST에서 python -BS v53/tabletransfer/private_backup.py restore "$ARCHIVE" "$REST" 후 python -BS "$REST/charts/check.py" --runner "$MINA4". 빈 폴더 복원 1,045개·같은 곳 재복원 0개, 원본 312개 지문, 342차분×8축 2,736개 수치(절대 허용차 1e-5), EO 155행·Prism 113행을 확인했다.

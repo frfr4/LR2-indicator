@@ -21,3 +21,5 @@ python -BS v53/tabletransfer/radarlearn/jackruns/verify.py
 python -BS v53/tabletransfer/radarlearn/jackruns/validation/verify.py
 
 빈 별도 폴더에서 전체 1,382파일 SHA 일치, 같은 곳에 다시 복원해 추가 0파일. 새 13원본을 복원한 상대경로 기준으로 확인하고 두 공개 독립검증표 및 13개 S와 TECH 후보 예측 TSV를 바이트 단위로 재현했다. 7,188개 공통 타건·속도·셔플의 네 표도 상대경로로 113개 청크를 새로 추출해 모두 동일했다. 실제 여섯 배치 98/100/102%에서 86,256쌍의 반올림 전 JACK 하락은 0, 기존 합성 468쌍도 하락 0이었다.
+
+2026-12-04 KST · 원생 4키 대조는 v53/etterna/fourkey/README.md에 이어 기록했다. Fuzzy Future Hard와 Flurry of Sakura Hard에서 실제로 재타하는 건반이 몇 타 만에 다른 건반으로 넘어가는지, 대비되는 antilife Beginner에서 같은 그립이 몇 타 이어지는지 원본 상대 시각으로 확인할 수 있다. 4키에서 배속·버전·차분을 맞춰 얻은 비교 자료이고 7키 학습 정답으로 사용한 적은 없다.
