@@ -6,6 +6,7 @@ import math
 from statistics import fmean
 from audit_u import read, load_json, main as histories, HERE, OUT
 from install_u import cache_table
+from coverage_u import report as coverage
 
 
 def charts(path):
@@ -40,6 +41,15 @@ def catalog():
                 assert [float(by[key][tag+'_'+c]) for c in ['hard', 'easy']] == list(map(float, chart[key][12:14]))
     assert {k for k,r in by.items() if float(r['U_easy']) > float(r['U_hard'])} == {
         r['md5'] for r in read('inversions.tsv')}
+    speed = gzip.decompress((HERE.parent / 'rounds/results/speed_input.tsv.gz').read_bytes())
+    assert hashlib.sha256(speed).hexdigest() == '6619ef45e0bc4dd24bb48f5ba83e52089473655ab18ccac70131ee5c632354ad'
+    rows = [line.split() for line in speed.decode().splitlines()]
+    assert [r[0] for r in rows] == list(by)
+    for r in rows:
+        assert len(r) == 7
+        for start in (1, 2):
+            slow, normal, fast = map(float, r[start::2])
+            assert 0. <= slow <= normal <= fast and math.isfinite(fast)
     print('6,238 rows, all radar scores and 3,403 clockless rows unchanged.', digest)
     return [r for r in lamps if r['development'] == '0']
 
@@ -125,4 +135,5 @@ def controls():
 if __name__ == '__main__':
     histories()
     decision(catalog())
+    assert coverage() == (OUT / "coverage.tsv").read_text(encoding="utf-8")
     controls()
