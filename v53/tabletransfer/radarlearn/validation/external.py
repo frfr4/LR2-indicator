@@ -42,8 +42,10 @@ def compare(private):
     assert len(base)==len(rows)==768 and set(base)==set(family)
     raw_source=table(d/'physical.tsv')
     assert len(raw_source)==len(base) and {r['md5'] for r in raw_source}==set(base)
-    for r in raw_source:
-        assert hashlib.md5(Path(r['bms']).read_bytes()).hexdigest()==r['md5']
+    relative = table(d/'physical-relative.tsv')
+    assert [r['md5'] for r in relative] == [r['md5'] for r in raw_source]
+    for r in relative:
+        assert hashlib.md5((d/r['bms']).read_bytes()).hexdigest()==r['md5']
     models={'S':base}
     evidence_path=p/'data/external-notes/evidence.tsv'
     registry={'source':{n:sha(d/n) for n in ('physical.tsv','native.tsv','charts.tsv','old-crosswalk.tsv')},

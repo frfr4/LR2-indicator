@@ -1,0 +1,552 @@
+{
+  "direct": {
+    "md5_checked": 7188,
+    "base": 6420,
+    "extra": 768,
+    "raw_gauge_cells": 14376,
+    "after_score_replacement_comparisons": 57504,
+    "display_mismatches": 0,
+    "max_native_raw_error": 0.0,
+    "changed_score_packets": 28752,
+    "possible_score_packets": 28752,
+    "easy_unavailable": 1,
+    "easy_valid_negative": 803,
+    "source_sha256": {
+      "catalog.hpp": "9272847d82179d019dc79bc17d63a47ec70eb684887ed39ffed1fafc03add2a8",
+      "model44.hpp": "3d0ad71fe2fde8cf2783e234e605f0145d7000abfa1d4e34d759c6b9e11a36ce",
+      "gauge_s.hpp": "69395f127a0c185d59317cb25b91a9606e20d8eee41f8cec4dda1d25be3014c8",
+      "clear_estimate.hpp": "dacbbb8898955ccec52a743e17ab84181639ea0766549e591a70379b4888e884"
+    },
+    "predictions_sha256": {
+      "delta/predictions.tsv": "94875dc69f9cf2a57b4d402aff8fcf2d2a3061a675f01d021fcf152f15ea5de5",
+      "delta/external-predictions.tsv": "21b51393f74c6e9501bce6151221630f6bc2270d840e924e5eca54880d606aea",
+      "multiaxis/predictions.tsv": "dbaecbcf2e9a4c01552e1ab89a60c1417c6aa9453df59f598c38c8953fa2f206",
+      "multiaxis/external-predictions.tsv": "44ee1283730ab5edee41ec2adaee04f95867d3751492a5c6b90c5a24c7ca5e55",
+      "phrases/predictions.tsv": "210e4ee894abfc6c0081deb2abc0f372630a17117555485e39b309326c5f616f",
+      "phrases/external-predictions.tsv": "018dc862d63575165897908a11a7573c8b83712f8e12213bef9f6e39781a4405",
+      "returns/predictions.tsv": "3861b9478ae821c469724cb689b720a56d20f4ac7185850f005eb2f5d7febce5",
+      "returns/external-predictions.tsv": "fd83b2965aafc184ab7e7d8be2d5d0e9c32974d709bf918e26b6d9281a6275e0"
+    },
+    "exe_sha256": "5acd2ba1ac517d8597bf970705bd102de9cf74de71118c934fc1455492844431"
+  },
+  "best": {
+    "charts": 1568,
+    "families": 1071,
+    "raw_records": 5047522,
+    "distinct_partitions": 2,
+    "folds_each": 4,
+    "ability_calibrations": 16,
+    "searches": 0,
+    "held_family_poison_replays": 2,
+    "archived_nested_brier_max_error": 0.0,
+    "fingerprint": "8f3974211ce8a564491add2769b96d143249a72418871c746e1354e43b4574d9",
+    "partitions": {
+      "select": {
+        "easy": {
+          "public_common": {
+            "records": 4666057,
+            "charts": 744,
+            "players": 32697,
+            "families": 534,
+            "record_brier_nested_s": 0.08512483846012332,
+            "record_brier_product_s": 0.08069852588048403,
+            "record_brier_product_display": 0.08069744822602676,
+            "chart_brier_nested_s": 0.10355618288818819,
+            "chart_brier_product_s": 0.097197052712392
+          },
+          "unpublished_common": {
+            "records": 272683,
+            "charts": 823,
+            "players": 12235,
+            "families": 674,
+            "record_brier_nested_s": 0.14091784476730826,
+            "record_brier_product_s": 0.1383600771772124,
+            "record_brier_product_display": 0.13835783195503493,
+            "chart_brier_nested_s": 0.1698528662967351,
+            "chart_brier_product_s": 0.16730457361646878
+          },
+          "public_chart_slope": {
+            "records": 4666057,
+            "charts": 744,
+            "players": 32697,
+            "families": 534,
+            "record_brier_nested_s": 0.08401908644669237,
+            "record_brier_product_s": 0.07983894617115443,
+            "record_brier_product_display": 0.07983800812615979,
+            "chart_brier_nested_s": 0.10056508171401951,
+            "chart_brier_product_s": 0.09502504525616165
+          }
+        },
+        "hard": {
+          "public_common": {
+            "records": 4659569,
+            "charts": 735,
+            "players": 32654,
+            "families": 531,
+            "record_brier_nested_s": 0.08026387257234166,
+            "record_brier_product_s": 0.07431643847928532,
+            "record_brier_product_display": 0.07431681756868645,
+            "chart_brier_nested_s": 0.0845377613577715,
+            "chart_brier_product_s": 0.07702252699753495
+          },
+          "unpublished_common": {
+            "records": 278802,
+            "charts": 832,
+            "players": 13093,
+            "families": 683,
+            "record_brier_nested_s": 0.11957576072072762,
+            "record_brier_product_s": 0.11506434760683834,
+            "record_brier_product_display": 0.11506378406946811,
+            "chart_brier_nested_s": 0.12192003725096213,
+            "chart_brier_product_s": 0.11842903889564092
+          },
+          "public_chart_slope": {
+            "records": 4659569,
+            "charts": 735,
+            "players": 32654,
+            "families": 531,
+            "record_brier_nested_s": 0.07911094512416801,
+            "record_brier_product_s": 0.0736025151404019,
+            "record_brier_product_display": 0.07360282800511406,
+            "chart_brier_nested_s": 0.08305427185136287,
+            "chart_brier_product_s": 0.07641810874936901
+          }
+        }
+      },
+      "confirm": {
+        "easy": {
+          "public_common": {
+            "records": 4665426,
+            "charts": 744,
+            "players": 32712,
+            "families": 534,
+            "record_brier_nested_s": 0.0853256091214835,
+            "record_brier_product_s": 0.0807249972730701,
+            "record_brier_product_display": 0.08072390274246082,
+            "chart_brier_nested_s": 0.10362933749018473,
+            "chart_brier_product_s": 0.09718579785188894
+          },
+          "unpublished_common": {
+            "records": 272740,
+            "charts": 823,
+            "players": 12233,
+            "families": 674,
+            "record_brier_nested_s": 0.14072820056933455,
+            "record_brier_product_s": 0.13811183460476284,
+            "record_brier_product_display": 0.13810958979776872,
+            "chart_brier_nested_s": 0.16941913303983616,
+            "chart_brier_product_s": 0.1670546412229366
+          },
+          "public_chart_slope": {
+            "records": 4665426,
+            "charts": 744,
+            "players": 32712,
+            "families": 534,
+            "record_brier_nested_s": 0.0842550810725,
+            "record_brier_product_s": 0.07988335181295676,
+            "record_brier_product_display": 0.0798823717864768,
+            "chart_brier_nested_s": 0.10065489735413204,
+            "chart_brier_product_s": 0.09502350800658259
+          }
+        },
+        "hard": {
+          "public_common": {
+            "records": 4658893,
+            "charts": 735,
+            "players": 32681,
+            "families": 531,
+            "record_brier_nested_s": 0.080079453657285,
+            "record_brier_product_s": 0.07441343596852641,
+            "record_brier_product_display": 0.07441385121257431,
+            "chart_brier_nested_s": 0.08432956095473035,
+            "chart_brier_product_s": 0.07704592423238125
+          },
+          "unpublished_common": {
+            "records": 278866,
+            "charts": 832,
+            "players": 13101,
+            "families": 683,
+            "record_brier_nested_s": 0.11951665634051299,
+            "record_brier_product_s": 0.11493537004672642,
+            "record_brier_product_display": 0.11493460308442104,
+            "chart_brier_nested_s": 0.12227458549126166,
+            "chart_brier_product_s": 0.11854899632551248
+          },
+          "public_chart_slope": {
+            "records": 4658893,
+            "charts": 735,
+            "players": 32681,
+            "families": 531,
+            "record_brier_nested_s": 0.0789096089651229,
+            "record_brier_product_s": 0.07369775504152713,
+            "record_brier_product_display": 0.07369809245997698,
+            "chart_brier_nested_s": 0.08290983576985204,
+            "chart_brier_product_s": 0.07644796418079723
+          }
+        }
+      }
+    }
+  },
+  "historical_808": {
+    "EASY_mae": 0.96209,
+    "HARD-EASY_mae": 0.74294,
+    "HARD_mae": 0.83478
+  },
+  "official_808": {
+    "held_charts": 808,
+    "eligibility": "\uac19\uc740 808\uc5d0\uc11c \uc2e4\uc81c \uacf5\uac1c \uc815\ub2f5\uc774 \uc788\ub294 \ucc28\ubd84\ub9cc, \ud45c\uc2dc 0.01\ub2e8\uc704 \uc5c4\uaca9 \ubbf8\ub9cc",
+    "comparisons": {
+      "easy": {
+        "all": {
+          "historical_clock_S": {
+            "n": 258,
+            "mae": 0.9620930232558139,
+            "median": 0.665,
+            "p90": 2.236,
+            "worst": 6.03,
+            "strict": 66
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 258,
+            "mae": 0.9618217054263566,
+            "median": 0.665,
+            "p90": 2.236,
+            "worst": 6.03,
+            "strict": 66
+          },
+          "changed_from_clock_to_bms": 6,
+          "raw_strict_diagnostic": {
+            "raw_pass": 66,
+            "display_pass": 66,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "below25": {
+          "historical_clock_S": {
+            "n": 251,
+            "mae": 0.9675298804780877,
+            "median": 0.67,
+            "p90": 2.25,
+            "worst": 6.03,
+            "strict": 65
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 251,
+            "mae": 0.967211155378486,
+            "median": 0.67,
+            "p90": 2.25,
+            "worst": 6.03,
+            "strict": 65
+          },
+          "changed_from_clock_to_bms": 5,
+          "raw_strict_diagnostic": {
+            "raw_pass": 65,
+            "display_pass": 65,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "from25_to28": {
+          "historical_clock_S": {
+            "n": 7,
+            "mae": 0.7671428571428571,
+            "median": 0.56,
+            "p90": 1.5700000000000003,
+            "worst": 1.93,
+            "strict": 1
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 7,
+            "mae": 0.7685714285714286,
+            "median": 0.56,
+            "p90": 1.5740000000000003,
+            "worst": 1.94,
+            "strict": 1
+          },
+          "changed_from_clock_to_bms": 1,
+          "raw_strict_diagnostic": {
+            "raw_pass": 1,
+            "display_pass": 1,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "from3_to26": {
+          "historical_clock_S": {
+            "n": 236,
+            "mae": 0.9939406779661017,
+            "median": 0.715,
+            "p90": 2.27,
+            "worst": 6.03,
+            "strict": 57
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 236,
+            "mae": 0.9936016949152543,
+            "median": 0.715,
+            "p90": 2.27,
+            "worst": 6.03,
+            "strict": 57
+          },
+          "changed_from_clock_to_bms": 5,
+          "raw_strict_diagnostic": {
+            "raw_pass": 57,
+            "display_pass": 57,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "below3": {
+          "historical_clock_S": {
+            "n": 20,
+            "mae": 0.5710000000000001,
+            "median": 0.355,
+            "p90": 1.1270000000000013,
+            "worst": 2.79,
+            "strict": 9
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 20,
+            "mae": 0.5710000000000001,
+            "median": 0.355,
+            "p90": 1.1270000000000013,
+            "worst": 2.79,
+            "strict": 9
+          },
+          "changed_from_clock_to_bms": 0,
+          "raw_strict_diagnostic": {
+            "raw_pass": 9,
+            "display_pass": 9,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "above26": {
+          "historical_clock_S": {
+            "n": 2,
+            "mae": 1.115,
+            "median": 1.115,
+            "p90": 1.767,
+            "worst": 1.93,
+            "strict": 0
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 2,
+            "mae": 1.12,
+            "median": 1.12,
+            "p90": 1.776,
+            "worst": 1.94,
+            "strict": 0
+          },
+          "changed_from_clock_to_bms": 1,
+          "raw_strict_diagnostic": {
+            "raw_pass": 0,
+            "display_pass": 0,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        }
+      },
+      "hard": {
+        "all": {
+          "historical_clock_S": {
+            "n": 255,
+            "mae": 0.8347843137254902,
+            "median": 0.63,
+            "p90": 1.7619999999999998,
+            "worst": 4.95,
+            "strict": 58
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 255,
+            "mae": 0.8345490196078431,
+            "median": 0.63,
+            "p90": 1.7619999999999998,
+            "worst": 4.95,
+            "strict": 58
+          },
+          "changed_from_clock_to_bms": 5,
+          "raw_strict_diagnostic": {
+            "raw_pass": 58,
+            "display_pass": 58,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "below25": {
+          "historical_clock_S": {
+            "n": 224,
+            "mae": 0.8783482142857143,
+            "median": 0.67,
+            "p90": 1.8280000000000007,
+            "worst": 4.95,
+            "strict": 51
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 224,
+            "mae": 0.878080357142857,
+            "median": 0.67,
+            "p90": 1.8280000000000007,
+            "worst": 4.95,
+            "strict": 51
+          },
+          "changed_from_clock_to_bms": 3,
+          "raw_strict_diagnostic": {
+            "raw_pass": 51,
+            "display_pass": 51,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "from25_to28": {
+          "historical_clock_S": {
+            "n": 31,
+            "mae": 0.52,
+            "median": 0.37,
+            "p90": 0.98,
+            "worst": 2.16,
+            "strict": 7
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 31,
+            "mae": 0.52,
+            "median": 0.37,
+            "p90": 0.98,
+            "worst": 2.16,
+            "strict": 7
+          },
+          "changed_from_clock_to_bms": 2,
+          "raw_strict_diagnostic": {
+            "raw_pass": 7,
+            "display_pass": 7,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "from3_to26": {
+          "historical_clock_S": {
+            "n": 242,
+            "mae": 0.8508677685950413,
+            "median": 0.64,
+            "p90": 1.7970000000000002,
+            "worst": 4.95,
+            "strict": 53
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 242,
+            "mae": 0.8505785123966941,
+            "median": 0.64,
+            "p90": 1.7970000000000002,
+            "worst": 4.95,
+            "strict": 53
+          },
+          "changed_from_clock_to_bms": 4,
+          "raw_strict_diagnostic": {
+            "raw_pass": 53,
+            "display_pass": 53,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "below3": {
+          "historical_clock_S": {
+            "n": 2,
+            "mae": 0.54,
+            "median": 0.54,
+            "p90": 0.78,
+            "worst": 0.84,
+            "strict": 1
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 2,
+            "mae": 0.54,
+            "median": 0.54,
+            "p90": 0.78,
+            "worst": 0.84,
+            "strict": 1
+          },
+          "changed_from_clock_to_bms": 0,
+          "raw_strict_diagnostic": {
+            "raw_pass": 1,
+            "display_pass": 1,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        },
+        "above26": {
+          "historical_clock_S": {
+            "n": 11,
+            "mae": 0.5345454545454545,
+            "median": 0.28,
+            "p90": 0.94,
+            "worst": 1.7,
+            "strict": 4
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 11,
+            "mae": 0.5354545454545455,
+            "median": 0.28,
+            "p90": 0.94,
+            "worst": 1.7,
+            "strict": 4
+          },
+          "changed_from_clock_to_bms": 1,
+          "raw_strict_diagnostic": {
+            "raw_pass": 4,
+            "display_pass": 4,
+            "raw_only": 0,
+            "display_only": 0,
+            "exact_raw_threshold": 0,
+            "within_1e_minus_12_star_of_threshold": 0
+          }
+        }
+      },
+      "gap": {
+        "all": {
+          "historical_clock_S": {
+            "n": 255,
+            "mae": 0.7429411764705882,
+            "median": 0.55,
+            "p90": 1.6159999999999999,
+            "worst": 4.4,
+            "strict": null
+          },
+          "actual_bms_S_and_all_four": {
+            "n": 255,
+            "mae": 0.7430196078431373,
+            "median": 0.55,
+            "p90": 1.6159999999999999,
+            "worst": 4.4,
+            "strict": null
+          },
+          "changed_from_clock_to_bms": 5
+        }
+      }
+    }
+  },
+  "gauge_candidates_fitted": 0,
+  "model": "v53S"
+}

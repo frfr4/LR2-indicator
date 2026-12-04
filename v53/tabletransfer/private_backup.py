@@ -31,14 +31,20 @@ def pack(root, archive, kind):
     root,archive=outside(root),outside(archive)
     if archive.is_relative_to(root) or archive.exists():
         raise ValueError("새 묶음은 입력 트리 바깥의 새 파일명을 사용합니다")
-    if not (root/"chart-SHA256SUMS").is_file():
+    if kind=="radarlearn":
+        required=("validation/sealed.json","validation/external-sealed.json","data/charts.tsv",
+                  "data/external/native.tsv","delta/frozen.json","multiaxis/frozen.json",
+                  "phrases/frozen.json","returns/frozen.json")
+        if not all((root/name).is_file() for name in required):
+            raise ValueError("네 모델과 외부 평가가 동결된 학습 폴더가 필요합니다")
+    elif not (root/"chart-SHA256SUMS").is_file():
         raise ValueError("완료된 표 연구 폴더가 필요합니다")
     files={}
     top_skip={"when-native.py","watcher-pid","guard-no-label-material"}
     for f in sorted(root.rglob("*")):
         rel=f.relative_to(root)
         first=rel.parts[0]
-        if (first in DATA)!=(kind=="inputs") or first in top_skip or first.startswith("mock-"):
+        if kind!="radarlearn" and ((first in DATA)!=(kind=="inputs") or first in top_skip or first.startswith("mock-")):
             continue
         if f.is_symlink():
             raise ValueError(f"기호 링크는 묶음에 넣을 수 없습니다: {rel}")
@@ -130,7 +136,7 @@ if __name__=="__main__":
         a=sub.add_parser(name)
         if name=="pack":
             a.add_argument("root",type=Path)
-            a.add_argument("kind",choices=("inputs","runs"))
+            a.add_argument("kind",choices=("inputs","runs","radarlearn"))
         a.add_argument("archive",type=Path)
         if name=="restore":
             a.add_argument("target",type=Path)

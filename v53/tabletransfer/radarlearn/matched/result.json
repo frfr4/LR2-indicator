@@ -1,0 +1,226 @@
+{
+  "source": {
+    "version": {
+      "boundary": {
+        "original_charts": 2412,
+        "original_families": 1419,
+        "training_charts_after_crosswalk": 2067,
+        "training_families_after_crosswalk": 1255,
+        "hashes": {
+          "train/charts.tsv": "61357c7c72cb9199bbd5b2f623b5892b9bb386fb445e072d026697c11811a536",
+          "external/old-crosswalk.tsv": "b47a5036b018c9aa107a84ca3f231e1fbcf7ee7d38c3135f576aa5ed5907e1e0",
+          "external/charts.tsv": "2cb38b6386f5bbfbce4338622135150005dc36deac45cc4b6e05117d1090aeed"
+        }
+      },
+      "source": "4a38edf36996658337ab126f93a081dd6c7b62cd4296363e4ea3823b8fd03ff5",
+      "exe": "1575dc17f38178a6087650c244664a41e23cc8cf51079a8136432fb90ec4dd39",
+      "catalog": "e55e0e1beb8712124841005faed920ab847e906d2319db653b169e82b93319e0"
+    },
+    "charts": 2067,
+    "families": 1255,
+    "tsv_sha256": "ca0304788cfc46f2970023b15ed0a66ebfdf9de79f12adcd7ea6a1f54985d8c8",
+    "maps_sha256": "7208946b2061c02c315df2231f200bac1fb380c0c7c24da0223082364207e9a2"
+  },
+  "pairs": 96,
+  "expanded_families": 192,
+  "protected_or_external_family_overlap": 0,
+  "max_pairs": 96,
+  "by_group": {
+    "LN_fixed": {
+      "pairs": 1,
+      "candidate_family_pairs": 1,
+      "rows_per_voice": {
+        "4": 1
+      },
+      "projection": {
+        "120": 1
+      },
+      "pair_same_existing_fold": 1,
+      "duration_ratio_percent": {
+        "min": 1.562500000101985,
+        "median": 1.562500000101985,
+        "max": 1.562500000101985
+      },
+      "full_key_head_difference": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "bpm_ratio_percent": {
+        "min": 1.5625,
+        "median": 1.5625,
+        "max": 1.5625
+      },
+      "whole_adjacent_rehit_diff": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "same_hand_exchange_difference_over_layout_devices": {
+        "lower": 0,
+        "equal": 2,
+        "higher": 10
+      },
+      "adjacent_digit_exchange_difference_over_layout_devices": {
+        "lower": 0,
+        "equal": 2,
+        "higher": 10
+      }
+    },
+    "LN_isomorphic": {
+      "pairs": 5,
+      "candidate_family_pairs": 11,
+      "rows_per_voice": {
+        "5": 1,
+        "4": 4
+      },
+      "projection": {
+        "127": 5
+      },
+      "pair_same_existing_fold": 1,
+      "duration_ratio_percent": {
+        "min": 0.6134969327159512,
+        "median": 2.7027027024524752,
+        "max": 2.857142857283179
+      },
+      "full_key_head_difference": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "bpm_ratio_percent": {
+        "min": 0.6134969325153339,
+        "median": 2.7027027027026973,
+        "max": 2.857142857142847
+      },
+      "whole_adjacent_rehit_diff": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "same_hand_exchange_difference_over_layout_devices": {
+        "lower": 6,
+        "equal": 24,
+        "higher": 30
+      },
+      "adjacent_digit_exchange_difference_over_layout_devices": {
+        "lower": 5,
+        "equal": 33,
+        "higher": 22
+      }
+    },
+    "press_isomorphic": {
+      "pairs": 8,
+      "candidate_family_pairs": 19,
+      "rows_per_voice": {
+        "5": 1,
+        "4": 7
+      },
+      "projection": {
+        "127": 8
+      },
+      "pair_same_existing_fold": 2,
+      "duration_ratio_percent": {
+        "min": 1.9673151996357774e-10,
+        "median": 0.8544955387586262,
+        "max": 1.648351648348667
+      },
+      "full_key_head_difference": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "bpm_ratio_percent": {
+        "min": 0.0,
+        "median": 0.8544955387783104,
+        "max": 1.6483516483516425
+      },
+      "whole_adjacent_rehit_diff": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "same_hand_exchange_difference_over_layout_devices": {
+        "lower": 24,
+        "equal": 24,
+        "higher": 48
+      },
+      "adjacent_digit_exchange_difference_over_layout_devices": {
+        "lower": 18,
+        "equal": 41,
+        "higher": 37
+      }
+    },
+    "press_fixed": {
+      "pairs": 82,
+      "candidate_family_pairs": 295,
+      "rows_per_voice": {
+        "7": 2,
+        "5": 12,
+        "4": 68
+      },
+      "projection": {
+        "7": 37,
+        "120": 33,
+        "127": 12
+      },
+      "pair_same_existing_fold": 31,
+      "duration_ratio_percent": {
+        "min": 0.0,
+        "median": 1.0126841243432994,
+        "max": 2.941176470714768
+      },
+      "full_key_head_difference": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "bpm_ratio_percent": {
+        "min": 0.0,
+        "median": 1.0126841243862539,
+        "max": 2.941176470588225
+      },
+      "whole_adjacent_rehit_diff": {
+        "min": -9,
+        "median": -3.0,
+        "max": 0
+      },
+      "same_hand_exchange_difference_over_layout_devices": {
+        "lower": 0,
+        "equal": 342,
+        "higher": 642
+      },
+      "adjacent_digit_exchange_difference_over_layout_devices": {
+        "lower": 0,
+        "equal": 571,
+        "higher": 413
+      }
+    }
+  },
+  "raw_window_candidates": 15779,
+  "read_personal_or_role_labels": false,
+  "fits": 0,
+  "pairs_sha256": "9797b02c92d03fe04f82812baeb7d2769143de8b36bb55fa55eb8685f8646277",
+  "verification": {
+    "source_replayed": 192,
+    "full_source_key_rows": 1046,
+    "checked_physical_conditions": 1152,
+    "expanded_old_nontrain_family_overlap": 0,
+    "expanded_external_768_family_overlap": 0,
+    "same_hand_change_direction": {
+      "positive": 730,
+      "zero": 392,
+      "negative": 30
+    },
+    "maximum_aligned_gap_percent": 2.941176471362983,
+    "median_aligned_gap_percent": 1.1627906978398217,
+    "maximum_bpm_difference_percent": 2.941176470588225,
+    "maximum_chart_position_difference": 0.2454542260951903,
+    "maximum_before_after_halfsecond_keys_difference": 4,
+    "maximum_before_after_halfsecond_scratch_difference": 1,
+    "pair_file_sha256": "9797b02c92d03fe04f82812baeb7d2769143de8b36bb55fa55eb8685f8646277"
+  },
+  "pairs_whose_device_changes_adjacent_finger_difference": 89,
+  "pairs_whose_layout_changes_signed_same_hand_difference": 96,
+  "within_original_fold": 35
+}

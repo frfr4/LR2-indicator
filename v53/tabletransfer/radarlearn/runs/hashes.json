@@ -1,0 +1,18 @@
+{
+  "multiaxis": {
+    "sha256": "11bf7bd14a4adc8de33794768c3b9a3014a37c2ddecd04fcd93294110407fd23",
+    "frozen_sha256": "1995d88b86fa3ca68237971e38452bfcab5fd0295bb7282a4126a20cb400f6f1"
+  },
+  "phrases": {
+    "sha256": "81bb798cefbef403a7720f7df10b9471c329afbf17b1e3f904b7ab1069c11a9e",
+    "frozen_sha256": "674c7b0fc95fc95fb0cacd45cba95c9cdf4236c8c02a271557b1564bc90b32a8"
+  },
+  "returns": {
+    "sha256": "e596cc5915c972262e3ec2028eb2250182e90a18010a6f34c1352773edd1a78e",
+    "frozen_sha256": "b1e35d216f8a320d5852b00bf1a007c514b61c3761c62e56a577442c2da03210"
+  },
+  "delta": {
+    "sha256": "bea5d0e1eac7c37c1aafb6715aa76c7335cee1e9a29c6229b3e0feaedb30d8ec",
+    "frozen_sha256": "e4e73b05ecf9dc5ed650fca8078d25cce366b2a5bd8bf1df29bbcc36bbfad1cf"
+  }
+}
