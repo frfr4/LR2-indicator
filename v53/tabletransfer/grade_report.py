@@ -2,7 +2,6 @@
 import argparse
 import csv
 import hashlib
-import json
 import math
 import re
 from collections import defaultdict
@@ -115,8 +114,22 @@ def make(root, out, fetch):
                                      f"{state(len(then),median(then))} | {weak} | {state(len(s),median(s))} |")
     lines += ["","등급마다 각 자료에 남은 차분이 달라 중앙값끼리 뺀 값으로 모델 오차를 계산할 수 없다. TSV의 paired 열은 두 수치가 모두 있는 동일 MD5만 비교한다. 현재 목표인 Walkure EASY·HARD와 실제 BEST를 사용한 개발군 집계는 별도로 보존했다. [Walkure·BEST 대조](cohorts.md) · [최상위 차분 대조](topcheck.md)"]
     lines += ["", "## 대응표와 실제 S의 차이", "",
-              "등급별로 대응 발광·오버조이 구간의 원곡에서 같은 S를 실행했다. 같은 원곡은 두 쪽에 넣지 않고, 한 원곡의 여러 차분은 먼저 중앙값으로 합쳤다. 공식 안내의 상·중·하 세분은 비교표 차분에 없어서 해당 정수 단계 전체를 사용했다. sl5와 ★8~9의 S EASY 중앙값은 6.10 대 8.11, sl12와 ★18~19는 16.19 대 18.33, st11과 ★★7은 26.09 대 26.69였다. st12와 ★★7은 26.70 대 26.69였다.", "",
-              "예전 대응 기준과 현재 선곡 구성만으로 차이가 생기는지 한 번 더 검사했다. 발행자가 같고 2020년 EASY가 0.20 이내인 다른 원곡을 비교해, 양쪽에서 S가 2020년 값을 얼마나 벗어나는지 구했다. sl9·10·11·12에서 새틀라이트 쪽이 각각 1.52·1.25·1.47·1.45 더 낮았다. 각각 50·46·61·68차분이 대응했다. st7~9에서 같은 차이는 0.04·0.08·0.23이었다. 이 비교는 과거 공개 추정치가 있는 부분에서 확인한 난도표 간 차이다. st11·12의 최상단에서는 이런 조건에 맞는 오버조이 차분이 한 개뿐이었다. [대조 원곡 수와 전 구간 차이](results/peer-bands.tsv)"]
+              "대응 발광·오버조이 구간에서도 같은 S를 실행했다. 같은 원곡은 두 쪽에 넣지 않고, 한 원곡의 여러 차분은 먼저 중앙값으로 합쳤다. 비교표에는 공식 안내의 상·중·하 세분이 없어 해당 정수 단계 전체를 사용했다. [전 등급의 같은 S 측정치](results/peer-bands.tsv)", "",
+              "과거 EASY가 ±0.20 이내인 다른 원곡끼리도 비교했다. 아래는 양쪽 차분의 ‘S − 2020 EASY’ 잔차를 비교한 결과다. 음수이면 새틀라이트 쪽을 발광 대조군보다 더 낮게 계산했다. [전체 비교](results/peer-bands.tsv) · [양쪽 모두 학습 가능 원곡만 남긴 비교](results/peer-bands-development.tsv)"]
+    peer_files=("peer-bands.tsv","peer-bands-development.tsv")
+    if all((out/name).is_file() for name in peer_files):
+        lines.extend(["", "| 등급 | 전체에서 대응된 차분 | 잔차 차이 중앙값 | 학습 가능 차분 | 잔차 차이 중앙값 |",
+                      "|---|---:|---:|---:|---:|"])
+        peer_sets=[]
+        for name in peer_files:
+            with (out/name).open() as f:
+                peer_sets.append({(r["table"],int(r["grade"])):r for r in csv.DictReader(f,delimiter="\t")})
+        for grade in range(9,13):
+            a,b=(peers["satellite",grade] for peers in peer_sets)
+            lines.append(f"| sl{grade} | {a['same_2020_easy_targets']} | {fmt(float(a['S_minus_2020_relative_to_peer']))} | "
+                         f"{b['same_2020_easy_targets']} | {fmt(float(b['S_minus_2020_relative_to_peer']))} |")
+        upper=[int(peers["stella",g]["same_2020_easy_reference_n"]) for peers in peer_sets for g in (11,12)]
+        lines+=["", f"st11·12에서 과거 EASY 기준이 맞는 오버조이 대조 차분은 전체에서 각각 {upper[0]}·{upper[1]}개, 학습 가능 원곡에서 {upper[2]}·{upper[3]}개였다."]
     (out.parent/"등급별환산.md").write_text("\n".join(lines)+"\n",encoding="utf8")
 
 

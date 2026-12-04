@@ -25,7 +25,7 @@ def display(v):
     return round(v,4)
 
 
-def main(root, entries, out):
+def main(root, entries, out, development_only=False):
     with (root/"splits.tsv").open() as f:
         splits={r["md5"]:r for r in csv.DictReader(f,delimiter="\t")}
     family={k:r["family"] for k,r in splits.items()}
@@ -44,7 +44,8 @@ def main(root, entries, out):
     with (out/"crosswalk.tsv").open() as f:
         guides={(r["table"],int(r["grade"])):r["founding_guide"] for r in csv.DictReader(f,delimiter="\t")}
     old=historic(root,"easy")
-    with (out/"peer-bands.tsv").open("w",newline="",encoding="utf8") as f:
+    name="peer-bands-development.tsv" if development_only else "peer-bands.tsv"
+    with (out/name).open("w",newline="",encoding="utf8") as f:
         w=csv.writer(f,delimiter="\t",lineterminator="\n")
         w.writerow(["table","grade","reference","reference_grades","excluded_overlap_families",
                     "target_n","target_families","target_S_easy","ref_n","ref_families","ref_S_easy",
@@ -60,6 +61,9 @@ def main(root, entries, out):
             levels=set(str(i) for i in range(min(end),max(end)+1))
             target={k for k,v in tables[t].items() if v==str(g)}
             comp={k for k,v in tables[ref].items() if v in levels}
+            if development_only:
+                target &= dev
+                comp &= dev
             tf={family[k] for k in target}
             excluded={family[k] for k in comp}&tf
             comp={k for k in comp if family[k] not in excluded}
@@ -93,5 +97,6 @@ if __name__=="__main__":
     p.add_argument("root",type=Path)
     p.add_argument("entries",type=Path)
     p.add_argument("results",type=Path)
+    p.add_argument("--development-only",action="store_true",help="양쪽 모두 원곡군 감사에서 학습 가능 판정을 받은 차분으로 한정")
     a=p.parse_args()
-    main(a.root,a.entries,a.results)
+    main(a.root,a.entries,a.results,a.development_only)

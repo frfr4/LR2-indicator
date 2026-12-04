@@ -1,0 +1,127 @@
+{
+  "bms_controls": {
+    "changed_key_ln_tail": true,
+    "changed_scratch_ln_tail": true,
+    "total_variants": 4
+  },
+  "charts": 6420,
+  "checkpoint_count": 161,
+  "cols_per_arm": 48,
+  "devices": 2,
+  "driver_sha256": "fce083b65c9f3e973e5147d8ddbe0cfecd24bb393c77a6a0e1f2e3bc1bee6e4f",
+  "exe_sha256": "dc56472d5be04e460f1a2eda682308d63e6970f8095748fe0943bd0dbcf35607",
+  "features_sha256": "bf989f13172de690933e1a2b69b2e1996d4bea1a9e7981ccc8b8fd008f5275b5",
+  "identical_real_shuffle_vectors": 0,
+  "impulse_controls": {
+    "alternate_peak_r24": 2.1,
+    "blocked_peak_r24": 13.3,
+    "early_terminal_r24": 0,
+    "late_terminal_r24": 12.8,
+    "longer_block_peak_r24": 102.9
+  },
+  "layouts": 6,
+  "observed": {
+    "r12_controller_peak_leading_mean": {
+      "real_max": 27227.4157,
+      "real_median": 1417.4296,
+      "real_min": 17.79659,
+      "real_zero": 0,
+      "rho_prior_s": 0.95066,
+      "shuffle_median": 1342.0713
+    },
+    "r12_controller_tail_leading_mean": {
+      "real_max": 27226.5711,
+      "real_median": 1395.5554,
+      "real_min": 0.0,
+      "real_zero": 27,
+      "rho_prior_s": 0.85895,
+      "shuffle_median": 1336.2465
+    },
+    "r12_keyboard_peak_leading_mean": {
+      "real_max": 23790.2177,
+      "real_median": 1416.8938,
+      "real_min": 17.78117,
+      "real_zero": 0,
+      "rho_prior_s": 0.9525,
+      "shuffle_median": 1340.1311
+    },
+    "r12_keyboard_tail_leading_mean": {
+      "real_max": 23790.2177,
+      "real_median": 1393.2132,
+      "real_min": 0.0,
+      "real_zero": 29,
+      "rho_prior_s": 0.88734,
+      "shuffle_median": 1327.7298
+    },
+    "r24_controller_peak_leading_mean": {
+      "real_max": 26022.3639,
+      "real_median": 339.2597,
+      "real_min": 3.0827,
+      "real_zero": 0,
+      "rho_prior_s": 0.97289,
+      "shuffle_median": 84.5972
+    },
+    "r24_controller_tail_leading_mean": {
+      "real_max": 26020.6747,
+      "real_median": 254.645,
+      "real_min": 0.0,
+      "real_zero": 789,
+      "rho_prior_s": 0.85592,
+      "shuffle_median": 32.1301
+    },
+    "r24_keyboard_peak_leading_mean": {
+      "real_max": 22359.2906,
+      "real_median": 335.0531,
+      "real_min": 2.85922,
+      "real_zero": 0,
+      "rho_prior_s": 0.97503,
+      "shuffle_median": 85.9224
+    },
+    "r24_keyboard_tail_leading_mean": {
+      "real_max": 22359.2906,
+      "real_median": 253.8361,
+      "real_min": 0.0,
+      "real_zero": 849,
+      "rho_prior_s": 0.88408,
+      "shuffle_median": 33.7656
+    },
+    "r48_controller_peak_leading_mean": {
+      "real_max": 24196.4834,
+      "real_median": 11.8316,
+      "real_min": 1.0,
+      "real_zero": 0,
+      "rho_prior_s": 0.87047,
+      "shuffle_median": 7.6155
+    },
+    "r48_controller_tail_leading_mean": {
+      "real_max": 24193.1051,
+      "real_median": 0.0,
+      "real_min": 0.0,
+      "real_zero": 3214,
+      "rho_prior_s": 0.49315,
+      "shuffle_median": 0.115
+    },
+    "r48_keyboard_peak_leading_mean": {
+      "real_max": 19497.4364,
+      "real_median": 10.3839,
+      "real_min": 1.0,
+      "real_zero": 0,
+      "rho_prior_s": 0.87937,
+      "shuffle_median": 6.5707
+    },
+    "r48_keyboard_tail_leading_mean": {
+      "real_max": 19497.4364,
+      "real_median": 0.0,
+      "real_min": 0.0,
+      "real_zero": 3457,
+      "rho_prior_s": 0.51328,
+      "shuffle_median": 0.1168
+    }
+  },
+  "rates": [
+    12,
+    24,
+    48
+  ],
+  "source_digest": "645a5facbeaa01ada5330259ebb617a086170c5e35b4fb7dba813a676fe1890a"
+}

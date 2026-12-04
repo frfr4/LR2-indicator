@@ -1,0 +1,13 @@
+table	grade	pairs	target_families	reference_charts	reference_families	reused_reference_charts	max_pairs_per_reference_chart	max_pairs_per_reference_family	nearest_ties	weighting	old_difference	s_difference	residual_difference	base_motor_neutral_capacity	recovery_local_end_trace	mean_hand	layout_extrema	sequence	actual_gauge	median_residual_difference
+satellite	5	65	64	40	40	17	4	4	8	target_family	-0.01203	-0.73312	-0.72109	-0.64141	-0.1111	-0.03315	0.02847	-0.10722	0.13128	-0.58907
+satellite	5	65	64	40	40	17	4	4	8	reference_family	-0.00917	-0.75732	-0.74816	-0.59797	-0.07684	-0.02163	0.0242	-0.03217	-0.05291	-0.50117
+satellite	9	50	50	22	22	12	8	8	2	target_family	-0.0006	-1.61519	-1.61459	-0.48307	-0.78537	-0.38556	-0.00438	-0.6091	0.65229	-1.41177
+satellite	9	50	50	22	22	12	8	8	2	reference_family	0.00828	-1.37094	-1.37922	-0.43697	-0.69188	-0.37162	-0.0012	-0.63853	0.76927	-1.44362
+satellite	10	46	46	26	26	14	3	3	1	target_family	0.01478	-1.28927	-1.30406	-0.50383	-0.06645	-0.10376	0.11046	-0.78998	0.06429	-1.33625
+satellite	10	46	46	26	26	14	3	3	1	reference_family	0.01744	-1.41934	-1.43678	-0.58006	-0.20159	-0.10047	0.07992	-0.63444	0.0173	-1.44965
+satellite	11	61	61	30	30	16	6	6	3	target_family	0.00016	-1.56354	-1.5637	-0.2469	-0.89467	0.17909	0.02027	-0.50546	-0.11587	-1.99869
+satellite	11	61	61	30	30	16	6	6	3	reference_family	-0.00353	-1.59935	-1.59581	-0.45736	-0.71337	0.16657	0.05021	-0.59884	-0.04656	-1.81255
+satellite	12	68	67	32	32	17	10	10	5	target_family	0.01418	-1.37727	-1.39145	-0.62695	-0.60139	-0.05211	-0.00951	-0.00862	-0.07868	-1.43497
+satellite	12	68	67	32	32	17	10	10	5	reference_family	0.00405	-1.50325	-1.50731	-0.68517	-0.66352	-0.10282	-0.00899	0.04575	-0.08852	-1.42008
+stella	7	49	49	7	7	4	28	28	33	target_family	-0.00388	0.86025	0.86412	0.84549	-0.02036	0.04357	-0.07071	0.05582	0.00644	1.3789
+stella	7	49	49	7	7	4	28	28	33	reference_family	-0.01002	0.20284	0.21286	0.21983	0.13884	-0.20661	-0.04196	0.12321	-0.03047	0.02256
