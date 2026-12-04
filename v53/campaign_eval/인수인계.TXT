@@ -38,3 +38,14 @@ python -B -S v53/campaign_eval/verify_campaign.py
 Getaji·Mochi 공개 목록과 배포처에서 기존 6,238개 밖의 BMS 6개를 확인해 MD5·SHA-256을 대조하고 실제 S 카탈로그 및 동결한 레이더 후보로 계산했다. 기존 원곡과의 겹침 미발견 4개, 유사명 보류 1개, 이미 알려진 원곡의 새 차분 1개다. 공식 EASY·HARD 정답 및 새 전곡 CHORD 주축 정답은 0개다. Merry Christmas의 실제 7건반 32회 동시 재타 구절은 두 계산 모두 JACK 0·CHORD 440.39였다. 같은 시각의 단음 반복은 JACK 161.88·CHORD 0, 겹치지 않는 4건반/3건반 화음 교대는 S JACK 0·CHORD 0에서 후보 JACK 0·CHORD 39.82가 되었다. 이는 새 차분과 두 합성 대조에서의 동작 검산이다. 자세한 출처와 해시는 v53/axisroles/coverage.md에서 확인할 수 있다. 공개 소스에는 원본을 넣지 않았다.
 
 비공개 기존 묶음 openlr2-v53-resume.tar.gz 및 신규 증분 openlr2-v53-campaign-20261204.tar.gz는 계산 폴더에 따로 보존한다. 증분의 .openlr2-campaign/manifest.json에 파일 경로별 해시가 있고, .openlr2-campaign/pack_campaign.py의 verify와 restore를 사용한다. 새 폴더에 복원할 때는 이전 파일을 가리키는 --base 옵션을 준다. 두 묶음은 개인 BEST·학습 자료를 포함하므로 비공개로 취급한다.
+
+복구 검산 기준 소스 94d4e6a67ff0924f20988226e0221195e7e4bd24. 신규 묶음 크기 11,486,909바이트, SHA-256 8609c3aea4fbf4065de630c593ee9870208035f2db0a3e4ecaaa4baaa1693413. 내부 manifest SHA-256 c5ff10d022389921acbf138977373e1a4b22d89128f972bb2818b778e02cf6c9. 현재 비공개 작업에서는 /workspace/work/openlr2-private에 두 묶음이 있다. 로컬 PC 등 다른 실행 환경에는 두 파일을 비공개 경로에 따로 보관해야 한다. 동일 디렉터리의 .sha256 파일을 먼저 확인한다.
+
+아래는 새 환경의 비공개 작업 폴더에서 복원하는 예다. 도구 사본은 공개 소스와 별도로 증분 안에도 들어 있다. CHECKPOINTS는 두 백업이 있는 디렉터리, RESTORED는 복원할 비공개 디렉터리다.
+(cd "$CHECKPOINTS" && sha256sum -c openlr2-v53-campaign-20261204.tar.gz.sha256)
+tool=$(mktemp)
+tar -xzOf "$CHECKPOINTS/openlr2-v53-campaign-20261204.tar.gz" .openlr2-campaign/pack_campaign.py > "$tool"
+python -B -S "$tool" verify "$CHECKPOINTS/openlr2-v53-campaign-20261204.tar.gz"
+python -B -S "$tool" restore "$CHECKPOINTS/openlr2-v53-campaign-20261204.tar.gz" "$RESTORED" --base "$CHECKPOINTS/openlr2-v53-resume.tar.gz"
+
+빈 디렉터리에 이전 묶음 96개, 신규 631개, 계산기가 기대하는 기존 자료의 상대 경로 22개를 합쳐 총 749개를 실제 복원하고 해시를 확인했다. 추가 재실행 후 새로 쓴 파일은 0개였다. 개발 중 작성한 원자료·중단점 전체를 이 묶음에 중복 복사하지 않았으며 생략한 후보별 중간 배열은 해당 연구 실행기로 재계산한다.
