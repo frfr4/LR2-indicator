@@ -16,3 +16,11 @@ python -BS v53/tabletransfer/fingerqueue/verify.py
 20:31 KST 최종 묶음 openlr2-fingerqueue-final-20261204.tar.gz, SHA-256 83102a9f1b430fb7f389a26cf961f33467d0fed9df16fe226b80ef959fa155b9, 13,705,220바이트. 게이지·레이더 동결 예측과 중단점, 재개 시 최초 지문 보호를 추가한 버전의 동일 예측 대조, 해시가 일치한 NORMAL 공개 리플레이 원자료와 검산을 함께 보관했다. 위 두 복구 명령의 파일명을 이 최종 파일명으로 사용하면 이번 연구 전체를 한 번에 복원한다. 빈 폴더에 1,245파일 복원, 재복원 추가 0개. 공개 원천은 replay/README.md, 실물 로그의 재현은 replay/verify.py를 사용한다. 배속·장비·수동 연주 여부·노트별 판정이 확정되지 않은 이 한 건을 게이지·주축 실측 정답으로 넣지 않았다.
 
 2026-12-04 20:45 KST. 게이지비교.md에 첫 클리어 난도를 물을 개발 원곡 3쌍을 제시했다. PRIVATE/gauge-blind-pairs-20261204/selected.json은 선정 근거, presented.json은 번호·A/B 순서와 사전 지문이다. presented.json SHA-256은 77c16a7f50b943e66a614368891cb5fb04ca8f3f8ecc7b26004366e24fd252a6. 응답을 받으면 같은 번호로 게이지별 상대 순서와 근거 구간, 판단 조건을 비공개로 보관한다. 비슷함과 판단 어려움은 따로 구분한다. 지목 구간을 확인하고 다른 원곡으로 일반화 여부를 검사한다.
+
+2026-12-04 21:06 KST · 첫 클리어 세 쌍 접수 후 연구 완료.
+공개 결과는 review1/README.md와 연결된 여섯 진단 폴더를 읽는다. 마지막 비공개 응답은 gauge-blind-pairs-20261204/response-3.json(SHA-256 079162daa90f6ae309dcc938a2725fa192db9419cc533b3057c0837bb07438cf)이다. 중간 유보 버전에서 멈추지 않도록 한다. 최종 상대판정은 EASY 2·HARD 3, 별도로 초살·중후살 뒤 회복에 대한 의견이 있다. 시도 횟수나 주행 중 게이지 시각이 없는 집단 BEST만으로 첫 클리어 난도·개별 성장 경로를 추정하지 않는다.
+
+제시 원곡 전체를 다시 뺀 중첩 S/R 26묶음과 2설정·36회 적합은 개발 검증에서 기각했다. 보호 808의 정답은 이번 후보 검증에 쓰지 않았다. 다음 검사는 일정·변속 그립 가중치 재탐색보다 구간별 실제 판정 또는 게이지 이력이 있는 원곡에서 각 고비 통과 잔량과 끝까지의 실제 회복량을 대조하는 데 둔다.
+이전 공통 자료·openlr2-fingerqueue-final-20261204.tar.gz이 있는 비공개 환경 위에 openlr2-review1-20261204.tar.gz을 복원한다. 93파일·2,098,263바이트, SHA-256 f89e059cb9a5221630e857e49fc1fe3909c45c0f73ac9e617827e1c261798876. 별도 빈 경로에서 93개 복원, 같은 경로에 재실행하여 0개 추가. 과거 묶음에서 공통 입력 6개를 별도 복원해 전이 후보 18개 적합 체크포인트 재사용, 동결 OOF/결정/검증 결과 5개 바이트 일치, C++ 12,256개 원시 출력과 동일인 BEST 15셀·36쌍 분모를 검산했다.
+python -BS v53/tabletransfer/private_backup.py verify "$BACKUPS/openlr2-review1-20261204.tar.gz"
+python -BS v53/tabletransfer/private_backup.py restore "$BACKUPS/openlr2-review1-20261204.tar.gz" "$PRIVATE"
