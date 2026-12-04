@@ -1,0 +1,76 @@
+{
+  "controls": {
+    "equal_poor_hard_pairs": 11,
+    "ln_duration_control": true,
+    "total_invariant_motion_features": 227,
+    "total_levels": 7
+  },
+  "parity": {
+    "absolute_differences": {
+      "axis_chord": {
+        "displayed_hundredths_differ": 0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0
+      },
+      "axis_delay": {
+        "displayed_hundredths_differ": 0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0
+      },
+      "axis_jack": {
+        "displayed_hundredths_differ": 0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0
+      },
+      "axis_notes": {
+        "displayed_hundredths_differ": 0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0
+      },
+      "axis_scratch": {
+        "displayed_hundredths_differ": 200,
+        "max": 118.05999999999995,
+        "mean": 1.6947795414462081,
+        "p99": 44.267199999999946
+      },
+      "axis_soflan": {
+        "displayed_hundredths_differ": 0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0
+      },
+      "axis_stamina": {
+        "displayed_hundredths_differ": 0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0
+      },
+      "axis_tech": {
+        "displayed_hundredths_differ": 0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0
+      },
+      "s_easy": {
+        "displayed_hundredths_differ": 134,
+        "max": 0.5047298166497356,
+        "mean": 0.0017024900147831555,
+        "p99": 0.0341102164403427
+      },
+      "s_hard": {
+        "displayed_hundredths_differ": 144,
+        "max": 0.908096981230555,
+        "mean": 0.0021007885584988393,
+        "p99": 0.043367733410422785
+      }
+    },
+    "easy_availability_mismatches": 0,
+    "new": 3585,
+    "old": 2835,
+    "rows": 6420
+  }
+}

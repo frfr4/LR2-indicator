@@ -1,0 +1,366 @@
+{
+  "cases": {
+    "4e8047d3e6fc04366e2b92fcf67cef02": {
+      "easy_terms": {
+        "prior_fraction": 5.173362933538407,
+        "s_easy_advantage": -0.3331447435930842,
+        "s_easy_direct_gauge": 0.006790618831255414,
+        "s_easy_neutral": 14.001467160191284,
+        "s_hard_neutral": 6.585716788230796
+      },
+      "native": {
+        "gauge_gain": 0.24857586742620405,
+        "gauge_poor": 10.0,
+        "gauge_total": 800.0,
+        "motion_controller_eighth_endurance": 29.84463623679684,
+        "motion_duration": 152.775000000001,
+        "motion_heads": 3862.0,
+        "motion_key_hold_seconds": 0.0,
+        "motion_keyboard_fourth_effort": 60.181517493591336,
+        "motion_scratch_heads": 5.0,
+        "motion_sequence_ending_fourth_compound": 104.09162900577296,
+        "s_easy": 25.43419275719866,
+        "s_hard": 27.49087671334192
+      },
+      "roles": [
+        "low_st11"
+      ],
+      "stella": 11,
+      "title": "Avantgarde [Oripathy]"
+    },
+    "599303e3129dedc4d3658b84aa9fc7d7": {
+      "easy_terms": {
+        "prior_fraction": 5.061532992892122,
+        "s_easy_advantage": -0.28781085607086393,
+        "s_easy_direct_gauge": 0.1787326654088113,
+        "s_easy_neutral": 13.945880555788397,
+        "s_hard_neutral": 6.4647609156540495
+      },
+      "native": {
+        "gauge_gain": 0.17923823749066467,
+        "gauge_poor": 10.0,
+        "gauge_total": 600.0,
+        "motion_controller_eighth_endurance": 26.593498721837975,
+        "motion_duration": 148.500000000001,
+        "motion_heads": 4017.0,
+        "motion_key_hold_seconds": 0.0,
+        "motion_keyboard_fourth_effort": 57.3080624311338,
+        "motion_scratch_heads": 44.0,
+        "motion_sequence_ending_fourth_compound": 78.35722054551832,
+        "s_easy": 25.363096273672518,
+        "s_hard": 26.820878812605066
+      },
+      "roles": [
+        "low_st11"
+      ],
+      "stella": 11,
+      "title": "Freshness Vacation"
+    },
+    "5bbb54a97723a828dd2bd80759891d1f": {
+      "easy_terms": {
+        "prior_fraction": 5.364730797709253,
+        "s_easy_advantage": -0.23221003764303436,
+        "s_easy_direct_gauge": -0.07431648963385952,
+        "s_easy_neutral": 14.869129254348488,
+        "s_hard_neutral": 6.769952370593567
+      },
+      "native": {
+        "gauge_gain": 0.27968923418423974,
+        "gauge_poor": 10.0,
+        "gauge_total": 1050.0,
+        "motion_controller_eighth_endurance": 29.169583691413383,
+        "motion_duration": 144.489795918369,
+        "motion_heads": 4505.0,
+        "motion_key_hold_seconds": 2.0408163265309938,
+        "motion_keyboard_fourth_effort": 60.830535262210525,
+        "motion_scratch_heads": 41.0,
+        "motion_sequence_ending_fourth_compound": 111.05380392255542,
+        "s_easy": 26.697285895374417,
+        "s_hard": 28.16234488232289
+      },
+      "roles": [
+        "st12_nearest_median"
+      ],
+      "stella": 12,
+      "title": "宮子 [HEARTLESS]"
+    },
+    "5c02488ed7f347cf9b78398fa8982e69": {
+      "easy_terms": {
+        "prior_fraction": 5.323052828597003,
+        "s_easy_advantage": -0.18136885209925915,
+        "s_easy_direct_gauge": 0.1383924565771292,
+        "s_easy_neutral": 14.405821593720187,
+        "s_hard_neutral": 6.53537705840919
+      },
+      "native": {
+        "gauge_gain": 0.20137693631669534,
+        "gauge_poor": 10.0,
+        "gauge_total": 585.0,
+        "motion_controller_eighth_endurance": 30.253443085870032,
+        "motion_duration": 102.48786407767301,
+        "motion_heads": 3486.0,
+        "motion_key_hold_seconds": 0.0,
+        "motion_keyboard_fourth_effort": 58.84545683513725,
+        "motion_scratch_heads": 12.0,
+        "motion_sequence_ending_fourth_compound": 94.56795036536771,
+        "s_easy": 26.22127508520425,
+        "s_hard": 27.261656200838786
+      },
+      "roles": [
+        "hidamari"
+      ],
+      "stella": 11,
+      "title": "日溜りの街－あ！－ (BMS MASTER)"
+    },
+    "d3787f888efdb3713c30bc813de7c819": {
+      "native": {
+        "gauge_gain": 0.24863685932388221,
+        "gauge_poor": 10.0,
+        "gauge_total": 950.0,
+        "motion_controller_eighth_endurance": 31.357924004520793,
+        "motion_duration": 126.51315789473601,
+        "motion_heads": 4585.0,
+        "motion_key_hold_seconds": 0.0,
+        "motion_keyboard_fourth_effort": 64.95817542854418,
+        "motion_scratch_heads": 7.0,
+        "motion_sequence_ending_fourth_compound": 99.75664841011313,
+        "s_easy": 26.077966621237977,
+        "s_hard": 27.18586507181086
+      },
+      "roles": [
+        "st11_nearest_median"
+      ],
+      "stella": 11,
+      "title": "TECHNO-LOGIC [HEARTLESS]"
+    },
+    "eeaf633352d810a14b9e8fae3fb486ca": {
+      "easy_terms": {
+        "prior_fraction": 5.289394716141978,
+        "s_easy_advantage": -0.2462329902203582,
+        "s_easy_direct_gauge": 0.1080056518434722,
+        "s_easy_neutral": 14.260223810722309,
+        "s_hard_neutral": 6.543064763330721
+      },
+      "native": {
+        "gauge_gain": 0.20172293364377183,
+        "gauge_poor": 10.0,
+        "gauge_total": 722.0,
+        "motion_controller_eighth_endurance": 27.22291825430025,
+        "motion_duration": 132.799999999997,
+        "motion_heads": 4295.0,
+        "motion_key_hold_seconds": 0.0,
+        "motion_keyboard_fourth_effort": 55.441157566178646,
+        "motion_scratch_heads": 91.0,
+        "motion_sequence_ending_fourth_compound": 89.1430814766809,
+        "s_easy": 25.954455951818122,
+        "s_hard": 27.256575026180688
+      },
+      "roles": [
+        "st11_motor_matched_control"
+      ],
+      "stella": 11,
+      "title": "覚醒フィールド -DEATHER-"
+    },
+    "fd9aac049f6a01daabb98cfd83dc2e19": {
+      "easy_terms": {
+        "prior_fraction": 5.16554805883531,
+        "s_easy_advantage": -0.24374344980325946,
+        "s_easy_direct_gauge": 0.13383374566421763,
+        "s_easy_neutral": 14.083597949104728,
+        "s_hard_neutral": 6.433922028011035
+      },
+      "native": {
+        "gauge_gain": 0.20240224891387681,
+        "gauge_poor": 10.0,
+        "gauge_total": 660.0,
+        "motion_controller_eighth_endurance": 28.68751637786252,
+        "motion_duration": 147.327586206894,
+        "motion_heads": 3913.0,
+        "motion_key_hold_seconds": 0.0,
+        "motion_keyboard_fourth_effort": 61.49752452026908,
+        "motion_scratch_heads": 18.0,
+        "motion_sequence_ending_fourth_compound": 95.54520538810677,
+        "s_easy": 25.573158331812035,
+        "s_hard": 26.839966025687968
+      },
+      "roles": [
+        "st11_motor_matched_control"
+      ],
+      "stella": 11,
+      "title": "アリス・マーガトロイドの破滅的愛情論 [life -Lunatic-]"
+    }
+  },
+  "comparisons": [
+    {
+      "case": "4e8047d3e6fc04366e2b92fcf67cef02",
+      "difference": -0.6437738640393178,
+      "effects": {
+        "actual_gauge": 0.04828387710777668,
+        "base_motor_neutral_capacity": -0.3336675534131488,
+        "layout_extrema": -0.11716677158264892,
+        "mean_hand": -0.12789753314024138,
+        "recovery_local_end_trace": 0.06560173970400325,
+        "sequence": -0.17892762271506213
+      },
+      "reference": "d3787f888efdb3713c30bc813de7c819"
+    },
+    {
+      "case": "599303e3129dedc4d3658b84aa9fc7d7",
+      "difference": -0.7148703475654585,
+      "effects": {
+        "actual_gauge": 0.42102166457136814,
+        "base_motor_neutral_capacity": -0.24281079830499785,
+        "layout_extrema": -0.04635134770037735,
+        "mean_hand": -0.09097302086686339,
+        "recovery_local_end_trace": -0.555225728507463,
+        "sequence": -0.20053111675712507
+      },
+      "reference": "d3787f888efdb3713c30bc813de7c819"
+    },
+    {
+      "case": "5bbb54a97723a828dd2bd80759891d1f",
+      "difference": 0.6193192741364406,
+      "effects": {
+        "actual_gauge": -0.1201298397085939,
+        "base_motor_neutral_capacity": 0.1440600627937638,
+        "layout_extrema": 0.03206756847452094,
+        "mean_hand": 0.09476011030614828,
+        "recovery_local_end_trace": 0.1953241806533772,
+        "sequence": 0.27323719161722426
+      },
+      "reference": "d3787f888efdb3713c30bc813de7c819"
+    },
+    {
+      "case": "5c02488ed7f347cf9b78398fa8982e69",
+      "difference": 0.1433084639662745,
+      "effects": {
+        "actual_gauge": 0.30060829016218177,
+        "base_motor_neutral_capacity": -0.3870324336272161,
+        "layout_extrema": -0.011346538981753794,
+        "mean_hand": 0.08218937180490891,
+        "recovery_local_end_trace": 0.20895825021630404,
+        "sequence": -0.05006847560815033
+      },
+      "reference": "d3787f888efdb3713c30bc813de7c819"
+    },
+    {
+      "case": "fd9aac049f6a01daabb98cfd83dc2e19",
+      "difference": -0.5048082894259416,
+      "effects": {
+        "actual_gauge": 0.2965873701774892,
+        "base_motor_neutral_capacity": -0.24683822201440125,
+        "layout_extrema": -0.014602997195447822,
+        "mean_hand": 0.16642090115837777,
+        "recovery_local_end_trace": -0.3427965701553803,
+        "sequence": -0.363578771396579
+      },
+      "reference": "d3787f888efdb3713c30bc813de7c819"
+    },
+    {
+      "case": "eeaf633352d810a14b9e8fae3fb486ca",
+      "difference": -0.12351066941985422,
+      "effects": {
+        "actual_gauge": 0.2530715697848021,
+        "base_motor_neutral_capacity": -0.1648397233712786,
+        "layout_extrema": -0.018020919153830542,
+        "mean_hand": -0.06671129522519656,
+        "recovery_local_end_trace": -0.07045271490095252,
+        "sequence": -0.056557586553398084
+      },
+      "reference": "d3787f888efdb3713c30bc813de7c819"
+    },
+    {
+      "case": "4e8047d3e6fc04366e2b92fcf67cef02",
+      "difference": -0.13896557461337622,
+      "effects": {
+        "actual_gauge": -0.26998969665347927,
+        "base_motor_neutral_capacity": -0.10491819548621421,
+        "layout_extrema": -0.09682149471173793,
+        "mean_hand": -0.35730349480779655,
+        "recovery_local_end_trace": 0.48078655101459333,
+        "sequence": 0.20928075603125473
+      },
+      "reference": "fd9aac049f6a01daabb98cfd83dc2e19"
+    },
+    {
+      "case": "599303e3129dedc4d3658b84aa9fc7d7",
+      "difference": -0.5913596781456043,
+      "effects": {
+        "actual_gauge": 0.15582633328676426,
+        "base_motor_neutral_capacity": -0.013191126044780553,
+        "layout_extrema": -0.03655203170626926,
+        "mean_hand": -0.0449229629934147,
+        "recovery_local_end_trace": -0.5332072567340368,
+        "sequence": -0.11931263395386729
+      },
+      "reference": "eeaf633352d810a14b9e8fae3fb486ca"
+    },
+    {
+      "case": "4e8047d3e6fc04366e2b92fcf67cef02",
+      "difference": -1.2630931381757584,
+      "effects": {
+        "actual_gauge": 0.18181766236126345,
+        "base_motor_neutral_capacity": -0.42761487031704504,
+        "layout_extrema": -0.15763797679869598,
+        "mean_hand": -0.25187275003264764,
+        "recovery_local_end_trace": -0.17006795641880987,
+        "sequence": -0.4377172469698269
+      },
+      "reference": "5bbb54a97723a828dd2bd80759891d1f"
+    },
+    {
+      "case": "4e8047d3e6fc04366e2b92fcf67cef02",
+      "difference": -0.7870823280055923,
+      "effects": {
+        "actual_gauge": -0.27682432530932877,
+        "base_motor_neutral_capacity": 0.1472383873486113,
+        "layout_extrema": -0.1175622876099839,
+        "mean_hand": -0.17709751184485842,
+        "recovery_local_end_trace": -0.1998314325538699,
+        "sequence": -0.16300515803616616
+      },
+      "reference": "5c02488ed7f347cf9b78398fa8982e69"
+    },
+    {
+      "case": "599303e3129dedc4d3658b84aa9fc7d7",
+      "difference": -1.3341896217018991,
+      "effects": {
+        "actual_gauge": 0.5672019244252273,
+        "base_motor_neutral_capacity": -0.3161936429456971,
+        "layout_extrema": -0.08008669507504233,
+        "mean_hand": -0.23545305436016012,
+        "recovery_local_end_trace": -0.7789421486082883,
+        "sequence": -0.4907160051379383
+      },
+      "reference": "5bbb54a97723a828dd2bd80759891d1f"
+    },
+    {
+      "case": "599303e3129dedc4d3658b84aa9fc7d7",
+      "difference": -0.858178811531733,
+      "effects": {
+        "actual_gauge": 0.08829395985566688,
+        "base_motor_neutral_capacity": 0.23322996575817337,
+        "layout_extrema": -0.043848964759955866,
+        "mean_hand": -0.1723105358528876,
+        "recovery_local_end_trace": -0.8097550516787498,
+        "sequence": -0.15378818485397994
+      },
+      "reference": "5c02488ed7f347cf9b78398fa8982e69"
+    }
+  ],
+  "selection": {
+    "matched_features": [
+      "motion_duration",
+      "motion_heads",
+      "motion_scratch_heads",
+      "motion_key_hold_seconds",
+      "motion_keyboard_fourth_effort",
+      "motion_controller_eighth_endurance",
+      "motion_sequence_ending_fourth_compound"
+    ],
+    "st11": 38,
+    "st11_at_or_below_25_5": 2,
+    "st12": 21,
+    "st12_at_or_below_25_5": 0
+  }
+}

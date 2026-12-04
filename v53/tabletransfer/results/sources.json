@@ -1,0 +1,178 @@
+{
+  "checked_utc": "2026-12-04T06:07:24.382161+00:00",
+  "files": {
+    "satellite-page.html": {
+      "source": "https://stellabms.xyz/sl/table.html",
+      "resolved": "https://stellabms.xyz/sl/table.html",
+      "retrieved_utc": "2026-12-04T06:07:15.012751+00:00",
+      "bytes": 5636,
+      "sha256": "d2d4a4ada1b83882110e28846399998d2105ba5c0f5dd2aa142c6bb94543d3be"
+    },
+    "satellite-header.json": {
+      "source": "https://stellabms.xyz/sl/header.json",
+      "resolved": "https://stellabms.xyz/sl/header.json",
+      "retrieved_utc": "2026-12-04T06:07:15.244315+00:00",
+      "bytes": 6761,
+      "sha256": "1fd0a3bab625f6528ffedc15f897031359c4117209deb9b2def19d6c4393161c"
+    },
+    "satellite.json": {
+      "source": "https://stellabms.xyz/sl/score.json",
+      "resolved": "https://stellabms.xyz/sl/score.json",
+      "retrieved_utc": "2026-12-04T06:07:15.629438+00:00",
+      "bytes": 900430,
+      "sha256": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61"
+    },
+    "stella-page.html": {
+      "source": "https://stellabms.xyz/st/table.html",
+      "resolved": "https://stellabms.xyz/st/table.html",
+      "retrieved_utc": "2026-12-04T06:07:15.896926+00:00",
+      "bytes": 5633,
+      "sha256": "5c6010c57f4556540a7aaa5b8a63b991e2b64aed0dbe460e2fa371022fda8357"
+    },
+    "stella-header.json": {
+      "source": "https://stellabms.xyz/st/header.json",
+      "resolved": "https://stellabms.xyz/st/header.json",
+      "retrieved_utc": "2026-12-04T06:07:16.100025+00:00",
+      "bytes": 13430,
+      "sha256": "951f0558a27817f88ccac02e383db529158ff5613d4553cfeb683c06120bbb4c"
+    },
+    "stella.json": {
+      "source": "https://stellabms.xyz/st/score.json",
+      "resolved": "https://stellabms.xyz/st/score.json",
+      "retrieved_utc": "2026-12-04T06:07:16.432107+00:00",
+      "bytes": 875269,
+      "sha256": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6"
+    },
+    "overjoy-page.html": {
+      "source": "https://rattoto10.jounin.jp/table_overjoy.html",
+      "resolved": "https://rattoto10.jounin.jp/table_overjoy.html",
+      "retrieved_utc": "2026-12-04T06:07:18.564588+00:00",
+      "bytes": 13561,
+      "sha256": "69e34e44efab4a93db07efc88e76159da360da89143a72cd90d47842b9732f5d"
+    },
+    "overjoy-header.json": {
+      "source": "https://rattoto10.github.io/second_table/overjoy_header.json",
+      "resolved": "https://rattoto10.github.io/second_table/overjoy_header.json",
+      "retrieved_utc": "2026-12-04T06:07:19.503557+00:00",
+      "bytes": 196,
+      "sha256": "5a32835a962302f0f6cdd645fc143adb16137ef4c54514a0d3bb38ac4b3ba0cb"
+    },
+    "overjoy.json": {
+      "source": "https://rattoto10.github.io/second_table/overjoy_score.json",
+      "resolved": "https://rattoto10.github.io/second_table/overjoy_score.json",
+      "retrieved_utc": "2026-12-04T06:07:20.131945+00:00",
+      "bytes": 602153,
+      "sha256": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9"
+    },
+    "insane-page.html": {
+      "source": "https://nekokan.dyndns.info/~lobsak/genocide/insane.html",
+      "resolved": "https://nekokan.dyndns.info/~lobsak/genocide/insane.html",
+      "retrieved_utc": "2026-12-04T06:07:22.479978+00:00",
+      "bytes": 309554,
+      "sha256": "b6c578b7bdeecc2cd0fe864f18bc9e849b9c7d2b2deb5101baa73a833734f0e9"
+    },
+    "insane-mirror.json": {
+      "source": "https://raw.githubusercontent.com/darksabun/darksabun.github.io/8e7f5e49207ee49326c0d3dc75a246506bffb48e/docs/table/archive/insane1/data.json",
+      "resolved": "https://raw.githubusercontent.com/darksabun/darksabun.github.io/8e7f5e49207ee49326c0d3dc75a246506bffb48e/docs/table/archive/insane1/data.json",
+      "retrieved_utc": "2026-12-04T06:07:24.376214+00:00",
+      "bytes": 461718,
+      "sha256": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856"
+    },
+    "insane.json": {
+      "source": "https://raw.githubusercontent.com/darksabun/darksabun.github.io/8e7f5e49207ee49326c0d3dc75a246506bffb48e/docs/table/archive/insane1/data.json",
+      "resolved": "https://raw.githubusercontent.com/darksabun/darksabun.github.io/8e7f5e49207ee49326c0d3dc75a246506bffb48e/docs/table/archive/insane1/data.json",
+      "retrieved_utc": "2026-12-04T06:07:24.376214+00:00",
+      "bytes": 461718,
+      "sha256": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+      "official_membership_verified_by": "level and lr2_bmsid",
+      "matched_rows": 1035
+    }
+  },
+  "tables": {
+    "satellite": {
+      "symbol": "sl",
+      "rows": 2584,
+      "levels": {
+        "0": 262,
+        "1": 281,
+        "10": 137,
+        "11": 180,
+        "12": 193,
+        "2": 276,
+        "3": 233,
+        "4": 220,
+        "5": 183,
+        "6": 152,
+        "7": 151,
+        "8": 165,
+        "9": 151
+      }
+    },
+    "stella": {
+      "symbol": "st",
+      "rows": 2447,
+      "levels": {
+        "0": 243,
+        "1": 313,
+        "10": 70,
+        "11": 38,
+        "12": 21,
+        "2": 293,
+        "3": 322,
+        "4": 286,
+        "5": 270,
+        "6": 186,
+        "7": 157,
+        "8": 141,
+        "9": 107
+      }
+    },
+    "overjoy": {
+      "symbol": "★★",
+      "rows": 413,
+      "levels": {
+        "0": 1,
+        "1": 57,
+        "2": 82,
+        "3": 83,
+        "4": 91,
+        "5": 59,
+        "6": 26,
+        "7": 10,
+        "8": 4
+      }
+    },
+    "insane": {
+      "symbol": "★",
+      "rows": 1035,
+      "levels": {
+        "1": 53,
+        "10": 64,
+        "11": 45,
+        "12": 58,
+        "13": 46,
+        "14": 43,
+        "15": 35,
+        "16": 31,
+        "17": 30,
+        "18": 29,
+        "19": 36,
+        "2": 56,
+        "20": 37,
+        "21": 37,
+        "22": 26,
+        "23": 28,
+        "24": 11,
+        "25": 2,
+        "3": 53,
+        "4": 52,
+        "5": 59,
+        "6": 46,
+        "7": 60,
+        "8": 47,
+        "9": 46,
+        "???": 5
+      }
+    }
+  }
+}

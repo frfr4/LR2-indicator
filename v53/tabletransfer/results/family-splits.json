@@ -1,0 +1,79 @@
+{
+  "charts_by_role": {
+    "historical_808": 1189,
+    "historical_fold4": 662,
+    "historical_reserved": 238,
+    "historical_train": 4407,
+    "new_holdout": 31,
+    "new_train": 141,
+    "uncertain": 81
+  },
+  "coverage_sha256": "3b231e4f3b1d6be0a8bb285e3e39386b4a8faee37198a059ec6368d36c62e39d",
+  "families_by_role": {
+    "historical_808": 529,
+    "historical_fold4": 264,
+    "historical_reserved": 188,
+    "historical_train": 2366,
+    "new_holdout": 30,
+    "new_train": 130,
+    "uncertain": 46
+  },
+  "historical_eval": 808,
+  "multi_old_dev_folds": 44,
+  "old_catalog": 6238,
+  "old_raw_inventory_sha256": "01997beb2eb69edb938aaa3671696386747fcd8f6ca6a925870aa89d72d5ae19",
+  "old_timed": 2835,
+  "prepared_sha256": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716",
+  "seed": "OpenLR2/tabletransfer/independent-v1/",
+  "skipped": {},
+  "split_sha256": "8923b842083cbe1b720606ddff0d006c87eab2faa5e63177c62eea57a465f611",
+  "table_charts_by_role": {
+    "insane": {
+      "historical_808": 234,
+      "historical_fold4": 166,
+      "historical_train": 612,
+      "uncertain": 23
+    },
+    "overjoy": {
+      "historical_808": 77,
+      "historical_fold4": 57,
+      "historical_reserved": 15,
+      "historical_train": 248,
+      "uncertain": 16
+    },
+    "satellite": {
+      "historical_808": 393,
+      "historical_fold4": 186,
+      "historical_reserved": 116,
+      "historical_train": 1761,
+      "new_holdout": 16,
+      "new_train": 91,
+      "uncertain": 21
+    },
+    "stella": {
+      "historical_808": 476,
+      "historical_fold4": 247,
+      "historical_reserved": 61,
+      "historical_train": 1577,
+      "new_holdout": 15,
+      "new_train": 50,
+      "uncertain": 21
+    }
+  },
+  "table_sha256": {
+    "insane": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "overjoy": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9",
+    "satellite": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "stella": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6"
+  },
+  "target_union_by_role": {
+    "historical_808": 869,
+    "historical_fold4": 433,
+    "historical_reserved": 177,
+    "historical_train": 3338,
+    "new_holdout": 31,
+    "new_train": 141,
+    "uncertain": 42
+  },
+  "verified_source_links_sha256": "eb3e3ae28ca2a9a98671e5be4d458a2db73f6cf4faa4415a32f5e6ff82aeb3ff"
+}

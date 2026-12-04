@@ -1,0 +1,25 @@
+{
+  "all_present": true,
+  "confirmed_pair_reasons": {
+    "title_artist": 2,
+    "title_artist+wav_artist_title": 10,
+    "wav_artist_title": 88
+  },
+  "cross_pairs_with_identical_distinctive_wav_lists": 228,
+  "expected_charts": 6426,
+  "links_sha256": "eb3e3ae28ca2a9a98671e5be4d458a2db73f6cf4faa4415a32f5e6ff82aeb3ff",
+  "meta_independent_cross_pairs": 100,
+  "new_charts_checked": 175,
+  "quarantined_charts": 75,
+  "seed_split_sha256": "f45ae6987e54acd1a14b56787aea908d296f92e1034569052c08832eb9b05aca",
+  "source_charts": 6426,
+  "unresolved_crossrole": {
+    "historical_808/historical_fold4": 8,
+    "historical_808/historical_train": 34,
+    "historical_fold4/historical_reserved": 2,
+    "historical_fold4/historical_train": 15,
+    "historical_reserved/historical_train": 2,
+    "historical_train/uncertain": 1
+  },
+  "wav_only_pairs": 130
+}

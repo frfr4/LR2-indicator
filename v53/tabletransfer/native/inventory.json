@@ -1,0 +1,54 @@
+{
+  "any_second_player_visible_or_ln": 0,
+  "charts_without_6_or_7_key": 0,
+  "checksum_verified": 6420,
+  "header_not_one": 35,
+  "native_columns": 245,
+  "native_numeric_warnings": 0,
+  "native_sha256": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+  "old": 2835,
+  "outside_old": 3585,
+  "overlap": 2765,
+  "parse_failures": 0,
+  "player_header": {
+    "0": 1,
+    "1": 6385,
+    "2": 23,
+    "3": 11
+  },
+  "source_table_sha256_verified": 5031,
+  "stella": {
+    "11": {
+      "direct_cpp": 38,
+      "easy_at_or_below_25_5": 2,
+      "hard_at_or_below_25_5": 0,
+      "listed": 38
+    },
+    "12": {
+      "direct_cpp": 21,
+      "easy_at_or_below_25_5": 0,
+      "hard_at_or_below_25_5": 0,
+      "listed": 21
+    }
+  },
+  "table_unique": 6350,
+  "tables": {
+    "insane": {
+      "computed": 1035,
+      "listed_unique": 1035
+    },
+    "overjoy": {
+      "computed": 413,
+      "listed_unique": 413
+    },
+    "satellite": {
+      "computed": 2584,
+      "listed_unique": 2584
+    },
+    "stella": {
+      "computed": 2447,
+      "listed_unique": 2447
+    }
+  },
+  "total": 6420
+}
