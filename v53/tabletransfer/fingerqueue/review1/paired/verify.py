@@ -27,8 +27,8 @@ def verify(obs=None):
         assert gauges["HARD"]["both"]<=gauges["EASY"]["both"]
         assert gauges["EASY"]["neither"]<=gauges["HARD"]["neither"]
     j=r["explicit_summary"]
-    assert j==dict(judgments=3,pairs=2,agrees=1,opposes=2,best_tie=0)
-    # 차분·BEST 재생으로 얻은 부분은 개인 비교가 철회된 이전과 바이트 단위로 같다.
+    assert j==dict(judgments=5,pairs=3,agrees=3,opposes=2,best_tie=0)
+    # 차분·BEST 재생으로 얻은 부분은 개인 비교를 정정하기 전과 바이트 단위로 같다.
     measurement={k:v for k,v in r.items() if k!="explicit_summary"}
     canonical=json.dumps(measurement,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()
     assert hashlib.sha256(canonical).hexdigest()=="1dd15c68df1739ba046bcfa707b714cf9f95b5e95e8603f1a88949794b0136ee"

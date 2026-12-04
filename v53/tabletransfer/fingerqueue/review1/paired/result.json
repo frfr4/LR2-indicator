@@ -110,11 +110,11 @@
     }
   },
   "explicit_summary": {
-    "agrees": 1,
+    "agrees": 3,
     "best_tie": 0,
-    "judgments": 3,
+    "judgments": 5,
     "opposes": 2,
-    "pairs": 2
+    "pairs": 3
   },
   "fits_to_review": 0,
   "membership": {
