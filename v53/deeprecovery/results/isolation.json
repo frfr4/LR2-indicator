@@ -1,0 +1,15 @@
+{
+  "models": [
+    {
+      "candidate": "r748_0",
+      "max_delta_to_decimal_snapshot": 7.105427357601002e-15,
+      "weights_sha256": "58a7f826801cdff758ed16b13aa4626959a88bc63207bcba2ac76a83ccaa2d33"
+    },
+    {
+      "candidate": "original_devices_on_S",
+      "max_delta_to_decimal_snapshot": 7.105427357601002e-15,
+      "weights_sha256": "de5082dfacad5d59a1ff3ad3e2512d375666ca83a75061b02241e1494c00bb0c"
+    }
+  ],
+  "replaced_outside_labels": 1616
+}

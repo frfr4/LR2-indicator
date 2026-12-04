@@ -1,0 +1,51 @@
+{
+  "candidate": "r748_0",
+  "common_loss": "easy_mae + 0.5*gap_mae + 0.2*easy_p90 + 0.2*(1-strict_rate)",
+  "controls": [
+    "S",
+    "S_recovery",
+    "default_TOTAL",
+    "uniform_default"
+  ],
+  "dev_pass": false,
+  "fields": [
+    "loss",
+    "easy_mae",
+    "gap_mae",
+    "strict",
+    "p90",
+    "median",
+    "worst"
+  ],
+  "finalists": 8,
+  "frozen_before_external": true,
+  "params": {
+    "action": [
+      0.05584032632492795,
+      0.0275653084812639,
+      0.0402602000055655
+    ],
+    "aux": 1.201715242562183,
+    "price": [
+      0.5303107226138652,
+      0.937145470630505,
+      0.7243331462641726
+    ],
+    "ridge": 0.010681946200520896
+  },
+  "passed": [],
+  "rounds": 1024,
+  "scores": [
+    1.8684033011339227,
+    0.9345072317524385,
+    0.7770676180767925,
+    241.0,
+    1.97,
+    0.64,
+    7.2700000000000005
+  ],
+  "screen_sha256": "1657877a00c85d64d9eba3cc93a47065251466d88e01e73690e8434e8a14b2f0",
+  "selection_sha256": "e5be44128563c022b82bd54182987aa8c2b961c716233cc8f4a6a85ac77f84e5",
+  "settings": 4096,
+  "width": 4
+}

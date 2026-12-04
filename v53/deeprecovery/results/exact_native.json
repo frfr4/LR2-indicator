@@ -1,0 +1,13 @@
+{
+  "finite_easy_pairs": 1323,
+  "fixtures": 26,
+  "native": {
+    "charts": 2835,
+    "easy_max_abs_vs_frozen": 3.990458015579179e-06,
+    "hard_max_abs": 0.0,
+    "same_reference_easy_max_abs": 2.34123831432953e-12
+  },
+  "same_poor_hard_pairs": 1269,
+  "total_pairs": 1401,
+  "weights_sha256": "de5082dfacad5d59a1ff3ad3e2512d375666ca83a75061b02241e1494c00bb0c"
+}

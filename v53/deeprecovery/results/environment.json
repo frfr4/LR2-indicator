@@ -1,0 +1,30 @@
+{
+  "checkout_at_manifest": "27cc44e9182f6e36ebf261e8e817ea6b6352d756",
+  "exposure_sha256": "5d3604f963b49647fa0b5f4a6662ee16a2d53a0a73a518c2afa8c6ea3604c23e",
+  "gxx": "14.2.0",
+  "inputs": {
+    "clocks": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+    "entries.json": "d351121265bb0f726811b85f6c0054cc9199f15de625436648a61a95f943fbb7",
+    "mapping.json": "9c7fb867cf4b4403a082b1124cbab6b95a0929155e3b7175569747c5725fa737",
+    "observations.zip": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+    "universe.tsv": "58bdf42ad93cc6d6693f59725837d4ce33d728a52d5643ed30998681f4e0b313"
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "scipy": "1.17.0",
+  "sources": {
+    "campaign.py": "9dc25553f9d46a2f2a91c0f7f22d94c8cc576906ce40d345b09abea3e56d2ff7",
+    "diagnose.py": "4c2e75ae1a4b0db893561100f5d207a8ec0e72a1a2e95ee2de21994d986b0d33",
+    "exact.py": "5b813124ebac14c11ac3aec7241259d0dc28da3af4988e7d39619defa41b9ce0",
+    "exposure.cpp": "234ca4c6944c7999afe0ddb46e9a905ce65dadd547312105963300bd57d93e28",
+    "isolation.py": "a380726030b0e297efc7d9e2a9e39263f2345dce675539786af4b79c6a8f010c",
+    "manifest.py": "56b913618bd05d44ac1dff2952c76cdf6dcc8d9ce5c5e84a873e0a774228edde",
+    "movement_inputs.py": "d9489eb9b9c490eb9c2acce92b3ba600de6466b93b4891e68056521647b3dc5b",
+    "native.hpp": "f745a69c2cabe4d93cfb2f60587b53a998112b3f3ba1db71101ee2f29e7a0141",
+    "resume_check.py": "1f829a9576230a81f547414ec59e82fd9b8f9a70f483e416feca1d9f3765692e",
+    "run.sh": "d931c2a0cb2bc364a03d172a69bc5bcf1f4ac5c00562af44f7eaae09579c4c81",
+    "screen.py": "2eb3cc1492b6a06a39bba4e72bbd8be2d343b8d230509bd00f429b609705c538",
+    "verify_native.py": "72d263cc184d3a927ee9726150082d9330ad21a94dbbd9c5db7f41c4e8d12a47",
+    "verify_public.py": "d0bf3539e44585c34c5cff8d8880fbf329094d5e4fc0677bc0f1c84261528b1a"
+  }
+}
