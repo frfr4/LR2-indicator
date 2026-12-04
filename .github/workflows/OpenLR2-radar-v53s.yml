@@ -93,7 +93,7 @@ jobs:
           assert hashlib.sha256(table).hexdigest() == "0113e016ca6c3264774e7d9bdb8d0f6fa67d4f7f833ebdeaad1e7ac13a49e18b"
           (stage / radar / "charts-v53s.tsv").write_bytes(table)
           notes = (v53 / "fingering/인수인계.TXT").read_text(encoding="utf-8")
-          (stage / "인수인계.TXT").write_text("이 패키지는 v53S Windows x64 플레이판입니다. 아래는 S 채택 당시의 개발 기록입니다.\n\n" + notes, encoding="utf-8-sig")
+          (stage / "handoff-v53s.txt").write_text("이 패키지는 v53S Windows x64 플레이판입니다. 아래는 S 채택 당시의 개발 기록입니다.\n\n" + notes, encoding="utf-8-sig")
           PY
           tar --exclude=game/.git -czf build-inputs.tar.gz game stage
 
@@ -150,6 +150,9 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           Copy-Item "$bin/OpenLR2_x64.exe" 'stage/OpenLR2_indicator Patched.exe'
           Copy-Item "$bin/OpenLR2HandRisk.exe" stage/
+          # Windows tar의 한글 경로 변환을 피하고 최종 ZIP에는 원래 파일명을 쓴다.
+          Move-Item -LiteralPath "stage/handoff-v53s.txt" -Destination "stage/인수인계.TXT" -ErrorAction Stop
+          if (!(Test-Path -LiteralPath "stage/인수인계.TXT" -PathType Leaf)) { throw "인수인계 파일명 확인 실패" }
           $exe = [IO.File]::ReadAllBytes((Resolve-Path 'stage/OpenLR2_indicator Patched.exe'))
           if ([BitConverter]::ToUInt16($exe, [BitConverter]::ToInt32($exe, 60) + 4) -ne 0x8664) { throw 'x64 실행 파일 확인 실패' }
           $text = [Text.Encoding]::ASCII.GetString($exe)
