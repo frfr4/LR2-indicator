@@ -1,0 +1,41 @@
+{
+  "prefrozen_charts": 83,
+  "prefrozen_families": 74,
+  "comparison_families": 7,
+  "comparison_sections": {
+    "windows": 14,
+    "with_lane_collision": 6,
+    "downbeat_ok": 8,
+    "midpoint_ok": 8
+  },
+  "comparison_pairs": {
+    "downbeat_ok_in_0_sections": 2,
+    "downbeat_ok_in_1_sections": 2,
+    "downbeat_ok_in_2_sections": 3,
+    "midpoint_ok_in_0_sections": 2,
+    "midpoint_ok_in_1_sections": 2,
+    "midpoint_ok_in_2_sections": 3
+  },
+  "target": {
+    "A": {
+      "heads": 89,
+      "grid_presses": 32,
+      "largest_grip": 4,
+      "repeated_in_cell": 0,
+      "downbeat_max_ms": 85.714286,
+      "midpoint_max_ms": 42.857143,
+      "downbeat_ok": true,
+      "midpoint_ok": true
+    },
+    "B": {
+      "heads": 89,
+      "grid_presses": 32,
+      "largest_grip": 4,
+      "repeated_in_cell": 7,
+      "downbeat_max_ms": 114.285714,
+      "midpoint_max_ms": 71.428571,
+      "downbeat_ok": false,
+      "midpoint_ok": false
+    }
+  }
+}

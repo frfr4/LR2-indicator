@@ -1,0 +1,157 @@
+{
+  "calibration_to_HARD_gauge": 0,
+  "external_holdout_labels": 0,
+  "identity": {
+    "chart_selection_by_feature": false,
+    "data_hashes": {
+      "passage-blind-20261204/frozen.json": "dc92a843850805e0f6afc1651f4b5ef9e869f195f748c2f0e64be7290f72c9a8",
+      "radarlearn-20261204/data/external/charts.tsv": "2cb38b6386f5bbfbce4338622135150005dc36deac45cc4b6e05117d1090aeed",
+      "radarlearn-20261204/data/external/old-crosswalk.tsv": "b47a5036b018c9aa107a84ca3f231e1fbcf7ee7d38c3135f576aa5ed5907e1e0",
+      "radarlearn-20261204/data/select/labels.tsv": "cbd41bcd26c2ab19377e2b82982cb366343f5e4be2ebb4481e996a0156fa7531",
+      "radarlearn-20261204/data/train/labels.tsv": "2252463c876eff8c2ac9491c0b1ca0926b1789616fe14a8cac5c5248ff53bc0e",
+      "radarlearn-20261204/jackruns/sources/sealed-v3/select.tsv": "7324f8ae7e2de133342b97fdc67fa30ebce46946b2e10c143f3d12065736f6e5",
+      "radarlearn-20261204/jackruns/sources/train.tsv": "1c879ef3b8fb2187d2bd8119e342db2b10f30b3d0e4e0861ea04028faa0efe47",
+      "tabletransfer/splits.tsv": "8923b842083cbe1b720606ddff0d006c87eab2faa5e63177c62eea57a465f611"
+    },
+    "direct_targets": {
+      "select": {
+        "CHORD": 0,
+        "JACK": 32,
+        "TECH": 0
+      },
+      "train": {
+        "CHORD": 0,
+        "JACK": 141,
+        "TECH": 0
+      }
+    },
+    "feature_count_max": 2,
+    "features_sha256": "373583a12cbaab4231802503948d352135d969937afb38da61e5fbf0f0729977",
+    "population": {
+      "eligible": {
+        "select": 458,
+        "train": 2034
+      },
+      "excluded_originals": 8,
+      "families": {
+        "select": 281,
+        "train": 1247
+      },
+      "legacy_select": 458,
+      "legacy_train": 2067
+    },
+    "protocol_sha256": "4100d7c4af013cf84b4551d5ec7f33b0b672d2ba52c39f8c67220b92b2f59ddd",
+    "unlabeled_as_negative": false
+  },
+  "labels": {
+    "comments": {
+      "development_oof": {
+        "charts": 86,
+        "context_minus_speed_logloss": 0.006336891747701448,
+        "families": 63,
+        "first_class_charts": 23,
+        "first_class_families": 21,
+        "paired_family_ci95": [
+          -0.0008658187556650539,
+          0.014207640950474337
+        ],
+        "second_class_charts": 63,
+        "second_class_families": 46,
+        "speed_and_context": {
+          "auc": 0.559276980329612,
+          "brier": 0.2154310225414503,
+          "log_loss": 0.6251328622562388
+        },
+        "speed_only": {
+          "auc": 0.5672514619883042,
+          "brier": 0.21298333551085138,
+          "log_loss": 0.6187959705085374
+        }
+      },
+      "excluded_both": {
+        "select": 5,
+        "train": 7
+      },
+      "fits": 10,
+      "prior_selection": {
+        "charts": 22,
+        "context_minus_speed_logloss": -0.0008198185743710167,
+        "families": 18,
+        "first_class_charts": 2,
+        "first_class_families": 2,
+        "paired_family_ci95": [
+          -0.002069685237237412,
+          0.0004543114790130088
+        ],
+        "second_class_charts": 20,
+        "second_class_families": 16,
+        "speed_and_context": {
+          "auc": 0.4375,
+          "brier": 0.15376855227192623,
+          "log_loss": 0.48910694661384047
+        },
+        "speed_only": {
+          "auc": 0.4375,
+          "brier": 0.15417971689908513,
+          "log_loss": 0.4899267651882115
+        }
+      }
+    },
+    "specialist": {
+      "development_oof": {
+        "charts": 828,
+        "context_minus_speed_logloss": -0.024834548621096342,
+        "families": 559,
+        "first_class_charts": 130,
+        "first_class_families": 116,
+        "paired_family_ci95": [
+          -0.031017192543292903,
+          -0.01862047240506366
+        ],
+        "second_class_charts": 698,
+        "second_class_families": 482,
+        "speed_and_context": {
+          "auc": 0.9385304699330892,
+          "brier": 0.08083635160554024,
+          "log_loss": 0.2709398595786705
+        },
+        "speed_only": {
+          "auc": 0.9435346032169236,
+          "brier": 0.08908759592784929,
+          "log_loss": 0.2957744081997669
+        }
+      },
+      "excluded_both": {
+        "select": 2,
+        "train": 11
+      },
+      "fits": 10,
+      "prior_selection": {
+        "charts": 188,
+        "context_minus_speed_logloss": -0.024336954310659405,
+        "families": 126,
+        "first_class_charts": 30,
+        "first_class_families": 27,
+        "paired_family_ci95": [
+          -0.04187257052776344,
+          -0.005497375779170129
+        ],
+        "second_class_charts": 158,
+        "second_class_families": 107,
+        "speed_and_context": {
+          "auc": 0.9088027388269518,
+          "brier": 0.08287534095499768,
+          "log_loss": 0.28985538917605425
+        },
+        "speed_only": {
+          "auc": 0.9101047459400968,
+          "brier": 0.09381560976307737,
+          "log_loss": 0.3141923434867136
+        }
+      }
+    }
+  },
+  "model_fits": 20,
+  "new_settings": 1,
+  "review_response_inputs": 0
+}

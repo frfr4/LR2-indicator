@@ -1,0 +1,9 @@
+{
+  "additional_fits": 0,
+  "checkpoints": 3,
+  "gradient_linf_max": 5.69488900481474e-13,
+  "held_error_largest_opposing_feature": {
+    "scratch": 2
+  },
+  "training_scaling_replayed": true
+}
