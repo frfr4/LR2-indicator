@@ -1,0 +1,70 @@
+{
+  "charts": 7188,
+  "configurations": 86256,
+  "cli_rejections": 20,
+  "v1_anchor_windows": 3870219,
+  "v2_anchor_windows": 3867798,
+  "affected_charts": 309,
+  "removed_windows": 2421,
+  "newly_zero_anchor_charts": 0,
+  "largest_anchor_dose_reduction": 0.08393102122817275,
+  "short_and_chord_exact": true,
+  "v2_condition_spread": {
+    "any": {
+      "short_handoff": {
+        "nonzero": 6682,
+        "median": 0.3381120477886801,
+        "max": 3.048391551104049
+      },
+      "chord_core": {
+        "nonzero": 6886,
+        "median": 0.5438177081081679,
+        "max": 11.220093537702013
+      },
+      "long_anchor": {
+        "nonzero": 0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    "layout_within_device": {
+      "short_handoff": {
+        "nonzero": 6682,
+        "median": 0.3381120477886801,
+        "max": 3.048391551104049
+      },
+      "chord_core": {
+        "nonzero": 6886,
+        "median": 0.5438177081081679,
+        "max": 11.220093537702013
+      },
+      "long_anchor": {
+        "nonzero": 0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    "device_at_same_layout": {
+      "short_handoff": {
+        "nonzero": 0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "chord_core": {
+        "nonzero": 0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "long_anchor": {
+        "nonzero": 0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "conditions_sha256": "b2590873cd6334b5f0e41681e402108f8ae7236416f4cffaaeb53a15a078153c",
+  "feature_sha256": {
+    "v1": "1c0829cac39bfb95ed2a4046a5270479e279cbc6d64b57e10c84f802afd77643",
+    "v2": "b5c25db320974da46182fdece4497d476d7e80d4befdb0d19dae03178e53b2d2"
+  }
+}

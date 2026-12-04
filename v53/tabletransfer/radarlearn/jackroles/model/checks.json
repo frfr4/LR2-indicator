@@ -1,0 +1,54 @@
+{
+  "training": {
+    "short_handoff": {
+      "pairs": 108,
+      "positive_charts": 36,
+      "positive_families": 34,
+      "rms": 3.8802975993194737,
+      "weighted_physical_gap_hz": 0.23520737368310293,
+      "weighted_physical_win": 0.49509803921568646,
+      "loss_derivative_at_zero": 0.08969555239769762,
+      "derivative_family_bootstrap95": [
+        -0.0006122557391217814,
+        0.19276051273775838
+      ]
+    },
+    "chord_core": {
+      "pairs": 246,
+      "positive_charts": 85,
+      "positive_families": 65,
+      "rms": 6.042425682383501,
+      "weighted_physical_gap_hz": 0.515471901670315,
+      "weighted_physical_win": 0.5444444444444444,
+      "loss_derivative_at_zero": 0.017068046919597204,
+      "derivative_family_bootstrap95": [
+        -0.01906479533407913,
+        0.05378185442244943
+      ]
+    },
+    "long_anchor": {
+      "pairs": 50,
+      "positive_charts": 19,
+      "positive_families": 17,
+      "rms": 3.3911025397848524,
+      "weighted_physical_gap_hz": 0.4191289812415643,
+      "weighted_physical_win": 0.588235294117647,
+      "loss_derivative_at_zero": 0.03551043232811578,
+      "derivative_family_bootstrap95": [
+        -0.010556232060815015,
+        0.08714825191715136
+      ]
+    }
+  },
+  "cpp_rows": 7188,
+  "raw_max_abs_delta": 0.0,
+  "display_mismatches": 0,
+  "positive_fold_coefficients": {
+    "short_handoff": 0,
+    "chord_core": 4,
+    "long_anchor": 4
+  },
+  "unique_fold_vectors": 9,
+  "charts_with_changed_product_values": 0,
+  "predicted_sha256": "c1769d076c3a9ae71fcb42f0f0c95f9e520930083646cb7890974f3cab7df6b9"
+}

@@ -1,0 +1,100 @@
+{
+  "bms_md5s": 7188,
+  "unique_normalized_titles": 4236,
+  "summary": {
+    "whole": {
+      "pairs": 1,
+      "at_least_one_title_match": 1,
+      "total_matching_sides": 1,
+      "no_known_title_match": {
+        "five_packs": {
+          "pairs": 0,
+          "direction": {
+            "short_handoff": [
+              0,
+              0,
+              0
+            ],
+            "chord_core": [
+              0,
+              0,
+              0
+            ],
+            "long_anchor": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "official_4850": {
+          "pairs": 0,
+          "direction": {
+            "short_handoff": [
+              0,
+              0,
+              0
+            ],
+            "chord_core": [
+              0,
+              0,
+              0
+            ],
+            "long_anchor": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "phrase": {
+      "pairs": 25,
+      "at_least_one_title_match": 5,
+      "total_matching_sides": 6,
+      "no_known_title_match": {
+        "five_packs": {
+          "pairs": 20,
+          "direction": {
+            "short_handoff": [
+              5,
+              7,
+              8
+            ],
+            "chord_core": [
+              2,
+              15,
+              3
+            ],
+            "long_anchor": [
+              5,
+              1,
+              14
+            ]
+          }
+        },
+        "official_4850": {
+          "pairs": 0,
+          "direction": {
+            "short_handoff": [
+              0,
+              0,
+              0
+            ],
+            "chord_core": [
+              0,
+              0,
+              0
+            ],
+            "long_anchor": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+[
+  {
+    "number": 18,
+    "timeline_s": [
+      89.594594594594,
+      98.378378378378
+    ],
+    "rows": 66,
+    "first_grips": [
+      "12357",
+      "12347",
+      "1245",
+      "12567",
+      "1234",
+      "12457"
+    ],
+    "counts": {
+      "short_events": 44,
+      "chord_events": 65,
+      "anchor_events": 186
+    },
+    "costs": {
+      "short_handoff": 6.223614832885863,
+      "chord_core": 13.033474986326166,
+      "long_anchor": 6.089809322588792
+    }
+  },
+  {
+    "number": 22,
+    "timeline_s": [
+      81.964285714285,
+      82.34693877551
+    ],
+    "rows": 6,
+    "first_grips": [
+      "256",
+      "13457",
+      "2",
+      "2467",
+      "13",
+      "1457"
+    ],
+    "counts": {
+      "short_events": 2,
+      "chord_events": 0,
+      "anchor_events": 0
+    },
+    "costs": {
+      "short_handoff": 8.720101401842603,
+      "chord_core": 0.0,
+      "long_anchor": 0.0
+    }
+  },
+  {
+    "number": 22,
+    "timeline_s": [
+      40.408163265306,
+      40.94387755102
+    ],
+    "rows": 8,
+    "first_grips": [
+      "124567",
+      "14",
+      "14",
+      "14",
+      "347",
+      "47"
+    ],
+    "counts": {
+      "short_events": 0,
+      "chord_events": 6,
+      "anchor_events": 7
+    },
+    "costs": {
+      "short_handoff": 0.0,
+      "chord_core": 16.408552837557284,
+      "long_anchor": 9.928519625852761
+    }
+  },
+  {
+    "number": 23,
+    "timeline_s": [
+      18.4,
+      19.4
+    ],
+    "rows": 8,
+    "first_grips": [
+      "135",
+      "35",
+      "46",
+      "17",
+      "46",
+      "57"
+    ],
+    "counts": {
+      "short_events": 0,
+      "chord_events": 2,
+      "anchor_events": 0
+    },
+    "costs": {
+      "short_handoff": 0.0,
+      "chord_core": 4.713024519586787,
+      "long_anchor": 0.0
+    }
+  },
+  {
+    "number": 23,
+    "timeline_s": [
+      25.4,
+      27.2
+    ],
+    "rows": 11,
+    "first_grips": [
+      "57",
+      "1357",
+      "1357",
+      "1357",
+      "1247",
+      "1247"
+    ],
+    "counts": {
+      "short_events": 1,
+      "chord_events": 10,
+      "anchor_events": 17
+    },
+    "costs": {
+      "short_handoff": 3.2669639919662212,
+      "chord_core": 10.822841841606877,
+      "long_anchor": 4.660827776524033
+    }
+  },
+  {
+    "number": 23,
+    "timeline_s": [
+      113.599999999999,
+      115.599999999999
+    ],
+    "rows": 11,
+    "first_grips": [
+      "2356",
+      "2356",
+      "2356",
+      "2356",
+      "2356",
+      "2356"
+    ],
+    "counts": {
+      "short_events": 0,
+      "chord_events": 10,
+      "anchor_events": 26
+    },
+    "costs": {
+      "short_handoff": 0.0,
+      "chord_core": 10.016456457228857,
+      "long_anchor": 4.335347193582411
+    }
+  },
+  {
+    "number": 25,
+    "timeline_s": [
+      80,
+      80.333333333333
+    ],
+    "rows": 5,
+    "first_grips": [
+      "16",
+      "6",
+      "6",
+      "6",
+      "6"
+    ],
+    "counts": {
+      "short_events": 0,
+      "chord_events": 0,
+      "anchor_events": 2
+    },
+    "costs": {
+      "short_handoff": 0.0,
+      "chord_core": 0.0,
+      "long_anchor": 9.11802822781911
+    }
+  }
+]

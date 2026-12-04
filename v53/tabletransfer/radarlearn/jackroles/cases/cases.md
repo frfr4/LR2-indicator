@@ -32,3 +32,11 @@
 python -BS v53/tabletransfer/radarlearn/jackroles/cases/audit.py "$PRIVATE" --out /tmp/openlr2-jackroles-cases.json
 cmp /tmp/openlr2-jackroles-cases.json v53/tabletransfer/radarlearn/jackroles/cases/cases.json
 ```
+
+실제 v2 C++의 구간 출력을 별도로 저장했다. 22번 81.964~82.347초의 6행에는 인계 2회, 다키 재타 0회, 긴 축 0창이 잡힌다. 같은 곡 40.408~40.944초의 8행은 인계 0회, 다키 재타 6회, 긴 축 7창이다. 18번에서 66타 함께 되치는 구간은 65전 전부에서 공통 다키 재타가 잡힌다. 23번 18.4~19.4초의 8행에서는 3·7번만 추적하면 두 타씩의 인계가 나타나지만, 모든 건반행을 사용하는 모형은 중간의 반주행 두 곳 때문에 인계를 0회로 측정했다. 23번 113.6~115.6초의 다키 재타는 10회다. 25번 80.0~80.333초의 5타 구간은 긴 축 두 창만 잡힌다. 창 개수는 서로 겹칠 수 있으며 축별 점수와 단위가 다르다. [실행값](ranges.json)
+
+```sh
+R=v53/tabletransfer/radarlearn/jackroles
+python -BS "$R/cases/ranges.py" "$PRIVATE" "$PRIVATE/jackroles-20261204/v2/extract" > "$PRIVATE/jackroles-20261204/ranges-check.json"
+cmp "$R/cases/ranges.json" "$PRIVATE/jackroles-20261204/ranges-check.json"
+```

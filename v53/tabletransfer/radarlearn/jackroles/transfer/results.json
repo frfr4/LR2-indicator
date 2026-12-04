@@ -1,0 +1,819 @@
+{
+  "pair_manifest_sha256": "f0740acf1d9784849464becb3dd3d0f3966a910d552fd394c7659d092f36139d",
+  "support": {
+    "five_packs": {
+      "unique_keys": 324,
+      "strong_cj": 147,
+      "reverse_direction": 35,
+      "symmetric_strong_jack": 0
+    },
+    "official_4850": {
+      "unique_keys": 17,
+      "strong_cj": 4,
+      "reverse_direction": 3,
+      "symmetric_strong_jack": 3
+    }
+  },
+  "eligible_families": {
+    "cj": 150,
+    "jack": 26
+  },
+  "matched_design_counts": {
+    "whole/True/False": 1,
+    "phrase/True/False": 1,
+    "phrase/False/False": 23,
+    "phrase/True/True": 1
+  },
+  "versions": {
+    "v1": {
+      "native_sha256": "8018c75453ed0d89aa44fc3c2b49f60a216af087cad9fc40dc44b3bd421195d2",
+      "five_packs": {
+        "whole": {
+          "pairs": 1,
+          "same_pack": 1,
+          "strong_reverse_controls": 0,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 1,
+              "jack_side_retains_direction": 1,
+              "both_retain_direction": 1,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 1,
+              "jack_side_retains_direction": 1,
+              "both_retain_direction": 1,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 251,
+              "cj_larger": 1,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": 2.036847795653439,
+              "max_range_over_placements": 1.1758804244323926
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 42,
+              "cj_larger": 1,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": 2.6044331583098073,
+              "max_range_over_placements": 0.5370851772909404
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 43,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 1,
+              "median_difference": -2.573317336604218,
+              "max_range_over_placements": 1.7763568394002505e-15
+            }
+          }
+        },
+        "phrase": {
+          "pairs": 24,
+          "same_pack": 1,
+          "strong_reverse_controls": 0,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 11,
+              "both_retain_direction": 8,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 23,
+              "both_retain_direction": 4,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -0.5,
+              "cj_larger": 5,
+              "tied": 8,
+              "jack_larger": 11,
+              "median_difference": 0.0,
+              "max_range_over_placements": 1.7617613274392898
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 0.0,
+              "cj_larger": 2,
+              "tied": 18,
+              "jack_larger": 4,
+              "median_difference": 0.0,
+              "max_range_over_placements": 0.7909935113250128
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -0.5,
+              "cj_larger": 8,
+              "tied": 1,
+              "jack_larger": 15,
+              "median_difference": -0.6670361783369353,
+              "max_range_over_placements": 0.0
+            }
+          }
+        }
+      },
+      "official_4850": {
+        "whole": {
+          "pairs": 0,
+          "same_pack": 0,
+          "strong_reverse_controls": 0,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 0,
+              "both_retain_direction": 0,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 0,
+              "both_retain_direction": 0,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": null,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": null,
+              "max_range_over_placements": null
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": null,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": null,
+              "max_range_over_placements": null
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": null,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": null,
+              "max_range_over_placements": null
+            }
+          }
+        },
+        "phrase": {
+          "pairs": 1,
+          "same_pack": 1,
+          "strong_reverse_controls": 1,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 1,
+              "both_retain_direction": 1,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 0,
+              "both_retain_direction": 0,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 5,
+              "cj_larger": 1,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": 6.800090476728631,
+              "max_range_over_placements": 0.6361052790027735
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -7,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 1,
+              "median_difference": -5.095738499661422,
+              "max_range_over_placements": 2.660232348220358
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -28,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 1,
+              "median_difference": -2.819091937007724,
+              "max_range_over_placements": 8.881784197001252e-16
+            }
+          }
+        }
+      }
+    },
+    "v2": {
+      "native_sha256": "9fe31f07c2b301fa063753805c89ae36369228e40b520fce1f8b4b23d3082af4",
+      "five_packs": {
+        "whole": {
+          "pairs": 1,
+          "same_pack": 1,
+          "strong_reverse_controls": 0,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 1,
+              "jack_side_retains_direction": 1,
+              "both_retain_direction": 1,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 1,
+              "jack_side_retains_direction": 1,
+              "both_retain_direction": 1,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 251,
+              "cj_larger": 1,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": 2.036847795653439,
+              "max_range_over_placements": 1.1758804244323926
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 42,
+              "cj_larger": 1,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": 2.6044331583098073,
+              "max_range_over_placements": 0.5370851772909404
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 43,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 1,
+              "median_difference": -2.573317336604218,
+              "max_range_over_placements": 1.7763568394002505e-15
+            }
+          }
+        },
+        "phrase": {
+          "pairs": 24,
+          "same_pack": 1,
+          "strong_reverse_controls": 0,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 11,
+              "both_retain_direction": 8,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 23,
+              "both_retain_direction": 4,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -0.5,
+              "cj_larger": 5,
+              "tied": 8,
+              "jack_larger": 11,
+              "median_difference": 0.0,
+              "max_range_over_placements": 1.7617613274392898
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 0.0,
+              "cj_larger": 2,
+              "tied": 18,
+              "jack_larger": 4,
+              "median_difference": 0.0,
+              "max_range_over_placements": 0.7909935113250128
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -0.5,
+              "cj_larger": 8,
+              "tied": 1,
+              "jack_larger": 15,
+              "median_difference": -0.6670361783369353,
+              "max_range_over_placements": 0.0
+            }
+          }
+        }
+      },
+      "official_4850": {
+        "whole": {
+          "pairs": 0,
+          "same_pack": 0,
+          "strong_reverse_controls": 0,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 0,
+              "both_retain_direction": 0,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 0,
+              "both_retain_direction": 0,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": null,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": null,
+              "max_range_over_placements": null
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": null,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": null,
+              "max_range_over_placements": null
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": null,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": null,
+              "max_range_over_placements": null
+            }
+          }
+        },
+        "phrase": {
+          "pairs": 1,
+          "same_pack": 1,
+          "strong_reverse_controls": 1,
+          "local_recalculation": {
+            "515": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 1,
+              "both_retain_direction": 1,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            },
+            "527": {
+              "cj_side_retains_strong_threshold": 0,
+              "jack_side_retains_direction": 0,
+              "both_retain_direction": 0,
+              "both_local_strict": 0,
+              "tied_cj_side": 0,
+              "tied_jack_side": 0
+            }
+          },
+          "roles": {
+            "short_handoff": {
+              "placement_sign_changed": 0,
+              "median_event_difference": 5,
+              "cj_larger": 1,
+              "tied": 0,
+              "jack_larger": 0,
+              "median_difference": 6.800090476728631,
+              "max_range_over_placements": 0.6361052790027735
+            },
+            "chord_core": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -7,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 1,
+              "median_difference": -5.095738499661422,
+              "max_range_over_placements": 2.660232348220358
+            },
+            "long_anchor": {
+              "placement_sign_changed": 0,
+              "median_event_difference": -28,
+              "cj_larger": 0,
+              "tied": 0,
+              "jack_larger": 1,
+              "median_difference": -2.819091937007724,
+              "max_range_over_placements": 8.881784197001252e-16
+            }
+          }
+        }
+      }
+    }
+  },
+  "before_after": {
+    "short_handoff": {
+      "views": 312,
+      "lower": 0,
+      "equal": 312,
+      "higher": 0,
+      "max_abs_change": 0.0,
+      "changed_event_count_sources": 0
+    },
+    "chord_core": {
+      "views": 312,
+      "lower": 0,
+      "equal": 312,
+      "higher": 0,
+      "max_abs_change": 0.0,
+      "changed_event_count_sources": 0
+    },
+    "long_anchor": {
+      "views": 312,
+      "lower": 0,
+      "equal": 312,
+      "higher": 0,
+      "max_abs_change": 0.0,
+      "changed_event_count_sources": 0
+    }
+  },
+  "matching_absolute_differences_24_pairs": {
+    "heads": {
+      "median": 0.0,
+      "max": 2
+    },
+    "chords": {
+      "median": 0.0,
+      "max": 1
+    },
+    "duration": {
+      "median": 0.2540582649999905,
+      "max": 1.1000023400000014
+    },
+    "median": {
+      "median": 0.006742299999999091,
+      "max": 0.02802660000000401
+    }
+  },
+  "case_examples_v2": [
+    {
+      "selection": "whole",
+      "same_pack": true,
+      "distance": 2.005365385705309,
+      "cj": {
+        "chartkey": "X86cee82fa89ede091bb44328d7e888063c474d32",
+        "source": "smo:5362",
+        "family": "X86cee82fa89ede091bb44328d7e888063c474d32",
+        "source_sha": "d74aefa3c5ae03ca9cacc085d6f4aa8e6087716d0a91790592ae15c84673cdba",
+        "chart_index": 0,
+        "range_rows": [
+          0,
+          1646
+        ],
+        "start_s": 0.0,
+        "end_s": 163.028564,
+        "description": {
+          "duration": 163.028564,
+          "heads": 2915,
+          "nps": 17.88030225181889,
+          "median": 0.08571619999999314,
+          "chords": 917,
+          "width": 1.7709599027946537
+        },
+        "local_recalculated": {
+          "515": {
+            "cj": 23.2434978,
+            "jack": 14.2599993
+          },
+          "527": {
+            "cj": 24.4914398,
+            "jack": 14.2599993
+          }
+        },
+        "title": "[175BPM]Angel Of Darkness ",
+        "same_direction_515_527": true,
+        "symmetric_high_jack": false,
+        "cj_515": 23.2434978,
+        "jack_515": 14.2599993,
+        "cj_527": 24.4914398,
+        "jack_527": 14.2599993,
+        "native": {
+          "1234": [
+            9.847989487730034,
+            9.50795453116981,
+            3.969180002881106
+          ],
+          "7654": [
+            9.916260317670694,
+            9.711320880685706,
+            3.9691800028811066
+          ],
+          "1247": [
+            8.867337079845381,
+            9.56715422227223,
+            3.969180002881106
+          ],
+          "7641": [
+            8.878698488986831,
+            9.552972905331028,
+            3.9691800028811066
+          ],
+          "1357": [
+            8.751741302379754,
+            10.030858391519551,
+            3.969180002881106
+          ],
+          "7531": [
+            8.740379893238302,
+            10.04503970846075,
+            3.9691800028811066
+          ]
+        },
+        "events": [
+          449,
+          130,
+          507
+        ]
+      },
+      "jack_control": {
+        "chartkey": "X6a1e728817f3affc11c7b0d2b13c48eb2c746ba4",
+        "source": "smo:5362",
+        "family": "X6a1e728817f3affc11c7b0d2b13c48eb2c746ba4",
+        "source_sha": "d248e0e4ef825a0b02fe907a0c408a41ff371416c3599f9f71f491c8ae259775",
+        "chart_index": 0,
+        "range_rows": [
+          0,
+          1434
+        ],
+        "start_s": 0.0,
+        "end_s": 152.897736,
+        "description": {
+          "duration": 152.897736,
+          "heads": 2189,
+          "nps": 14.316758751745022,
+          "median": 0.08522797000000004,
+          "chords": 642,
+          "width": 1.5264993026499303
+        },
+        "local_recalculated": {
+          "515": {
+            "cj": 24.8945007,
+            "jack": 26.197998
+          },
+          "527": {
+            "cj": 24.6568871,
+            "jack": 26.197998
+          }
+        },
+        "title": "[176BPM]Bass Drop 1.1x ",
+        "same_direction_515_527": true,
+        "symmetric_high_jack": false,
+        "cj_515": 24.8945007,
+        "jack_515": 26.197998,
+        "cj_527": 24.6568871,
+        "jack_527": 26.197998,
+        "native": {
+          "1234": [
+            7.811141692076595,
+            6.903521372860003,
+            6.542497339485324
+          ],
+          "7654": [
+            7.914974861104064,
+            7.010873609505967,
+            6.542497339485326
+          ],
+          "1247": [
+            7.239552608188356,
+            6.526371971022585,
+            6.542497339485324
+          ],
+          "7641": [
+            7.2517878372500615,
+            6.529251403169117,
+            6.542497339485326
+          ],
+          "1357": [
+            7.2879893174436905,
+            6.501589996301102,
+            6.542497339485324
+          ],
+          "7531": [
+            7.275754088381985,
+            6.49871056415457,
+            6.542497339485326
+          ]
+        },
+        "events": [
+          198,
+          88,
+          464
+        ]
+      }
+    },
+    {
+      "selection": "phrase",
+      "same_pack": true,
+      "distance": 1.4241256087625882,
+      "cj": {
+        "chartkey": "X5c380afe7dcf7976e77673db5afebc93cf3665de",
+        "source": "eo:4850",
+        "family": "X5c380afe7dcf7976e77673db5afebc93cf3665de",
+        "source_sha": "e24ab20d12e8f47106f6560b8f0dd57896b401008f97ce9dc3c220d3d10e078c",
+        "chart_index": 0,
+        "range_rows": [
+          704,
+          736
+        ],
+        "start_s": 84.350647,
+        "end_s": 87.3701324,
+        "description": {
+          "duration": 3.0194854000000078,
+          "heads": 93,
+          "nps": 30.79995021668254,
+          "median": 0.09740449999999612,
+          "chords": 32,
+          "width": 2.90625
+        },
+        "local_recalculated": {
+          "515": {
+            "cj": 29.7544994,
+            "jack": 23.9400005
+          },
+          "527": {
+            "cj": 28.9777412,
+            "jack": 23.9400005
+          }
+        },
+        "title": "AcceptAdvent-Border of Life-",
+        "same_direction_515_527": true,
+        "symmetric_high_jack": false,
+        "cj_515": 28.8924961,
+        "jack_515": 22.5800018,
+        "cj_527": 28.5590534,
+        "jack_527": 22.5800018,
+        "native": {
+          "1234": [
+            6.800090476728631,
+            15.033650843789886,
+            7.2193475871033455
+          ],
+          "7654": [
+            6.87689180551299,
+            15.397800819369188,
+            7.219347587103345
+          ],
+          "1247": [
+            6.447214338387324,
+            13.75365772255358,
+            7.2193475871033455
+          ],
+          "7641": [
+            6.273898270269294,
+            13.849932926065108,
+            7.219347587103345
+          ],
+          "1357": [
+            6.7366874811540365,
+            13.790847762697208,
+            7.2193475871033455
+          ],
+          "7531": [
+            6.9100035492720675,
+            13.69457255918568,
+            7.219347587103345
+          ]
+        },
+        "events": [
+          5,
+          21,
+          37
+        ]
+      },
+      "jack_control": {
+        "chartkey": "X179928ca950c2b7965b6147676e6334784636c63",
+        "source": "eo:4850",
+        "family": "X179928ca950c2b7965b6147676e6334784636c63",
+        "source_sha": "764272beadd5e4a9bf8a6c86ef1222aeeb61e05afa0e2e42193549a462085f26",
+        "chart_index": 1,
+        "range_rows": [
+          448,
+          480
+        ],
+        "start_s": 66.9578323,
+        "end_s": 69.9397583,
+        "description": {
+          "duration": 2.981925999999987,
+          "heads": 95,
+          "nps": 31.858604137057863,
+          "median": 0.09036250000001189,
+          "chords": 31,
+          "width": 2.96875
+        },
+        "local_recalculated": {
+          "515": {
+            "cj": 20.0200005,
+            "jack": 26.0200005
+          },
+          "527": {
+            "cj": 29.2522984,
+            "jack": 26.0200005
+          }
+        },
+        "title": "antilife",
+        "same_direction_515_527": true,
+        "symmetric_high_jack": true,
+        "cj_515": 20.0200005,
+        "jack_515": 36.0899963,
+        "cj_527": 24.0555,
+        "jack_527": 36.0899963,
+        "native": {
+          "1234": [
+            0.0,
+            20.129389343451308,
+            10.03843952411107
+          ],
+          "7654": [
+            0.0,
+            20.734165960945905,
+            10.03843952411107
+          ],
+          "1247": [
+            0.0,
+            18.24512169119529,
+            10.03843952411107
+          ],
+          "7641": [
+            0.0,
+            18.073933612725547,
+            10.03843952411107
+          ],
+          "1357": [
+            0.0,
+            19.102915483168246,
+            10.03843952411107
+          ],
+          "7531": [
+            0.0,
+            19.27410356163799,
+            10.03843952411107
+          ]
+        },
+        "events": [
+          0,
+          28,
+          65
+        ]
+      }
+    }
+  ],
+  "private_results_sha256": [
+    "7f4934cb36d094216ecb691271e31278f92fdd9041e8905f3b29304681a89763",
+    "9793c342088bf65d32957317b9bd2891f9928b30dcb426d5c62c6538fc2d2dd7"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "families_with_passage": {
+    "anchor": 14,
+    "disjoint": 351,
+    "fixed": 38,
+    "handoff": 4
+  },
+  "within_chart_pairs_one_per_family": [
+    {
+      "positive": "fixed",
+      "control": "handoff",
+      "measure": "chord_core",
+      "charts": 0,
+      "families": 0,
+      "up": 0,
+      "tie": 0,
+      "down": 0,
+      "median_difference": null,
+      "max_interval_span_ms": null
+    },
+    {
+      "positive": "fixed",
+      "control": "anchor",
+      "measure": "chord_core",
+      "charts": 7,
+      "families": 4,
+      "up": 4,
+      "tie": 0,
+      "down": 0,
+      "median_difference": 5.9514456915972085,
+      "max_interval_span_ms": 1.0089706847793423e-09
+    },
+    {
+      "positive": "anchor",
+      "control": "handoff",
+      "measure": "long_anchor",
+      "charts": 0,
+      "families": 0,
+      "up": 0,
+      "tie": 0,
+      "down": 0,
+      "median_difference": null,
+      "max_interval_span_ms": null
+    },
+    {
+      "positive": "anchor",
+      "control": "disjoint",
+      "measure": "long_anchor",
+      "charts": 0,
+      "families": 0,
+      "up": 0,
+      "tie": 0,
+      "down": 0,
+      "median_difference": null,
+      "max_interval_span_ms": null
+    },
+    {
+      "positive": "handoff",
+      "control": "anchor",
+      "measure": "short_handoff",
+      "charts": 0,
+      "families": 0,
+      "up": 0,
+      "tie": 0,
+      "down": 0,
+      "median_difference": null,
+      "max_interval_span_ms": null
+    },
+    {
+      "positive": "handoff",
+      "control": "disjoint",
+      "measure": "short_handoff",
+      "charts": 0,
+      "families": 0,
+      "up": 0,
+      "tie": 0,
+      "down": 0,
+      "median_difference": null,
+      "max_interval_span_ms": null
+    }
+  ],
+  "cross_family_same_clock": [
+    {
+      "positive": "fixed",
+      "control": "handoff",
+      "measure": "chord_core",
+      "pairs": 1,
+      "up": 1,
+      "tie": 0,
+      "down": 0
+    },
+    {
+      "positive": "fixed",
+      "control": "anchor",
+      "measure": "chord_core",
+      "pairs": 2,
+      "up": 2,
+      "tie": 0,
+      "down": 0
+    },
+    {
+      "positive": "anchor",
+      "control": "handoff",
+      "measure": "long_anchor",
+      "pairs": 0,
+      "up": 0,
+      "tie": 0,
+      "down": 0
+    },
+    {
+      "positive": "anchor",
+      "control": "disjoint",
+      "measure": "long_anchor",
+      "pairs": 5,
+      "up": 5,
+      "tie": 0,
+      "down": 0
+    },
+    {
+      "positive": "handoff",
+      "control": "anchor",
+      "measure": "short_handoff",
+      "pairs": 0,
+      "up": 0,
+      "tie": 0,
+      "down": 0
+    },
+    {
+      "positive": "handoff",
+      "control": "disjoint",
+      "measure": "short_handoff",
+      "pairs": 2,
+      "up": 2,
+      "tie": 0,
+      "down": 0
+    }
+  ],
+  "charts": 2067,
+  "families": 1255,
+  "passage_rows": 1073,
+  "passages_sha256": "7df6f5dcad92fb15e8c7637b5c03ac5a76c299db6fc8d76871fb8ca9cb6168a0"
+}
