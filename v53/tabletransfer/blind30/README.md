@@ -33,3 +33,5 @@
 ```sh
 python -B -S v53/tabletransfer/blind30/draw.py "$PRIVATE/tabletransfer" "$REPRO/blind30"
 ```
+
+2026-12-04에 30개 판정이 도착했다. 동결 당시 목록과 빈 CSV는 계속 같은 번호를 사용한다. [사용자 판정과 S·두 동결 후보의 집계](review.md)
