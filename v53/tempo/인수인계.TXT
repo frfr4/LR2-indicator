@@ -1,0 +1,59 @@
+OpenLR2 v53Q · 7키 배속과 리커맨드 환산 · 2026-12-04 KST
+frfr4/LR2-indicator · radar-v53-recovery-20261202
+작업 원칙 09c6621 / 공통 선수 2d06406 / 배속 123651d / 게임 코드와 검증표 024c942
+
+사용자가 빌드까지 명시한 경우에만 Windows 빌드와 ZIP 게시를 한다. 이번에는 계산 소스,
+계수, 표, 로컬 검증만 완료했다. 이전 P 실행 파일이나 P 워크플로가 Q를 자동 적용하지 않는다.
+게임 화면, LOW.REC 표시 배율, 다른 모드 판정과 레이아웃을 변경하지 않았다.
+
+다음 작업자
+1. 저장소 루트의 AGENTS.md와 WORKLOG.md, v53/tempo/README.md부터 읽는다.
+2. 곡별·레벨별 예외, 고정 초 단위 몇 개로 밀도를 재는 방식, 점수 하드캡·소프트캡 금지.
+   묵염 HYPER를 기준점으로 쓰지 않는다. 제보 유형과 반례를 초저난도부터 OJ 상단까지 대조한다.
+3. 동일한 배치의 순수 가속에서 JACK을 떨어뜨리지 않는다. 과거 점수 최댓값 또는 결과 재정렬로
+   막지 않는다. 반올림 전, 표기 BPM만 바꾼 경우, 실제 시간축을 다시 기록한 경우를 분리한다.
+4. 리커맨드 EASY는 노트 수와 실제 TOTAL의 회복량, 표시 변환 전 LOW.REC, 이후 회복할
+   동작을 반영한다. HARD는 실제 POOR와 저체력 완화 상태에서 감당하는 연속 실수 수를 반영한다.
+   실제 판정이 그대로일 때 TOTAL의 숫자만으로 HARD를 변경하지 않는다.
+5. 남은 문제는 기본 이상 TOTAL인 77개에서 EASY 평균오차 악화, 양쪽 Brier 오차 소폭 악화,
+   HARD 고피해 표본 부족과 복합축 포함 12→11/13이다. 원본 배속 시각을 마이크로초로
+   다시 반올림하면 2,835개 중 6개에서 이상적 비례 변환과 1점 넘게 달랐다.
+   그 여섯 개는 results/redecoded.tsv.gz의 worst_source_delta로 찾을 수 있다.
+   16노트 등 극단적으로 짧은 합성 채보의 음수 환산값은 측정 범위 밖이다.
+   새 공식을 다룰 때 이 문제를 게이지 점수 경계나 임의의 채보 예외로 덮지 않는다.
+
+현재 자료
+- 시간 보유 2,835개에서 JACK·CHORD 재계산. 시간 부재 3,403개는 직전 동작 요약 유지.
+  스크래치 홀드 해제 시각이 부족한 195개까지 합쳐 3,598개가 summary다. 2,640개만 timed다.
+- EASY·HARD는 6,238개 전부 환산. 시간 부재 3,403개는 요약용으로 별도 학습한 잠정값이다.
+  원본 판독이 되면 게임의 전체 계산이 두 추정치를 함께 교체한다. 기존 selection-v47.tsv와
+  겹치지 않는 13개는 원본 판독 전에 밀도 포함 선곡 통계가 없다. 임의로 0을 채우지 않는다.
+- 계산 검증은 원본·내장·임시 각 6개와 재시작, 6,238개 카탈로그 조회, TOTAL 26배치 1,401쌍,
+  동작 격리 93,696회, 시계 306건, 전 구간 탐색 1,568건, 구절 길이 22,500건, 동작 대조 49건.
+  results/players.tsv에는 곡별 집계만 있다. 개인별 DB, 원본 BMS, 입력 ZIP을 커밋하지 않는다.
+
+소스 적용
+- 기준 OpenLR2 09b666a9595d81a1f13126bcf1c1850afa83381b에 기존 P 설치까지 완료한
+  별도 사본을 쓴다. P 설치 순서는 .github/workflows/OpenLR2-radar-v53p.yml에서 확인한다.
+  워크플로를 실행할 필요는 없다. 저장소 루트에서 python v53/tempo/install_q.py "$OPENLR2".
+  설치기는 C++ 소스에만 적용한다. Q 표는 results/charts-v53q.tsv.gz를 풀어
+  LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar/charts-v53q.tsv로 두는 구성이다.
+  나중에 빌드 요청이 오면 P용 파일명, 검사와 패키지 경로를 Q에 맞춘 별도 단계를 연결한다.
+- 압축 해제 표 SHA-256 9037457a4be13bf2c6ac75a4563322504261cb4298b5f87a2bb7b656d59654cc
+  7키 캐시 radar_v53q_dd311408164fe7bd_chart, selection_stats_v53q_dd311408164fe7bd.
+  소스 변경 시 캐시 이름을 다시 계산한다. 이용자 DB를 지우지 않는다.
+
+재현
+- 공개된 결과 자체는 저장소 루트에서 python v53/tempo/archive_check.py 로 확인한다.
+- 전수 재계산은 C++17, SQLite 개발 파일, Git, Python, NumPy, SciPy, unzip이 필요하다.
+  OPENLR2는 P를 적용한 별도 소스 절대 경로, INPUTS는 입력 폴더 절대 경로다.
+  INPUTS의 entries.json, mapping.json, observations.zip은 v53/research/README.md와
+  player_check.py의 고정 버전 및 해시를 사용한다. universe.tsv는
+  v53/risk/results/source-artifacts.json의 12개 archive를 검증하고 원본 측정 TSV만 풀어
+  LC_ALL=C sort v52-*.tsv > universe.tsv 로 만든다. SHA-256은
+  58bdf42ad93cc6d6693f59725837d4ce33d728a52d5643ed30998681f4e0b313 이다.
+  기존 Actions 자료가 만료되면 원본 자료 없이 재적합할 수 없다. 공개된 계수의 적용은 가능하다.
+- bash v53/tempo/replay.sh 는 일회용 P 사본을 Q로 바꾸고 검증표와 계수를 다시 쓴다.
+  작업 중에는 각 단계를 분리해 실행했다. 재현용 스크립트는 구문 검사했다. 계수 적합은
+  개발 곡군에 한정한다. 새 환경에서 부동소수점 라이브러리 차이가 있으면 기존 계수와
+  재적합 계수의 차이를 확인하고 새 사본에 적용해 다시 검증한다.
