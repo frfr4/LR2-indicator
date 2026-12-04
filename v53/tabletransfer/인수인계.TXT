@@ -1,0 +1,33 @@
+2026-12-04 KST · Satellite·Stella·제1발광·제3기 오버조이 검증과 EASY/HARD 학습
+
+1. 현재 상태
+작업 브랜치는 radar-v53-recovery-20261202, 이번 연구 직전 커밋은 0d54f39다. upstream 09b666a9595d81a1f13126bcf1c1850afa83381b에 기존 순서대로 S 소스를 적용한다(v53/workspace/인수인계.TXT). Windows 플레이판은 P, 난도 기준은 S다. 이번 연구로 게임용 헤더·캐시·디자인·계수·실행 파일을 바꾸지 않았다. 이번 연구 결과의 간단한 설명은 같은 디렉터리 README.md와 등급별환산.md에 있다. 이전의 2,000회차 세 실험과 그 뒤 연구는 v53/generalize, v53/campaign_eval, v53/identifiability의 인수인계를 순서대로 읽는다.
+
+2. 획득 자료와 분할
+공식 Satellite 2,584, Stella 2,447, 제1발광 1,035, 제3기 오버조이 413. 네 표의 고유 MD5 6,350개 전부에서 원본을 확보했고 STELLAVERSE SHA-256 5,031개가 일치했다. 기존 타건 시계 2,835개 중 2,765개가 네 표와 겹쳐 서로 다른 원본이 6,420개다. C++로 S 난도·레이더·227개 동작 항과 게이지 조건을 다시 추출했다. 원본별 실제 S 입력의 스크래치 LN은 예전 시계만으로 재생할 때 일부 유실된다. 실제 게임의 기존 S 값과 중첩 학습용 S의 직접 비교 시 native/README.md와 nested_s.md를 확인한다.
+분할은 원곡 출처·작곡가·선언 제목·키음을 확인한 뒤 고정했다. 학습 가능하고 C++ 행이 있는 4,304차분·2,353원곡군, 기존 S 기준을 새 분할에 중첩 적합할 수 있는 1,568차분·1,071원곡군이다. 신규 보류 31차분·30원곡군은 끝에 순위만 1회 개봉했으므로 다음 연구에서 최초 독립 검증이라고 부르면 안 된다. 남아 있는 주요 보호 경계는 옛 적합 제외 808, 기존 fold4, 원곡 계통이 불확실한 집단이다. 이번 후보의 별값 정확도 선발에는 어느 쪽도 쓰지 않았다. 집단의 2020년 공개 척도와 고정 S를 이용한 기술 통계는 별도다. 개발 가능 원곡만 쓴 민감도 검사는 results/peer-bands-development.tsv에 있다.
+
+3. 재현 순서와 체크포인트
+작업 저장소는 /workspace/work/LR2-indicator, 원본 upstream과 S 적용본은 /workspace/work/OpenLR2-base 및 /workspace/work/OpenLR2-S, 비공개 루트는 /workspace/work/openlr2-private이다. 별도의 PC나 다른 클라우드에서는 원하는 비공개 디렉터리로 옮길 수 있다. Python 3.12 환경은 비공개 루트의 python312, 이전 패키지 사양은 v53/workspace/requirements.txt에 있다. R과 Python 공개 결과 및 계산용 C++은 원래 버전을 따라간다. 이번 실행 환경 CPU 쿼터 4코어, 메모리 제한 16 GiB, GPU 없음. 여러 적합 프로세스를 동시에 사용할 때는 OPENBLAS_NUM_THREADS=1로 둔다.
+(1) 저장소 루트에서 python -B -S v53/generalize/verify_u.py, python -B -S v53/tabletransfer/verify.py로 고정된 공개 결과를 검산한다.
+(2) 기존 세 비공개 묶음과 입력 복구는 v53/identifiability/인수인계.TXT 및 v53/workspace/인수인계.TXT를 따른다. 표 연구의 두 비공개 증분은 아래 절차로 같은 비공개 tabletransfer 폴더에 복원한다. 저장소만 가진 경우 원본 표의 시점과 개인 데이터의 가용성이 다를 수 있다. 현재 계정의 인증정보를 묶음에 저장하지 않는다.
+(3) 원본을 다시 수집할 때는 sources.md와 families.md의 두 단계 원곡 분할, native/README.md의 S 추출을 차례로 실행한다. 최종 원곡군은 family-source-v2의 splits.tsv·split-manifest.json이며 tabletransfer 바로 아래 동명 파일과 일치한다. native.tsv SHA-256 0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d, splits.tsv SHA-256 8923b842083cbe1b720606ddff0d006c87eab2faa5e63177c62eea57a465f611. 원본 BMS, 차분별 보조 추정, 선수의 기록·지력·가중치는 공개 저장소 밖에 둔다.
+(4) 등급별 원본·공개 척도 비교는 crosswalk.py 다음 peer_bands.py를 일반 모드와 개발 한정 모드로 각각 실행하고, grade_report.py로 대응 문서를 생성한다. peer_bands.py에 --development-only를 주면 양쪽 모두 학습 가능 원곡만 사용한다. 339쌍에서 실제 S의 여섯 항 교체 분해는 peer_actions.md를 따른다.
+(5) learning.md에서 표 안/표 간 적합과 희소 신규 원곡의 순위 평가를 구분한다. lamp_intervals.md 및 multitask.md는 게이지별 외부 자료 적합, nested_s.md → anchor_transfer.md → anchor_best.md → anchor_strict.md는 같은 원곡을 가린 S와 대조/후보의 순서다. endurance/README.md → endurance/evaluation.md는 실제와 셔플 순서의 54회 독립 적합이다. 분할·입력·소스 지문이 다른 예비 체크포인트를 최종 값으로 사용하지 않는다. native/speed.md와 chordcheck.md에서 실제 채보 가속과 CHORD 실물 반례를 재현한다.
+
+4. 결론과 다음 연구
+① 26개 등급의 창설 환산 범위와 지금의 실물 교집합은 다를 수 있다. sl10의 실제 중복은 ★12·14·15·16이었다. sl9~12는 과거 공개 EASY를 ±0.20 이내로 맞춘 발광 차분과 비교해도 현재 S의 상대 잔차가 낮았다. 학습 가능 원곡만 남긴 재검산 결과는 −1.50/−1.57/−1.96/−1.50별이었다. sl9·11은 기본 TOTAL에서의 회복·구간 부담, sl10은 동작 순서, sl12는 기본 동작과 회복·구간 부담이 큰 원인이었다. 한 등급의 정액 보정은 이 결과로 정당화되지 않는다.
+② 히다마리아는 st11·★★6 동일 차분이며 현 Walkure EASY 26.13/HARD 27.21에 S가 26.22/27.26을 줬다. st11 38개 중 2개에서 S가 EASY 25.5 이하였다. 이 두 차분은 현 Walkure 정답이 없다. st12는 21개 모두 25.5 초과다. 기존 개발에 사용된 히다마리아는 이번 학습에서는 제외했다.
+③ 표 간 순위와 외부 추정값을 실제로 학습하면 약한 대조 모형은 좋아졌고, 현재 S 오차를 직접 학습한 후보는 두 개발 분할 모두 EASY/HARD/격차 MAE를 낮췄다. 그러나 엄격 EASY 적중은 744개 중 205→194 및 200→194로 감소했다. 재분할에서 25~28 EASY는 7→5/21이었고, 공개값 없는 차분의 BEST 통과확률도 악화했다. 기존 S를 유지한다. 별도 보호 808개에서 S/U는 기존 EASY 0.96209/0.98155, HARD 0.83478/0.85576, 격차 0.74294/0.74357이다. 두 평가의 표본과 분모를 섞지 않는다.
+④ 6,420개에서 손별 누적 작업량을 계산해 실제 순서와 셔플을 구분했지만 1,568개 개발 차분의 난도 오차는 줄지 않았다. 한 손에 부담이 이어지는 구간만으로 다시 탐색할 근거는 약하다. 반면 S는 서로 겹치지 않는 화음 전환 1,017/1,151회인 실제 서로 다른 두 차분에 여섯 배치 모두 CHORD 0을 줬다. 후보 두 개 모두 양수를 냈지만 크기가 약 4배 다르다. 다음에 레이더를 선발할 때에는 이 두 차분과 기존 반례를 고정하고, 유사 난도의 일반 화음·재타 화음·비중첩 교대를 포함한 별도 원곡에서 구절별 주축 및 강도 판단을 확보하는 것이 우선이다. EASY는 같은 표 범위의 다른 원곡이면서 실제 회복 기회·후반 손동작이 다른 차분에서 모델 오차의 방향을 점검할 수 있다. HARD는 표 등급에서 대입하지 않고 실제 피해·통과 기록과 독립적으로 검증한다.
+
+5. 비공개 묶음 복원 명령
+저장소 루트에서 실행한다. PRIVATE_BACKUPS는 비공개 묶음이 있는 폴더, RESTORED는 복구할 비공개 tabletransfer 폴더다. 파일 내용이 같은 경우 그대로 두고 기존 파일과 다르면 중단한다.
+python -B -S v53/tabletransfer/private_backup.py restore "$PRIVATE_BACKUPS/openlr2-table-inputs-20261204.tar.gz" "$RESTORED"
+python -B -S v53/tabletransfer/private_backup.py restore "$PRIVATE_BACKUPS/openlr2-table-runs-20261204.tar.gz" "$RESTORED"
+
+최종 가속 회귀에서는 네 표 6,350개 타건을 여섯 배치와 98/100/102%로 재계산했다. 반올림 전 인접 비교 각 축 76,200쌍. JACK 전부 증가, CHORD 증가 76,164·0점 동률 36·하락 0. 원속 표시 12,700개와 미리 고른 16개 원본의 캐시 없는 S 원수치 576개가 각각 일치했다. 예전 8자리 표와 비교한 16,590개 중 한 개는 당시 중간 비용 출력 정밀도로 인해 반올림 경계에서 달랐다. 당시 중간 비용을 넣으면 과거 17,010개 수치가 모두 재현된다. 이번 가속 검산은 제품 S의 JACK·CHORD, 인간 체감 적합은 별도 평가다.
+
+입력 증분 openlr2-table-inputs-20261204.tar.gz 6,423파일·126,212,715바이트 SHA-256 d938fb5336b4332cd783c0a7b1ffde5ece4200a1da788fae259a9bde907c8dc5.
+실행 증분 openlr2-table-runs-20261204.tar.gz 774파일·70,169,615바이트 SHA-256 c38634798955bbb0b6ef070f784a751daf1951a984b43db18141ed72b962f3e4.
+입력 및 실행 묶음을 비어 있던 별도 트리의 같은 tabletransfer 대상에 순서대로 복원했다. 모두 7,197파일의 내장 SHA-256을 검산했고 각 묶음 두 번째 복원 시 추가 파일은 0개였다. 실제 복원한 BMS 6,350개의 MD5와 SHA-256도 재확인했다. 복원본에서 실제 가속 검증을 재개해 새로 계산할 차분이 없고 공개 speed.json과 바이트가 같음을 확인했다. 같은 비공개 루트의 openlr2-table-20261204.sha256로 두 압축파일을 확인할 수 있다.

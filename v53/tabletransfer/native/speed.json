@@ -1,0 +1,224 @@
+{
+  "prior_native_speed_reference": {
+    "path": "v53/balance/results/speed.tsv.gz",
+    "sha256": "2491a861babdb893df616a326bde2d621bfe5dbac4c1b45fe4f98ab26d68822a",
+    "charts": 2765,
+    "values": 16590,
+    "max_absolute_delta": 5.001538738724776e-09,
+    "different_at_reference_decimal8": 1,
+    "reference_decimal8_differences": [
+      {
+        "md5": "6498d6f791748dc89ad54d6a6d5f25db",
+        "axis": "CHORD",
+        "speed_percent": 98,
+        "raw": 1005.7890379350015,
+        "reference": 1005.78903793
+      }
+    ]
+  },
+  "input_sha256_of_sha256sums": "5e6305176385fb1022df87a33bf27e4d02dbfd74362c2bf4ed791406a29cad46",
+  "checkpoint": "b4d3dfe3115f40c1794a71c5e1c583aafee008ea3ba12c61da0d1f1d9a199ef5",
+  "input_charts": 6350,
+  "completed_charts": 6350,
+  "unsupported_or_errors": [],
+  "baseline_display_mismatches": [],
+  "pair_counts_per_axis": 76200,
+  "pre_rounding": {
+    "JACK": {
+      "lower": 0,
+      "equal": 0,
+      "higher": 76200
+    },
+    "CHORD": {
+      "lower": 0,
+      "equal": 36,
+      "higher": 76164
+    }
+  },
+  "by_layout": {
+    "1234567": {
+      "JACK": {
+        "lower": 0,
+        "equal": 0,
+        "higher": 12700
+      },
+      "CHORD": {
+        "lower": 0,
+        "equal": 6,
+        "higher": 12694
+      }
+    },
+    "7654321": {
+      "JACK": {
+        "lower": 0,
+        "equal": 0,
+        "higher": 12700
+      },
+      "CHORD": {
+        "lower": 0,
+        "equal": 6,
+        "higher": 12694
+      }
+    },
+    "1357246": {
+      "JACK": {
+        "lower": 0,
+        "equal": 0,
+        "higher": 12700
+      },
+      "CHORD": {
+        "lower": 0,
+        "equal": 6,
+        "higher": 12694
+      }
+    },
+    "6427531": {
+      "JACK": {
+        "lower": 0,
+        "equal": 0,
+        "higher": 12700
+      },
+      "CHORD": {
+        "lower": 0,
+        "equal": 6,
+        "higher": 12694
+      }
+    },
+    "1324657": {
+      "JACK": {
+        "lower": 0,
+        "equal": 0,
+        "higher": 12700
+      },
+      "CHORD": {
+        "lower": 0,
+        "equal": 6,
+        "higher": 12694
+      }
+    },
+    "7564231": {
+      "JACK": {
+        "lower": 0,
+        "equal": 0,
+        "higher": 12700
+      },
+      "CHORD": {
+        "lower": 0,
+        "equal": 6,
+        "higher": 12694
+      }
+    }
+  },
+  "native_speed_layout_comparison": {
+    "1234567_7654321": {
+      "JACK": {
+        "different_before_rounding": 5644,
+        "largest_absolute_difference": 2.7284841053187847e-12
+      },
+      "CHORD": {
+        "different_before_rounding": 5655,
+        "largest_absolute_difference": 2.8421709430404007e-12
+      }
+    },
+    "1357246_6427531": {
+      "JACK": {
+        "different_before_rounding": 5533,
+        "largest_absolute_difference": 2.3874235921539366e-12
+      },
+      "CHORD": {
+        "different_before_rounding": 5562,
+        "largest_absolute_difference": 2.5011104298755527e-12
+      }
+    },
+    "1324657_7564231": {
+      "JACK": {
+        "different_before_rounding": 5623,
+        "largest_absolute_difference": 2.3874235921539366e-12
+      },
+      "CHORD": {
+        "different_before_rounding": 5632,
+        "largest_absolute_difference": 2.6147972675971687e-12
+      }
+    },
+    "1234567_1357246": {
+      "JACK": {
+        "different_before_rounding": 6350,
+        "largest_absolute_difference": 144.8758627478943
+      },
+      "CHORD": {
+        "different_before_rounding": 6346,
+        "largest_absolute_difference": 67.85689513180705
+      }
+    },
+    "1234567_1324657": {
+      "JACK": {
+        "different_before_rounding": 6347,
+        "largest_absolute_difference": 19.109350091283318
+      },
+      "CHORD": {
+        "different_before_rounding": 6343,
+        "largest_absolute_difference": 13.848945856607827
+      }
+    }
+  },
+  "smallest_positive_increase": {
+    "JACK": 0.8413273527172613,
+    "CHORD": 0.022357355081841723
+  },
+  "counterexamples": [],
+  "same_score_charts": [
+    {
+      "md5": "0de7d86c51008d5130491295dac4a648",
+      "native_disjoint_chord_transitions": 1151,
+      "same_score_pairs": {
+        "JACK": {
+          "at_zero": 0,
+          "above_zero": 0
+        },
+        "CHORD": {
+          "at_zero": 12,
+          "above_zero": 0
+        }
+      }
+    },
+    {
+      "md5": "6a7a298ff1b6c61ffb1bb212a1e6509a",
+      "native_disjoint_chord_transitions": 1017,
+      "same_score_pairs": {
+        "JACK": {
+          "at_zero": 0,
+          "above_zero": 0
+        },
+        "CHORD": {
+          "at_zero": 12,
+          "above_zero": 0
+        }
+      }
+    },
+    {
+      "md5": "fbb939d7ccc229063ef3c081837c726d",
+      "native_disjoint_chord_transitions": 0,
+      "same_score_pairs": {
+        "JACK": {
+          "at_zero": 0,
+          "above_zero": 0
+        },
+        "CHORD": {
+          "at_zero": 12,
+          "above_zero": 0
+        }
+      }
+    }
+  ],
+  "native_direct_charts": 16,
+  "native_direct_layouts": 96,
+  "direct_three_speed_axis_values": 576,
+  "unique_sample_calls": 431958,
+  "reused_microsecond_identical_sample_calls": 818670,
+  "executable_sha256": "65e734bea6a204a95a9f876699b2e56ad6c780f60a523e944083b8fda117e5ec",
+  "speed_cpp_sha256": "106cc4eb9429b4ae4be2264accba475e79823888110052aa2a8bd3019b577382",
+  "native_tsv_sha256": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+  "direct_check_sampling": "lowest 16 SHA256(OpenLR2-raw-speed-direct-v1/ + md5)",
+  "failed_decode": [],
+  "other_calculation_failures": []
+}
