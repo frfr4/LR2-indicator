@@ -50,6 +50,17 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          # WinDef.h가 near를 빈 매크로로 정의한다. S 캐시 식별자를 보존하기 위해 복원된 빌드 사본에만 적용한다.
+          python - <<'PYFIX'
+          from pathlib import Path
+          import hashlib, re
+          header = Path("game/LR2/chart_radar/hands_s.hpp")
+          source = header.read_bytes()
+          assert hashlib.sha256(source).hexdigest() == "e5e628cf4ab739d849c308b9b5b8dd7427223bbee00f9b0394199278a0272c9b"
+          renamed, count = re.subn(rb"\bnear\b", b"adjacentFingerSwap", source)
+          assert count == 2
+          header.write_bytes(renamed)
+          PYFIX
           cp indicator/v53/risk/hand_replay.cpp indicator/v53/fingering/catalog_check.cpp game/
           cat >> game/CMakeLists.txt <<'CMAKE'
 
