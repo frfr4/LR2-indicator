@@ -1,0 +1,2326 @@
+{
+  "cohorts": {
+    "expanded_no_base_development": {
+      "BEST": {
+        "easy_public": {
+          "S": {
+            "brier": 0.08574823694702366,
+            "chart_brier": 0.09734260312758192
+          },
+          "S_direct_bms": {
+            "brier": 0.0857464597267377,
+            "chart_brier": 0.09733445100225512
+          },
+          "candidate": {
+            "brier": 0.08574561190312328,
+            "chart_brier": 0.09734172920168303
+          },
+          "charts": 240,
+          "observed": 0.7964457579740389,
+          "players": 35531,
+          "records": 1530059
+        },
+        "easy_public_near": {
+          "S": {
+            "brier": 0.26410760589018695,
+            "chart_brier": 0.26362387795368314
+          },
+          "S_direct_bms": {
+            "brier": 0.2640936193935156,
+            "chart_brier": 0.2636046447844651
+          },
+          "candidate": {
+            "brier": 0.26409261286733443,
+            "chart_brier": 0.2636123892164456
+          },
+          "charts": 240,
+          "observed": 0.5039460401945489,
+          "players": 27375,
+          "records": 152558
+        },
+        "easy_unrated": {
+          "S": {
+            "brier": 0.10064561456839469,
+            "chart_brier": 0.13061505761135095
+          },
+          "S_direct_bms": {
+            "brier": 0.10064518075333785,
+            "chart_brier": 0.13060162264829575
+          },
+          "candidate": {
+            "brier": 0.10064309920838588,
+            "chart_brier": 0.1306180763004322
+          },
+          "charts": 538,
+          "observed": 0.8166432818562817,
+          "players": 11081,
+          "records": 218803
+        },
+        "hard_public": {
+          "S": {
+            "brier": 0.07735397361688355,
+            "chart_brier": 0.07961785342212596
+          },
+          "S_direct_bms": {
+            "brier": 0.0773528602635333,
+            "chart_brier": 0.07961381388802877
+          },
+          "candidate": {
+            "brier": 0.07734957500915232,
+            "chart_brier": 0.07960972768305527
+          },
+          "charts": 238,
+          "observed": 0.5842481750583569,
+          "players": 35498,
+          "records": 1528953
+        },
+        "hard_public_near": {
+          "S": {
+            "brier": 0.24667846582275355,
+            "chart_brier": 0.24147822619187237
+          },
+          "S_direct_bms": {
+            "brier": 0.24667303718551642,
+            "chart_brier": 0.2414696036055136
+          },
+          "candidate": {
+            "brier": 0.24664026267948178,
+            "chart_brier": 0.24144300242280567
+          },
+          "charts": 238,
+          "observed": 0.48786580208627006,
+          "players": 21556,
+          "records": 177350
+        },
+        "hard_unrated": {
+          "S": {
+            "brier": 0.10715259661658202,
+            "chart_brier": 0.11065376702568139
+          },
+          "S_direct_bms": {
+            "brier": 0.10715579883149515,
+            "chart_brier": 0.11063497784225977
+          },
+          "candidate": {
+            "brier": 0.10716443436127464,
+            "chart_brier": 0.11246230755812972
+          },
+          "charts": 540,
+          "observed": 0.5818281061657077,
+          "players": 11415,
+          "records": 219845
+        }
+      },
+      "gauge": {
+        "EASY": {
+          "15to23": {
+            "S": {
+              "mae": 1.0219672131147541,
+              "median": 0.75,
+              "p90": 1.86,
+              "strict": 11,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 1.0222950819672132,
+              "median": 0.75,
+              "p90": 1.86,
+              "strict": 11,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 1.0211475409836064,
+              "median": 0.76,
+              "p90": 1.86,
+              "strict": 11,
+              "worst": 6.03
+            },
+            "charts": 61,
+            "strict_denominator": 61
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.5010344827586207,
+              "median": 0.4,
+              "p90": 1.056,
+              "strict": 14,
+              "worst": 2.0
+            },
+            "S_direct_bms": {
+              "mae": 0.5010344827586207,
+              "median": 0.4,
+              "p90": 1.056,
+              "strict": 14,
+              "worst": 2.0
+            },
+            "candidate": {
+              "mae": 0.5,
+              "median": 0.39,
+              "p90": 1.0539999999999998,
+              "strict": 14,
+              "worst": 2.0
+            },
+            "charts": 29,
+            "strict_denominator": 29
+          },
+          "24to25": {
+            "S": {
+              "mae": 1.4181818181818182,
+              "median": 1.01,
+              "p90": 2.3,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "S_direct_bms": {
+              "mae": 1.4172727272727272,
+              "median": 1.01,
+              "p90": 2.3,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "candidate": {
+              "mae": 1.4163636363636363,
+              "median": 1.01,
+              "p90": 2.29,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "charts": 11,
+            "strict_denominator": 11
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.56,
+              "median": 0.43,
+              "p90": 1.099,
+              "strict": 1,
+              "worst": 1.33
+            },
+            "S_direct_bms": {
+              "mae": 0.56,
+              "median": 0.43,
+              "p90": 1.099,
+              "strict": 1,
+              "worst": 1.33
+            },
+            "candidate": {
+              "mae": 0.5625,
+              "median": 0.435,
+              "p90": 1.099,
+              "strict": 1,
+              "worst": 1.33
+            },
+            "charts": 4,
+            "strict_denominator": 4
+          },
+          "4to14": {
+            "S": {
+              "mae": 1.0235606060606062,
+              "median": 0.73,
+              "p90": 2.3350000000000004,
+              "strict": 31,
+              "worst": 4.18
+            },
+            "S_direct_bms": {
+              "mae": 1.0228787878787877,
+              "median": 0.73,
+              "p90": 2.3350000000000004,
+              "strict": 31,
+              "worst": 4.18
+            },
+            "candidate": {
+              "mae": 1.0233333333333332,
+              "median": 0.73,
+              "p90": 2.3360000000000003,
+              "strict": 31,
+              "worst": 4.17
+            },
+            "charts": 132,
+            "strict_denominator": 132
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.9615833333333333,
+              "median": 0.65,
+              "p90": 2.1579999999999995,
+              "strict": 60,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 0.96125,
+              "median": 0.65,
+              "p90": 2.1579999999999995,
+              "strict": 60,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 0.9610833333333333,
+              "median": 0.65,
+              "p90": 2.1579999999999995,
+              "strict": 60,
+              "worst": 6.03
+            },
+            "candidate_minus_S": {
+              "better": 27,
+              "families": 181,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.0012009012875536483,
+                0.0001673640167364017
+              ],
+              "ties": 198,
+              "worse": 15
+            },
+            "charts": 240,
+            "strict_denominator": 240
+          },
+          "below1": {
+            "S": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "S_direct_bms": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "candidate": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "charts": 3,
+            "strict_denominator": 3
+          },
+          "below25": {
+            "S": {
+              "mae": 0.9683898305084746,
+              "median": 0.665,
+              "p90": 2.19,
+              "strict": 59,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 0.9680508474576272,
+              "median": 0.665,
+              "p90": 2.19,
+              "strict": 59,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 0.9678389830508475,
+              "median": 0.66,
+              "p90": 2.19,
+              "strict": 59,
+              "worst": 6.03
+            },
+            "charts": 236,
+            "strict_denominator": 236
+          }
+        },
+        "HARD": {
+          "15to23": {
+            "S": {
+              "mae": 0.8459,
+              "median": 0.615,
+              "p90": 1.780000000000001,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8453,
+              "median": 0.615,
+              "p90": 1.780000000000001,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.8456999999999999,
+              "median": 0.615,
+              "p90": 1.780000000000001,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "charts": 100,
+            "strict_denominator": 100
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "S_direct_bms": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "candidate": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "charts": 2,
+            "strict_denominator": 2
+          },
+          "24to25": {
+            "S": {
+              "mae": 3.37,
+              "median": 3.37,
+              "p90": 3.37,
+              "strict": 0,
+              "worst": 3.37
+            },
+            "S_direct_bms": {
+              "mae": 3.37,
+              "median": 3.37,
+              "p90": 3.37,
+              "strict": 0,
+              "worst": 3.37
+            },
+            "candidate": {
+              "mae": 3.37,
+              "median": 3.37,
+              "p90": 3.37,
+              "strict": 0,
+              "worst": 3.37
+            },
+            "charts": 1,
+            "strict_denominator": 1
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.5289655172413793,
+              "median": 0.37,
+              "p90": 1.0179999999999998,
+              "strict": 6,
+              "worst": 2.16
+            },
+            "S_direct_bms": {
+              "mae": 0.5289655172413793,
+              "median": 0.37,
+              "p90": 1.0179999999999998,
+              "strict": 6,
+              "worst": 2.16
+            },
+            "candidate": {
+              "mae": 0.526896551724138,
+              "median": 0.37,
+              "p90": 1.0019999999999998,
+              "strict": 6,
+              "worst": 2.16
+            },
+            "charts": 29,
+            "strict_denominator": 29
+          },
+          "4to14": {
+            "S": {
+              "mae": 0.8503773584905661,
+              "median": 0.64,
+              "p90": 1.715,
+              "strict": 24,
+              "worst": 3.63
+            },
+            "S_direct_bms": {
+              "mae": 0.8503773584905661,
+              "median": 0.64,
+              "p90": 1.715,
+              "strict": 24,
+              "worst": 3.63
+            },
+            "candidate": {
+              "mae": 0.8502830188679245,
+              "median": 0.64,
+              "p90": 1.715,
+              "strict": 24,
+              "worst": 3.64
+            },
+            "charts": 106,
+            "strict_denominator": 106
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.817310924369748,
+              "median": 0.61,
+              "p90": 1.7360000000000002,
+              "strict": 55,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8170588235294117,
+              "median": 0.61,
+              "p90": 1.7360000000000002,
+              "strict": 55,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.8169327731092437,
+              "median": 0.61,
+              "p90": 1.7360000000000002,
+              "strict": 55,
+              "worst": 4.95
+            },
+            "candidate_minus_S": {
+              "better": 12,
+              "families": 181,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.0015476190476190477,
+                0.0007187172995780592
+              ],
+              "ties": 218,
+              "worse": 8
+            },
+            "charts": 238,
+            "strict_denominator": 238
+          },
+          "below1": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "below25": {
+            "S": {
+              "mae": 0.8573205741626795,
+              "median": 0.64,
+              "p90": 1.7760000000000005,
+              "strict": 49,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8570334928229666,
+              "median": 0.64,
+              "p90": 1.7760000000000005,
+              "strict": 49,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.857177033492823,
+              "median": 0.64,
+              "p90": 1.7760000000000005,
+              "strict": 49,
+              "worst": 4.95
+            },
+            "charts": 209,
+            "strict_denominator": 209
+          }
+        },
+        "HARD-EASY": {
+          "15to23": {
+            "S": {
+              "mae": 0.7856000000000001,
+              "median": 0.64,
+              "p90": 1.4520000000000002,
+              "strict": null,
+              "worst": 3.94
+            },
+            "S_direct_bms": {
+              "mae": 0.7863,
+              "median": 0.64,
+              "p90": 1.4520000000000002,
+              "strict": null,
+              "worst": 3.94
+            },
+            "candidate": {
+              "mae": 0.7855,
+              "median": 0.64,
+              "p90": 1.453,
+              "strict": null,
+              "worst": 3.94
+            },
+            "charts": 100,
+            "strict_denominator": 0
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "S_direct_bms": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "candidate": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "charts": 2,
+            "strict_denominator": 0
+          },
+          "24to25": {
+            "S": {
+              "mae": 4.4,
+              "median": 4.4,
+              "p90": 4.4,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 4.4,
+              "median": 4.4,
+              "p90": 4.4,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 4.4,
+              "median": 4.4,
+              "p90": 4.4,
+              "strict": null,
+              "worst": 4.4
+            },
+            "charts": 1,
+            "strict_denominator": 0
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.7258620689655173,
+              "median": 0.37,
+              "p90": 1.742,
+              "strict": null,
+              "worst": 3.05
+            },
+            "S_direct_bms": {
+              "mae": 0.7262068965517241,
+              "median": 0.37,
+              "p90": 1.742,
+              "strict": null,
+              "worst": 3.05
+            },
+            "candidate": {
+              "mae": 0.7210344827586206,
+              "median": 0.38,
+              "p90": 1.734,
+              "strict": null,
+              "worst": 3.05
+            },
+            "charts": 29,
+            "strict_denominator": 0
+          },
+          "4to14": {
+            "S": {
+              "mae": 0.6786792452830188,
+              "median": 0.52,
+              "p90": 1.605,
+              "strict": null,
+              "worst": 2.69
+            },
+            "S_direct_bms": {
+              "mae": 0.6781132075471699,
+              "median": 0.52,
+              "p90": 1.605,
+              "strict": null,
+              "worst": 2.69
+            },
+            "candidate": {
+              "mae": 0.6784905660377359,
+              "median": 0.52,
+              "p90": 1.605,
+              "strict": null,
+              "worst": 2.69
+            },
+            "charts": 106,
+            "strict_denominator": 0
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.7432352941176471,
+              "median": 0.53,
+              "p90": 1.6130000000000002,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 0.7433193277310924,
+              "median": 0.53,
+              "p90": 1.6130000000000002,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 0.7425210084033614,
+              "median": 0.53,
+              "p90": 1.6130000000000002,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate_minus_S": {
+              "better": 27,
+              "families": 181,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.001799602510460251,
+                0.00016365552544414354
+              ],
+              "ties": 191,
+              "worse": 20
+            },
+            "charts": 238,
+            "strict_denominator": 0
+          },
+          "below1": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "below25": {
+            "S": {
+              "mae": 0.7456459330143541,
+              "median": 0.56,
+              "p90": 1.602,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 0.7456937799043062,
+              "median": 0.56,
+              "p90": 1.602,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 0.7455023923444977,
+              "median": 0.56,
+              "p90": 1.602,
+              "strict": null,
+              "worst": 4.4
+            },
+            "charts": 209,
+            "strict_denominator": 0
+          }
+        }
+      },
+      "inversions": {
+        "S": 1,
+        "S_direct_bms": 1,
+        "candidate": 2
+      },
+      "scope": {
+        "charts": 778,
+        "expanded_families": 510,
+        "original_families": 511,
+        "removed": 30
+      },
+      "seven": {
+        "S": {
+          "EASY_mae": 0.9615833333333333,
+          "HARD-EASY_mae": 0.7432352941176471,
+          "HARD_mae": 0.817310924369748,
+          "easy_brier": 0.08574823694702366,
+          "easy_unrated_brier": 0.10064561456839469,
+          "hard_brier": 0.07735397361688355,
+          "hard_unrated_brier": 0.10715259661658202
+        },
+        "S_direct_bms": {
+          "EASY_mae": 0.96125,
+          "HARD-EASY_mae": 0.7433193277310924,
+          "HARD_mae": 0.8170588235294117,
+          "easy_brier": 0.0857464597267377,
+          "easy_unrated_brier": 0.10064518075333785,
+          "hard_brier": 0.0773528602635333,
+          "hard_unrated_brier": 0.10715579883149515
+        },
+        "candidate": {
+          "EASY_mae": 0.9610833333333333,
+          "HARD-EASY_mae": 0.7425210084033614,
+          "HARD_mae": 0.8169327731092437,
+          "easy_brier": 0.08574561190312328,
+          "easy_unrated_brier": 0.10064309920838588,
+          "hard_brier": 0.07734957500915232,
+          "hard_unrated_brier": 0.10716443436127464
+        }
+      },
+      "seven_regressions": [
+        "hard_unrated_brier"
+      ]
+    },
+    "expanded_no_fit": {
+      "BEST": {
+        "easy_public": {
+          "S": {
+            "brier": 0.08621815309312512,
+            "chart_brier": 0.09696624094522373
+          },
+          "S_direct_bms": {
+            "brier": 0.08621646702940222,
+            "chart_brier": 0.09695857233027692
+          },
+          "candidate": {
+            "brier": 0.08621566796851393,
+            "chart_brier": 0.0969657170584202
+          },
+          "charts": 255,
+          "observed": 0.7928098591199837,
+          "players": 35625,
+          "records": 1612152
+        },
+        "easy_public_near": {
+          "S": {
+            "brier": 0.2633404660704117,
+            "chart_brier": 0.26200693813414844
+          },
+          "S_direct_bms": {
+            "brier": 0.2633272706177236,
+            "chart_brier": 0.26198910396783065
+          },
+          "candidate": {
+            "brier": 0.2633286708511582,
+            "chart_brier": 0.2620038266307194
+          },
+          "charts": 255,
+          "observed": 0.5049373244403746,
+          "players": 27611,
+          "records": 161626
+        },
+        "easy_unrated": {
+          "S": {
+            "brier": 0.10160518389794058,
+            "chart_brier": 0.13094532755337362
+          },
+          "S_direct_bms": {
+            "brier": 0.10160475709537994,
+            "chart_brier": 0.13093208943959395
+          },
+          "candidate": {
+            "brier": 0.10160273763161712,
+            "chart_brier": 0.13094834967366897
+          },
+          "charts": 546,
+          "observed": 0.8146431172942202,
+          "players": 11105,
+          "records": 222398
+        },
+        "hard_public": {
+          "S": {
+            "brier": 0.07788486109896699,
+            "chart_brier": 0.07983044723349408
+          },
+          "S_direct_bms": {
+            "brier": 0.0778838037876075,
+            "chart_brier": 0.07982663211795785
+          },
+          "candidate": {
+            "brier": 0.07788000450962952,
+            "chart_brier": 0.07982233945614461
+          },
+          "charts": 252,
+          "observed": 0.5812127250163666,
+          "players": 35582,
+          "records": 1609994
+        },
+        "hard_public_near": {
+          "S": {
+            "brier": 0.24698658865192313,
+            "chart_brier": 0.24150974007165613
+          },
+          "S_direct_bms": {
+            "brier": 0.24698143348419804,
+            "chart_brier": 0.24150159651787284
+          },
+          "candidate": {
+            "brier": 0.24694460049117425,
+            "chart_brier": 0.24147809735420675
+          },
+          "charts": 252,
+          "observed": 0.48841816682551753,
+          "players": 21706,
+          "records": 186758
+        },
+        "hard_unrated": {
+          "S": {
+            "brier": 0.10675906140118067,
+            "chart_brier": 0.11065683920060422
+          },
+          "S_direct_bms": {
+            "brier": 0.1067621974697188,
+            "chart_brier": 0.11063835803658294
+          },
+          "candidate": {
+            "brier": 0.10677065462015574,
+            "chart_brier": 0.1124357315276026
+          },
+          "charts": 549,
+          "observed": 0.5764827469463031,
+          "players": 11733,
+          "records": 224482
+        }
+      },
+      "gauge": {
+        "EASY": {
+          "15to23": {
+            "S": {
+              "mae": 1.0093846153846153,
+              "median": 0.81,
+              "p90": 1.82,
+              "strict": 12,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 1.0096923076923077,
+              "median": 0.81,
+              "p90": 1.82,
+              "strict": 12,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 1.0086153846153847,
+              "median": 0.8,
+              "p90": 1.82,
+              "strict": 12,
+              "worst": 6.03
+            },
+            "charts": 65,
+            "strict_denominator": 65
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.5916129032258065,
+              "median": 0.4,
+              "p90": 1.16,
+              "strict": 14,
+              "worst": 2.79
+            },
+            "S_direct_bms": {
+              "mae": 0.5916129032258065,
+              "median": 0.4,
+              "p90": 1.16,
+              "strict": 14,
+              "worst": 2.79
+            },
+            "candidate": {
+              "mae": 0.5909677419354838,
+              "median": 0.4,
+              "p90": 1.15,
+              "strict": 14,
+              "worst": 2.79
+            },
+            "charts": 31,
+            "strict_denominator": 31
+          },
+          "24to25": {
+            "S": {
+              "mae": 1.4181818181818182,
+              "median": 1.01,
+              "p90": 2.3,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "S_direct_bms": {
+              "mae": 1.4172727272727272,
+              "median": 1.01,
+              "p90": 2.3,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "candidate": {
+              "mae": 1.4163636363636363,
+              "median": 1.01,
+              "p90": 2.29,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "charts": 11,
+            "strict_denominator": 11
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.7671428571428571,
+              "median": 0.56,
+              "p90": 1.5700000000000003,
+              "strict": 1,
+              "worst": 1.93
+            },
+            "S_direct_bms": {
+              "mae": 0.7685714285714286,
+              "median": 0.56,
+              "p90": 1.5740000000000003,
+              "strict": 1,
+              "worst": 1.94
+            },
+            "candidate": {
+              "mae": 0.7714285714285714,
+              "median": 0.56,
+              "p90": 1.5700000000000003,
+              "strict": 1,
+              "worst": 1.93
+            },
+            "charts": 7,
+            "strict_denominator": 7
+          },
+          "4to14": {
+            "S": {
+              "mae": 1.01,
+              "median": 0.725,
+              "p90": 2.355,
+              "strict": 34,
+              "worst": 4.18
+            },
+            "S_direct_bms": {
+              "mae": 1.0093478260869566,
+              "median": 0.725,
+              "p90": 2.355,
+              "strict": 34,
+              "worst": 4.18
+            },
+            "candidate": {
+              "mae": 1.0096376811594203,
+              "median": 0.725,
+              "p90": 2.355,
+              "strict": 34,
+              "worst": 4.17
+            },
+            "charts": 138,
+            "strict_denominator": 138
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.9618039215686275,
+              "median": 0.67,
+              "p90": 2.1979999999999995,
+              "strict": 64,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 0.961529411764706,
+              "median": 0.67,
+              "p90": 2.1979999999999995,
+              "strict": 64,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 0.9613725490196079,
+              "median": 0.67,
+              "p90": 2.1979999999999995,
+              "strict": 64,
+              "worst": 6.03
+            },
+            "candidate_minus_S": {
+              "better": 29,
+              "families": 190,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.0010822635135135136,
+                0.00024896265560165974
+              ],
+              "ties": 209,
+              "worse": 17
+            },
+            "charts": 255,
+            "strict_denominator": 255
+          },
+          "below1": {
+            "S": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "S_direct_bms": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "candidate": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "charts": 3,
+            "strict_denominator": 3
+          },
+          "below25": {
+            "S": {
+              "mae": 0.9672983870967742,
+              "median": 0.68,
+              "p90": 2.236,
+              "strict": 63,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 0.966975806451613,
+              "median": 0.68,
+              "p90": 2.236,
+              "strict": 63,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 0.9667338709677419,
+              "median": 0.68,
+              "p90": 2.236,
+              "strict": 63,
+              "worst": 6.03
+            },
+            "charts": 248,
+            "strict_denominator": 248
+          }
+        },
+        "HARD": {
+          "15to23": {
+            "S": {
+              "mae": 0.8648571428571428,
+              "median": 0.67,
+              "p90": 1.830000000000001,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8642857142857143,
+              "median": 0.67,
+              "p90": 1.830000000000001,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.8646666666666667,
+              "median": 0.66,
+              "p90": 1.830000000000001,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "charts": 105,
+            "strict_denominator": 105
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "S_direct_bms": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "candidate": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "charts": 2,
+            "strict_denominator": 2
+          },
+          "24to25": {
+            "S": {
+              "mae": 1.38,
+              "median": 0.75,
+              "p90": 2.846,
+              "strict": 1,
+              "worst": 3.37
+            },
+            "S_direct_bms": {
+              "mae": 1.38,
+              "median": 0.75,
+              "p90": 2.846,
+              "strict": 1,
+              "worst": 3.37
+            },
+            "candidate": {
+              "mae": 1.3766666666666665,
+              "median": 0.74,
+              "p90": 2.8440000000000003,
+              "strict": 1,
+              "worst": 3.37
+            },
+            "charts": 3,
+            "strict_denominator": 3
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.52,
+              "median": 0.37,
+              "p90": 0.98,
+              "strict": 7,
+              "worst": 2.16
+            },
+            "S_direct_bms": {
+              "mae": 0.52,
+              "median": 0.37,
+              "p90": 0.98,
+              "strict": 7,
+              "worst": 2.16
+            },
+            "candidate": {
+              "mae": 0.5183870967741935,
+              "median": 0.37,
+              "p90": 0.96,
+              "strict": 7,
+              "worst": 2.16
+            },
+            "charts": 31,
+            "strict_denominator": 31
+          },
+          "4to14": {
+            "S": {
+              "mae": 0.8869369369369369,
+              "median": 0.65,
+              "p90": 1.8,
+              "strict": 24,
+              "worst": 4.0
+            },
+            "S_direct_bms": {
+              "mae": 0.8869369369369369,
+              "median": 0.65,
+              "p90": 1.8,
+              "strict": 24,
+              "worst": 4.0
+            },
+            "candidate": {
+              "mae": 0.8868468468468468,
+              "median": 0.65,
+              "p90": 1.8,
+              "strict": 24,
+              "worst": 4.0
+            },
+            "charts": 111,
+            "strict_denominator": 111
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.8357142857142857,
+              "median": 0.63,
+              "p90": 1.768,
+              "strict": 57,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8354761904761905,
+              "median": 0.63,
+              "p90": 1.768,
+              "strict": 57,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.8353571428571429,
+              "median": 0.635,
+              "p90": 1.768,
+              "strict": 57,
+              "worst": 4.95
+            },
+            "candidate_minus_S": {
+              "better": 13,
+              "families": 190,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.0014694794584500467,
+                0.0007408157526750975
+              ],
+              "ties": 230,
+              "worse": 9
+            },
+            "charts": 252,
+            "strict_denominator": 252
+          },
+          "below1": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "below25": {
+            "S": {
+              "mae": 0.88,
+              "median": 0.67,
+              "p90": 1.84,
+              "strict": 50,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8797285067873303,
+              "median": 0.67,
+              "p90": 1.84,
+              "strict": 50,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.8798190045248869,
+              "median": 0.66,
+              "p90": 1.84,
+              "strict": 50,
+              "worst": 4.95
+            },
+            "charts": 221,
+            "strict_denominator": 221
+          }
+        },
+        "HARD-EASY": {
+          "15to23": {
+            "S": {
+              "mae": 0.7872380952380952,
+              "median": 0.66,
+              "p90": 1.4620000000000002,
+              "strict": null,
+              "worst": 3.94
+            },
+            "S_direct_bms": {
+              "mae": 0.7879047619047619,
+              "median": 0.66,
+              "p90": 1.4620000000000002,
+              "strict": null,
+              "worst": 3.94
+            },
+            "candidate": {
+              "mae": 0.7872380952380952,
+              "median": 0.66,
+              "p90": 1.4680000000000002,
+              "strict": null,
+              "worst": 3.94
+            },
+            "charts": 105,
+            "strict_denominator": 0
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "S_direct_bms": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "candidate": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "charts": 2,
+            "strict_denominator": 0
+          },
+          "24to25": {
+            "S": {
+              "mae": 1.9833333333333334,
+              "median": 0.84,
+              "p90": 3.688,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 1.9833333333333334,
+              "median": 0.84,
+              "p90": 3.688,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 1.9866666666666666,
+              "median": 0.84,
+              "p90": 3.688,
+              "strict": null,
+              "worst": 4.4
+            },
+            "charts": 3,
+            "strict_denominator": 0
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.7022580645161289,
+              "median": 0.37,
+              "p90": 1.74,
+              "strict": null,
+              "worst": 3.05
+            },
+            "S_direct_bms": {
+              "mae": 0.7025806451612904,
+              "median": 0.37,
+              "p90": 1.74,
+              "strict": null,
+              "worst": 3.05
+            },
+            "candidate": {
+              "mae": 0.6980645161290323,
+              "median": 0.38,
+              "p90": 1.73,
+              "strict": null,
+              "worst": 3.05
+            },
+            "charts": 31,
+            "strict_denominator": 0
+          },
+          "4to14": {
+            "S": {
+              "mae": 0.6810810810810811,
+              "median": 0.53,
+              "p90": 1.61,
+              "strict": null,
+              "worst": 2.69
+            },
+            "S_direct_bms": {
+              "mae": 0.6805405405405405,
+              "median": 0.53,
+              "p90": 1.61,
+              "strict": null,
+              "worst": 2.69
+            },
+            "candidate": {
+              "mae": 0.6809009009009008,
+              "median": 0.53,
+              "p90": 1.61,
+              "strict": null,
+              "worst": 2.69
+            },
+            "charts": 111,
+            "strict_denominator": 0
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.7417460317460318,
+              "median": 0.55,
+              "p90": 1.619,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 0.7418253968253968,
+              "median": 0.55,
+              "p90": 1.619,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 0.7411904761904762,
+              "median": 0.55,
+              "p90": 1.619,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate_minus_S": {
+              "better": 29,
+              "families": 190,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.0016069559996569171,
+                0.0002756490738587927
+              ],
+              "ties": 199,
+              "worse": 24
+            },
+            "charts": 252,
+            "strict_denominator": 0
+          },
+          "below1": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "below25": {
+            "S": {
+              "mae": 0.7472850678733032,
+              "median": 0.56,
+              "p90": 1.61,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 0.7473303167420815,
+              "median": 0.56,
+              "p90": 1.61,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 0.7472398190045249,
+              "median": 0.56,
+              "p90": 1.61,
+              "strict": null,
+              "worst": 4.4
+            },
+            "charts": 221,
+            "strict_denominator": 0
+          }
+        }
+      },
+      "inversions": {
+        "S": 1,
+        "S_direct_bms": 1,
+        "candidate": 2
+      },
+      "scope": {
+        "charts": 801,
+        "expanded_families": 524,
+        "original_families": 527,
+        "removed": 7
+      },
+      "seven": {
+        "S": {
+          "EASY_mae": 0.9618039215686275,
+          "HARD-EASY_mae": 0.7417460317460318,
+          "HARD_mae": 0.8357142857142857,
+          "easy_brier": 0.08621815309312512,
+          "easy_unrated_brier": 0.10160518389794058,
+          "hard_brier": 0.07788486109896699,
+          "hard_unrated_brier": 0.10675906140118067
+        },
+        "S_direct_bms": {
+          "EASY_mae": 0.961529411764706,
+          "HARD-EASY_mae": 0.7418253968253968,
+          "HARD_mae": 0.8354761904761905,
+          "easy_brier": 0.08621646702940222,
+          "easy_unrated_brier": 0.10160475709537994,
+          "hard_brier": 0.0778838037876075,
+          "hard_unrated_brier": 0.1067621974697188
+        },
+        "candidate": {
+          "EASY_mae": 0.9613725490196079,
+          "HARD-EASY_mae": 0.7411904761904762,
+          "HARD_mae": 0.8353571428571429,
+          "easy_brier": 0.08621566796851393,
+          "easy_unrated_brier": 0.10160273763161712,
+          "hard_brier": 0.07788000450962952,
+          "hard_unrated_brier": 0.10677065462015574
+        }
+      },
+      "seven_regressions": [
+        "hard_unrated_brier"
+      ]
+    },
+    "original808": {
+      "BEST": {
+        "easy_public": {
+          "S": {
+            "brier": 0.08632076434149363,
+            "chart_brier": 0.09696160359738075
+          },
+          "S_direct_bms": {
+            "brier": 0.08631910292257594,
+            "chart_brier": 0.09695402415237517
+          },
+          "candidate": {
+            "brier": 0.08631778499616602,
+            "chart_brier": 0.09696005662879331
+          },
+          "charts": 258,
+          "observed": 0.7913152647876064,
+          "players": 35658,
+          "records": 1636066
+        },
+        "easy_public_near": {
+          "S": {
+            "brier": 0.26335181022956566,
+            "chart_brier": 0.26194146303076
+          },
+          "S_direct_bms": {
+            "brier": 0.26333888350707907,
+            "chart_brier": 0.26192383623846915
+          },
+          "candidate": {
+            "brier": 0.2633369916174137,
+            "chart_brier": 0.26193604800656817
+          },
+          "charts": 258,
+          "observed": 0.504867079630999,
+          "players": 27695,
+          "records": 164986
+        },
+        "easy_unrated": {
+          "S": {
+            "brier": 0.10175683491521259,
+            "chart_brier": 0.13092319456262913
+          },
+          "S_direct_bms": {
+            "brier": 0.10175641020566385,
+            "chart_brier": 0.1309100527260406
+          },
+          "candidate": {
+            "brier": 0.1017545265752237,
+            "chart_brier": 0.1309263322630092
+          },
+          "charts": 550,
+          "observed": 0.8144155995239246,
+          "players": 11171,
+          "records": 223494
+        },
+        "hard_public": {
+          "S": {
+            "brier": 0.07792973285090138,
+            "chart_brier": 0.0800220007480365
+          },
+          "S_direct_bms": {
+            "brier": 0.07792869101443023,
+            "chart_brier": 0.08001823051621244
+          },
+          "candidate": {
+            "brier": 0.07792237570900958,
+            "chart_brier": 0.08000894776308871
+          },
+          "charts": 255,
+          "observed": 0.5807597490189166,
+          "players": 35616,
+          "records": 1633908
+        },
+        "hard_public_near": {
+          "S": {
+            "brier": 0.2479693917791994,
+            "chart_brier": 0.2424036437656288
+          },
+          "S_direct_bms": {
+            "brier": 0.24796430959584848,
+            "chart_brier": 0.24239559601836064
+          },
+          "candidate": {
+            "brier": 0.24791084750050707,
+            "chart_brier": 0.24235748874869287
+          },
+          "charts": 255,
+          "observed": 0.48874577702702704,
+          "players": 21754,
+          "records": 189440
+        },
+        "hard_unrated": {
+          "S": {
+            "brier": 0.10691912544379077,
+            "chart_brier": 0.11083623090814498
+          },
+          "S_direct_bms": {
+            "brier": 0.10692224627533274,
+            "chart_brier": 0.11081788342342949
+          },
+          "candidate": {
+            "brier": 0.10693096919684462,
+            "chart_brier": 0.1126025925100751
+          },
+          "charts": 553,
+          "observed": 0.5766032148525122,
+          "players": 11795,
+          "records": 225578
+        }
+      },
+      "gauge": {
+        "EASY": {
+          "15to23": {
+            "S": {
+              "mae": 0.9971212121212122,
+              "median": 0.78,
+              "p90": 1.81,
+              "strict": 13,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 0.9974242424242425,
+              "median": 0.78,
+              "p90": 1.81,
+              "strict": 13,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 0.9962121212121212,
+              "median": 0.78,
+              "p90": 1.81,
+              "strict": 13,
+              "worst": 6.03
+            },
+            "charts": 66,
+            "strict_denominator": 66
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.5916129032258065,
+              "median": 0.4,
+              "p90": 1.16,
+              "strict": 14,
+              "worst": 2.79
+            },
+            "S_direct_bms": {
+              "mae": 0.5916129032258065,
+              "median": 0.4,
+              "p90": 1.16,
+              "strict": 14,
+              "worst": 2.79
+            },
+            "candidate": {
+              "mae": 0.5909677419354838,
+              "median": 0.4,
+              "p90": 1.15,
+              "strict": 14,
+              "worst": 2.79
+            },
+            "charts": 31,
+            "strict_denominator": 31
+          },
+          "24to25": {
+            "S": {
+              "mae": 1.4181818181818182,
+              "median": 1.01,
+              "p90": 2.3,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "S_direct_bms": {
+              "mae": 1.4172727272727272,
+              "median": 1.01,
+              "p90": 2.3,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "candidate": {
+              "mae": 1.4163636363636363,
+              "median": 1.01,
+              "p90": 2.29,
+              "strict": 2,
+              "worst": 4.18
+            },
+            "charts": 11,
+            "strict_denominator": 11
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.7671428571428571,
+              "median": 0.56,
+              "p90": 1.5700000000000003,
+              "strict": 1,
+              "worst": 1.93
+            },
+            "S_direct_bms": {
+              "mae": 0.7685714285714286,
+              "median": 0.56,
+              "p90": 1.5740000000000003,
+              "strict": 1,
+              "worst": 1.94
+            },
+            "candidate": {
+              "mae": 0.7714285714285714,
+              "median": 0.56,
+              "p90": 1.5700000000000003,
+              "strict": 1,
+              "worst": 1.93
+            },
+            "charts": 7,
+            "strict_denominator": 7
+          },
+          "4to14": {
+            "S": {
+              "mae": 1.0152857142857143,
+              "median": 0.725,
+              "p90": 2.391,
+              "strict": 35,
+              "worst": 4.18
+            },
+            "S_direct_bms": {
+              "mae": 1.0146428571428572,
+              "median": 0.725,
+              "p90": 2.391,
+              "strict": 35,
+              "worst": 4.18
+            },
+            "candidate": {
+              "mae": 1.0149285714285714,
+              "median": 0.725,
+              "p90": 2.391,
+              "strict": 35,
+              "worst": 4.17
+            },
+            "charts": 140,
+            "strict_denominator": 140
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.9620930232558139,
+              "median": 0.665,
+              "p90": 2.236,
+              "strict": 66,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 0.9618217054263566,
+              "median": 0.665,
+              "p90": 2.236,
+              "strict": 66,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 0.9616279069767443,
+              "median": 0.66,
+              "p90": 2.236,
+              "strict": 66,
+              "worst": 6.03
+            },
+            "candidate_minus_S": {
+              "better": 30,
+              "families": 192,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.001106719367588933,
+                0.0001845018450184502
+              ],
+              "ties": 211,
+              "worse": 17
+            },
+            "charts": 258,
+            "strict_denominator": 258
+          },
+          "below1": {
+            "S": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "S_direct_bms": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "candidate": {
+              "mae": 0.32,
+              "median": 0.31,
+              "p90": 0.558,
+              "strict": 1,
+              "worst": 0.62
+            },
+            "charts": 3,
+            "strict_denominator": 3
+          },
+          "below25": {
+            "S": {
+              "mae": 0.9675298804780877,
+              "median": 0.67,
+              "p90": 2.25,
+              "strict": 65,
+              "worst": 6.03
+            },
+            "S_direct_bms": {
+              "mae": 0.967211155378486,
+              "median": 0.67,
+              "p90": 2.25,
+              "strict": 65,
+              "worst": 6.03
+            },
+            "candidate": {
+              "mae": 0.9669322709163346,
+              "median": 0.67,
+              "p90": 2.25,
+              "strict": 65,
+              "worst": 6.03
+            },
+            "charts": 251,
+            "strict_denominator": 251
+          }
+        },
+        "HARD": {
+          "15to23": {
+            "S": {
+              "mae": 0.8672641509433963,
+              "median": 0.675,
+              "p90": 1.82,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8666981132075472,
+              "median": 0.675,
+              "p90": 1.82,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.8669811320754717,
+              "median": 0.665,
+              "p90": 1.82,
+              "strict": 24,
+              "worst": 4.95
+            },
+            "charts": 106,
+            "strict_denominator": 106
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "S_direct_bms": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "candidate": {
+              "mae": 0.54,
+              "median": 0.54,
+              "p90": 0.78,
+              "strict": 1,
+              "worst": 0.84
+            },
+            "charts": 2,
+            "strict_denominator": 2
+          },
+          "24to25": {
+            "S": {
+              "mae": 1.38,
+              "median": 0.75,
+              "p90": 2.846,
+              "strict": 1,
+              "worst": 3.37
+            },
+            "S_direct_bms": {
+              "mae": 1.38,
+              "median": 0.75,
+              "p90": 2.846,
+              "strict": 1,
+              "worst": 3.37
+            },
+            "candidate": {
+              "mae": 1.3766666666666665,
+              "median": 0.74,
+              "p90": 2.8440000000000003,
+              "strict": 1,
+              "worst": 3.37
+            },
+            "charts": 3,
+            "strict_denominator": 3
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.52,
+              "median": 0.37,
+              "p90": 0.98,
+              "strict": 7,
+              "worst": 2.16
+            },
+            "S_direct_bms": {
+              "mae": 0.52,
+              "median": 0.37,
+              "p90": 0.98,
+              "strict": 7,
+              "worst": 2.16
+            },
+            "candidate": {
+              "mae": 0.5183870967741935,
+              "median": 0.37,
+              "p90": 0.96,
+              "strict": 7,
+              "worst": 2.16
+            },
+            "charts": 31,
+            "strict_denominator": 31
+          },
+          "4to14": {
+            "S": {
+              "mae": 0.8814159292035398,
+              "median": 0.65,
+              "p90": 1.79,
+              "strict": 25,
+              "worst": 4.0
+            },
+            "S_direct_bms": {
+              "mae": 0.8814159292035398,
+              "median": 0.65,
+              "p90": 1.79,
+              "strict": 25,
+              "worst": 4.0
+            },
+            "candidate": {
+              "mae": 0.8813274336283186,
+              "median": 0.65,
+              "p90": 1.79,
+              "strict": 25,
+              "worst": 4.0
+            },
+            "charts": 113,
+            "strict_denominator": 113
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.8347843137254902,
+              "median": 0.63,
+              "p90": 1.7619999999999998,
+              "strict": 58,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.8345490196078431,
+              "median": 0.63,
+              "p90": 1.7619999999999998,
+              "strict": 58,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.834392156862745,
+              "median": 0.64,
+              "p90": 1.7619999999999998,
+              "strict": 58,
+              "worst": 4.95
+            },
+            "candidate_minus_S": {
+              "better": 14,
+              "families": 192,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.0015019075127770782,
+                0.0006719367588932806
+              ],
+              "ties": 232,
+              "worse": 9
+            },
+            "charts": 255,
+            "strict_denominator": 255
+          },
+          "below1": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "below25": {
+            "S": {
+              "mae": 0.8783482142857143,
+              "median": 0.67,
+              "p90": 1.8280000000000007,
+              "strict": 51,
+              "worst": 4.95
+            },
+            "S_direct_bms": {
+              "mae": 0.878080357142857,
+              "median": 0.67,
+              "p90": 1.8280000000000007,
+              "strict": 51,
+              "worst": 4.95
+            },
+            "candidate": {
+              "mae": 0.878125,
+              "median": 0.665,
+              "p90": 1.8280000000000007,
+              "strict": 51,
+              "worst": 4.95
+            },
+            "charts": 224,
+            "strict_denominator": 224
+          }
+        },
+        "HARD-EASY": {
+          "15to23": {
+            "S": {
+              "mae": 0.7884905660377359,
+              "median": 0.665,
+              "p90": 1.46,
+              "strict": null,
+              "worst": 3.94
+            },
+            "S_direct_bms": {
+              "mae": 0.7891509433962264,
+              "median": 0.665,
+              "p90": 1.46,
+              "strict": null,
+              "worst": 3.94
+            },
+            "candidate": {
+              "mae": 0.7884905660377359,
+              "median": 0.66,
+              "p90": 1.465,
+              "strict": null,
+              "worst": 3.94
+            },
+            "charts": 106,
+            "strict_denominator": 0
+          },
+          "1to3": {
+            "S": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "S_direct_bms": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "candidate": {
+              "mae": 0.47,
+              "median": 0.47,
+              "p90": 0.79,
+              "strict": null,
+              "worst": 0.87
+            },
+            "charts": 2,
+            "strict_denominator": 0
+          },
+          "24to25": {
+            "S": {
+              "mae": 1.9833333333333334,
+              "median": 0.84,
+              "p90": 3.688,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 1.9833333333333334,
+              "median": 0.84,
+              "p90": 3.688,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 1.9866666666666666,
+              "median": 0.84,
+              "p90": 3.688,
+              "strict": null,
+              "worst": 4.4
+            },
+            "charts": 3,
+            "strict_denominator": 0
+          },
+          "25to28": {
+            "S": {
+              "mae": 0.7022580645161289,
+              "median": 0.37,
+              "p90": 1.74,
+              "strict": null,
+              "worst": 3.05
+            },
+            "S_direct_bms": {
+              "mae": 0.7025806451612904,
+              "median": 0.37,
+              "p90": 1.74,
+              "strict": null,
+              "worst": 3.05
+            },
+            "candidate": {
+              "mae": 0.6980645161290323,
+              "median": 0.38,
+              "p90": 1.73,
+              "strict": null,
+              "worst": 3.05
+            },
+            "charts": 31,
+            "strict_denominator": 0
+          },
+          "4to14": {
+            "S": {
+              "mae": 0.6832743362831859,
+              "median": 0.53,
+              "p90": 1.608,
+              "strict": null,
+              "worst": 2.69
+            },
+            "S_direct_bms": {
+              "mae": 0.6827433628318584,
+              "median": 0.53,
+              "p90": 1.608,
+              "strict": null,
+              "worst": 2.69
+            },
+            "candidate": {
+              "mae": 0.6830973451327433,
+              "median": 0.53,
+              "p90": 1.608,
+              "strict": null,
+              "worst": 2.69
+            },
+            "charts": 113,
+            "strict_denominator": 0
+          },
+          "above28": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "all": {
+            "S": {
+              "mae": 0.7429411764705882,
+              "median": 0.55,
+              "p90": 1.6159999999999999,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 0.7430196078431373,
+              "median": 0.55,
+              "p90": 1.6159999999999999,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 0.7423921568627451,
+              "median": 0.55,
+              "p90": 1.6159999999999999,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate_minus_S": {
+              "better": 29,
+              "families": 192,
+              "family_bootstrap_chart_mean_ci95": [
+                -0.001607169855894165,
+                0.00027783726753066805
+              ],
+              "ties": 202,
+              "worse": 24
+            },
+            "charts": 255,
+            "strict_denominator": 0
+          },
+          "below1": {
+            "charts": 0,
+            "strict_denominator": 0
+          },
+          "below25": {
+            "S": {
+              "mae": 0.7485714285714287,
+              "median": 0.56,
+              "p90": 1.6070000000000002,
+              "strict": null,
+              "worst": 4.4
+            },
+            "S_direct_bms": {
+              "mae": 0.7486160714285713,
+              "median": 0.56,
+              "p90": 1.6070000000000002,
+              "strict": null,
+              "worst": 4.4
+            },
+            "candidate": {
+              "mae": 0.7485267857142857,
+              "median": 0.56,
+              "p90": 1.6070000000000002,
+              "strict": null,
+              "worst": 4.4
+            },
+            "charts": 224,
+            "strict_denominator": 0
+          }
+        }
+      },
+      "inversions": {
+        "S": 1,
+        "S_direct_bms": 1,
+        "candidate": 2
+      },
+      "scope": {
+        "charts": 808,
+        "expanded_families": 528,
+        "original_families": 531,
+        "removed": 0
+      },
+      "seven": {
+        "S": {
+          "EASY_mae": 0.9620930232558139,
+          "HARD-EASY_mae": 0.7429411764705882,
+          "HARD_mae": 0.8347843137254902,
+          "easy_brier": 0.08632076434149363,
+          "easy_unrated_brier": 0.10175683491521259,
+          "hard_brier": 0.07792973285090138,
+          "hard_unrated_brier": 0.10691912544379077
+        },
+        "S_direct_bms": {
+          "EASY_mae": 0.9618217054263566,
+          "HARD-EASY_mae": 0.7430196078431373,
+          "HARD_mae": 0.8345490196078431,
+          "easy_brier": 0.08631910292257594,
+          "easy_unrated_brier": 0.10175641020566385,
+          "hard_brier": 0.07792869101443023,
+          "hard_unrated_brier": 0.10692224627533274
+        },
+        "candidate": {
+          "EASY_mae": 0.9616279069767443,
+          "HARD-EASY_mae": 0.7423921568627451,
+          "HARD_mae": 0.834392156862745,
+          "easy_brier": 0.08631778499616602,
+          "easy_unrated_brier": 0.1017545265752237,
+          "hard_brier": 0.07792237570900958,
+          "hard_unrated_brier": 0.10693096919684462
+        }
+      },
+      "seven_regressions": [
+        "hard_unrated_brier"
+      ]
+    }
+  },
+  "direct_bms_vs_replay": {
+    "absolute_max": [
+      0.5047298166497356,
+      0.908096981230555
+    ],
+    "any_at_least_001": 132,
+    "cents_changed": [
+      134,
+      144
+    ],
+    "charts": 2835
+  },
+  "evaluation_models": [
+    "S",
+    "candidate",
+    "S_direct_bms"
+  ],
+  "fitting_updates_in_evaluation": 0,
+  "model_status": "research_only",
+  "receipt": {
+    "fingerqueue-20261204/fit_md5.tsv": "4725a80c96c5aedfe9ef5fed9d03f2f73175c9d85222675580b6dcddb2629048",
+    "fingerqueue-20261204/frozen.json": "27803649c24fbd9b38cacf2b147f4eb45b82db205a34c8d8367a57565a47ac2f",
+    "fingerqueue-20261204/predictions.tsv": "198c913c1caf207684c79ed51761fe87c68aa2e8bd43b30321bb63834f2cd619",
+    "radarlearn-20261204/data/external/old-crosswalk.tsv": "b47a5036b018c9aa107a84ca3f231e1fbcf7ee7d38c3135f576aa5ed5907e1e0",
+    "repro/run/native_s.tsv": "4f3cff8add32a50d9c76135287bd6e7ca5fb0bed002825ed74e001e224117418",
+    "repro/run/observations.zip": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+    "repro/run/s_aux_-1.npz": "e5b40f3c0e4a2da0ab6611a87dc09eb0a3ca98994bd6313604a0ac3e459c61b3",
+    "repro/run/s_inputs.npz": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716",
+    "repro/run/s_skill_easy.npz": "ea7efe8087245743eb4d0915d6b13885e819ea312ec4172ef46ba9b36a312ae6",
+    "repro/run/s_skill_hard.npz": "f9fcf674def47cffdb672e8e3c60e4dbcd0d802e3b9aa0a43251bc0b0278e576",
+    "tabletransfer/native.tsv": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+    "tabletransfer/splits.tsv": "8923b842083cbe1b720606ddff0d006c87eab2faa5e63177c62eea57a465f611"
+  }
+}
