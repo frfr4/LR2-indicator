@@ -1,0 +1,9 @@
+sample	model	n	mean	median	sd	min	max	inversions
+outside	Q	255	4.17165	3.95	2.17235	-0.69	17.25	1
+outside	R	255	4.17976	3.91	2.02506	0.03	18.89	0
+outside	reference	255	4.19961	3.93	2.38343	0.38	23.8	0
+with_onsets	Q	2835	3.36373	2.93	1.85654	-0.69	17.25	5
+with_onsets	R	2835	3.32436	3.11	1.72395	-0.56	18.89	5
+with_onsets	reference	1236	3.85683	3.61	2.04736	0.0	23.8	0
+without_onsets	Q	3402	3.5695	3.4	1.62654	0.01	11.93	0
+without_onsets	R	3402	3.54109	3.48	1.39874	0.08	11.63	0

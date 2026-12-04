@@ -1,0 +1,17 @@
+device	center_hand	scratch_hand	lamp	charts	Q_spearman	R_spearman
+keyboard	0	0	easy	325	0.9554	0.95717
+keyboard	0	0	hard	325	0.95919	0.96234
+keyboard	0	1	easy	325	0.95512	0.95745
+keyboard	0	1	hard	325	0.95551	0.95844
+keyboard	1	0	easy	325	0.95629	0.95831
+keyboard	1	0	hard	325	0.96095	0.96281
+keyboard	1	1	easy	325	0.95637	0.95793
+keyboard	1	1	hard	325	0.96117	0.96362
+platter	0	0	easy	325	0.94773	0.94738
+platter	0	0	hard	325	0.95167	0.95397
+platter	0	1	easy	325	0.9557	0.95703
+platter	0	1	hard	325	0.95948	0.96237
+platter	1	0	easy	325	0.95491	0.95634
+platter	1	0	hard	325	0.96301	0.96503
+platter	1	1	easy	325	0.94922	0.9483
+platter	1	1	hard	325	0.95573	0.95871

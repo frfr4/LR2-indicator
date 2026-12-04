@@ -1,0 +1,11 @@
+lamp	population	sample	n	Q_agree	R_agree	Q_tie	R_tie
+hard	1000_players_each	all	5	5	5	0	0
+hard	1000_players_each	both_timed	5	5	5	0	0
+hard	100_players_each	all	8	8	8	0	0
+hard	100_players_each	both_timed	7	7	7	0	0
+easy	1000_players_each	all	95	79	82	0	0
+easy	1000_players_each	both_timed	59	49	52	0	0
+easy	1000_players_each	both_outside	4	3	3	0	0
+easy	100_players_each	all	182	153	151	0	1
+easy	100_players_each	both_timed	65	59	61	0	0
+easy	100_players_each	both_outside	6	6	6	0	0
