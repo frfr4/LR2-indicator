@@ -1,0 +1,3 @@
+집단	easy_n	easy_mae	easy_median	easy_p90	easy_rmse	easy_strict	hard_n	hard_mae	hard_median	hard_p90	hard_rmse	hard_strict	gap_n	gap_mae	gap_median	gap_p90	gap_rmse
+개발_원곡군_5분할	991	0.92956	0.64	2.01	1.35345	265	981	0.80458	0.59	1.76	1.15034	282	981	0.7681	0.58	1.61	1.09269
+반복사용_적합제외	258	0.96209	0.665	2.236	1.33737	66	255	0.83478	0.63	1.762	1.14974	58	255	0.74294	0.55	1.616	1.01877

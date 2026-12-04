@@ -1,0 +1,11 @@
+{
+  "development_passed": false,
+  "id": "easy_cost",
+  "tracks": {
+    "easy_cost": {
+      "manifest_sha256": "da159250d8852be96644f3361200471186350a5ff98bd3fb58210dfee9c7bec3",
+      "predictions_sha256": "3951c772299245e1201f0e0d81545762f8f2152512e6751baf99555eb6bb364c",
+      "status": "diagnostic"
+    }
+  }
+}

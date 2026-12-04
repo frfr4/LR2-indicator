@@ -1,0 +1,16 @@
+{
+  "easy": {
+    "manifest_sha256": "c8d8dbeaf18335ba8e86859c366edd9734451b24da3987c81da4a3a7e9100f12",
+    "predictions_sha256": "d55953a674d9dcf9c606347edbbf3835c38a5fb68585c8f49bf38d97b4c51086",
+    "status": "diagnostic"
+  },
+  "hard": {
+    "manifest_sha256": "58ce3faef9506ea7963f735c047dfea8107f3163f2f7bc01d7794060471054ff",
+    "predictions_sha256": "6f6d8b931e6a5c0797e73836c7953d558d505c9025ec650b1af50659d31a51b4",
+    "status": "passed"
+  },
+  "pairloss": {
+    "manifest_sha256": "3101ee329e3e7dc39583e6c01df80f0e41cde93acec81a46c78020cbb111b16b",
+    "status": "rejected"
+  }
+}

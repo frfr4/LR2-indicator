@@ -1,0 +1,84 @@
+[
+  {
+    "candidate": "easy",
+    "comparison": {
+      "EASY_mae": [
+        0.96209,
+        0.95798
+      ],
+      "HARD-EASY_mae": [
+        0.74294,
+        0.76294
+      ],
+      "HARD_mae": [
+        0.83478,
+        0.83478
+      ],
+      "easy_brier": [
+        0.0863208,
+        0.0863452
+      ],
+      "easy_unrated_brier": [
+        0.1017568,
+        0.1015323
+      ],
+      "hard_brier": [
+        0.0779297,
+        0.0779297
+      ],
+      "hard_unrated_brier": [
+        0.1069191,
+        0.1069191
+      ]
+    },
+    "development_passed": false,
+    "held_inversions_S": 1,
+    "held_inversions_candidate": 1,
+    "larger_errors": [
+      "HARD-EASY_mae",
+      "easy_brier"
+    ],
+    "seven_measure_keep": "S"
+  },
+  {
+    "candidate": "hard",
+    "comparison": {
+      "EASY_mae": [
+        0.96209,
+        0.96209
+      ],
+      "HARD-EASY_mae": [
+        0.74294,
+        0.74267
+      ],
+      "HARD_mae": [
+        0.83478,
+        0.83522
+      ],
+      "easy_brier": [
+        0.0863208,
+        0.0863208
+      ],
+      "easy_unrated_brier": [
+        0.1017568,
+        0.1017568
+      ],
+      "hard_brier": [
+        0.0779297,
+        0.0779412
+      ],
+      "hard_unrated_brier": [
+        0.1069191,
+        0.1067645
+      ]
+    },
+    "development_passed": true,
+    "held_inversions_S": 1,
+    "held_inversions_candidate": 1,
+    "larger_errors": [
+      "HARD_mae",
+      "hard_brier"
+    ],
+    "seven_measure_keep": "S"
+  }
+]

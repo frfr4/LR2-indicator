@@ -1,0 +1,3 @@
+model	n	proxy_mean	prediction_mean	mae	median
+S	407	4.29598	3.48776	1.17227	0.77209
+candidate	407	4.29598	3.53442	1.14536	0.74567

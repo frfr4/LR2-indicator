@@ -1,0 +1,19 @@
+{
+  "easy_cost": {
+    "manifest_sha256": "da159250d8852be96644f3361200471186350a5ff98bd3fb58210dfee9c7bec3",
+    "predictions_sha256": "3951c772299245e1201f0e0d81545762f8f2152512e6751baf99555eb6bb364c",
+    "status": "diagnostic"
+  },
+  "hard_neutral": {
+    "manifest_sha256": "bd6177ecc73f12f7d9060626c3453a6581682f24f017c30f838b026eb358bd44",
+    "status": "rejected"
+  },
+  "joint": {
+    "manifest_sha256": "bf9010b628d747e440c53d98228dc3757b879c186b0e466414e2cb12450162cd",
+    "status": "rejected"
+  },
+  "pair_residual": {
+    "manifest_sha256": "0957a3bd652aa8d7c31270598babd4a13eef366649a684630a68965a1087f8f7",
+    "status": "rejected"
+  }
+}
