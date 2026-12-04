@@ -49,3 +49,5 @@ python -B -S "$tool" verify "$CHECKPOINTS/openlr2-v53-campaign-20261204.tar.gz"
 python -B -S "$tool" restore "$CHECKPOINTS/openlr2-v53-campaign-20261204.tar.gz" "$RESTORED" --base "$CHECKPOINTS/openlr2-v53-resume.tar.gz"
 
 빈 디렉터리에 이전 묶음 96개, 신규 631개, 계산기가 기대하는 기존 자료의 상대 경로 22개를 합쳐 총 749개를 실제 복원하고 해시를 확인했다. 추가 재실행 후 새로 쓴 파일은 0개였다. 개발 중 작성한 원자료·중단점 전체를 이 묶음에 중복 복사하지 않았으며 생략한 후보별 중간 배열은 해당 연구 실행기로 재계산한다.
+
+후속 2026-12-04 KST. 원본 BMS 2,835개의 비공개 복원, 자동 시계열 특징과 다차원 선수 응답, S에서의 EASY 보조값 이식 실험은 v53/identifiability/인수인계.TXT로 이어진다.
