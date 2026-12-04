@@ -1,3 +1,19 @@
+OpenLR2 v53S Windows x64 플레이판 · 2026-12-04 22:39 KST
+
+현재 배포 ZIP은 OpenLR2_v53S_Windows_x64.zip이다. 게임을 닫고 기존 WMIX FHD 설치 폴더에 ZIP의 파일과 LR2files를 같은 구조로 풀고 OpenLR2_indicator Patched.exe를 실행한다. 기존 DB는 그대로 쓴다. Windows 플레이판과 계산 기준은 모두 S다.
+
+OpenLR2 원본 09b666a9595d81a1f13126bcf1c1850afa83381b, 연구 소스 43b22086586a219f4bdfa88ce5d40e4ddc009030, 빌드 워크플로 6bf2b0bdb28804e83f143bd0a01f84f992d041c9.
+Windows 성공 https://github.com/frfr4/LR2-indicator/actions/runs/47343980212
+Actions 아티팩트 15847197794 · 원본 ZIP 13,555,516바이트 · 154개 파일
+ZIP SHA-256 53df873f920b12c5a52a37f9a7619338042cab77f01e912932af46905ec2de9f
+게임 SHA-256 51c4dae9993079f601229db0614c4bda83794e5a6bc1df1096227438ee32d8d2
+측정기 SHA-256 2a93a6e322c034b49c2fb2959391a272f46856540c964ffa8abdf356f3ef5a38
+캐시 radar_v53s_11f9f99114b3356a_chart, 표 charts-v53s.tsv 6,238행 SHA-256 0113e016ca6c3264774e7d9bdb8d0f6fa67d4f7f833ebdeaad1e7ac13a49e18b.
+
+Windows 검산 도구로 6,238행을 전부 읽었다. 다운로드한 ZIP에서 한글 인수인계 파일명, 전체 CRC, AMD64 게임·측정기·FMOD, 게임의 S 식별자, P와 공통인 스킨·DLL 등 150개 파일의 바이트 일치를 확인했다. 첫 실행의 SDK near 매크로 충돌과 두 번째 실행의 한글 파일명 깨짐을 수정했다. 게임 화면 진입과 실제 플레이는 수동 확인 대상이다. 이번 빌드에 신규 학습은 없다. 이전 버전과 해당 시점의 기록은 아래에 있다.
+
+python -BS v53/builds/verify_s.py --sha256 53df873f920b12c5a52a37f9a7619338042cab77f01e912932af46905ec2de9f
+
 OpenLR2 v53P Windows x64 선곡 레이더 시험판 · 2026-12-04 09:05 KST
 
 최신 시험판은 OpenLR2_v53P_Windows_x64_candidate.zip이다. 게임을 닫고 WMIX FHD 설치 폴더를 백업한다. ZIP의 실행 파일과 LR2files를 기존 항목과 같은 위치에 풀고 OpenLR2_indicator Patched.exe를 실행한다. DB 삭제나 측정기 별도 실행은 필요 없다. 이전 O는 보존했다. ZIP 내 인수인계는 v53/cadence/인수인계.TXT와 같다.
