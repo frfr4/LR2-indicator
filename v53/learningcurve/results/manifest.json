@@ -1,0 +1,38 @@
+{
+  "curve_fits": 50,
+  "denominators": [
+    8,
+    4,
+    2,
+    1
+  ],
+  "hand_gauge_fits": 100,
+  "inputs": {
+    "entries.json": "d351121265bb0f726811b85f6c0054cc9199f15de625436648a61a95f943fbb7",
+    "observations.zip": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+    "s_inputs.npz": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716"
+  },
+  "numpy": "2.3.5",
+  "parameter_search": 0,
+  "prior_gauge_fits": 100,
+  "python": "3.12.14",
+  "scipy": "1.17.0",
+  "seeds": [
+    530101,
+    530102,
+    530103
+  ],
+  "sources": {
+    "v53/balance/fit_r.py": "c8f56e60c396ec050c0e801ec3e8137f2c5705c5d5ec176a8b2ba3b73f8b68fa",
+    "v53/fingering/fit_s.py": "d952db73344ea309d9693cd30f77e2ac93c8a91dabbd28395ed17c6bda9fbafd",
+    "v53/fingering/players_fit.py": "4dc877895ccb15b444932956b9420667b02e5f18f5bd288de298e1e65b2742b5",
+    "v53/fingering/search.py": "42eef83563551afd3e6ac2b9daab45ad1165780a228d25ed7c513073edb6ffd0",
+    "v53/fingering/select_s.py": "65fff7cbab0a8d936ba770607104f5101db2c7acf7f530ab6ce8e7c4deb7cacc",
+    "v53/fingering/training.py": "c6d395412ae8c3041863a1c1c9c38d0280d2f9c97cd908bf87b117e670bb5a27",
+    "v53/learningcurve/run.py": "86f209411a38ca4839c241f10ac56637fd1c7a2669b1037b56d401da6a3d41c3",
+    "v53/research/cohort.py": "39e97f5823b2dd03b9fbbebf844bc363372c5252eca669f743b36c83f34595b0",
+    "v53/research/player_check.py": "1364ab63e0ccb9e945dd3b389358004d94bd0c4318c2432d7593464c9b3d3bae",
+    "v53/tempo/fit_gauge.py": "c26618ad92b02811acbd70fdf5420b21045a9f3bfdfb45de7b62057eb153ff7e",
+    "v53/tempo/paired.py": "5d54a36bdb67046598da489fb0ce375c4282b1f7172f9d24920c6b890da3a9a1"
+  }
+}
