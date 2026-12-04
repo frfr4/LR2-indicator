@@ -1,0 +1,50 @@
+{
+  "selected_ledger_check": {
+    "selected_ranges": 7,
+    "source_clock_events": {
+      "long_anchor": 259,
+      "chord_core": 94,
+      "short_handoff": 45
+    },
+    "started_before": {
+      "long_anchor": 21,
+      "chord_core": 1,
+      "short_handoff": 2
+    }
+  },
+  "charts": 7188,
+  "raw_clock_rate_pairs_per_version": 14376,
+  "exact_frozen_tables": 6,
+  "revisions": {
+    "v1": {
+      "features": "1c0829cac39bfb95ed2a4046a5270479e279cbc6d64b57e10c84f802afd77643",
+      "speed98": "dbba4862f17ed2e25182590506ab6c88814a9a9ef798f4c36de963b9b83f9478",
+      "speed102": "7a0818398aec9b3d653d122ea4c5f2f233e602709e9b8ea3816f0a17b64c6b72"
+    },
+    "v2": {
+      "features": "b5c25db320974da46182fdece4497d476d7e80d4befdb0d19dae03178e53b2d2",
+      "speed98": "5aa1962b978c6b78928763d8d668a7f78f86cb88df91bf278065be7240f16d61",
+      "speed102": "a6d685c3bd2e35735eebb1b7075b8868ec0ea087406375c9dd72d528cafbfd6a"
+    }
+  },
+  "original_binary_sha256": {
+    "v1": "8018c75453ed0d89aa44fc3c2b49f60a216af087cad9fc40dc44b3bd421195d2",
+    "v2": "9fe31f07c2b301fa063753805c89ae36369228e40b520fce1f8b4b23d3082af4"
+  },
+  "new_binary_sha256": "66ca604c134a81f34fe77c17a121ea5b078f5a452d08b0423373348160482fe4",
+  "actual_examples": [
+    18,
+    22,
+    23,
+    25
+  ],
+  "real_partition_cases": 24,
+  "disjoint_intervals_per_chart": 11,
+  "tested_hand_configurations": 12,
+  "maximum_relative_energy_error": 2.237133717547493e-14,
+  "synthetic_checks": 18,
+  "ledger_cases": 24,
+  "previous_range_exact": 72,
+  "whole_range_exact": 24,
+  "empty_range_zero": 24
+}

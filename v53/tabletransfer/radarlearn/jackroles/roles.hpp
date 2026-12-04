@@ -13,7 +13,12 @@ struct Summary {
     double short_handoff=0.,chord_core=0.,long_anchor=0.;
     unsigned short_events=0,chord_events=0,anchor_events=0;
 };
+struct RowSpan {
+    size_t first=0,end=std::numeric_limits<size_t>::max();
+    bool contains(size_t row) const {return first<=row&&row<end;}
+};
 struct All {
+    unsigned key_heads=0;
     std::array<Summary,12> layouts{};
     Summary mean() const {
         auto result=layouts.front();
@@ -91,7 +96,18 @@ inline bool supported(const jr::Rows& rows,const std::vector<size_t>& pos,size_t
     return true;
 }
 
-inline All measureAll(const jr::Rows& rows,Revision revision=Revision::v2) {
+enum class Kind { short_handoff,chord_core,long_anchor };
+struct Event {
+    Kind kind;
+    size_t first,last;
+    unsigned from,to,common;
+    // Anchor four-hit windows have two inner rows and a 1-based ordinal
+    // both within the lane and within the candidate chain before filtering.
+    size_t inner_a=0,inner_b=0,lane_first=0,chain_first=0,chain_size=0;
+    size_t from_end=0,to_begin=0;
+};
+template<class Emit>
+inline All measureAllWithEvents(const jr::Rows& rows,Revision revision,RowSpan span,Emit emit) {
     All output;
     std::array<std::vector<size_t>,7> lanes;
     std::vector<std::array<unsigned,2>> begins(rows.size()),ends(rows.size());
@@ -104,12 +120,13 @@ inline All measureAll(const jr::Rows& rows,Revision revision=Revision::v2) {
         if(!std::isfinite(row.t)||!std::isfinite(row.beat)||!std::isfinite(row.stop)||
            row.stop<0.||!row.keys||row.keys>127||(i&&(row.t<=rows[i-1].t||row.stop+1.e-7<rows[i-1].stop)))throw std::runtime_error("invalid keyboard rows");
         for(const auto b:row.beatOffset)if(!std::isfinite(b))throw std::runtime_error("invalid lane beat");
-        heads+=f::count(row.keys);
+        if(span.contains(i))heads+=f::count(row.keys);
         for(unsigned k=0;k<7;++k)if(row.keys&(1u<<k))lanes[k].push_back(i);
-        if(!i)continue;
+        if(!i||!span.contains(i))continue;
         const unsigned core=row.keys&rows[i-1].keys;
         if(f::count(core)<2)continue;
         ++chord_events;
+        emit(Event{Kind::chord_core,i-1,i,rows[i-1].keys,row.keys,core});
         const double hz4=f::fourth(1./(row.t-rows[i-1].t));
         for(size_t c=0;c<12;++c)chord_energy[c]+=hz4*shape.core[core][c];
     }
@@ -135,8 +152,11 @@ inline All measureAll(const jr::Rows& rows,Revision revision=Revision::v2) {
             const bool pause=end||jr::hiatus(gaps,i);
             if(pause||gaps[i].between) {save_short(block,i);block=i+1;}
             if(!pause)continue;
-            for(size_t j=chain;j+3<=i;++j)if(supported(rows,pos,j,1u<<k,revision)) {
+            for(size_t j=chain;j+3<=i;++j)if(span.contains(pos[j+3])&&supported(rows,pos,j,1u<<k,revision)) {
                 ++anchor_events;
+                const unsigned bit=1u<<k;
+                emit(Event{Kind::long_anchor,pos[j],pos[j+3],bit,bit,bit,
+                           pos[j+1],pos[j+2],j+1,j-chain+1,i-chain+1});
                 anchor_energy+=f::fourth(3./(rows[pos[j+3]].t-rows[pos[j]].t));
             }
             chain=i+1;
@@ -147,19 +167,41 @@ inline All measureAll(const jr::Rows& rows,Revision revision=Revision::v2) {
             const auto from=ends[i][a],to=begins[j][b];
             if(!from||!to||(from&to))continue;
             const size_t start=i-(a+1),last=j+b+1;
+            if(!span.contains(last))continue;
             const size_t before=j==i?i-1:i,after=j==i?j+1:j;
             const unsigned held=rows[before].keys&rows[after].keys&~(from|to);
             const auto& weights=shape.exchange(from,to,held);
             const double hz4=f::fourth(double(last-start)/(rows[last].t-rows[start].t));
             for(size_t c=0;c<12;++c)short_energy[c]+=hz4*weights[c];
             ++short_events;
+            Event event{Kind::short_handoff,start,last,from,to,held};
+            event.from_end=i;event.to_begin=j;
+            emit(event);
         }
     }
+    output.key_heads=heads;
     if(heads)for(size_t c=0;c<12;++c) {
         output.layouts[c]={f::root(short_energy[c]/heads),f::root(chord_energy[c]/heads),
                            f::root(anchor_energy/heads),short_events,chord_events,anchor_events};
     }
     return output;
+}
+inline All measureAll(const jr::Rows& rows,Revision revision=Revision::v2,RowSpan span={}) {
+    return measureAllWithEvents(rows,revision,span,[](const Event&){});
+}
+// Bounds use original elapsed seconds from the first keyboard head, even
+// when the caller later scales row times for an independent speed replay.
+inline RowSpan elapsedSpan(const jr::Rows& rows,double begin,double end) {
+    if(!std::isfinite(begin)||!std::isfinite(end)||begin<0.||end<=begin)
+        throw std::runtime_error("invalid elapsed-second range");
+    if(rows.empty())return {0,0};
+    const double origin=rows.front().t;
+    auto boundary=[&](double seconds) {
+        return size_t(std::lower_bound(rows.begin(),rows.end(),seconds,[&](const auto& row,double limit){
+            return row.t-origin<limit;
+        })-rows.begin());
+    };
+    return {boundary(begin),boundary(end)};
 }
 inline Summary measure(const jr::Rows& rows) {return measureAll(rows).mean();}
 inline Summary measure(const jr::Rows& rows,unsigned config) {return measureAll(rows).layouts.at(config);}

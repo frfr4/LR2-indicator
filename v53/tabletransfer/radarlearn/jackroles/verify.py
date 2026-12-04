@@ -25,6 +25,16 @@ def verify():
         event["blocks"] == ["33", "77", "33"] and event["other_rows"] == 2
         for event in accompaniment["projected_handoffs_with_accompaniment"]
     )
+    context = read("cases/context.json")
+    assert [(s["number"], s["timeline_s"], s["rows"]) for s in ranges] == [
+        (s["number"], s["timeline_s"], s["rows"]) for s in context[:-1]
+    ]
+    assert all(s["key_heads"] >= s["rows"] for s in context)
+    assert context[1]["counts"] == dict(short_events=3, chord_events=0, anchor_events=6)
+    assert context[1]["crossing_anchors_by_lane"] == {"2": 3, "7": 3}
+    assert context[1]["within_range_transfers"] == {"5>2": 1, "2>1": 1}
+    assert context[-2]["counts"] == anchor["counts"]
+    assert context[-1]["within_range_transfers"] == {"6>5": 1, "5>6": 1}
     measures = read("measurement.json")
     assert measures["configurations"] == 12 * measures["charts"] == 86256
     assert measures["v1_anchor_windows"] - measures["v2_anchor_windows"] == measures["removed_windows"] == 2421

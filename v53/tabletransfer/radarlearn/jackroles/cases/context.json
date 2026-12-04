@@ -1,0 +1,271 @@
+[
+  {
+    "number": 18,
+    "timeline_s": [
+      89.594594594594,
+      98.378378378378
+    ],
+    "rows": 66,
+    "counts": {
+      "short_events": 40,
+      "chord_events": 66,
+      "anchor_events": 197
+    },
+    "costs": {
+      "short_handoff": 5.877140160886245,
+      "chord_core": 13.14858645059937,
+      "long_anchor": 6.167381923014045
+    },
+    "key_heads": 310,
+    "starts_before_range": {
+      "short_handoff": 0,
+      "chord_core": 1,
+      "long_anchor": 11
+    },
+    "crossing_anchors_by_lane": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 1,
+      "7": 2
+    },
+    "cropped_counts": {
+      "short_events": 44,
+      "chord_events": 65,
+      "anchor_events": 186
+    }
+  },
+  {
+    "number": 22,
+    "timeline_s": [
+      81.964285714285,
+      82.34693877551
+    ],
+    "rows": 6,
+    "counts": {
+      "short_events": 3,
+      "chord_events": 0,
+      "anchor_events": 6
+    },
+    "costs": {
+      "short_handoff": 10.816399366535704,
+      "chord_core": 0.0,
+      "long_anchor": 5.286868529855741
+    },
+    "key_heads": 19,
+    "starts_before_range": {
+      "short_handoff": 1,
+      "chord_core": 0,
+      "long_anchor": 6
+    },
+    "crossing_anchors_by_lane": {
+      "2": 3,
+      "7": 3
+    },
+    "cropped_counts": {
+      "short_events": 2,
+      "chord_events": 0,
+      "anchor_events": 0
+    },
+    "within_range_transfers": {
+      "5>2": 1,
+      "2>1": 1
+    }
+  },
+  {
+    "number": 22,
+    "timeline_s": [
+      40.408163265306,
+      40.94387755102
+    ],
+    "rows": 8,
+    "counts": {
+      "short_events": 0,
+      "chord_events": 6,
+      "anchor_events": 8
+    },
+    "costs": {
+      "short_handoff": 0.0,
+      "chord_core": 16.408552837557284,
+      "long_anchor": 9.929904453228067
+    },
+    "key_heads": 21,
+    "starts_before_range": {
+      "short_handoff": 0,
+      "chord_core": 0,
+      "long_anchor": 1
+    },
+    "crossing_anchors_by_lane": {
+      "5": 1
+    },
+    "cropped_counts": {
+      "short_events": 0,
+      "chord_events": 6,
+      "anchor_events": 7
+    },
+    "within_range_transfers": {}
+  },
+  {
+    "number": 23,
+    "timeline_s": [
+      18.4,
+      19.4
+    ],
+    "rows": 8,
+    "counts": {
+      "short_events": 1,
+      "chord_events": 2,
+      "anchor_events": 1
+    },
+    "costs": {
+      "short_handoff": 4.083896763032508,
+      "chord_core": 4.713024519586787,
+      "long_anchor": 1.2311976512636316
+    },
+    "key_heads": 17,
+    "starts_before_range": {
+      "short_handoff": 1,
+      "chord_core": 0,
+      "long_anchor": 1
+    },
+    "crossing_anchors_by_lane": {
+      "1": 1
+    },
+    "cropped_counts": {
+      "short_events": 0,
+      "chord_events": 2,
+      "anchor_events": 0
+    }
+  },
+  {
+    "number": 23,
+    "timeline_s": [
+      25.4,
+      27.2
+    ],
+    "rows": 11,
+    "counts": {
+      "short_events": 1,
+      "chord_events": 10,
+      "anchor_events": 17
+    },
+    "costs": {
+      "short_handoff": 3.2669639919662212,
+      "chord_core": 10.822841841606877,
+      "long_anchor": 4.660827776524033
+    },
+    "key_heads": 41,
+    "starts_before_range": {
+      "short_handoff": 0,
+      "chord_core": 0,
+      "long_anchor": 0
+    },
+    "crossing_anchors_by_lane": {},
+    "cropped_counts": {
+      "short_events": 1,
+      "chord_events": 10,
+      "anchor_events": 17
+    }
+  },
+  {
+    "number": 23,
+    "timeline_s": [
+      113.599999999999,
+      115.599999999999
+    ],
+    "rows": 11,
+    "counts": {
+      "short_events": 0,
+      "chord_events": 10,
+      "anchor_events": 28
+    },
+    "costs": {
+      "short_handoff": 0.0,
+      "chord_core": 10.016456457228857,
+      "long_anchor": 4.4164168100551136
+    },
+    "key_heads": 46,
+    "starts_before_range": {
+      "short_handoff": 0,
+      "chord_core": 0,
+      "long_anchor": 2
+    },
+    "crossing_anchors_by_lane": {
+      "3": 1,
+      "5": 1
+    },
+    "cropped_counts": {
+      "short_events": 0,
+      "chord_events": 10,
+      "anchor_events": 26
+    }
+  },
+  {
+    "number": 25,
+    "timeline_s": [
+      80,
+      80.333333333333
+    ],
+    "rows": 5,
+    "counts": {
+      "short_events": 0,
+      "chord_events": 0,
+      "anchor_events": 2
+    },
+    "costs": {
+      "short_handoff": 0.0,
+      "chord_core": 0.0,
+      "long_anchor": 9.11802822781911
+    },
+    "key_heads": 6,
+    "starts_before_range": {
+      "short_handoff": 0,
+      "chord_core": 0,
+      "long_anchor": 0
+    },
+    "crossing_anchors_by_lane": {},
+    "cropped_counts": {
+      "short_events": 0,
+      "chord_events": 0,
+      "anchor_events": 2
+    },
+    "within_range_transfers": {}
+  },
+  {
+    "number": 25,
+    "timeline_s": [
+      76.333333333333,
+      76.75
+    ],
+    "rows": 6,
+    "counts": {
+      "short_events": 3,
+      "chord_events": 0,
+      "anchor_events": 1
+    },
+    "costs": {
+      "short_handoff": 11.896078108206234,
+      "chord_core": 0.0,
+      "long_anchor": 0.9221822294268965
+    },
+    "key_heads": 7,
+    "starts_before_range": {
+      "short_handoff": 1,
+      "chord_core": 0,
+      "long_anchor": 1
+    },
+    "crossing_anchors_by_lane": {
+      "2": 1
+    },
+    "cropped_counts": {
+      "short_events": 2,
+      "chord_events": 0,
+      "anchor_events": 0
+    },
+    "within_range_transfers": {
+      "6>5": 1,
+      "5>6": 1
+    }
+  }
+]

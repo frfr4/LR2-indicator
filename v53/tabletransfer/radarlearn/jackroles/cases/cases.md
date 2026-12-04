@@ -42,3 +42,19 @@ cmp "$R/cases/ranges.json" "$PRIVATE/jackroles-20261204/ranges-check.json"
 ```
 
 같은 명령에 `--chart "파일.bms" --range 18.4 19.4`를 붙이면 임의의 7키 BMS 구간을 분석한다. 이 인터페이스의 구간은 BMS 시계의 초 단위이며 양끝의 타건행을 포함한다. 원본 파일명을 바꾸지 않고 내용 MD5로 카탈로그의 분기 시드를 재현한다. 출력의 `projected_handoffs_with_accompaniment`는 원래 7키의 21개 레인 쌍에서 두 대상 레인 사이에 반주만 있는 건반행이 끼어도 직접 관측할 수 있는 2·3타 인계다. 전곡에서 묶음 경계를 먼저 정하고 지정 구간 안에서 끝나는 3묶음이 있을 때만 표시한다. 23번은 이 필드에 `33 → 77 → 33`과 중간 반주 2행이 나온다. 이 근거는 7키 전곡 TECH 계산에는 합산하지 않는다.
+
+## 선택한 구절 안의 동작과 그 전부터 이어진 동작
+
+25번에서는 같은 곡, 같은 83.33ms 간격으로 두 동작을 직접 비교할 수 있다. 76.333~76.750초의 `26 → 6 → 5 → 5 → 6 → 6`에서 재타를 맡은 레인은 6→5→6으로 두 번 바뀐다. 80.000~80.333초의 `16 → 6 → 6 → 6 → 6`에서는 6번을 내리 다섯 번 친다. 후자의 긴 축 창은 두 개이고 인계는 0회다. 같은 속도에서 재타를 다른 손가락으로 넘기는지, 같은 손가락이 계속 받아야 하는지가 갈린다. [8개 구절의 사건 원장 집계](context.json)
+
+`--events`는 전곡의 타건 시계에서 동작을 분류하고, 마지막 타건이 지정 구절에 있는 사건마다 처음부터의 레인 및 타건 시각을 보여준다. 22번 81.964~82.347초의 여섯 행 안에서 처음부터 끝까지 일어난 인계는 5→2와 2→1이다. 처음 행 이전의 입력도 고려하면 6→5 인계 하나가 이 구절에서 끝난다. 같은 구절에서 끝나는 긴 축 여섯 창은 2번 레인 세 창·7번 레인 세 창이고 **모두 구절 시작 전부터** 이어진다. 반주의 긴 축을 함께 표시하면서 그 안의 5→2→1 짤연타를 추적할 수 있다. 23번 18.4~19.4초에서 끝나는 직접 인계 하나도 구절 이전에 시작된 24→35 인계다. 구절 내부의 33→77→33은 반주 두 행을 건너 두 레인을 추적해 얻는다.
+
+아래 명령은 최신 계산기를 별도 경로에 빌드한 뒤, 임의의 BMS를 원본 시각으로 조회한다. `counts`는 구절을 잘라 독립 채보처럼 읽은 값, `original_context`는 전곡 동작에서 종료 타격으로 귀속한 값이다. 사건별 `bms_times_s`는 BMS 시작 기준이다. `starts_before_range`가 참이면 구절 첫 행 전에 이미 시작된 동작이다. [C++ 구간 경계와 재현](../context/README.md)
+
+```sh
+R=v53/tabletransfer/radarlearn/jackroles
+ANALYZER="$PRIVATE/jackroles-sections-20261204/context/extract"
+python -BS "$R/cases/ranges.py" "$PRIVATE" "$ANALYZER" --chart "$BMS" --range 81.964286 82.346939 --events
+python -BS "$R/cases/context_check.py" "$PRIVATE" "$ANALYZER" > "$PRIVATE/jackroles-sections-20261204/context/case-summary.json"
+cmp "$R/cases/context.json" "$PRIVATE/jackroles-sections-20261204/context/case-summary.json"
+```

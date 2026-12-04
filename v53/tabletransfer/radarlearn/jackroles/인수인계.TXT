@@ -14,3 +14,5 @@ python -BS v53/tabletransfer/private_backup.py verify "$BACKUPS/openlr2-jackrole
 python -BS v53/tabletransfer/private_backup.py restore "$BACKUPS/openlr2-jackroles-20261204.tar.gz" "$STAGE"
 python -BS "$STAGE/charts/restore.py" "$PRIVATE"
 python -BS "$STAGE/charts/verify.py" "$PRIVATE"
+
+2026-12-04 19:58 KST · v2 전곡 분류를 유지하면서 임의 구간에서 끝난 동작의 누르는 레인·시각도 조회할 수 있다. context/README.md에 새 계산기를 별도 경로에 빌드하는 명령과 동결된 구버전 소스 재구성 절차가 있다. cases/ranges.py --chart와 --range에 --events를 붙이면 BMS 시작 기준의 원래 타건시각으로 표시한다. 25번 76.333~76.750초와 80.0~80.333초가 83.33ms 동일 속도의 짤연타와 긴 축 대조다. 22번 81.964~82.347초의 여섯 행 안에서 5→2→1의 두 인계를 관측했다. 전체 시계에서 끝나는 2·7번의 긴 축 여섯 창은 모두 시작점 전에 시작했다. 7,188차분의 전곡 v1·v2 원속 및 98%, 102% 입력표 여섯 개 지문이 기존과 같다. 점수 학습은 추가하지 않았다.
