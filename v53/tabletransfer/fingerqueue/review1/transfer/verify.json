@@ -1,0 +1,16 @@
+{
+  "out_of_fold_cells": 12256,
+  "cpp_max_raw_abs": 0.0,
+  "cpp_display_mismatches": 0,
+  "zero_exposure_unchanged_cells": 9576,
+  "outer_folds_verified": 8,
+  "presented_family_overlap": 0,
+  "reserved_family_overlap": 0,
+  "synthetic_chart_controls": 7,
+  "source_sha256": {
+    "gauge-blind-pairs-20261204/presented.json": "77c16a7f50b943e66a614368891cb5fb04ca8f3f8ecc7b26004366e24fd252a6",
+    "tabletransfer/splits.tsv": "8923b842083cbe1b720606ddff0d006c87eab2faa5e63177c62eea57a465f611",
+    "radarlearn-20261204/data/external/old-crosswalk.tsv": "b47a5036b018c9aa107a84ca3f231e1fbcf7ee7d38c3135f576aa5ed5907e1e0",
+    "radarlearn-20261204/data/external/charts.tsv": "2cb38b6386f5bbfbce4338622135150005dc36deac45cc4b6e05117d1090aeed"
+  }
+}
