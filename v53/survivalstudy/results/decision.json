@@ -1,0 +1,61 @@
+{
+  "candidates_passing_both": 15,
+  "choice": 1161,
+  "development_base": [
+    {
+      "gap": 0.7681039755351682,
+      "hard": 0.8045769622833843,
+      "hits": 282,
+      "inversions": 5,
+      "median": 0.59,
+      "p90": 1.76,
+      "worst": 7.57
+    },
+    {
+      "gap": 0.7743730886850153,
+      "hard": 0.8185423037716616,
+      "hits": 251,
+      "inversions": 4,
+      "median": 0.58,
+      "p90": 1.74,
+      "worst": 6.5600000000000005
+    }
+  ],
+  "development_candidate": [
+    {
+      "gap": 0.7603873598369012,
+      "hard": 0.7975739041794089,
+      "hits": 283,
+      "inversions": 5,
+      "median": 0.59,
+      "p90": 1.75,
+      "worst": 6.17
+    },
+    {
+      "gap": 0.7647196738022427,
+      "hard": 0.8125382262996942,
+      "hits": 259,
+      "inversions": 4,
+      "median": 0.58,
+      "p90": 1.74,
+      "worst": 6.25
+    }
+  ],
+  "eligible_for_heldout": true,
+  "input_sha256": "8a42f739ddc8efeadba5500d34c414d370315ac8dd1da0113fd04e1e87e298a2",
+  "params": {
+    "base_ridge": 0.1917141,
+    "extra_ridge": 4047.5835833,
+    "gap": 1.0,
+    "interact": 2,
+    "quadratic": 1,
+    "scales": 4,
+    "spread": 0,
+    "view": 2
+  },
+  "repartition_candidates": 24,
+  "repartition_fits": 120,
+  "rounds": 160,
+  "search_candidates": 1280,
+  "search_fits": 6400
+}

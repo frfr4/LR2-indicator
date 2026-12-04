@@ -1,0 +1,12 @@
+{
+  "S_reversals": 0,
+  "candidate_reversals": 8,
+  "clocks": 2835,
+  "equal_damage": 1269,
+  "equal_damage_changes": 0,
+  "maximum_S_relative_step_change": 6.01236443034173,
+  "maximum_python_cpp_error": 1.4210854715202004e-14,
+  "maximum_reversal": 4.959607026341857,
+  "pairs": 1401,
+  "rounded_mismatch": 0
+}

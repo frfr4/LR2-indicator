@@ -1,0 +1,17 @@
+partition	target	poor	charts	families	mae_delta	worst_delta_after_removing_one_family
+0	hard	all	981	712	-0.007003	-0.000255
+0	hard	poor=10	966	702	0.000145	0.000487
+0	hard	10<poor<=20	12	10	-0.03	-0.017273
+0	hard	poor>20	3	3	-2.216667	-0.015
+0	gap	all	981	712	-0.007717	-0.000969
+0	gap	poor=10	966	702	-0.001304	-0.000964
+0	gap	10<poor<=20	12	10	0.023333	0.031818
+0	gap	poor>20	3	3	-2.196667	0.015
+1	hard	all	981	712	-0.006004	-0.000561
+1	hard	poor=10	966	702	-7.2e-05	0.000249
+1	hard	10<poor<=20	12	10	-0.041667	-0.021818
+1	hard	poor>20	3	3	-1.773333	0.01
+1	gap	all	981	712	-0.009653	-0.001724
+1	gap	poor=10	966	702	-0.001687	-0.001295
+1	gap	10<poor<=20	12	10	-0.0	0.017273
+1	gap	poor>20	3	3	-2.613333	-0.03

@@ -1,0 +1,68 @@
+{
+  "candidates_passing_both": 0,
+  "choice": 1515,
+  "development_base": [
+    {
+      "gap": 0.7681039755351682,
+      "hard": 0.8045769622833843,
+      "hits": 282,
+      "inversions": 5,
+      "median": 0.59,
+      "p90": 1.76,
+      "worst": 7.57
+    },
+    {
+      "gap": 0.7743730886850153,
+      "hard": 0.8185423037716616,
+      "hits": 251,
+      "inversions": 4,
+      "median": 0.58,
+      "p90": 1.74,
+      "worst": 6.5600000000000005
+    }
+  ],
+  "development_candidate": [
+    {
+      "drop_worst_gap": -0.000836734693877552,
+      "drop_worst_hard": 0.00014285714285714701,
+      "gap": 0.767196738022426,
+      "hard": 0.8046483180428134,
+      "hits": 287,
+      "inversions": 5,
+      "median": 0.59,
+      "p90": 1.74,
+      "worst": 7.5600000000000005
+    },
+    {
+      "drop_worst_gap": -0.00040816326530612355,
+      "drop_worst_hard": 0.0001836734693877532,
+      "gap": 0.7738837920489298,
+      "hard": 0.8186442405708461,
+      "hits": 255,
+      "inversions": 4,
+      "median": 0.5700000000000001,
+      "p90": 1.73,
+      "worst": 6.55
+    }
+  ],
+  "eligible_for_heldout": false,
+  "input_sha256": "608874982680637c1f7ab933cc0af353b68c6504af5a44b69b2141578d17610e",
+  "params": {
+    "base_ridge": 45.6669935,
+    "extra_ridge": 22579.0167545,
+    "family_weight": 0.5,
+    "gap": 1.0,
+    "interact": 3,
+    "quadratic": 1,
+    "robust": 0.65,
+    "scales": 2,
+    "spread": 3,
+    "view": 0
+  },
+  "prediction_sha256": "c27bab69e6e369634d37a6442c0b88112a39723bebaecae5f9fab0725ef48766",
+  "repartition_candidates": 24,
+  "repartition_fits": 120,
+  "rounds": 192,
+  "search_candidates": 1536,
+  "search_fits": 7680
+}

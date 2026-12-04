@@ -1,0 +1,15 @@
+{
+  "adjacent_pairs": 5670,
+  "charts": 2835,
+  "chord_decreases": 0,
+  "chord_equal": 2,
+  "conditions": 8505,
+  "correction_decreases": 3187,
+  "correction_equal": 0,
+  "correction_increases": 2483,
+  "jack_decreases": 0,
+  "jack_equal": 0,
+  "maximum_cpp_python_error": 1.27675647831893e-15,
+  "maximum_delta": 0.003540990826802412,
+  "minimum_delta": -0.002000201361118392
+}
