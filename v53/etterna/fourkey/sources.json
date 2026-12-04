@@ -1,0 +1,2478 @@
+{
+ "schema": 1,
+ "snapshot_date_kst": "2026-12-04",
+ "packs": [
+  {
+   "smo_id": 5362,
+   "name": "4key Jack House 120-180 BPM Chordjack Collection",
+   "description": "집중 코드잭 연습 팩",
+   "listing": "https://stepmaniaonline.net/pack/5362",
+   "description_source": "https://community.etternaonline.com/t/release-4key-jack-house-120-180-bpm-chordjack-collection/1194",
+   "download": "https://stepmaniaonline.net/download/pack/5362/",
+   "zip_bytes": 620213335,
+   "archive_entries": 739,
+   "directory_offset": 620077400,
+   "directory_bytes": 135913,
+   "directory_sha256": "0c510d62ce8723179ac235d928d85a58505c702caf442193f6e6136b628b177a",
+   "excluded_dwi_members": 0,
+   "members": [
+    {
+     "local_name": "0000.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[185BPM]Neck Deep - Gold Steps (yaoliaoa)/Jack House's 180 Jack Practice.sm",
+     "sha256": "57aac94431fa9190d34d5ac296ae083cfeddaac41762d09301c3bc007f873df2",
+     "crc32": "6f85b801",
+     "bytes": 14524,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0001.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[185BPM]SPACELECTRO - Treasure you [nmk Remix] 1.2x (MetroPrt)/Jack House's 180 Jack Practice.sm",
+     "sha256": "674d1400dc159f20c4731fe02154eff71fd89bd0f2c4e6057611762467f9efd9",
+     "crc32": "113cc44e",
+     "bytes": 11967,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0002.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[187BPM]Dj Shimamura feat. Yukacco - Magic Night 1.1x (Suirent)/Jack House's 180 Jack Practice.sm",
+     "sha256": "597c2c0e5b4a8606d322d1f044c42931a364b82f8fcb74fa1aebaea834773287",
+     "crc32": "d0e3218f",
+     "bytes": 5925,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0003.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[187BPM]Plum - Melodic Artist - My Piano Is Escaping 1.1x (gfxfb)/Jack House's 180 Jack Practice.sm",
+     "sha256": "da1c45907d3f4b673245b5889e7e3408bc10d1b9f11237d358f36c137dfd414e",
+     "crc32": "8890895c",
+     "bytes": 11931,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0004.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[125BPM]REFLECT  Ethanol_J/Jack House's 130 Hard Jack.sm",
+     "sha256": "89d12cc9ab7c3591892d9131367438c845713a8e7117bebc9cf54b61deee3fca",
+     "crc32": "2533b642",
+     "bytes": 29141,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0005.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[126BPM]Los! Los! Los! 1.05x  gls/Jack House's 130 Hard Jack.sm",
+     "sha256": "db01fee123d2d972645fa054da5cec34c36bd91f003c6eec7e62cc5debe8f7c6",
+     "crc32": "fb35ccb6",
+     "bytes": 4778,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0006.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[128BPM]All My Life (Radio Edit)  Suirent/Jack House's 130 Jack Practice.sm",
+     "sha256": "0eb4ae9a6d0353eabc19240398a422bd4f8172a17a73b377f0c20e75e7d8647c",
+     "crc32": "ada6c763",
+     "bytes": 2804,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0007.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[128BPM]Kinji rare ta kouki shin  9961/Jack House's 130 Hard Jack.sm",
+     "sha256": "583cae6b1789986c1b3a0e6d48b761a53f4b06ef8324e52381d9226d0d4d6e7c",
+     "crc32": "c4132347",
+     "bytes": 7980,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0008.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[128BPM]Life is Journey  HoshiMiya_/Jack House's 130 Jack Practice.sm",
+     "sha256": "134b6b5e00c6f525c82626defa14c97ab37e40383887db8023b6b8bc5ffd5e20",
+     "crc32": "b54bbab3",
+     "bytes": 9896,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0009.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[128BPM]Maid heart is a puppet  Ice2327/Jack House's 130 Jack Practice.sm",
+     "sha256": "d90bebd45688524c063f80682602c8416b8492cc9b00daafb465da971f0079b9",
+     "crc32": "c4f07c55",
+     "bytes": 4563,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0010.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[128BPM]Sweet Halloween  Dreamemory/Jack House's 130 Jack Practice.sm",
+     "sha256": "1cde9ae1a3672f4eced260221c7ad7add9119ffcf3ddff0c7fca6880fa606318",
+     "crc32": "63d78266",
+     "bytes": 9163,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0011.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[129BPM]Eiya no Parade  WAY/Jack House's 130 Jack Practice.sm",
+     "sha256": "544c6544e055b037531ce8117bceb6e6206c0aa74382b5e0be462d6cf211fad1",
+     "crc32": "4427794d",
+     "bytes": 6422,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0012.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[130BPM]Nirv lucE  HoshiMiya_/Jack House's 130 Hard Jack.sm",
+     "sha256": "2dd2470e7e81930d43f3152faa68009e35175d4a87d6f602199bb682a44c9b02",
+     "crc32": "510d7f10",
+     "bytes": 58637,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0013.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[130BPM]Saikai 0.95x  SheepYam/Jack House's 130 Hard Jack.sm",
+     "sha256": "3351ec6d97cd73763248a637bad44ce1bed2fa790ab5a895f6987514b98d56f4",
+     "crc32": "28bef2fa",
+     "bytes": 8346,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0014.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[130BPM]Tada Koe Hitotsu  Reccoeation/Jack House's 130 Jack Practice.sm",
+     "sha256": "a835aa74fdf2a4f769d3e8e213e7f4507ef2b465ec1a1c93c6cbd69739dab8c0",
+     "crc32": "543d09a4",
+     "bytes": 10145,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0015.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[130BPM]XQCL (cut ver.) (slowed to perfection)   RuaDuck/Jack House's 130 Jack Practice.sm",
+     "sha256": "5fbe306edf5d8dbdefbfeb97386266e68119224672d319f60e19b2a2c7db4c1b",
+     "crc32": "e3acc1ca",
+     "bytes": 5513,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0016.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[131BPM]Tenohira Pianissimo  shenhuo/Jack House's 130 Hard Jack.sm",
+     "sha256": "ef48e519ef94e7a29da88b2faac100640808c015aa7f6418afb92a15666a5477",
+     "crc32": "c2be8d1c",
+     "bytes": 14467,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0017.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[132BPM]Embracing intelligences 1.25x  to2/Jack House's 130 Hard Jack.sm",
+     "sha256": "569896881b07f909a8fceb2675c0f5a2aa0bc7f26c0f7aee88062d8be0eedec0",
+     "crc32": "78879c43",
+     "bytes": 11630,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0018.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[132BPM]Kakuriyo Dancehall  stdio/Jack House's 130 Hard Jack.sm",
+     "sha256": "632b0d35c02481f784a5e8c96831417378a74a158e848b7844b821bfd7def27e",
+     "crc32": "6d6acfc0",
+     "bytes": 5546,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0019.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[132BPM]La Campanella 1.15x  [Paw]doudou0310/Jack House's 130 Hard Jack.sm",
+     "sha256": "031f5bca5ad9933487183f6c04590898243609fed1617f36d24cebd59a7389d6",
+     "crc32": "0fec5285",
+     "bytes": 11257,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0020.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[132BPM]RTRT  Ethanol_J/Jack House's 130 Jack Practice.sm",
+     "sha256": "b4de407d2391991cdd81bc7be72c3a957393205f39981199bd3ee87a11e48832",
+     "crc32": "8454eac4",
+     "bytes": 8079,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0021.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[132BPM]Seizahayamihyou  y-beaN/Jack House's 130 Jack Practice.sm",
+     "sha256": "26c3ece616df99ec522bd3ea802918f18011682500fbbab1bd59452ec3add95d",
+     "crc32": "d8412019",
+     "bytes": 11732,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0022.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[134BPM]Last score  ieFaH/Jack House's 130 Jack Practice.sm",
+     "sha256": "0abb30e39ed7975394dabebaf00698cca73d00cf0bc05d5199968eca8ff14f7b",
+     "crc32": "b5ee4a29",
+     "bytes": 16592,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0023.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[134BPM]Mochio  yzmengx/Jack House's 130 Jack Practice.sm",
+     "sha256": "146dd7e22366874d9906b835dd1101708bc6d820aaef3c4242592af3b3f311a2",
+     "crc32": "aaabf12e",
+     "bytes": 3860,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0024.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[135BPM]Kou Rou ~ Easten Dream 0.98x  RMAILtF930/Jack House's 130 Hard Jack.sm",
+     "sha256": "03a7be4dd66dabe299ae76fe49d68ddeb75063867478f76049a02fb0cbd484f9",
+     "crc32": "8f1f4bd8",
+     "bytes": 8004,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0025.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[135BPM]Orfevre 0.95x  kwhxi466464/Jack House's 130 Hard Jack.sm",
+     "sha256": "313f2a25dd263acc06da39a96eb44b5a2683d3ffb067f57dba8b4d692f05f74e",
+     "crc32": "bd419336",
+     "bytes": 11246,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0026.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[138BPM]fffff [yzmengx]/Jack House's 140 Jack Practice.sm",
+     "sha256": "51a3ea03891e8b635c12a1d0afa80b4346db293135279fa87d356298ab13d464",
+     "crc32": "a0743cd7",
+     "bytes": 7329,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0027.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[139BPM]No.1127 1.2x [HoshiMiya_]/Jack House's 140 Jack Practice.sm",
+     "sha256": "40e31a8f543b43dbce1b809bceba82a8b6d1255bd5ce075d903bf9196f9d5d77",
+     "crc32": "1d51e1bd",
+     "bytes": 6025,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0028.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]chinmoku ~serukuiyuno shoujo~  RC_ZdAn/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "dc7e407d5cff61196a67c7eecabba397b5d6405763e913f52254f70e1eaed3f7",
+     "crc32": "51d8876f",
+     "bytes": 13766,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0029.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]Extend Ash ~ Houraijin  9961/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "30d789486ebabe17a05c2e18a884d7418508bdec5cbf781d532cf89551728edf",
+     "crc32": "72222793",
+     "bytes": 12630,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0030.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]Only One King 0.975x [Tyris]/Jack House's 140 Jack Practice.sm",
+     "sha256": "3308aff3ee3a9ec8375396e52d18eb90f89126b504c384f9225b728b7899f159",
+     "crc32": "2c3ba128",
+     "bytes": 6246,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0031.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]Sakazuki [Dreamemory]/Jack House's 140 Jack Practice.sm",
+     "sha256": "fe210dd8157d0528e99062d67ec6d9ae614b9c460289ae8609a8a40773ead4a6",
+     "crc32": "058e85d2",
+     "bytes": 5725,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0032.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]SHIVA(Sunburn 2017 Anthem) [TigerSharkMeow]/Jack House's 140 Jack Practice.sm",
+     "sha256": "fd6c5bf31337d4cddb94b1247a719c91f8089aef7db22a00bd0b8d291a3fb6a1",
+     "crc32": "94131411",
+     "bytes": 11176,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0033.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]Take Me Away [wds0]/Jack House's 140 Jack Practice.sm",
+     "sha256": "5c3f5e580e25f9954c45d1912cfdcf3bd91a00f48f0ba405802732a51e055943",
+     "crc32": "2646435c",
+     "bytes": 11724,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0034.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]Triumpal Return 1.08x [[Paw]doudou0310]/Jack House's 140 Jack Practice.sm",
+     "sha256": "ba83ae65e05ca1b6853041780f42ff50d04346565369d61c5789675d6882bf48",
+     "crc32": "acb70c05",
+     "bytes": 8950,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0035.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[140BPM]Ultraviolet [-Ran Mitake-]/Jack House's 140 Jack Practice.sm",
+     "sha256": "9eeef518177f10670fbbabd94ee4f0f8082ad54f594f75569b9e22c84e4f32cd",
+     "crc32": "e0dc5d37",
+     "bytes": 9725,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0036.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[141BPM]Broken 0.95x  Suzuya/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "fc79786ccda16d4e16f4ed53516ccd583c6e601ce6a27cefc57f2ebb3d045572",
+     "crc32": "39f47fc3",
+     "bytes": 5545,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0037.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[141BPM]Forgotten Paradise 1.1x [to2]/Jack House's 140 Jack Practice.sm",
+     "sha256": "243de7224ee4a37ec7c48c776da4bcbe050b2515a13fce2bce6ba104d1e1f322",
+     "crc32": "616d16f0",
+     "bytes": 13071,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0038.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[141BPM]Innocent 1.1x  Hoshimiya_/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "669f7a3b49d5bb2379577769d71d015cf660a593ed8fbb4e0e7bc174f3f6a002",
+     "crc32": "5dd1176c",
+     "bytes": 6084,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0039.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[141BPM]YURAGI ~ kurosiro tyoutyo ~ 1.05x [ieFaH]/Jack House's 140 Jack Practice.sm",
+     "sha256": "f6a61347f08047328b924776b48d04c034494ff0d3d3a071d35b878b0241ebf7",
+     "crc32": "5860aee6",
+     "bytes": 19242,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0040.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[143BPM]Candy Candy 1.1x  MongolCJ/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "a0de3f39b9fa17134d5a84d3fcaf9c98848129399f6ae42a8d89f91ca5db0c26",
+     "crc32": "0703b87b",
+     "bytes": 10445,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0041.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[143BPM]Jewel (Pure radio edit) 1.05x  YuEast 2018/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "f732ca379433ad6c9a0265ea86e5ba836bd9ecd34c0974c548b7a4a35591528c",
+     "crc32": "e18a5b25",
+     "bytes": 26904,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0042.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[143BPM]Lalala Refrain 1.1x  Suirent/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "e6071d6a725bfb4614d35e489819d07dba0a2bff5d0b7915554c29e52cf711d4",
+     "crc32": "47f988b4",
+     "bytes": 10233,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0043.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[143BPM]only my railgun  4mqzonmannn/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "70dc465196ca9f70e1b895c12fa5574d9ce857c2000836a8b6ccc402102b668b",
+     "crc32": "ff3fa4d1",
+     "bytes": 5727,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0044.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[143BPM]Warp Destination 1.3x [Hylotl]/Jack House's 140 Jack Practice.sm",
+     "sha256": "459ba93a0653117f3823f9ac136e3485615a57f0476d5063b0745ebd48771abb",
+     "crc32": "a030f61c",
+     "bytes": 7093,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0045.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[144BPM]Cynic 1.1x  ieFaH/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "dca96bb90dead78557d363a3c071a21bf72f4e34dfeb75a44cef160b62ec75fd",
+     "crc32": "8acf6276",
+     "bytes": 10498,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0046.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[144BPM]promise  to2/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "61449320f633469f90bb6968ed184a8c538be6b0d768c738b946e614d47e5dbe",
+     "crc32": "389a02c5",
+     "bytes": 8041,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0047.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[144BPM]Shinkai wa Shoujo ni Kurabete 1.05x  [Paw]doudou0310/Jack House's 140 Jack Practice v2.sm",
+     "sha256": "372d470a2601aece6d01ca8ad551bd61ae8296bd168ec5858e2d3b2c464997e9",
+     "crc32": "1cb05ceb",
+     "bytes": 11764,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0048.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[150BPM]Akari ga Yatte Kita Zo 1.1x  4mqzonmannn/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "f05ad309e4fe3f51ad62b41354911136aac3c46a2d1a1f11fcee25e0d291d690",
+     "crc32": "00f4d4dc",
+     "bytes": 9432,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0049.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[150BPM]Dakara boku wa ongaku o yameta 1.2x  [Paw]doudou0310/Jack House's 150 Jack Practice.sm",
+     "sha256": "9e74ea865254bbd2c78bdc8b72c1266ec774f977fbc988fd4edc87c616cfada4",
+     "crc32": "6f377383",
+     "bytes": 11577,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0050.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[150BPM]Frontier Explorer  [Paw]doudou0310/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "40df798874832f59707b2ef297c6e3dc99396362a9a9d1886aec728d1ad05f1a",
+     "crc32": "83b92f5e",
+     "bytes": 7869,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0051.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[150BPM]Glimmer  Dreamemory/Jack House's 150 Jack Practice.sm",
+     "sha256": "3cc64a4dcd20189f645cd14dec8f4ff16d5a1ebfea8e42f2401d0c9e4c938679",
+     "crc32": "00478830",
+     "bytes": 12257,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0052.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[150BPM]Saisei  ieFaH/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "c258405e079f3040bffe1bfb18940d92f61c8aa4a7478798258add47649f0aa7",
+     "crc32": "2dce4bbc",
+     "bytes": 19925,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0053.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[151BPM][Hard] See you again... 1.05x  to2/Jack House's 150 Jack Practice.sm",
+     "sha256": "58f9da4ffbdab4160944dc2ae6d6d0530c2959b1d0d1a243a2633afba9ea1fea",
+     "crc32": "bd10067b",
+     "bytes": 8454,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0054.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[151BPM]Dingga 1.26x  Xrxa/Jack House's 150 Jack Practice.sm",
+     "sha256": "5e6f6b76ae9a46db717b5c5cb25ef8eda0a01c7c26681427184487e58125bad8",
+     "crc32": "a307117f",
+     "bytes": 11000,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0055.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[151BPM]Good Time 1.2x  Blue_Potion/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "a3e257e9242a96378f53ecf9aff29cc4b6ae9a2035b2613e27f638ac563b309f",
+     "crc32": "01912d72",
+     "bytes": 8147,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0056.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[151BPM]The Nights 1.2x  Ycloki/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "c400c81f89c82933e79ca7d874fe5750c6d431b3c1e06f80ace24b0f7ae531d6",
+     "crc32": "98e53ac5",
+     "bytes": 7865,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0057.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[152BPM]Key of the New World(Ogswr Harddance Mix)  yahho/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "8ee356521b064f29717d3c696be97a3439274d9ab74692e4a7af775f94be1e3b",
+     "crc32": "b1d44cbf",
+     "bytes": 11235,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0058.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[152BPM]Our belief 1.1x  Glorionoly/Jack House's 150 Jack Practice.sm",
+     "sha256": "a92eaccc64c3bc40f89a63cfe4e5853c36fa88d2185a2008f7b1af9bd8ed02f9",
+     "crc32": "12d150f5",
+     "bytes": 10427,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0059.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[152BPM]The Only Thing I Know For Real 1.05x  9961/Jack House's 150 Jack Practice.sm",
+     "sha256": "24ea1b29d33dc1ba83719930cf1cc3907e74c3335828a5ddddd8f0d41914735a",
+     "crc32": "1c956286",
+     "bytes": 6260,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0060.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[153BPM][Hard] Look At Me Now 1.05x  - Ran Mitake -/Jack House's 150 Jack Practice.sm",
+     "sha256": "71d2c8b8235fc64aad0d57c6518b9aadd0f494ff85ec746ea4d552546de129d3",
+     "crc32": "831f9643",
+     "bytes": 10105,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0061.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[154BPM]Follow Tomorrow (STARLiGHT Mix) 1.1x  Autumn Memories/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "e0305cd72641c733b02887ed3db165d25fbdc7435f12f808dd553cf786c7e6b4",
+     "crc32": "2b2f0b8e",
+     "bytes": 9138,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0062.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[154BPM]Rechronize  MoKori/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "782726b70916bc576271f0cf16769ec3d73e9c1ac12f90c10ce43e397836b3ad",
+     "crc32": "845428a4",
+     "bytes": 7141,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0063.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[154BPM]RPM 1.2x  GDHuaJi/Jack House's 150 Jack Practice.sm",
+     "sha256": "019eab78e66cc5bbde62b5628a212d7f4fc585db36fed25290dfe99cc98a1e9f",
+     "crc32": "7c5406fa",
+     "bytes": 12263,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0064.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[155BPM][Hard] Spherescense  wds0/Jack House's 150 Jack Practice.sm",
+     "sha256": "c6e5b601f199baa24df1235810c7a516c8be23b709224f67ae61ea78dc9f00ff",
+     "crc32": "1f363934",
+     "bytes": 8512,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0065.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[155BPM]CO5M1C R4ILR0AD  Hoshimiya_/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "43be4be9f78fe7505ee3f6b9420487ddef2bbcd0c5d3f3371b2e46914c7ba74a",
+     "crc32": "e61175f9",
+     "bytes": 10175,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0066.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[155BPM]Shissou Suru Kanashimi no Naka de  tera/Jack House's 150 Jack Practice.sm",
+     "sha256": "9a8addec785e604bbb7b1195f40721a2a3153bb1045b0344fa25850f1b055eed",
+     "crc32": "be5e3cf3",
+     "bytes": 14474,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0067.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[155BPM]Tech N Tech  RC_ZdAn/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "60d5635542174896b69158238a625eec7c99dccf952e28cfeea7cfb115ad246e",
+     "crc32": "812b6ffb",
+     "bytes": 16655,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0068.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[156BPM]Seigi 1.1x  ieFaH/Jack House's 150 Jack Practice.sm",
+     "sha256": "244823ac500f4d1c2d95612b8d401bc49cff0ccaf65ec39cd4ea2eacef8a5303",
+     "crc32": "5824d6ae",
+     "bytes": 13028,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0069.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[158BPM]Henceforth (feat. IA)  tera/Jack House's 150 Jack Practice v2.sm",
+     "sha256": "468ae17ca1bf5975a7355c5dcd5417a0675111968a2dab35b281c4e95184e192",
+     "crc32": "8bccad05",
+     "bytes": 106991,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0070.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Artifiction 1.05x  SheepYam/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "5fc1c1444f36eb8bb22c241c868923d8e4bd44ae054d1ce7f1029a13d7de8f8b",
+     "crc32": "a338dbcc",
+     "bytes": 16183,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0071.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Bad Apple!!(Camellia's Bad Psy!! Remix)  Hoshimiya_/Jack House's 160 Jack Practice.sm",
+     "sha256": "3d5fbae8cf86ec9284cfd0e08c202d0147f32cdbb15c9ecc25253cceaeb47220",
+     "crc32": "bbad4671",
+     "bytes": 6077,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0072.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Dazzlin' Darlin -Akiba Koubou mix-  Dreamemory/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "c9a98c6bcca1d92a6a073adbd62c9496af418a75638517db94de1372b7d2ca26",
+     "crc32": "2228b3d3",
+     "bytes": 10301,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0073.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Embrace of the Endless Ocean 1.25x  Natro/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "f55f72724b3176d51f57c230db0433b596984712da0128ccba5b3fc0578b2fe2",
+     "crc32": "3c434a07",
+     "bytes": 9109,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0074.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Infinity Heaven  [Paw]doudou0310/Jack House's 160 Jack Practice.sm",
+     "sha256": "b66358f574dfad4832c5929003c4b1e8f0d1146a97ce0e31c77302b0621e8c67",
+     "crc32": "702ec496",
+     "bytes": 11651,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0075.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Kong Bai Shi Jie  _64/Jack House's 160 Jack Practice.sm",
+     "sha256": "58f029d831627fe3cdaff62fd78962665ca5e4f00c34224a8b4592d68f1ef9a9",
+     "crc32": "2743e86b",
+     "bytes": 13018,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0076.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Love seeker (TRANCE Edit) 1.1x  Ice V/Jack House's 160 Jack Practice.sm",
+     "sha256": "d4629986c22f04dde2db553c10e3d7c9ec36e5a8cdea2ad8fbca8bcd727dee7f",
+     "crc32": "064a1ad6",
+     "bytes": 9770,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0077.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]me & u  Suirent/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "7ad989c672a46b0ef689c56ec3293e4f5652959f110c3a0f2a8f86ec4356bae6",
+     "crc32": "87cf6ef5",
+     "bytes": 10441,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0078.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]New York Back Raise  [Paw]doudou0310/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "827ee8f6c35a4cb72a044c36ba7471ec11db0a755576e1c74bb7e441a2a624f0",
+     "crc32": "d96bda1a",
+     "bytes": 21665,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0079.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Oriental Shade  Hoshimiya_/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "365298be07ad5ebec2bd5259001b43e7e57edda424cf8f5beb454347e9d273e6",
+     "crc32": "51faf526",
+     "bytes": 7852,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0080.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[160BPM]Samayoi nomei-Amatsu-  to2/Jack House's 160 Jack Practice.sm",
+     "sha256": "33835320270340316490f16d61cd9f55253fb7baac85ae8959e63adb1440f5de",
+     "crc32": "a290c27e",
+     "bytes": 15330,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0081.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[161BPM]Tenmongaku 1.15x  -Ran Mitake-/Jack House's 160 Jack Practice.sm",
+     "sha256": "a96ab1c3e90fc35e8a05881dbf639a9859fbbaeb0578500e2e27c4310b48759c",
+     "crc32": "fcb82a3e",
+     "bytes": 10792,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0082.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[162BPM]HARD RENAISSAMBA  MoKori/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "06d85494db929a4ede5cbb58130e8e454ec280badbb99eec1cfc82eb2ccff30a",
+     "crc32": "b0d7cbe3",
+     "bytes": 12943,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0083.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[163BPM]Bloody Rain 1.05x  SMOCMouse/Jack House's 160 Jack Practice.sm",
+     "sha256": "905161eefe496577eb2889b272039e82cc6c42cde7525dc2032e2a285d6ad0cd",
+     "crc32": "eec0a5c1",
+     "bytes": 97217,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0084.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[163BPM]Cat Loving  ieFaH/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "9a538467c55894df05f27a07dfed777a2564c0b3a71260400e197a8abac4eb9e",
+     "crc32": "d8ca8e78",
+     "bytes": 10530,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0085.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[163BPM]PLASTIC GIRLS (ft. Seoryang)  MongolCJ/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "1068cb5843716567c6e2ee3afb9a746c7894b12e27f13846990456703739ad99",
+     "crc32": "0712aa79",
+     "bytes": 6616,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0086.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[163BPM]Promised Heaven 1.1x  ieFaH/Jack House's 160 Jack Practice.sm",
+     "sha256": "8e5a24cedfa9e4baa1abe76a6ed55ec03d7f25e73571e713a90d30cd8e14b29e",
+     "crc32": "886207f6",
+     "bytes": 11384,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0087.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[163BPM]Surf 1.05x  Suirent/Jack House's 160 Jack Practice.sm",
+     "sha256": "ab96609a5e0bb99e2b63e2d15a8c5349879e2ab040d2b9dea8522355b3d39b0d",
+     "crc32": "b88da695",
+     "bytes": 6109,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0088.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[164BPM]LiFE Garden (Extended Mix) 1.1x  Blue_Potion/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "357e0e05d8c063fb892a7dc5f0eed2c2b79280013b94be04f04bf5a9f0e7b62c",
+     "crc32": "88b9ea68",
+     "bytes": 16312,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0089.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[165BPM] I Refuse 1.1x  yaoliaoa/Jack House's 160 Jack Practice v2.sm",
+     "sha256": "5fe3a329e0a845ca8f889c1b611aeaedccf6d441878d3f8f79704e2295ebba65",
+     "crc32": "ea3ca496",
+     "bytes": 13832,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0090.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[165BPM]SAY BAY  Dreamemory/Jack House's 160 Jack Practice.sm",
+     "sha256": "f658f3831606950b3eb3f60e69bae634d20171650fe696110cbeabaf90566840",
+     "crc32": "f4f63509",
+     "bytes": 8499,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0091.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[165BPM]Special Smile  Hylotl/Jack House's 160 Jack Practice.sm",
+     "sha256": "86faef8320140a11705e817709c8b5c07f32bd35ba83b2a1f45dac3798be99f4",
+     "crc32": "4e2b2ef0",
+     "bytes": 16887,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0092.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[170BPM]More One Night (Assertive Hardcore Bootleg)  Hoshimiya_/Jack House's 170 Jack Practice.sm",
+     "sha256": "7d3f4cf20e1573c15e7c41f82eba02a7b9dfebd41ec3fbcfe149165b0076e732",
+     "crc32": "4cd65e8f",
+     "bytes": 10859,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0093.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[170BPM]Non-breath oblige 1.15x  ieFaH/Jack House's 170 Hard Jack.sm",
+     "sha256": "04a993460b750f0c87c761c76f26d7e136bfd080e7eda3c857877c6687e268c8",
+     "crc32": "f5425e23",
+     "bytes": 11397,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0094.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[170BPM]Rock It  Blue_Potion/Jack House's 170 Jack Practice.sm",
+     "sha256": "dd80009ae38869fa9fe48595d10c7c318c8df8d8af25dadb418a14e45be1c5dd",
+     "crc32": "01b525bc",
+     "bytes": 7980,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0095.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[170BPM]Target For Love (Ludicin's Hardcore Bootleg)  Suirent/Jack House's 170 Hard Jack.sm",
+     "sha256": "4905e7ec05de8368602ee8fe3b87495c6b58a79033cff698e9c6d7d951d88d32",
+     "crc32": "5960a0a2",
+     "bytes": 12241,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0096.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[170BPM]The Night Is On Fire  ruhgss/Jack House's 170 Jack Practice.sm",
+     "sha256": "6bcd0791935a232dbd1c99b2bf8cdcdd0b24ff64c936820e90382279efdc1ed5",
+     "crc32": "fee03aac",
+     "bytes": 29659,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0097.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[170BPM]Voyage 1970 1.05x  Dreamemory/Jack House's 170 Jack Practice.sm",
+     "sha256": "f75c09aa1b3474f796da9aca8cde3c4ce900f250b624132afeda6b3cc7a5a464",
+     "crc32": "7e0a805c",
+     "bytes": 7716,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0098.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[170BPM]w  WWW (feat. Hoshimiya Toto)  hanekawa/Jack House's 170 Jack Practice.sm",
+     "sha256": "cb925e27486c912509adad8e0f68b528ef95b746ef190cee6fa5e36a4592ce19",
+     "crc32": "bce57068",
+     "bytes": 10408,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0099.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[171BPM]Realize Maze 1.15x  [Crz]Zino/Jack House's 170 Hard Jack.sm",
+     "sha256": "a5628d1dcc76809a722ea6ce68e0b5adcf47ee6fc83c8debe81e901ef899d609",
+     "crc32": "d3647452",
+     "bytes": 11619,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0100.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[173BPM]Final Moments 1.05x  SheepYam/Jack House's 170 Hard Jack.sm",
+     "sha256": "599d641630d0f6d3e2e929ea6e01c8cc6985bb3dcba1e8c282bc4d31aea11fbe",
+     "crc32": "e257176a",
+     "bytes": 11148,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0101.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[173BPM]Kizuato  hanekawa/Jack House's 170 Hard Jack.sm",
+     "sha256": "c1dbda511fa3f194ef2c9bddfe6d386a82984d5905c5abd8c1fa30b7be3f3809",
+     "crc32": "10c14c4b",
+     "bytes": 13941,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0102.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[173BPM]Rabbit Hole  YuEast 2018/Jack House's 170 Jack Practice.sm",
+     "sha256": "c4fd5912e3bb2fac29c571370973fe0c656b0e5eac231385ee830890a1316ff9",
+     "crc32": "48405014",
+     "bytes": 12526,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0103.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[173BPM]Rigid Paradise 1.1x  MoKori/Jack House's 170 Hard Jack.sm",
+     "sha256": "36959159ad9bee22ab0db5c1a5ba5ca4e1fd10d5531a4d732bdd1a4c3fe976c8",
+     "crc32": "551c7b88",
+     "bytes": 10600,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0104.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[173BPM]Rizomata (seatrus ''Absorb'' Remix) 1.05x  4mqzonmannn/Jack House's 170 Hard Jack.sm",
+     "sha256": "328c72f55be7c094efce1ca35f49c2272981f54a0cd5c7f3489420adcb97f250",
+     "crc32": "d7bcd374",
+     "bytes": 8366,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0105.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[174BPM]Stray Star 1.2x  Ycloki/Jack House's 170 Hard Jack.sm",
+     "sha256": "398ddb4b44afd5c46e2cba2a5685cf981fd3ec73d37c9505139749e13fa32e9d",
+     "crc32": "4426c781",
+     "bytes": 18968,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0106.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[174BPM]Upload Your Mind  Download My Soul 1.05x  to2/Jack House's 170 Jack Practice.sm",
+     "sha256": "611347ad6869b40ae73208ee5aa5c1df00215e454c42266b56410c8f0c79534c",
+     "crc32": "bc788fdb",
+     "bytes": 42257,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0107.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[175BPM]Angel Of Darkness  yaoliaoa/Jack House's 170 Jack Practice.sm",
+     "sha256": "d74aefa3c5ae03ca9cacc085d6f4aa8e6087716d0a91790592ae15c84673cdba",
+     "crc32": "52ae7475",
+     "bytes": 10722,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0108.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[175BPM]Lapis 1.2x  Natro/Jack House's 170 Jack Practice.sm",
+     "sha256": "f86a71f6e7dafd40cd4f7e4ed9e38f3da03b4eebbfa5689a81e6cf8a18a6c485",
+     "crc32": "947429eb",
+     "bytes": 9480,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0109.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[176BPM]Bass Drop 1.1x  Guilhermeziat/Jack House's 170 Hard Jack.sm",
+     "sha256": "d248e0e4ef825a0b02fe907a0c408a41ff371416c3599f9f71f491c8ae259775",
+     "crc32": "8a022cdd",
+     "bytes": 16325,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0110.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[176BPM]ULTRA SYNERGY MATRIX 1.1x  Hoshimiya_/Jack House's 170 Hard Jack.sm",
+     "sha256": "4dd57853f7443eb92c721b623a1ad38f58328c57e8aec91152e560b330e6a72e",
+     "crc32": "c3cbb4c8",
+     "bytes": 8796,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0111.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[177BPM]Paradission 1.15x  faaaaas/Jack House's 170 Hard Jack.sm",
+     "sha256": "ddc255638dce666cc03e1ee75af68e0585c393542ae7230370011a73195d164c",
+     "crc32": "ebaacc29",
+     "bytes": 7942,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0112.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[177BPM]Sanzione (feat. Miku)  Tyris/Jack House's 170 Jack Practice.sm",
+     "sha256": "72421e67515271c68b6e5a943b6d484c2b6e1fd0d9dbaef708e2e4f6d5e632fe",
+     "crc32": "30ec930e",
+     "bytes": 15797,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0113.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[177BPM]Symphony of the Night (Cut Ver.)  LiMerenDx/Jack House's 170 Jack Practice.sm",
+     "sha256": "887697bd6a805d54fb6362ce310c6d5d4c8cb023838d4dc7ec76ca42d9189dfd",
+     "crc32": "81156b04",
+     "bytes": 25687,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0114.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[180BPM]Reku Mochizuki - INFiNiTE ENERZY -Overdoze- (Calcium_Oxide)/Jack House's 180 Jack Practice.sm",
+     "sha256": "90475918fd7a13eb308e26c432e58346d4aa891400a31b81cde177893edc10dc",
+     "crc32": "2e4d253d",
+     "bytes": 7303,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0115.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[180BPM]Reol - +Danshi (yzmengx)/Jack House's 180 Jack Practice.sm",
+     "sha256": "075c1bcc7d41589d6346f0bab7867217a302eaa81e853dd06ce1d58e1938daf8",
+     "crc32": "dcf927e0",
+     "bytes": 11343,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0116.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[180BPM]Silentroom Remixed by Frums - Angel Echo -L'appel du vide- (To2)/Jack House's 180 Jack Practice.sm",
+     "sha256": "35126a664a5b19733b5d488cb660d5e0fc42a963592a6463660627bd5788cd6f",
+     "crc32": "703e0834",
+     "bytes": 43715,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0117.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[180BPM]Yooh - Decoy (sjdhddd)/Jack House's 180 Jack Practice.sm",
+     "sha256": "b3f6f21a98feea4bafc95f5b71cbd4230da7698cdb188748a735287d0d665b3f",
+     "crc32": "873be3e8",
+     "bytes": 9538,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0118.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[181BPM]ayo - Brain Rigid Girl (ieFaH)/Jack House's 180 Jack Practice.sm",
+     "sha256": "72adb999828c3280d371085a5d2979c549cad339db248312584b48db6d55ec59",
+     "crc32": "03d7c15a",
+     "bytes": 13066,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0119.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[181BPM]Iyowa feat. Hatsune Miku & flower - tabun owari 1.13x (zhangxiaoli)/Jack House's 180 Jack Practice.sm",
+     "sha256": "ac81fd61c110e45b75444b66f8eb97ed855aac0877fd8e8159fa5c5ccef8ceda",
+     "crc32": "4204e199",
+     "bytes": 12133,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0120.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[182BPM]Team Shanghai Alice - Eternal Transient Reign 1.15x (lsjx)/Jack House's 180 Jack Practice.sm",
+     "sha256": "b556aa8583081fc75c943504894e18d501d643ccdc928e7af94f4c808793b0b7",
+     "crc32": "3e0e9548",
+     "bytes": 11642,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0121.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[184BPM]Kyutatsuki - Synaptic Segmentation 1.05x (HoshiMiya_)/Jack House's 180 Jack Practice.sm",
+     "sha256": "e9628edd7ddf1791e7fb69283ac479b3b16c787cd11ba624959476cc31bb0c39",
+     "crc32": "9588c079",
+     "bytes": 28777,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0122.sm",
+     "member": "4key Jack House 120-180 BPM Chordjack Collection/[184BPM]TAKANE NO NADESHIKO - Hatsukoi no Hito. (ApoLar)/Jack House's 180 Jack Practice.sm",
+     "sha256": "c7e28799b62301667201249a37e8358b38a79b7fce896eaf4ab2f1b62f797160",
+     "crc32": "bb1f726a",
+     "bytes": 11928,
+     "dance_single_headers": 1
+    }
+   ]
+  },
+  {
+   "smo_id": 3482,
+   "name": "Shiner Pack #2 - OMG Minijacks",
+   "description": "팩 이름에 명시된 미니잭",
+   "listing": "https://stepmaniaonline.net/pack/3482",
+   "description_source": "https://stepmaniaonline.net/pack/3482",
+   "download": "https://stepmaniaonline.net/download/pack/3482/",
+   "zip_bytes": 140477580,
+   "archive_entries": 237,
+   "directory_offset": 140452172,
+   "directory_bytes": 25386,
+   "directory_sha256": "954bd0a12fa5c0a9498f689b01551f1a2ac8efcd0cd80062f98b1d008a208f37",
+   "excluded_dwi_members": 15,
+   "members": [
+    {
+     "local_name": "0000.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Approaching the Nebula/steps(1).sm",
+     "sha256": "be3d77c38e34a23389e500d840193b4473a8f17ffa531c4a2c97889c18f3fec0",
+     "crc32": "a2502fb4",
+     "bytes": 21766,
+     "dance_single_headers": 4
+    },
+    {
+     "local_name": "0002.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Bale Out!/BaleOut.sm",
+     "sha256": "540b64996b2b963068cbeb650d5d8a58ba97302694c477057335035a670d7223",
+     "crc32": "d2075908",
+     "bytes": 14885,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0003.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Blind Faith/steps.sm",
+     "sha256": "a64952cf9802053f89c9f250a0ea83713af5e88e898ef0acdd5188c931a185b7",
+     "crc32": "87f4266a",
+     "bytes": 56346,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0004.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Blood Transfusion/steps.sm",
+     "sha256": "2ae4f399ea6f074a3204db9d3c6fa4314bc1266a8d67f02b716d92349569cf75",
+     "crc32": "a81ae633",
+     "bytes": 16590,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0005.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Conflagration Hazard/cf.sm",
+     "sha256": "caa6149ad24549f188112ff3ab2ea27e05589dbe29b0c8020bfff3c80e412d43",
+     "crc32": "c5236e1a",
+     "bytes": 18391,
+     "dance_single_headers": 5
+    },
+    {
+     "local_name": "0006.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Crazy Bus Title/steps.sm",
+     "sha256": "45a7e3f75b5e9beb5edaa17e0837f6da13f9e8fdc67bea497f5968d4216410a6",
+     "crc32": "af95ab2a",
+     "bytes": 23842,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0007.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Dilemma/dilemma.sm",
+     "sha256": "84db2b500793a74f1fe8b78e326d083170e9b26a9ec97d9f2ceb5963c157dc36",
+     "crc32": "0cb6da1c",
+     "bytes": 36896,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0009.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Eagle Fly Free/eagle.sm",
+     "sha256": "de9cdcf31cc761b82c1ead352b94471928c76a4add4696d7883cb96ea7f057e5",
+     "crc32": "018533fa",
+     "bytes": 36921,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0011.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Emerald Grove/egrove.sm",
+     "sha256": "196d4624903a523442622b79bc3ceda14e7aff5f023e258e34b9f4531277e24f",
+     "crc32": "99449b02",
+     "bytes": 6392,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0013.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Fight! Kikkoman/BaleOut.sm",
+     "sha256": "2be73f3f35313dda60ee0aea96e64bf2ee675df8f33d7e0693ffb3886661b323",
+     "crc32": "7c557172",
+     "bytes": 8957,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0014.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Lava Lava Low Low (Johnatron Edit)/steps.sm",
+     "sha256": "cdb759afdb79a2eca2c8d81ec4a189c8d8b7072344b89214c2c2c1233bec2340",
+     "crc32": "ee631566",
+     "bytes": 11029,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0015.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Mega Man X - Spark Mandrill/Mega Man X - Spark Mandrill.sm",
+     "sha256": "166833bed852c67e8021b9d0d6d2686deda6f996519f57f5d1a60425e7f0e784",
+     "crc32": "7860798a",
+     "bytes": 9022,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0016.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Mind Parasite/mindparasite.sm",
+     "sha256": "86b6d2539c606838927537f7ffaf20376881c9002010be38cdd959bf0ac893a0",
+     "crc32": "2a6a7885",
+     "bytes": 11448,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0018.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Never Enough2/never.sm",
+     "sha256": "34c093b6d164fd7aad7085f958e3e8e858b0f3b930bac73ffb61774ce87ebcd7",
+     "crc32": "5672e044",
+     "bytes": 8885,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0019.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Ofcourse you Need and nEed and neEd and neeD and NEED ME/need.sm",
+     "sha256": "4002ec630205fa32fb158a00400cd4f68139b880e937d73cb9f627c16ad900bf",
+     "crc32": "ba8ebbf7",
+     "bytes": 43737,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0020.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Play It Hard/steps.sm",
+     "sha256": "e1569c8bcec813e628ff51a46c8e0b3020a01493fd440d62ad7463a48fa0d71f",
+     "crc32": "64d68a85",
+     "bytes": 15144,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0021.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Pretty Girls/steps.sm",
+     "sha256": "56363da1ee384430b9ce4a0f66348471b4568dc1302038177bd0d3950d45782c",
+     "crc32": "a4f5f5f6",
+     "bytes": 15628,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0022.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Prophetess/prophetess.sm",
+     "sha256": "93b216b4abde2568088f22d5fe50613ddca81eb608ccab2c8feb890ea421c134",
+     "crc32": "ce47e935",
+     "bytes": 21894,
+     "dance_single_headers": 5
+    },
+    {
+     "local_name": "0023.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Restricted Area/steps.sm",
+     "sha256": "d8b6160f63bb83ee3fa4f49ea99fb843f96014261883fcb8ee9437f923da21b3",
+     "crc32": "f35a848d",
+     "bytes": 16426,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0025.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Rideback OP/rideback.sm",
+     "sha256": "6037abb37e815136185c68c51794546df015c0c11b8493296da0dab88a812392",
+     "crc32": "163c5613",
+     "bytes": 11631,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0026.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Rocky IV Training Montage/rocky4.sm",
+     "sha256": "fb105ede362fca6e1535743db0540bfc01280d720dcea9518dd233b8edc7a27a",
+     "crc32": "ed5e1920",
+     "bytes": 28378,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0028.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Set the World on Fire (YouTube Edit)/worldonfire.sm",
+     "sha256": "514435ca8534353d1348db01edd774b86b15a8b345cad24a7b6e1a97e70d076e",
+     "crc32": "e7ff0bde",
+     "bytes": 22888,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0029.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Sex, Drugs And House/house.sm",
+     "sha256": "c3e73bf4f08aefcf6d2069ac781bf5e0e6a5eda5123188d490ad0d171e21d188",
+     "crc32": "d6cf1e0a",
+     "bytes": 11490,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0030.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Shredded Corpse/steps.sm",
+     "sha256": "c0881eff526b43266d5ad944d9c4dd00aaf47fd3e4b4a0c2a54ba8ea68dcab21",
+     "crc32": "26628d82",
+     "bytes": 21123,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0032.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/So Human/sohuman.sm",
+     "sha256": "3e9f2a3caa9369854a7d34594e4ea1a0b7f6a2a9a855e2f9e105cf0335970969",
+     "crc32": "0dd66ba4",
+     "bytes": 13464,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0033.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Speed Up (Luvstruck 2002)/Speed Up (Luvstruck 2002).sm",
+     "sha256": "3f1f88c3ae925ed717e746b906e8c76dde5ca429ee5bc233eb6906871b3a7397",
+     "crc32": "650d8582",
+     "bytes": 9271,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0034.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Starship Hector Stage 1/hector1.sm",
+     "sha256": "235bd53ef13c07cc0ac2b9e13f7f83313b6a4cecc39e82cf8325d4bee6f259e5",
+     "crc32": "408afc2f",
+     "bytes": 10090,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0036.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/TEAM DRAGONFORCE/steps.sm",
+     "sha256": "a9d396de93bf6dafb215ba031a904c29dd152642cd2ede8d575cf3344ae15d53",
+     "crc32": "967c0e21",
+     "bytes": 23525,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0037.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/The Dance of Eternity/steps.sm",
+     "sha256": "3fe99a1f3d1979c3436408fbfb0854ea2853037b06d633545431af6d7454d537",
+     "crc32": "81d38bf4",
+     "bytes": 62991,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0038.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/The Ember of Defeat/steps.sm",
+     "sha256": "b94c1d794c5328e5b1b68a9d055502940cca5da83c8a46c53455f69979d7e95e",
+     "crc32": "733ba079",
+     "bytes": 13101,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0040.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/The Living Doorway/steps.sm",
+     "sha256": "0da1dcb721eaea4aae910f3d5d128ca88753f4b1b197268107ccfef30d99ff8d",
+     "crc32": "e2264cf7",
+     "bytes": 62627,
+     "dance_single_headers": 3
+    },
+    {
+     "local_name": "0041.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/The Test That Stumped Them All/test.sm",
+     "sha256": "82173572ce480565c779ea14640635d1c69e47026581d2683b7f17a80a3a90ff",
+     "crc32": "fbe8595c",
+     "bytes": 45348,
+     "dance_single_headers": 2
+    },
+    {
+     "local_name": "0043.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Tir Asleen & Sandwich Street/steps.sm",
+     "sha256": "e423170d89005c0b3af9c961616da47f000e27394618f80d03baf4d3db2b33ba",
+     "crc32": "b977f454",
+     "bytes": 17041,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0045.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Usted Es Muy Loco/steps.sm",
+     "sha256": "9703b5bc89b10dc687fc6a5cfdec0e5ce78226748c381ab9d1e00088b3e20ed3",
+     "crc32": "cc0b36f2",
+     "bytes": 18923,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0047.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/XTC/xtc.sm",
+     "sha256": "e19e4b46aa5e6cfcaf790af7cad8d2774ada9e3567ad66d2aea48164ce3be48d",
+     "crc32": "4bf95b64",
+     "bytes": 19373,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0049.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/Yakitate Japan Ending 2/steps.sm",
+     "sha256": "06490ca071d398d6f31073aafb8725c7ab3f4985312356394a9e4647f48dc8d3",
+     "crc32": "61d126e0",
+     "bytes": 8522,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0051.sm",
+     "member": "Shiner Pack #2 - OMG Minijacks/You Goddamn Fish/fish.sm",
+     "sha256": "41b6cdcae7bd7a59b2e6d7f129e2c98b0c5f03069e314ab26b66b21d6c4fd091",
+     "crc32": "92716dcb",
+     "bytes": 11710,
+     "dance_single_headers": 2
+    }
+   ]
+  },
+  {
+   "smo_id": 7368,
+   "name": "Martzi's Chordjack Minipack",
+   "description": "제작자 코드잭 미니팩",
+   "listing": "https://stepmaniaonline.net/pack/7368",
+   "description_source": "https://sectofmysticwisdom.com/packsnew",
+   "download": "https://stepmaniaonline.net/download/pack/7368/",
+   "zip_bytes": 101446928,
+   "archive_entries": 86,
+   "directory_offset": 101434332,
+   "directory_bytes": 12574,
+   "directory_sha256": "7de03ee65f99968c3b0592604b9340d96e59e5c5dd4a5f662a2b8aca8e3270fb",
+   "excluded_dwi_members": 0,
+   "members": [
+    {
+     "local_name": "0000.sm",
+     "member": "Martzi's Chordjack Minipack/Crypts of the Damned Blackened Heart (Martzi)/Xyris - Crypts of the Damned Blackened Heart.sm",
+     "sha256": "bbffe0997f9d05c99529258368af6d252699e2a6bb82f660b1ac50de85a2d33d",
+     "crc32": "6d5be8ed",
+     "bytes": 76789,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0001.sm",
+     "member": "Martzi's Chordjack Minipack/Do or Die (Martzi)/do or die.sm",
+     "sha256": "0b5a4737e54e84112569521b71afc0a0ebf6c200aa5cc3c2c7f607b0c0d63e23",
+     "crc32": "146a178e",
+     "bytes": 6922,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0002.sm",
+     "member": "Martzi's Chordjack Minipack/Easy Hard Shikashite Susume (Martzi)/Easy Hard Shikashite Susume.sm",
+     "sha256": "721c4525221344151d562e9f9dac79934ecfe586b4bad241fb1b3f4aee84e273",
+     "crc32": "f5f41ad2",
+     "bytes": 7788,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0003.sm",
+     "member": "Martzi's Chordjack Minipack/Fantastic Saint (Martzi)/Fantastic Saint.sm",
+     "sha256": "fa347a795b7851aebdba60395f2877f0a134eeca59e684d69a55b23c5293c1b2",
+     "crc32": "430dbcad",
+     "bytes": 56761,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0004.sm",
+     "member": "Martzi's Chordjack Minipack/Gimmie Gimmie (Martzi)/Ribu.sm",
+     "sha256": "1b93b5f242a9a42581eae0a4250e7c14265b6ff4d1127336b3134fc1162ed259",
+     "crc32": "a078a7a0",
+     "bytes": 8447,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0005.sm",
+     "member": "Martzi's Chordjack Minipack/Heart of Marionette (Martzi)/Hear Of Marionette Seatrus.sm",
+     "sha256": "0518a791070bf708355ea5e7f2ab74f7f87ce6841748f2d1978ddf406f52a995",
+     "crc32": "1bd553ad",
+     "bytes": 12207,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0006.sm",
+     "member": "Martzi's Chordjack Minipack/Iridescent Gazer (Martzi)/Iridescent Gazer.sm",
+     "sha256": "34e936eb5b42f8450eff4dc8fb56ec31d6746dc2dbee1be59f33fa90be3d44d1",
+     "crc32": "b299ac46",
+     "bytes": 14753,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0007.sm",
+     "member": "Martzi's Chordjack Minipack/Laid-Back Journey (Martzi)/Laid-Back Journey.sm",
+     "sha256": "3ce54aea5dfcca5974f74f63a678ea7bc2ffedcbe0bf84b2a5151192348540e6",
+     "crc32": "fd106faa",
+     "bytes": 8285,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0008.sm",
+     "member": "Martzi's Chordjack Minipack/memento (Martzi)/Memento.sm",
+     "sha256": "d01e0b69e60f4f4212458e890bcee7f2ffc849a9482aa1b4980953410b58f5bf",
+     "crc32": "07bb5b9a",
+     "bytes": 7925,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0009.sm",
+     "member": "Martzi's Chordjack Minipack/Pocari Freakz (Martzi)/pocari freakz.sm",
+     "sha256": "de317c4b3bacd8b564c31b36a07a8ae7e1e4fa30350072d2a001b377d16be645",
+     "crc32": "6b0335b3",
+     "bytes": 23733,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0010.sm",
+     "member": "Martzi's Chordjack Minipack/super adorable girl (Martzi)/super adorable gal.sm",
+     "sha256": "b2995e95120c42e0dfdedc0100384be7cbe7f45515c735f3b89977790036a3a7",
+     "crc32": "9bf69395",
+     "bytes": 6837,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0011.sm",
+     "member": "Martzi's Chordjack Minipack/Totally Bounded (Martzi)/Totallybounded.sm",
+     "sha256": "85d6133d4228fe0f5420d4c989cd0c94eb92c8aff1e64f84502f4a0f9a30a233",
+     "crc32": "35cb0a84",
+     "bytes": 22650,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0012.sm",
+     "member": "Martzi's Chordjack Minipack/UNDEAD (Martzi)/UNDEAD.sm",
+     "sha256": "17033053a95748d2407c6126d74b5bd1bb53f64920b8ebff5bbd3110b1f73f0e",
+     "crc32": "b9d16c1b",
+     "bytes": 21659,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0013.sm",
+     "member": "Martzi's Chordjack Minipack/Xevel (Nhato Remix) (Martzi)/XevelNhatoRemix.sm",
+     "sha256": "34ae7d47b6124716c76afa8865f563b3a7a9ce05dceb14868d99f18b9ba10ac5",
+     "crc32": "b8d8656e",
+     "bytes": 19278,
+     "dance_single_headers": 1
+    }
+   ]
+  },
+  {
+   "smo_id": 6076,
+   "name": "Compulsive Chordjack Collection",
+   "description": "코드잭 모음",
+   "listing": "https://stepmaniaonline.net/pack/6076",
+   "description_source": "https://etternaonline.com/packs/3439",
+   "download": "https://stepmaniaonline.net/download/pack/6076/",
+   "zip_bytes": 418675760,
+   "archive_entries": 609,
+   "directory_offset": 418584741,
+   "directory_bytes": 90997,
+   "directory_sha256": "c7a37cd4d34acd84053ba5f940897a9cd966e26483139332f17b7bf9d65228e2",
+   "excluded_dwi_members": 0,
+   "members": [
+    {
+     "local_name": "0000.sm",
+     "member": "Compulsive Chordjack Collection/1,000,000 TIMES (Nikosek)/MY FIRST STORY feat.sm",
+     "sha256": "3de8ea8de5d49e8c2d266a192e2fab9333411b6b5b1fa53d7e8b217934ef886f",
+     "crc32": "b047920a",
+     "bytes": 4589,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0001.sm",
+     "member": "Compulsive Chordjack Collection/70CM shihou no madobe (Feylos)/70CM shihou no madobe.sm",
+     "sha256": "f39f447b4d5c40210b3e7dc5aee4e27f4db85aecbf88ac48a60dd1720108a5bd",
+     "crc32": "83d36346",
+     "bytes": 10345,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0002.sm",
+     "member": "Compulsive Chordjack Collection/Adamas (Tachyon)/Sword Art Online Alicization Opening 1 LiSA - ADAMAS.sm",
+     "sha256": "e4f69a1222ed3c2ce86c1643af98239e5a8349c686c7bd1a100d74f5c687842f",
+     "crc32": "671c7b6a",
+     "bytes": 5189,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0003.sm",
+     "member": "Compulsive Chordjack Collection/agony (OpakyL)/audio.sm",
+     "sha256": "5057bb76b8c534a32f12f456a5adbefd39c7c69e656d1e182acdbdfe4528b436",
+     "crc32": "07cba2b6",
+     "bytes": 12468,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0004.sm",
+     "member": "Compulsive Chordjack Collection/Aliez (OpakyL)/audio.sm",
+     "sha256": "55393381cab46a0187ad904620df8bfdd9615ecfa7e8eafaf714fd3ad90ca32f",
+     "crc32": "86c443c0",
+     "bytes": 4367,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0005.sm",
+     "member": "Compulsive Chordjack Collection/Angel Dream (sinewave)/Angel Dream.sm",
+     "sha256": "3076c742f4f9fea172ebe83e0ef9887c9e919a7c529d51790025db38ee7e4409",
+     "crc32": "85e24f56",
+     "bytes": 28932,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0006.sm",
+     "member": "Compulsive Chordjack Collection/Anime o Katare! Animegatari Doukoukai no Thema (maisa)/audio.sm",
+     "sha256": "c93a38ff7e9e73ba43787c4155d1f157963d8e79f12da2ad8d6f36bf2a6a4746",
+     "crc32": "6e0c9d96",
+     "bytes": 4363,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0007.sm",
+     "member": "Compulsive Chordjack Collection/Axeria (Sheenoboo)/Axeria.sm",
+     "sha256": "50e49d7c2461b1f97010067dad1f09f7b93cf0a2e6f651dbc42452889c0a1dc6",
+     "crc32": "55bd8315",
+     "bytes": 24493,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0008.sm",
+     "member": "Compulsive Chordjack Collection/Baby Lady LOVE (vebvbb)/Baby.sm",
+     "sha256": "d3711ef3822766de8e0f55d470789c4bfe29dcf990b716537c89da2ff3ef0f60",
+     "crc32": "51ee1448",
+     "bytes": 6419,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0009.sm",
+     "member": "Compulsive Chordjack Collection/BLAZE(RARS)/BLAZE.sm",
+     "sha256": "6b357921ee933c082e523f6f1a4ccc18bcc1c55ff12cece414002bedc7c2cafa",
+     "crc32": "96ddc3f4",
+     "bytes": 6307,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0010.sm",
+     "member": "Compulsive Chordjack Collection/Can Do (Tachyon)/audio.sm",
+     "sha256": "38878cdb2da997aef8ba6a1692a954871e59ca945163ea3cd55d32d2d9489364",
+     "crc32": "c888adca",
+     "bytes": 4869,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0011.sm",
+     "member": "Compulsive Chordjack Collection/CHAIN (Tachyon)/Darwin's Game OP Opening - CHAIN by ASCA.sm",
+     "sha256": "5a6be36bacbbe24c9dcea68bafbcbce9606b15b4f4e50843f2b882de193dba82",
+     "crc32": "2eae0956",
+     "bytes": 11008,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0012.sm",
+     "member": "Compulsive Chordjack Collection/Chase Me (Sheenoboo)/Chase Me.sm",
+     "sha256": "fca9d259cfc25e313c88aa2c8f7b0913c4f2be06e3e65d43685de45c8e76f556",
+     "crc32": "f3600e73",
+     "bytes": 8295,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0013.sm",
+     "member": "Compulsive Chordjack Collection/Cherry Bomb (maiwa)/Poppin'Party feat. Silent Siren - Cherry Bomb.sm",
+     "sha256": "3baa71bbfbf5c08188f00115ba2040d399e5bcf563fa09003af9c5f293b660d6",
+     "crc32": "85c865cf",
+     "bytes": 4322,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0014.sm",
+     "member": "Compulsive Chordjack Collection/Chiisana Koi no Uta (Xingyue)/Chiisana Koi no Uta.sm",
+     "sha256": "dbac2cf8f4c4e05f2329cfd640361a5b767786a32abacf69efe678c7c14cdef1",
+     "crc32": "6d972a4d",
+     "bytes": 3647,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0015.sm",
+     "member": "Compulsive Chordjack Collection/Clattanoia (OpakyL)/audio.sm",
+     "sha256": "f82e3e169ec632d46551c37698e161c402766495c62bb4c7114f11272b91a7a4",
+     "crc32": "7dac18ac",
+     "bytes": 4242,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0016.sm",
+     "member": "Compulsive Chordjack Collection/Colorful (NikoSek) [Coloured [96] (NikoSek)/HAG - Colorful (NikoSek) [Coloured [96] ].sm",
+     "sha256": "5096277513249b850c64fad5c33cef3a397f58b7609decb4fbaf39dc46028a82",
+     "crc32": "464c22ca",
+     "bytes": 5543,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0017.sm",
+     "member": "Compulsive Chordjack Collection/Coolest (Tachyon)/coolest.sm",
+     "sha256": "313478e6850f360e63c1c09b066510c67b608ae8da53be02523699240d986d8a",
+     "crc32": "e3c01f62",
+     "bytes": 4780,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0018.sm",
+     "member": "Compulsive Chordjack Collection/Cosmic Fantastic Lovesong (zyglrox)/Cosmic Fantastic Lovesong.sm",
+     "sha256": "08a912348dc7b9fb02613970a696eb1daab680302fe6bb63d7c757332b85bab0",
+     "crc32": "f801046d",
+     "bytes": 5223,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0019.sm",
+     "member": "Compulsive Chordjack Collection/Crossing Field (Tachyon)/Sword Art Online Opening 1 Crossing Field AmaLee Japanese Version.sm",
+     "sha256": "2a94963dd1c898e7db9e9b5bc046de530b6ba2d539d40e4c042634b1d99c02b5",
+     "crc32": "b2f9f29e",
+     "bytes": 5995,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0020.sm",
+     "member": "Compulsive Chordjack Collection/Cruel Angel's Thesis (OpakyL)/audio.sm",
+     "sha256": "0932063ae512b94c296aec1e628cbb7becef561afb0aa66f2b3912dd87c62b9d",
+     "crc32": "03107039",
+     "bytes": 8903,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0021.sm",
+     "member": "Compulsive Chordjack Collection/Cutening (Martzi)/Cutening.sm",
+     "sha256": "cc9bd92890ec84567e2bbd72f8c77db5bd731bb43809e264246e0b2a0a1bd21c",
+     "crc32": "4d8fc96c",
+     "bytes": 53909,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0022.sm",
+     "member": "Compulsive Chordjack Collection/DA DA DANCE (feat. Tak Matsumoto) (XingYue)/DA DA DANCE (feat. Tak Matsumoto).sm",
+     "sha256": "c1529167a843f81da9f14b1c0670441fdb57b1e0c09b33c9ef8e04b2f8a85522",
+     "crc32": "4f25342a",
+     "bytes": 14997,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0023.sm",
+     "member": "Compulsive Chordjack Collection/Date A Live (Tachyon)/Date A Live Opening Theme Date A Live.sm",
+     "sha256": "ead0090c8349be91934c7f978cfc7dd284439a93d89248e44cf0f8b6d7de0a1a",
+     "crc32": "c9db430f",
+     "bytes": 4015,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0024.sm",
+     "member": "Compulsive Chordjack Collection/DAYS OF DASH (Tachyon)/aaa.sm",
+     "sha256": "11735956fa051d419ce4177ace5e4e90f625baf661f4cd2eb0d6902b27e5b7c3",
+     "crc32": "7b79ff34",
+     "bytes": 5078,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0025.sm",
+     "member": "Compulsive Chordjack Collection/daze (OpakyL)/audio.sm",
+     "sha256": "5fcf414f0c4cbcbbc9ac5e37fb23add52731cfeca8c50ebc79683bc4fce5bb6f",
+     "crc32": "71593ab6",
+     "bytes": 4796,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0026.sm",
+     "member": "Compulsive Chordjack Collection/Deep in Abyss (OpakyL)/audio.sm",
+     "sha256": "578ff0663d746e8d63c603d0c0b27b0bebdf2181ce8e6cb9368b096a9eac6852",
+     "crc32": "31941a7b",
+     "bytes": 5437,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0027.sm",
+     "member": "Compulsive Chordjack Collection/Din Don Dan (Xingyue)/Din Don Dan.sm",
+     "sha256": "353370dbeba3ddf1a130b51e5eded13cef4bb34bff6e55ce6ff45b52b3b0a4d1",
+     "crc32": "e5107abc",
+     "bytes": 5287,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0028.sm",
+     "member": "Compulsive Chordjack Collection/Dragon Screamer(RARS)/Dragon Screamer.sm",
+     "sha256": "48bf381a9ba705bd6cdcb85f86511a5e6afbbbc78aed48c8a36c18476648c4ad",
+     "crc32": "f028701b",
+     "bytes": 4797,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0029.sm",
+     "member": "Compulsive Chordjack Collection/DREAMxSCRAMBLE! (NikoSek)/AiRi - DREAMxSCRAMBLE! (NikoSek).sm",
+     "sha256": "046e1b06edf2d273648bc07eb0151714d6ed426fc4b5ef2b32bb054a13e59689",
+     "crc32": "e9b82c76",
+     "bytes": 4157,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0030.sm",
+     "member": "Compulsive Chordjack Collection/Feast of Absurdity (Martzi)/Feast_of_Absurdity.sm",
+     "sha256": "34838c65d3f1f412c21bbf29a64090d4d4d474c49f179939526d2e36c5b6a1d4",
+     "crc32": "4872d376",
+     "bytes": 61077,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0031.sm",
+     "member": "Compulsive Chordjack Collection/flurry of sakura (snowph)/flurryofsakura.sm",
+     "sha256": "779c421b9814f0e6124519b8d13653e733d67acfdcda51aab0f4a0c2912ca77b",
+     "crc32": "61f4f729",
+     "bytes": 4204,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0032.sm",
+     "member": "Compulsive Chordjack Collection/Fuzzy Future (OpakyL)/audio.sm",
+     "sha256": "2c6e0f5233fa7f5576c1626e9403675ebadafc4aeff0d979775ca9d6f698b51e",
+     "crc32": "d5895ea6",
+     "bytes": 12588,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0033.sm",
+     "member": "Compulsive Chordjack Collection/Gee (Tachyon)/Gee.sm",
+     "sha256": "8bfded7be252c551e2d5c4056490a5b58d020c3a786892436da564ae5b80d30a",
+     "crc32": "a1971507",
+     "bytes": 3286,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0034.sm",
+     "member": "Compulsive Chordjack Collection/Good Morning World! (Nikosek)/BURNOUT_SYNDROMES_-_Good_Morning_World_TV_Size_NikoSek.sm",
+     "sha256": "2293721f5bd3109f829aa991b2a14a24f80712db57051b6001e8833e7a955385",
+     "crc32": "1ff21b8d",
+     "bytes": 4576,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0035.sm",
+     "member": "Compulsive Chordjack Collection/Graphite-Diamond (vebvbb)/graphitediamond.sm",
+     "sha256": "daa3ec146d8b537a6ae7b4e0295d29988223cce5ba6a05e5aba39b551174db71",
+     "crc32": "80d052cf",
+     "bytes": 11204,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0036.sm",
+     "member": "Compulsive Chordjack Collection/Guren no Yumiya (Tachyon)/Guren no Yumiya.sm",
+     "sha256": "eedf6e1e94a81d76503b1b66b74bd6a658a76856c5a3354be9c7beb6f0230edf",
+     "crc32": "0775ed50",
+     "bytes": 6273,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0037.sm",
+     "member": "Compulsive Chordjack Collection/Gurenge (Mouse)/Gurenge (tv size).sm",
+     "sha256": "79b0bb625f04297fd5e9cd86ae2fe7237c2a7afa24a21f6bf01ba2df9a1d1534",
+     "crc32": "ba572af4",
+     "bytes": 5312,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0038.sm",
+     "member": "Compulsive Chordjack Collection/Hello! My World!! (Lethal)/Hello! My World!!.sm",
+     "sha256": "13a4806a397991c7f33ef381e040319c297ad129f6737371efcfff10a8bd3bd7",
+     "crc32": "6410abde",
+     "bytes": 4738,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0039.sm",
+     "member": "Compulsive Chordjack Collection/Hey Kids (Tachyon)/Noragami Aragoto - Official Opening - Kyouran Hey Kids!!.sm",
+     "sha256": "6f055e25c9214f92ac0ab6bb3db14171023beba5193f9b9c0e606f30b63ab614",
+     "crc32": "3f4a4084",
+     "bytes": 6984,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0040.sm",
+     "member": "Compulsive Chordjack Collection/Hoshizora no Ima (Mouse)/Hoshizora no Ima.sm",
+     "sha256": "552f859baeba0e3e99158d20b7f60f609ebb904c71357c73a8315189681337b3",
+     "crc32": "43dc479a",
+     "bytes": 13896,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0041.sm",
+     "member": "Compulsive Chordjack Collection/Hyadain no Joujou Yuujou (Tera)/Hyadain.sm",
+     "sha256": "1134a5e91872cebfba7140f97b34504e6335a445fcad93fe9c04f3e912f11791",
+     "crc32": "c49ddda9",
+     "bytes": 5034,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0042.sm",
+     "member": "Compulsive Chordjack Collection/I swear (Tachyon)/Date A Live III - Opening I Swear.sm",
+     "sha256": "47a72aa3a115840409c524d0f1bf368afb111bf32ede2d35c364a24ed83a8419",
+     "crc32": "a21afd8c",
+     "bytes": 6828,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0043.sm",
+     "member": "Compulsive Chordjack Collection/I'M A BELIEVER (Nikosek)/SPYAIR - I'M A BELIEVER (TV Size) (NikoSek).sm",
+     "sha256": "60ec30ee1a39a339efa8d40f5718081767b886902a54380b64de46089a475a4c",
+     "crc32": "865bb8a0",
+     "bytes": 3782,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0044.sm",
+     "member": "Compulsive Chordjack Collection/Imagination (Mouse)/Imagination.sm",
+     "sha256": "6570a167c40ce2e54ffd260935ba654f08267ef1c0813fc13dd1335b511208c1",
+     "crc32": "bdf89caf",
+     "bytes": 7874,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0045.sm",
+     "member": "Compulsive Chordjack Collection/Inaiinai Izonshou (Sheenoboo & DourGent)/Inaiinai Izonshou.sm",
+     "sha256": "3fb553c6df7ed90d55b7b097995e10166164164f48f013f264cb692189f10923",
+     "crc32": "8a7c0dab",
+     "bytes": 31952,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0046.sm",
+     "member": "Compulsive Chordjack Collection/Innocence (Tachyon)/Sword Art Online Opening 2 Innocence AmaLee.sm",
+     "sha256": "1071e0325847222676783a8d8a2d26fb41f6d5d6f9fff3fff7176a7cdf479da0",
+     "crc32": "d8c7cd9b",
+     "bytes": 5195,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0047.sm",
+     "member": "Compulsive Chordjack Collection/Kakushinteki Metamaruphose! (tera)/umaru.sm",
+     "sha256": "96a783dfe8681e74733e9c9440d6e7cdeb3bb152cf6cf887891815eb4e579576",
+     "crc32": "34e0fe4f",
+     "bytes": 8233,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0048.sm",
+     "member": "Compulsive Chordjack Collection/Kawaki o Ameku (Mouse)/Kawaki o Ameku.sm",
+     "sha256": "3d0cade5ff15b771c5b3b2366dd01596bc46ec3a28279f93cbf581bbdb0739d3",
+     "crc32": "2d7c599d",
+     "bytes": 8370,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0049.sm",
+     "member": "Compulsive Chordjack Collection/Keikan no Senritsu (Tachyon)/billy bean did it!!!.sm",
+     "sha256": "950c2c75be985499cf5e64d8a816a51781b45df7919b3896c0a2d1f9123fe404",
+     "crc32": "5ef377dc",
+     "bytes": 16897,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0050.sm",
+     "member": "Compulsive Chordjack Collection/KEMURIKUSA (Tachyon)/aaayoooooooooo.sm",
+     "sha256": "6a38b02be8d177204094156ee8b0bab5e667e8d2abeab8020a6be609c7e5d067",
+     "crc32": "e60160a0",
+     "bytes": 5851,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0051.sm",
+     "member": "Compulsive Chordjack Collection/Ladymade Star (zyglrox)/Ladymade Star.sm",
+     "sha256": "d74471b7b4b193edd9e9af16ad524ffbda8bba4495d9c196ad9818e257292e7b",
+     "crc32": "abdc9270",
+     "bytes": 6136,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0052.sm",
+     "member": "Compulsive Chordjack Collection/Laser Beam (OpakyL)/audio.sm",
+     "sha256": "ffab5e8b3749797497e7335fa3d613a199bc17ad8be54937e270be2faab5a753",
+     "crc32": "79ea4704",
+     "bytes": 13007,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0053.sm",
+     "member": "Compulsive Chordjack Collection/LAST STARDUST (Tachyon)/Last_Stardust.sm",
+     "sha256": "0cc984302ee373d721bdca668306f03ca9fd1103862e97d119abaa8a17ec1aaf",
+     "crc32": "c19ddf8f",
+     "bytes": 26297,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0054.sm",
+     "member": "Compulsive Chordjack Collection/Lie Sparks (Tachyon)/96neko - Kuzu no Honkai Opening Uso no Hibana Vostfr + Romaji.sm",
+     "sha256": "434f209aa5a689a79e74a4bea00b1f5920e8624bf80c681b5e31fd0daeb262ad",
+     "crc32": "cd2520fd",
+     "bytes": 4089,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0055.sm",
+     "member": "Compulsive Chordjack Collection/Lonely Go! (Nikosek)/Brian The Sun - Lonely Go! (TV Size) (NikoSek).sm",
+     "sha256": "029d401cdc9ee76f2094c1f8cf0733d7d78f83846deb8c7f27c2b7516a8445b7",
+     "crc32": "250bc117",
+     "bytes": 4148,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0056.sm",
+     "member": "Compulsive Chordjack Collection/LOVELESS WORLD (tera)/LOVELESS WORLD.sm",
+     "sha256": "d02a4be8ec11d9a10d9c24614d99730317c903775ed85a9ee164fcad58597e88",
+     "crc32": "7e3fce3a",
+     "bytes": 17455,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0057.sm",
+     "member": "Compulsive Chordjack Collection/Luv Star (zyglrox)/Luv Star.sm",
+     "sha256": "43be56e71190d6a96b38481a7245a53b104a5bc403fddc488da3f463f2587860",
+     "crc32": "c4e3e043",
+     "bytes": 7025,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0058.sm",
+     "member": "Compulsive Chordjack Collection/MASAYUME CHASING (Xingyue)/MASAYUME CHASING.sm",
+     "sha256": "2a15553c40cc38f3acb629f8a6a4f0d9e0a0a840265d22ce70fb3abe8e186017",
+     "crc32": "ed247275",
+     "bytes": 3400,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0059.sm",
+     "member": "Compulsive Chordjack Collection/MIIRO (Tachyon)/OP - Kantai Collection KanColle.sm",
+     "sha256": "5d9b343e56a3d7f8104d70f906aea3d66bd97825e6f2210502fd8fb276d0afc2",
+     "crc32": "8f3cccfe",
+     "bytes": 5679,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0060.sm",
+     "member": "Compulsive Chordjack Collection/Miranic (Tachyon)/L.miranic ( Cut ver. ).sm",
+     "sha256": "54c38418520d23ca4e49cd5390ae52856d798910532ef546f9d7bc5a4f861fcf",
+     "crc32": "80d79810",
+     "bytes": 7412,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0061.sm",
+     "member": "Compulsive Chordjack Collection/My Sweet Maiden (Tachyon)/My Sweet Maiden (TV-size).sm",
+     "sha256": "7645858d679dd7a3df45b8d7c29fc58801a8644f1bd7c42025f2455797d93a01",
+     "crc32": "5e7e3a12",
+     "bytes": 8179,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0062.sm",
+     "member": "Compulsive Chordjack Collection/Odoru Ponpokorin ([Crz]Zino)/Odoru Ponpokorin.sm",
+     "sha256": "b7d22330d8a290da4522da0d5ef7b4e2377290cbb5bad98e41db9b3dded41d8c",
+     "crc32": "8aa54e97",
+     "bytes": 6895,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0063.sm",
+     "member": "Compulsive Chordjack Collection/Over The Galaxy (Tachyon)/Blood Stain Child - Over the galaxy.sm",
+     "sha256": "721b9bd8489d988d13e3d328a4b8331528bccb5a607c8b142c4b96eb2c2c4c27",
+     "crc32": "b3b60ebc",
+     "bytes": 9700,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0064.sm",
+     "member": "Compulsive Chordjack Collection/Pink Lemonade (vebvbb)/Lemonade.sm",
+     "sha256": "2087282204119b03606b6c3574e57d50b2a2c8a29523658c3af182f78277edaf",
+     "crc32": "4b301913",
+     "bytes": 17483,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0065.sm",
+     "member": "Compulsive Chordjack Collection/Prism(RARS)/Prism.sm",
+     "sha256": "39285242deba741edaa50d498ef94fd67c83a91c810be5275bc019995c4a5d75",
+     "crc32": "91326e4c",
+     "bytes": 4710,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0066.sm",
+     "member": "Compulsive Chordjack Collection/QZKago Requiem (Sheenoboo)/QZKago Requiem.sm",
+     "sha256": "193c72a9f25deb93f1d96561d32a9f43b0759ffb754dc4f064c10f08d983d231",
+     "crc32": "26b1ed6d",
+     "bytes": 36927,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0067.sm",
+     "member": "Compulsive Chordjack Collection/Raise Up(TV Ver.) (Maisa)/Initial D 5th Stage Sound File - m.o.v.e - Raise Up(TV Ver.).sm",
+     "sha256": "98db775781b36ef91b7ffb4db50df5356aca05bdd643b413e969719f24939122",
+     "crc32": "4256d1d1",
+     "bytes": 4322,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0068.sm",
+     "member": "Compulsive Chordjack Collection/Ranbu no Melody (OpakyL)/audio.sm",
+     "sha256": "99f2f8bad153e2657a4d5e363456d97a7fe8db5e2ecd573d51e61c72647c6ad7",
+     "crc32": "398a108d",
+     "bytes": 4226,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0069.sm",
+     "member": "Compulsive Chordjack Collection/Reflect (Short Ver.) (Xingyue)/Reflect (Short Ver.).sm",
+     "sha256": "6d3bcb5ab08eda69cf6e22f8f4e58e185385c36145bea481fe5af222ee683519",
+     "crc32": "986e0020",
+     "bytes": 4208,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0070.sm",
+     "member": "Compulsive Chordjack Collection/ReI (NikoSek)/THE ORAL CIGARETTES - ReI (NikoSek).sm",
+     "sha256": "8a86b13170d36faa9b74e717a9d2502be69f0b7c48392db59b45fb9825c5e31f",
+     "crc32": "1f464780",
+     "bytes": 4694,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0071.sm",
+     "member": "Compulsive Chordjack Collection/Remote Control (Tachyon)/Saiya - Remote Control.sm",
+     "sha256": "343a0874acee706b0c7dbd749c122aff807208556906da98d160fbb5a87e8924",
+     "crc32": "1f0b717b",
+     "bytes": 11221,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0072.sm",
+     "member": "Compulsive Chordjack Collection/Renai Circulation (Xingyuez)/Renai Circulation.sm",
+     "sha256": "ae95033a6a041415dee2beeef46288bde14c9416db0e014166b1605d7f256f44",
+     "crc32": "e47a9659",
+     "bytes": 4422,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0073.sm",
+     "member": "Compulsive Chordjack Collection/Roly Poly (Tachyon)/tarrraaaaaaaaaaaa.sm",
+     "sha256": "76d96461f96a3bffc6ace84b7552f2dd556d12fb4dae5fc7ca4da329370bb8e6",
+     "crc32": "b04f5757",
+     "bytes": 15644,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0074.sm",
+     "member": "Compulsive Chordjack Collection/Scarlet Rose (Rachel)/Lily - Scarlet Rose (Rachel).sm",
+     "sha256": "f18cb56f628bfe44f0da2706c4269008f801c1033c1d14c055026260050b75b7",
+     "crc32": "370e95c8",
+     "bytes": 13405,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0075.sm",
+     "member": "Compulsive Chordjack Collection/Scream (Sheenoboo)/Scream.sm",
+     "sha256": "ec13efbdd646fc725d146737d824d9ff8ffad713be3a4b4c96a8bb17dd21c4b0",
+     "crc32": "6e2ae719",
+     "bytes": 49225,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0076.sm",
+     "member": "Compulsive Chordjack Collection/Sekai o Koete (Mouse)/Sekai o Koete (TV-size).sm",
+     "sha256": "45bd50d07bd591c13bfd09f77d41a69354d07e61b91eabd21d1d88af616be27f",
+     "crc32": "8aa51c6e",
+     "bytes": 4877,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0077.sm",
+     "member": "Compulsive Chordjack Collection/Sendan Life (OpakyL)/audio.sm",
+     "sha256": "7281e1afc723f8a72293887b88e1ca3fbb3f52e7bbf6f8011a51864cf379e141",
+     "crc32": "67840eab",
+     "bytes": 10749,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0078.sm",
+     "member": "Compulsive Chordjack Collection/Shine Holder (Tachyon)/THE ORAL CIGARETTESShine HolderMusic Video.sm",
+     "sha256": "d606cf6c1517bb492ba0595187c03cab91b47e2308697e9c79988c1734420369",
+     "crc32": "946cdac6",
+     "bytes": 14332,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0079.sm",
+     "member": "Compulsive Chordjack Collection/Shinitai-chan (STEPDWI)/edit.sm",
+     "sha256": "72a04633a1a14153f2500753d876417ca9f7be01ee50ac2468612d6710f48970",
+     "crc32": "d7b357c5",
+     "bytes": 16892,
+     "dance_single_headers": 3
+    },
+    {
+     "local_name": "0080.sm",
+     "member": "Compulsive Chordjack Collection/SHIORI (vebvbb)/Shiori.sm",
+     "sha256": "1f65cb2e593de3b46c680d9c7d6c4a43cfdbf86e0edacb55c38487989a93abb6",
+     "crc32": "c1d2bdd6",
+     "bytes": 6738,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0081.sm",
+     "member": "Compulsive Chordjack Collection/Shissou Suru Kanashimi no Naka de (tera)/Shissou Suru Kanashimi no Naka de.sm",
+     "sha256": "78ce927aa03de57509f49590b65fb649fbc999cf05bffbf7ec6c6e1f6d0453e2",
+     "crc32": "ce4157af",
+     "bytes": 14547,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0082.sm",
+     "member": "Compulsive Chordjack Collection/Silhouette (OpakyL)/audio.sm",
+     "sha256": "982a2f923c2e6627e6ec5aec5fe230ec75922759d2b4bb86525697ba47bfdc9f",
+     "crc32": "1c387f8e",
+     "bytes": 3549,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0083.sm",
+     "member": "Compulsive Chordjack Collection/Snow Halation (Maisa)/Snow Halation Honoka Eli Rin.sm",
+     "sha256": "1dce8c0cd0a402759582c3edc20c1ab49fdcded7ec2894c43fa905e4ab969001",
+     "crc32": "87c51158",
+     "bytes": 7095,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0084.sm",
+     "member": "Compulsive Chordjack Collection/Souzou no idea (Tachyon & Sheenoboo)/eyes.sm",
+     "sha256": "5bda27a850ce46b312f051a7c61f54b212b6c3791a900c34e12a8c80490e938b",
+     "crc32": "91f35d52",
+     "bytes": 32271,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0085.sm",
+     "member": "Compulsive Chordjack Collection/Step (Tachyon)/KARA - STEP MV.sm",
+     "sha256": "25df7deec5534c5cec763637583ead5f471494c1ddaa92629290967e6ab5bfbc",
+     "crc32": "306ffa01",
+     "bytes": 11160,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0086.sm",
+     "member": "Compulsive Chordjack Collection/Super Driver (Tachyon)/The Melancholy of Haruhi Suzumiya Opening 2 - Super Driver [KaraokeLyricsSubbed].sm",
+     "sha256": "7abcb32fdcf9f13677b85ae5ca426a4abf53a79adddfec037329833a333a5ea1",
+     "crc32": "eeba3eed",
+     "bytes": 4368,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0087.sm",
+     "member": "Compulsive Chordjack Collection/Tempest (Leo137)/Tempest.sm",
+     "sha256": "7a3d41c4e36b2c85bda8597f00fd28a7bdc2d656d376b57bd3926e025ceaa086",
+     "crc32": "9bf00aae",
+     "bytes": 5407,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0088.sm",
+     "member": "Compulsive Chordjack Collection/The Everlasting Guilty Crown (OpakyL)/audio.sm",
+     "sha256": "d299dfea64e6d76040ac25855514b8d88a0c86a00e5819ba87cafd5e846484a6",
+     "crc32": "9afe8e8b",
+     "bytes": 3592,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0089.sm",
+     "member": "Compulsive Chordjack Collection/The Glory Days (Mouse)/The Glory Days.sm",
+     "sha256": "7d246fef196c5f7c688b682b94f26d6fcc792b473cf50cc91571511e554d6523",
+     "crc32": "e526c6ae",
+     "bytes": 4294,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0090.sm",
+     "member": "Compulsive Chordjack Collection/THE HERO!!~Ikareru Kobushi ni Hi o Tsukero~ (zyglrox)/THE HERO!!~Ikareru Kobushi ni Hi o Tsukero~.sm",
+     "sha256": "d909dcc1fd3edd92b26d4e776505a32cc897337ecb9da7214cd96fba797a44bb",
+     "crc32": "568797a5",
+     "bytes": 4863,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0091.sm",
+     "member": "Compulsive Chordjack Collection/The World's End (tera)/The World's End.sm",
+     "sha256": "cf8f23cf8ba43afe0c82ba0bfffab006e8149d1ea6ce0db6198d48539d83f7a7",
+     "crc32": "515bed1d",
+     "bytes": 15571,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0092.sm",
+     "member": "Compulsive Chordjack Collection/Thrill, Risk, Heartless (Tachyon)/LiSA Thrill, Risk, Heartless-YouTube EDiT ver.-.sm",
+     "sha256": "15021e329afc109e0fef273512fafcdfaf2e527f878c08a83685f533b8e93e41",
+     "crc32": "285e52d3",
+     "bytes": 10195,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0093.sm",
+     "member": "Compulsive Chordjack Collection/TIT FOR TAT (Sheenoboo & DourGent)/TIT FOR TAT.sm",
+     "sha256": "2ef16d91f8c19d51cfadb923a394217457324ec78ae236e3cfda3248b2e90e93",
+     "crc32": "39616e9d",
+     "bytes": 8188,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0094.sm",
+     "member": "Compulsive Chordjack Collection/Tokohana (Tachyon)/huge.sm",
+     "sha256": "3d46f422386820e3534eb503f8db8e01ad62d9e73524fd9e190cac466b0af042",
+     "crc32": "7b5d7b41",
+     "bytes": 5846,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0095.sm",
+     "member": "Compulsive Chordjack Collection/Tomorrow (IceDynamix)/Machico - TOMORROW (IceDynamix).sm",
+     "sha256": "4d655cf7d3678ba72e83bd183367422f026d76d94dd1b9a8c65721684d94834f",
+     "crc32": "96ae635a",
+     "bytes": 5001,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0096.sm",
+     "member": "Compulsive Chordjack Collection/Trust In You (Tachyon)/Date a Live II Opening - Trust in You - Sweet ARMS OP.sm",
+     "sha256": "d66926ce73987888446a0399f00f8568daf0ff12b8f1b0ca790abd52e0563b91",
+     "crc32": "5f3e60c6",
+     "bytes": 5439,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0097.sm",
+     "member": "Compulsive Chordjack Collection/Yasashisa no Riyuu (OpakyL)/audio.sm",
+     "sha256": "cacbd870fc82cf27317698f29aca3855f3a7f06c9e376469354eec586fe82ab1",
+     "crc32": "3d5143af",
+     "bytes": 3582,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0098.sm",
+     "member": "Compulsive Chordjack Collection/Yumetourou (Tachyon)/[AMV] Kimi No Na Wa OP Yumetourou - RADWIMPS.sm",
+     "sha256": "d82428c4b278b119b601c73ede906be6fd55eb7fa7232f4979411481e856c9db",
+     "crc32": "103cb1d2",
+     "bytes": 3957,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0099.sm",
+     "member": "Compulsive Chordjack Collection/Zen Zen Zense (Tachyon)/game.sm",
+     "sha256": "bbb3f3fdbf21d759ae1364527d9895f804dc4d93d19ac6433a44062089f9ce10",
+     "crc32": "2e1ade87",
+     "bytes": 6482,
+     "dance_single_headers": 1
+    }
+   ]
+  },
+  {
+   "smo_id": 4481,
+   "name": "Jumpstream Of Fighters Vol. 1",
+   "description": "점프스트림 비교 팩",
+   "listing": "https://stepmaniaonline.net/pack/4481",
+   "description_source": "https://stepmaniaonline.net/pack/4481",
+   "download": "https://stepmaniaonline.net/download/pack/4481/",
+   "zip_bytes": 176027438,
+   "archive_entries": 241,
+   "directory_offset": 176000498,
+   "directory_bytes": 26918,
+   "directory_sha256": "58526b56c8b00fcb4a9779e54fe945c4420e82cf3112091852512f6a12acbedf",
+   "excluded_dwi_members": 1,
+   "members": [
+    {
+     "local_name": "0000.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Angelic Party (Leo137)/Angelic Party.sm",
+     "sha256": "4434b9d81ac7925175b07e639181a9fc7b3d219cfa27ee31f4f4ee597604039d",
+     "crc32": "cbd21b6e",
+     "bytes": 30602,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0001.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Big Ship (blaziken)/Big Ship.sm",
+     "sha256": "008cf391b49d2cbca3b84017891109b9be31ced4e9aa7d66599133b0462e1a50",
+     "crc32": "c2b8641f",
+     "bytes": 47113,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0002.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Calamity Fortune (Wiosna)/Calamity Fortune.sm",
+     "sha256": "0ec8121f9bf8a780eb6b463841679a50bdcbcb376ec1d7d2c8e38d9721c0a8dd",
+     "crc32": "b7c7af7b",
+     "bytes": 23165,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0003.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Circus Galop (Leo137)/Circus Galop.sm",
+     "sha256": "dd8d5863aee6deb5f8517acfe05ceb4b072858fd7264d8124c4d8348097c6415",
+     "crc32": "a88ff181",
+     "bytes": 70751,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0004.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Dance All Night (Leo137)/Dance All Night.sm",
+     "sha256": "1368d668a3128afc06d8642a122083b10d356f5572ad7d3eb8ba9e615f078d37",
+     "crc32": "94b97175",
+     "bytes": 23061,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0005.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Dreams Come True (Leo137)/Dreams Come True.sm",
+     "sha256": "2b12670baa3c4edce88aea7d9dcec7303d2b9c467e5dad9ae09d7398a77ce227",
+     "crc32": "83038aa3",
+     "bytes": 26560,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0006.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Express Emotion (Leo137)/Express Emotion.sm",
+     "sha256": "ca7ef14f7757fa3e30272a5546edc03b7f26df19e7aa73178c356a607a47bbec",
+     "crc32": "8062e90c",
+     "bytes": 16555,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0007.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Forever we can make it! (Leo137)/Forever we can make it!.sm",
+     "sha256": "4488b9d5ed01934930c9d240a51789939cbc244f8e6bef46191240ea029022da",
+     "crc32": "aa03c70d",
+     "bytes": 17558,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0008.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Glantz1.1 (Leo137)/Glantz x1.1.sm",
+     "sha256": "753e4276f702b1ef902ad46622cda8f8b9308e40d245cec0a0aec26ed5a4bb50",
+     "crc32": "001a141e",
+     "bytes": 21828,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0009.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Happico Happico (Leo137)/Happico Happico.sm",
+     "sha256": "8c1d37e93b2d47eb627b510a074b557a481c28abea66ac5ea2c4fe75f4284b48",
+     "crc32": "18e64127",
+     "bytes": 21905,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0010.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/HappymooN (Leo137)/Happy mooN.sm",
+     "sha256": "a1a80fa6e4973d84a25c0bb4613782e38d36dcbb8c486c566715c1f46b598dc2",
+     "crc32": "9fc05049",
+     "bytes": 10694,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0011.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/I Want You USAMIMIX (Leo137)/I Want You.sm",
+     "sha256": "6bac82dd69b83016cecec214730c3f503a631b81258ab3e7b2785b72ead7f2b4",
+     "crc32": "c7de70ae",
+     "bytes": 27129,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0012.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Kake Nukeru Anime Song Medley V (Leo137 & Blaziken)/Kake Nukeru Anime Song Medley V.sm",
+     "sha256": "a63600793fae9651625a9ab87ac9719cfe3a35ca917700ceff878d647e2b36bf",
+     "crc32": "8eee631c",
+     "bytes": 79031,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0013.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/KRAKEN (Leo137)/KRAKEN.sm",
+     "sha256": "7cef406bf83b03466a514aeaa8b838dc677e66db58c5070eb94528a9b17f069f",
+     "crc32": "a49766cf",
+     "bytes": 19240,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0014.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Loki (Leo137)/Loki.sm",
+     "sha256": "ed7cc1e671fe1714047434e0e1f08e6d1891860202b51752e1337d1231a2cff3",
+     "crc32": "b4bac683",
+     "bytes": 25451,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0015.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Love And Justice (Leo137)/Love & Justice.sm",
+     "sha256": "7074cdc72edc9f386bf2dd42d1614081b6b7a4abdd9bdc00ddb04527d665731c",
+     "crc32": "20497454",
+     "bytes": 21722,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0016.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/LOVEBEAM (Leo137)/LOVEBEAM.sm",
+     "sha256": "7b53419bef81f4ab7bb758602a281650bd2848423b4173da9a2b9e577b64a926",
+     "crc32": "1860f467",
+     "bytes": 15689,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0017.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/MAGIC & LOVE (blaziken)/MAGIC & LOVE.sm",
+     "sha256": "cba94ba84d6af9eb6b1f022256fe00a6220574e88b8bdc9d0167d00165f5cbaa",
+     "crc32": "c752c62d",
+     "bytes": 25842,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0019.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Magic Night JAKAZiD Remix (blaziken)/Magic Night.sm",
+     "sha256": "d3071ee8e1e8db0d6b0863dfe3eb09652ea497a922cae1ddb63b437c151232e7",
+     "crc32": "117ed908",
+     "bytes": 15374,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0020.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Memories of You (Leo137)/Memories of You.sm",
+     "sha256": "4ce5931d022bc0e38954bd73eaa1ad2c9f9e85d1158d2419c8f1bdcbf38aa968",
+     "crc32": "e9c9aeb3",
+     "bytes": 30920,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0021.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Missing Banquet (Leo137)/Missing Banquet.sm",
+     "sha256": "3779740340901eb1f17d9cbd0891a7917936e7f89f2130d4d8837dadea382fbe",
+     "crc32": "8c776cab",
+     "bytes": 11845,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0022.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Mission Complete (Leo137)/Mission Complete.sm",
+     "sha256": "8f21a00ec82bf18583cfccdb636cba4772524e5e9b1fa41e3fc87907ace0de1d",
+     "crc32": "48ef92ea",
+     "bytes": 25301,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0023.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Ops Code-Rapture (Akuma123)/Ops Code-Rapture-.sm",
+     "sha256": "485500f7d8c6416d6325f101ecd80265afd6238a46e15c1b4ae8ebf2729dbee5",
+     "crc32": "40a76fbc",
+     "bytes": 12317,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0024.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/Shooting Star (Leo137)/Shooting Star.sm",
+     "sha256": "3f5930b74927daa049b6e8099d82f2d55cb2aca741e47fe296efa2665f25a6ae",
+     "crc32": "994190a5",
+     "bytes": 12078,
+     "dance_single_headers": 1
+    },
+    {
+     "local_name": "0025.sm",
+     "member": "Jumpstream Of Fighters Vol. 1/X.U (Leo137)/X.U..sm",
+     "sha256": "ab4c536ff9861003a6c364f065fa6842ca49afdaae5024c1471472fd7f557725",
+     "crc32": "5a3df246",
+     "bytes": 26751,
+     "dance_single_headers": 1
+    }
+   ]
+  }
+ ]
+}
