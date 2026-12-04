@@ -1,0 +1,32 @@
+{
+  "easy": {
+    "players": 35658,
+    "records": 1636066,
+    "charts": 258,
+    "brier": {
+      "Q": 0.0891096,
+      "R": 0.087779,
+      "official": 0.0797107
+    },
+    "chart_mean_brier": {
+      "Q": 0.1006144,
+      "R": 0.098595,
+      "official": 0.0888804
+    }
+  },
+  "hard": {
+    "players": 35616,
+    "records": 1633908,
+    "charts": 255,
+    "brier": {
+      "Q": 0.0808864,
+      "R": 0.0801293,
+      "official": 0.0704794
+    },
+    "chart_mean_brier": {
+      "Q": 0.0835751,
+      "R": 0.0823104,
+      "official": 0.0699744
+    }
+  }
+}

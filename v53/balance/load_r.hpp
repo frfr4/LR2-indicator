@@ -27,7 +27,7 @@ template<class Keys,class Full> Load measure(const Keys& keys,const Full& full,d
         const double variation=gap0>0.&&dt>0.?std::abs(dt-gap0)/(dt+gap0):0.;
         a[0].add(t,fresh*(1.+.10*occupied));
         if(prev) {
-            a[1].add(t,keep*(variation*std::sqrt(w*old)+.35*transfer*(k!=before)+.20*std::abs(w-old)));
+            a[1].add(t,keep*variation*(std::sqrt(w*old)+.35*transfer*(k!=before)+.20*std::abs(w-old)));
             if(!shared)a[2].add(t,keep*std::sqrt(double(w*old))*.06/(dt+.03)*(1.+variation));
             // Onset identity, width and overlap never depend on playing speed.
             // The same phrase can only take less time on pure acceleration.
@@ -80,7 +80,8 @@ template<class Keys,class Full> Load measure(const Keys& keys,const Full& full,d
     for(size_t j=0;j<a.size();++j){out.peak[j]=a[j].maximum().rate;out.work[j]=a[j].work();}
     if(!heads || !(normal>0.))return out;
     // Mean, root fourth moment and last-recoverable burden, all weighted
-    // by input count. For EASY, first cover the 60 points needed from entry.
+    // by input count. EASY weights each remaining point against the 20-point
+    // margin from a full gauge down to the clear line.
     const double gain=1.2*normal/heads;
     double after=0.;
     std::array<double,6> sum{},four{},worst{},end{},end4{},high{};
