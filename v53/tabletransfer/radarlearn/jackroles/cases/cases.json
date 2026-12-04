@@ -1,0 +1,1326 @@
+{
+  "schema": 1,
+  "script_sha256": "8c03df90e3f61994d3e4f4e89cc5ec8d59f036ec01f968cdc27bdfb8a8793c0c",
+  "prior_cases_sha256": "a15d054ada6532fa6b12d993a567b7f198c8c3f68a5edd954207d2390a77aebf",
+  "run_header_sha256": "d61451b2cd1dd3ae69c46b0b2b22d9551d139523aacef173511dc73b98139154",
+  "event_cpp_sha256": "866aba8653a65d06b83265ad4e14bcf289bab225a1f38cf16b84a08ef92de53a",
+  "charts": {
+    "12": {
+      "md5": "eda30df9fd5410e25dce7ae76c5a594d",
+      "title": "Jack-the-Ripper◆ [29Another]",
+      "keyboard_rows": 888,
+      "adjacent_rows": 887,
+      "native_restrike_rowpairs": 192,
+      "rowpairs_by_repeat_width": {
+        "1": 107,
+        "2": 74,
+        "4": 11
+      },
+      "multikey_core_rowpairs": 85,
+      "multikey_by_grip": {
+        "same": {
+          "rowpairs": 21,
+          "median_ms": 125.0,
+          "median_hz": 8.0,
+          "min_ms": 125.0,
+          "max_ms": 250.0
+        },
+        "add_or_remove": {
+          "rowpairs": 41,
+          "median_ms": 142.857,
+          "median_hz": 7.0,
+          "min_ms": 142.857,
+          "max_ms": 263.158
+        },
+        "replacement": {
+          "rowpairs": 23,
+          "median_ms": 285.714,
+          "median_hz": 3.5,
+          "min_ms": 142.857,
+          "max_ms": 285.714
+        }
+      },
+      "single_shared_companion_replacement": 65,
+      "longest_repeated_multikey_core": {
+        "start_s": 94.986842,
+        "end_s": 96.361842,
+        "rows": 12,
+        "first_rows": [
+          [
+            94.986842,
+            "1357"
+          ],
+          [
+            95.111842,
+            "1357"
+          ],
+          [
+            95.236842,
+            "1357"
+          ],
+          [
+            95.361842,
+            "1357"
+          ],
+          [
+            95.486842,
+            "1357"
+          ],
+          [
+            95.611842,
+            "1357"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 125.0,
+          "median_hz": 8.0,
+          "min_ms": 125.0,
+          "max_ms": 125.0
+        },
+        "stable_core": "1357",
+        "grip_changes": 0,
+        "replacements": 0
+      },
+      "widest_core_with_replacement": {
+        "start_s": 36.142857,
+        "end_s": 36.285714,
+        "rows": 2,
+        "first_rows": [
+          [
+            36.142857,
+            "157"
+          ],
+          [
+            36.285714,
+            "137"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 142.857,
+          "median_hz": 7.0,
+          "min_ms": 142.857,
+          "max_ms": 142.857
+        },
+        "core": "17"
+      },
+      "anchored_4plus": {
+        "lane_runs": 25,
+        "distinct_rowpairs": 70,
+        "overlap_multikey": 47,
+        "only_one_repeating": 23,
+        "median_ms": 142.857,
+        "median_hz": 7.0,
+        "min_ms": 125.0,
+        "max_ms": 285.714,
+        "longest": {
+          "start_s": 94.986842,
+          "end_s": 96.361842,
+          "rows": 12,
+          "first_rows": [
+            [
+              94.986842,
+              "1357"
+            ],
+            [
+              95.111842,
+              "1357"
+            ],
+            [
+              95.236842,
+              "1357"
+            ],
+            [
+              95.361842,
+              "1357"
+            ],
+            [
+              95.486842,
+              "1357"
+            ],
+            [
+              95.611842,
+              "1357"
+            ]
+          ],
+          "intervals": {
+            "median_ms": 125.0,
+            "median_hz": 8.0,
+            "min_ms": 125.0,
+            "max_ms": 125.0
+          },
+          "lane": 1,
+          "grip_changes": 0,
+          "overlap_multikey": 11
+        }
+      },
+      "short_transfers": {
+        "solo_both": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        },
+        "with_companions": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        }
+      }
+    },
+    "14": {
+      "md5": "0a4a1c8f3573336b246e0fa0827ded8c",
+      "title": "kyrka [MANIAC]",
+      "keyboard_rows": 666,
+      "adjacent_rows": 665,
+      "native_restrike_rowpairs": 158,
+      "rowpairs_by_repeat_width": {
+        "1": 146,
+        "2": 4,
+        "3": 4,
+        "4": 4
+      },
+      "multikey_core_rowpairs": 12,
+      "multikey_by_grip": {
+        "same": {
+          "rowpairs": 0
+        },
+        "add_or_remove": {
+          "rowpairs": 12,
+          "median_ms": 105.634,
+          "median_hz": 9.467,
+          "min_ms": 105.634,
+          "max_ms": 105.634
+        },
+        "replacement": {
+          "rowpairs": 0
+        }
+      },
+      "single_shared_companion_replacement": 77,
+      "longest_repeated_multikey_core": {
+        "start_s": 94.753521,
+        "end_s": 95.387324,
+        "rows": 7,
+        "first_rows": [
+          [
+            94.753521,
+            "12"
+          ],
+          [
+            94.859155,
+            "123"
+          ],
+          [
+            94.964789,
+            "1234"
+          ],
+          [
+            95.070423,
+            "12345"
+          ],
+          [
+            95.176056,
+            "1234"
+          ],
+          [
+            95.28169,
+            "123"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 105.634,
+          "median_hz": 9.467,
+          "min_ms": 105.634,
+          "max_ms": 105.634
+        },
+        "stable_core": "12",
+        "grip_changes": 6,
+        "replacements": 0
+      },
+      "anchored_4plus": {
+        "lane_runs": 11,
+        "distinct_rowpairs": 36,
+        "overlap_multikey": 12,
+        "only_one_repeating": 24,
+        "median_ms": 105.634,
+        "median_hz": 9.467,
+        "min_ms": 105.634,
+        "max_ms": 105.634,
+        "longest": {
+          "start_s": 94.647887,
+          "end_s": 95.492958,
+          "rows": 9,
+          "first_rows": [
+            [
+              94.647887,
+              "1"
+            ],
+            [
+              94.753521,
+              "12"
+            ],
+            [
+              94.859155,
+              "123"
+            ],
+            [
+              94.964789,
+              "1234"
+            ],
+            [
+              95.070423,
+              "12345"
+            ],
+            [
+              95.176056,
+              "1234"
+            ]
+          ],
+          "intervals": {
+            "median_ms": 105.634,
+            "median_hz": 9.467,
+            "min_ms": 105.634,
+            "max_ms": 105.634
+          },
+          "lane": 1,
+          "grip_changes": 8,
+          "overlap_multikey": 6
+        }
+      },
+      "short_transfers": {
+        "solo_both": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        },
+        "with_companions": {
+          "all_pairs": 8,
+          "nonoverlap_within_kind": 8,
+          "fastest": {
+            "start_s": 30.316901,
+            "end_s": 30.633803,
+            "rows": 4,
+            "first_rows": [
+              [
+                30.316901,
+                "23"
+              ],
+              [
+                30.422535,
+                "13"
+              ],
+              [
+                30.528169,
+                "46"
+              ],
+              [
+                30.633803,
+                "567"
+              ]
+            ],
+            "intervals": {
+              "median_ms": 105.634,
+              "median_hz": 9.467,
+              "min_ms": 105.634,
+              "max_ms": 105.634
+            },
+            "blocks": [
+              [
+                3,
+                2
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "16": {
+      "md5": "517791cedc3793c7475014dfbbf47a05",
+      "title": "G e n g a o z o _ F U C",
+      "keyboard_rows": 1769,
+      "adjacent_rows": 1768,
+      "native_restrike_rowpairs": 360,
+      "rowpairs_by_repeat_width": {
+        "1": 82,
+        "2": 152,
+        "3": 15,
+        "4": 111
+      },
+      "multikey_core_rowpairs": 278,
+      "multikey_by_grip": {
+        "same": {
+          "rowpairs": 8,
+          "median_ms": 49.02,
+          "median_hz": 20.4,
+          "min_ms": 49.02,
+          "max_ms": 98.039
+        },
+        "add_or_remove": {
+          "rowpairs": 111,
+          "median_ms": 98.039,
+          "median_hz": 10.2,
+          "min_ms": 98.039,
+          "max_ms": 98.039
+        },
+        "replacement": {
+          "rowpairs": 159,
+          "median_ms": 98.039,
+          "median_hz": 10.2,
+          "min_ms": 98.039,
+          "max_ms": 196.078
+        }
+      },
+      "single_shared_companion_replacement": 68,
+      "longest_repeated_multikey_core": {
+        "start_s": 164.607843,
+        "end_s": 175.588235,
+        "rows": 113,
+        "first_rows": [
+          [
+            164.607843,
+            "2356"
+          ],
+          [
+            164.705882,
+            "13457"
+          ],
+          [
+            164.803922,
+            "1357"
+          ],
+          [
+            164.901961,
+            "123567"
+          ],
+          [
+            165.0,
+            "1357"
+          ],
+          [
+            165.098039,
+            "13457"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 98.039,
+          "median_hz": 10.2,
+          "min_ms": 98.039,
+          "max_ms": 98.039
+        },
+        "stable_core": "35",
+        "grip_changes": 112,
+        "replacements": 1
+      },
+      "widest_core_with_replacement": {
+        "start_s": 155.196078,
+        "end_s": 155.294118,
+        "rows": 2,
+        "first_rows": [
+          [
+            155.196078,
+            "1245"
+          ],
+          [
+            155.294118,
+            "2457"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 98.039,
+          "median_hz": 10.2,
+          "min_ms": 98.039,
+          "max_ms": 98.039
+        },
+        "core": "245"
+      },
+      "anchored_4plus": {
+        "lane_runs": 17,
+        "distinct_rowpairs": 163,
+        "overlap_multikey": 147,
+        "only_one_repeating": 16,
+        "median_ms": 98.039,
+        "median_hz": 10.2,
+        "min_ms": 49.02,
+        "max_ms": 196.078,
+        "longest": {
+          "start_s": 164.607843,
+          "end_s": 176.078431,
+          "rows": 118,
+          "first_rows": [
+            [
+              164.607843,
+              "2356"
+            ],
+            [
+              164.705882,
+              "13457"
+            ],
+            [
+              164.803922,
+              "1357"
+            ],
+            [
+              164.901961,
+              "123567"
+            ],
+            [
+              165.0,
+              "1357"
+            ],
+            [
+              165.098039,
+              "13457"
+            ]
+          ],
+          "intervals": {
+            "median_ms": 98.039,
+            "median_hz": 10.2,
+            "min_ms": 98.039,
+            "max_ms": 98.039
+          },
+          "lane": 3,
+          "grip_changes": 117,
+          "overlap_multikey": 117
+        }
+      },
+      "short_transfers": {
+        "solo_both": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        },
+        "with_companions": {
+          "all_pairs": 35,
+          "nonoverlap_within_kind": 20,
+          "fastest": {
+            "start_s": 62.745098,
+            "end_s": 63.039216,
+            "rows": 4,
+            "first_rows": [
+              [
+                62.745098,
+                "236"
+              ],
+              [
+                62.843137,
+                "137"
+              ],
+              [
+                62.941176,
+                "246"
+              ],
+              [
+                63.039216,
+                "147"
+              ]
+            ],
+            "intervals": {
+              "median_ms": 98.039,
+              "median_hz": 10.2,
+              "min_ms": 98.039,
+              "max_ms": 98.039
+            },
+            "blocks": [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "18": {
+      "md5": "25f999ede40b7509e073fab4cc8b3439",
+      "title": "夕凪の丘 [yumether]",
+      "keyboard_rows": 845,
+      "adjacent_rows": 844,
+      "native_restrike_rowpairs": 719,
+      "rowpairs_by_repeat_width": {
+        "1": 261,
+        "2": 326,
+        "3": 107,
+        "4": 16,
+        "5": 8,
+        "6": 1
+      },
+      "multikey_core_rowpairs": 458,
+      "multikey_by_grip": {
+        "same": {
+          "rowpairs": 1,
+          "median_ms": 270.27,
+          "median_hz": 3.7,
+          "min_ms": 270.27,
+          "max_ms": 270.27
+        },
+        "add_or_remove": {
+          "rowpairs": 20,
+          "median_ms": 135.135,
+          "median_hz": 7.4,
+          "min_ms": 135.135,
+          "max_ms": 1081.081
+        },
+        "replacement": {
+          "rowpairs": 437,
+          "median_ms": 135.135,
+          "median_hz": 7.4,
+          "min_ms": 135.135,
+          "max_ms": 135.135
+        }
+      },
+      "single_shared_companion_replacement": 207,
+      "longest_repeated_multikey_core": {
+        "start_s": 89.594595,
+        "end_s": 98.378378,
+        "rows": 66,
+        "first_rows": [
+          [
+            89.594595,
+            "12357"
+          ],
+          [
+            89.72973,
+            "12347"
+          ],
+          [
+            89.864865,
+            "1245"
+          ],
+          [
+            90,
+            "12567"
+          ],
+          [
+            90.135135,
+            "1234"
+          ],
+          [
+            90.27027,
+            "12457"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 135.135,
+          "median_hz": 7.4,
+          "min_ms": 135.135,
+          "max_ms": 135.135
+        },
+        "stable_core": "12",
+        "grip_changes": 65,
+        "replacements": 64
+      },
+      "widest_core_with_replacement": {
+        "start_s": 97.297297,
+        "end_s": 97.432432,
+        "rows": 2,
+        "first_rows": [
+          [
+            97.297297,
+            "124567"
+          ],
+          [
+            97.432432,
+            "123567"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 135.135,
+          "median_hz": 7.4,
+          "min_ms": 135.135,
+          "max_ms": 135.135
+        },
+        "core": "12567"
+      },
+      "anchored_4plus": {
+        "lane_runs": 44,
+        "distinct_rowpairs": 707,
+        "overlap_multikey": 456,
+        "only_one_repeating": 251,
+        "median_ms": 135.135,
+        "median_hz": 7.4,
+        "min_ms": 135.135,
+        "max_ms": 540.541,
+        "longest": {
+          "start_s": 28.783784,
+          "end_s": 37.837838,
+          "rows": 68,
+          "first_rows": [
+            [
+              28.783784,
+              "13467"
+            ],
+            [
+              28.918919,
+              "124567"
+            ],
+            [
+              29.054054,
+              "13467"
+            ],
+            [
+              29.189189,
+              "1257"
+            ],
+            [
+              29.324324,
+              "126"
+            ],
+            [
+              29.459459,
+              "12347"
+            ]
+          ],
+          "intervals": {
+            "median_ms": 135.135,
+            "median_hz": 7.4,
+            "min_ms": 135.135,
+            "max_ms": 135.135
+          },
+          "lane": 1,
+          "grip_changes": 67,
+          "overlap_multikey": 67
+        }
+      },
+      "short_transfers": {
+        "solo_both": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        },
+        "with_companions": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        }
+      }
+    },
+    "22": {
+      "md5": "772b2e6689633d345d4961afd2b0db79",
+      "title": "tenkiame [SUPER SQUALL]",
+      "keyboard_rows": 1085,
+      "adjacent_rows": 1084,
+      "native_restrike_rowpairs": 279,
+      "rowpairs_by_repeat_width": {
+        "1": 170,
+        "2": 95,
+        "3": 8,
+        "4": 6
+      },
+      "multikey_core_rowpairs": 109,
+      "multikey_by_grip": {
+        "same": {
+          "rowpairs": 12,
+          "median_ms": 76.531,
+          "median_hz": 13.067,
+          "min_ms": 76.531,
+          "max_ms": 153.061
+        },
+        "add_or_remove": {
+          "rowpairs": 68,
+          "median_ms": 76.531,
+          "median_hz": 13.067,
+          "min_ms": 76.531,
+          "max_ms": 306.122
+        },
+        "replacement": {
+          "rowpairs": 29,
+          "median_ms": 153.061,
+          "median_hz": 6.533,
+          "min_ms": 76.531,
+          "max_ms": 612.245
+        }
+      },
+      "single_shared_companion_replacement": 123,
+      "longest_repeated_multikey_core": {
+        "start_s": 34.744898,
+        "end_s": 34.97449,
+        "rows": 4,
+        "first_rows": [
+          [
+            34.744898,
+            "26"
+          ],
+          [
+            34.821429,
+            "26"
+          ],
+          [
+            34.897959,
+            "1267"
+          ],
+          [
+            34.97449,
+            "26"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 76.531,
+          "median_hz": 13.067,
+          "min_ms": 76.531,
+          "max_ms": 76.531
+        },
+        "stable_core": "26",
+        "grip_changes": 2,
+        "replacements": 0
+      },
+      "widest_core_with_replacement": {
+        "start_s": 60,
+        "end_s": 60.612245,
+        "rows": 2,
+        "first_rows": [
+          [
+            60,
+            "12345"
+          ],
+          [
+            60.612245,
+            "23456"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 612.245,
+          "median_hz": 1.633,
+          "min_ms": 612.245,
+          "max_ms": 612.245
+        },
+        "core": "2345"
+      },
+      "anchored_4plus": {
+        "lane_runs": 19,
+        "distinct_rowpairs": 51,
+        "overlap_multikey": 26,
+        "only_one_repeating": 25,
+        "median_ms": 76.531,
+        "median_hz": 13.067,
+        "min_ms": 63.776,
+        "max_ms": 1224.49,
+        "longest": {
+          "start_s": 40.408163,
+          "end_s": 40.943878,
+          "rows": 8,
+          "first_rows": [
+            [
+              40.408163,
+              "124567"
+            ],
+            [
+              40.484694,
+              "14"
+            ],
+            [
+              40.561224,
+              "14"
+            ],
+            [
+              40.637755,
+              "14"
+            ],
+            [
+              40.714286,
+              "347"
+            ],
+            [
+              40.790816,
+              "47"
+            ]
+          ],
+          "intervals": {
+            "median_ms": 76.531,
+            "median_hz": 13.067,
+            "min_ms": 76.531,
+            "max_ms": 76.531
+          },
+          "lane": 4,
+          "grip_changes": 3,
+          "overlap_multikey": 6
+        }
+      },
+      "short_transfers": {
+        "solo_both": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        },
+        "with_companions": {
+          "all_pairs": 20,
+          "nonoverlap_within_kind": 15,
+          "fastest": {
+            "start_s": 80.816327,
+            "end_s": 81.045918,
+            "rows": 4,
+            "first_rows": [
+              [
+                80.816327,
+                "13567"
+              ],
+              [
+                80.892857,
+                "23"
+              ],
+              [
+                80.969388,
+                "1467"
+              ],
+              [
+                81.045918,
+                "24"
+              ]
+            ],
+            "intervals": {
+              "median_ms": 76.531,
+              "median_hz": 13.067,
+              "min_ms": 76.531,
+              "max_ms": 76.531
+            },
+            "blocks": [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "23": {
+      "md5": "cecc71ad38606af7f5282859d4be2287",
+      "title": "Back 2 Oldskool [Dead Or Alive]",
+      "keyboard_rows": 816,
+      "adjacent_rows": 815,
+      "native_restrike_rowpairs": 224,
+      "rowpairs_by_repeat_width": {
+        "1": 86,
+        "2": 96,
+        "3": 23,
+        "4": 16,
+        "5": 3
+      },
+      "multikey_core_rowpairs": 138,
+      "multikey_by_grip": {
+        "same": {
+          "rowpairs": 61,
+          "median_ms": 200.0,
+          "median_hz": 5.0,
+          "min_ms": 100.0,
+          "max_ms": 400.0
+        },
+        "add_or_remove": {
+          "rowpairs": 47,
+          "median_ms": 200.0,
+          "median_hz": 5.0,
+          "min_ms": 100.0,
+          "max_ms": 600.0
+        },
+        "replacement": {
+          "rowpairs": 30,
+          "median_ms": 200.0,
+          "median_hz": 5.0,
+          "min_ms": 100.0,
+          "max_ms": 1600.0
+        }
+      },
+      "single_shared_companion_replacement": 49,
+      "longest_repeated_multikey_core": {
+        "start_s": 113.6,
+        "end_s": 115.6,
+        "rows": 11,
+        "first_rows": [
+          [
+            113.6,
+            "2356"
+          ],
+          [
+            113.8,
+            "2356"
+          ],
+          [
+            114.0,
+            "2356"
+          ],
+          [
+            114.2,
+            "2356"
+          ],
+          [
+            114.4,
+            "2356"
+          ],
+          [
+            114.6,
+            "2356"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 200.0,
+          "median_hz": 5.0,
+          "min_ms": 200.0,
+          "max_ms": 200.0
+        },
+        "stable_core": "35",
+        "grip_changes": 2,
+        "replacements": 1
+      },
+      "widest_core_with_replacement": {
+        "start_s": 84.4,
+        "end_s": 84.6,
+        "rows": 2,
+        "first_rows": [
+          [
+            84.4,
+            "23456"
+          ],
+          [
+            84.6,
+            "12345"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 200.0,
+          "median_hz": 5.0,
+          "min_ms": 200.0,
+          "max_ms": 200.0
+        },
+        "core": "2345"
+      },
+      "anchored_4plus": {
+        "lane_runs": 32,
+        "distinct_rowpairs": 74,
+        "overlap_multikey": 58,
+        "only_one_repeating": 16,
+        "median_ms": 200.0,
+        "median_hz": 5.0,
+        "min_ms": 100.0,
+        "max_ms": 400.0,
+        "longest": {
+          "start_s": 25.4,
+          "end_s": 27.2,
+          "rows": 11,
+          "first_rows": [
+            [
+              25.4,
+              "57"
+            ],
+            [
+              25.6,
+              "1357"
+            ],
+            [
+              25.8,
+              "1357"
+            ],
+            [
+              26,
+              "1357"
+            ],
+            [
+              26.1,
+              "1247"
+            ],
+            [
+              26.3,
+              "1247"
+            ]
+          ],
+          "intervals": {
+            "median_ms": 200.0,
+            "median_hz": 5.0,
+            "min_ms": 100.0,
+            "max_ms": 200.0
+          },
+          "lane": 7,
+          "grip_changes": 6,
+          "overlap_multikey": 10
+        }
+      },
+      "short_transfers": {
+        "solo_both": {
+          "all_pairs": 0,
+          "nonoverlap_within_kind": 0
+        },
+        "with_companions": {
+          "all_pairs": 1,
+          "nonoverlap_within_kind": 1,
+          "fastest": {
+            "start_s": 68.2,
+            "end_s": 68.5,
+            "rows": 4,
+            "first_rows": [
+              [
+                68.2,
+                "267"
+              ],
+              [
+                68.3,
+                "47"
+              ],
+              [
+                68.4,
+                "135"
+              ],
+              [
+                68.5,
+                "37"
+              ]
+            ],
+            "intervals": {
+              "median_ms": 100.0,
+              "median_hz": 10.0,
+              "min_ms": 100.0,
+              "max_ms": 100.0
+            },
+            "blocks": [
+              [
+                7,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "25": {
+      "md5": "2cb7ca662fa47655ac21421ed7b8aea3",
+      "title": "squartatrice",
+      "keyboard_rows": 1075,
+      "adjacent_rows": 1074,
+      "native_restrike_rowpairs": 212,
+      "rowpairs_by_repeat_width": {
+        "1": 144,
+        "2": 41,
+        "3": 27
+      },
+      "multikey_core_rowpairs": 68,
+      "multikey_by_grip": {
+        "same": {
+          "rowpairs": 27,
+          "median_ms": 166.667,
+          "median_hz": 6.0,
+          "min_ms": 83.333,
+          "max_ms": 500.0
+        },
+        "add_or_remove": {
+          "rowpairs": 5,
+          "median_ms": 166.667,
+          "median_hz": 6.0,
+          "min_ms": 166.667,
+          "max_ms": 166.667
+        },
+        "replacement": {
+          "rowpairs": 36,
+          "median_ms": 166.667,
+          "median_hz": 6.0,
+          "min_ms": 166.667,
+          "max_ms": 500.0
+        }
+      },
+      "single_shared_companion_replacement": 69,
+      "longest_repeated_multikey_core": {
+        "start_s": 54.666667,
+        "end_s": 56.666667,
+        "rows": 10,
+        "first_rows": [
+          [
+            54.666667,
+            "246"
+          ],
+          [
+            55,
+            "246"
+          ],
+          [
+            55.5,
+            "246"
+          ],
+          [
+            55.833333,
+            "246"
+          ],
+          [
+            56,
+            "246"
+          ],
+          [
+            56.166667,
+            "246"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 166.667,
+          "median_hz": 6.0,
+          "min_ms": 83.333,
+          "max_ms": 500.0
+        },
+        "stable_core": "246",
+        "grip_changes": 0,
+        "replacements": 0
+      },
+      "widest_core_with_replacement": {
+        "start_s": 11,
+        "end_s": 11.166667,
+        "rows": 2,
+        "first_rows": [
+          [
+            11,
+            "257"
+          ],
+          [
+            11.166667,
+            "245"
+          ]
+        ],
+        "intervals": {
+          "median_ms": 166.667,
+          "median_hz": 6.0,
+          "min_ms": 166.667,
+          "max_ms": 166.667
+        },
+        "core": "25"
+      },
+      "anchored_4plus": {
+        "lane_runs": 43,
+        "distinct_rowpairs": 121,
+        "overlap_multikey": 46,
+        "only_one_repeating": 75,
+        "median_ms": 166.667,
+        "median_hz": 6.0,
+        "min_ms": 83.333,
+        "max_ms": 500.0,
+        "longest": {
+          "start_s": 54.666667,
+          "end_s": 56.666667,
+          "rows": 10,
+          "first_rows": [
+            [
+              54.666667,
+              "246"
+            ],
+            [
+              55,
+              "246"
+            ],
+            [
+              55.5,
+              "246"
+            ],
+            [
+              55.833333,
+              "246"
+            ],
+            [
+              56,
+              "246"
+            ],
+            [
+              56.166667,
+              "246"
+            ]
+          ],
+          "intervals": {
+            "median_ms": 166.667,
+            "median_hz": 6.0,
+            "min_ms": 83.333,
+            "max_ms": 500.0
+          },
+          "lane": 2,
+          "grip_changes": 0,
+          "overlap_multikey": 9
+        }
+      },
+      "short_transfers": {
+        "solo_both": {
+          "all_pairs": 2,
+          "nonoverlap_within_kind": 1,
+          "fastest": {
+            "start_s": 76.5,
+            "end_s": 76.75,
+            "rows": 4,
+            "first_rows": [
+              [
+                76.5,
+                "5"
+              ],
+              [
+                76.583333,
+                "5"
+              ],
+              [
+                76.666667,
+                "6"
+              ],
+              [
+                76.75,
+                "6"
+              ]
+            ],
+            "intervals": {
+              "median_ms": 83.333,
+              "median_hz": 12.0,
+              "min_ms": 83.333,
+              "max_ms": 83.333
+            },
+            "blocks": [
+              [
+                5,
+                2
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        },
+        "with_companions": {
+          "all_pairs": 7,
+          "nonoverlap_within_kind": 6,
+          "fastest": {
+            "start_s": 73,
+            "end_s": 73.25,
+            "rows": 4,
+            "first_rows": [
+              [
+                73,
+                "26"
+              ],
+              [
+                73.083333,
+                "6"
+              ],
+              [
+                73.166667,
+                "5"
+              ],
+              [
+                73.25,
+                "5"
+              ]
+            ],
+            "intervals": {
+              "median_ms": 83.333,
+              "median_hz": 12.0,
+              "min_ms": 83.333,
+              "max_ms": 83.333
+            },
+            "blocks": [
+              [
+                6,
+                2
+              ],
+              [
+                5,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}
