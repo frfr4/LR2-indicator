@@ -179,21 +179,41 @@ def run(p):
     fit_ids="md5\n"+"".join(k+"\n" for k in md)
     files={"predictions.tsv":data.encode(),"fit_md5.tsv":fit_ids.encode()}
     passing=public["partitions"][arm]["passed"]
-    frozen=dict(protocol=signatures["protocol.md"],baseline=sha(native),identity=sid,selected=SPECS[n],
+    frozen=dict(protocol=signatures["protocol.md"],baseline=sha(native),identity=sid,selected=list(SPECS[n]),
                 predictions_sha256=hashlib.sha256(files["predictions.tsv"]).hexdigest(),fit_md5_file="fingerqueue-20261204/fit_md5.tsv",
                 fit_md5_sha256=hashlib.sha256(files["fit_md5.tsv"]).hexdigest(),eligibility="pass" if passing else "research_only")
-    if (out/"frozen.json").exists() and json.loads((out/"frozen.json").read_bytes())!=frozen: raise ValueError("동결 모델 충돌")
-    for name,content in files.items():atomic(out/name,content)
-    write_json(out/"frozen.json",frozen)
-    write_json(job/"identity.json",signatures);write_json(job/"receipts.json",runs)
+    for filename,record in (("identity.json",signatures),("receipts.json",runs)):
+        receipt=job/filename
+        if not receipt.exists():
+            write_json(receipt,record)
+        elif json.loads(receipt.read_bytes())!=record:
+            raise ValueError("기존 체크포인트 지문 불일치: "+filename)
     text="arm\tid\tperiod_ms\tridge\tloss\tselection_loss\teasy_mae\thard_mae\tgap_mae\teasy_hits\thard_hits\teasy_upper\thard_upper\n"
     text+="".join("\t".join(map(str,row))+"\n" for row in ranking)
+    registration=out/"frozen.json"
+    if registration.exists():
+        previous=json.loads(registration.read_bytes())
+        old_job=out/"fits"/previous["identity"]
+        checked=dict(frozen,identity=previous["identity"])
+        previous_sources=json.loads((old_job/"identity.json").read_bytes())
+        if (checked!=previous or runs!=json.loads((old_job/"receipts.json").read_bytes())
+                or any(previous_sources[k]!=v for k,v in signatures.items() if k!="train.py")
+                or any((out/k).read_bytes()!=v for k,v in files.items())
+                or (out/"settings.tsv").read_bytes()!=text.encode()):
+            raise ValueError("동결 입력·계수·선발·예측 충돌")
+        if sid!=previous["identity"]:
+            write_json(job/"replay.json",dict(original=previous["identity"],replay=sid,
+                       matching_fold_checkpoints=len(runs),matching_predictions=len(keys)))
+        print("동결 원곡 분할 체크포인트와 예측 재현",len(runs),len(keys),flush=True)
+        return
+    for name,content in files.items():atomic(out/name,content)
     atomic(out/"settings.tsv",text.encode())
     public.update(training_charts=len(md),training_families=len(set(fam)),distinct_specs=len(ranking),fresh_fit_count=2*len(runs),
                   select_fits=len(ranking)*4*2,confirm_fits=len(ARMS)*4*2,final_fits=2,
                   cpp_raw_cells=int(predicted.size),cpp_max_abs=delta,predictions=frozen["predictions_sha256"],
                   settings_sha256=sha(out/"settings.tsv"),receipts_sha256=sha(job/"receipts.json"),identity=sid)
     write_json(out/"training.json",public)
+    write_json(registration,frozen)
     print(json.dumps(public,ensure_ascii=False),flush=True)
 
 

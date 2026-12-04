@@ -1,0 +1,39 @@
+{
+  "fixture_commit": "68b96351eeac89af201a89bd21b9cc131b37eaaf",
+  "chart_sha256": "bc1462814a47c6a0e2d6a6779014f78e8f6f94c3b49ab6ecb9a5752d18137e16",
+  "source_lf_sha256": "936fa56dcb519b52dec7d2d6d11c4a6f9ce961f28981574add4884f7b9050607",
+  "brd_sha256": "7443bf38a02c503de818b321632faa389c5248cbe2f106bf8baa759d8645364f",
+  "source_fixture_count": 1,
+  "sha_md5_matches_private": true,
+  "cohort_membership": {
+    "existing_6420": 1,
+    "external_768": 0
+  },
+  "mode": 7,
+  "native_judgements": 2252,
+  "elapsed_input_s": 141.510342,
+  "events": 4512,
+  "presses": 2256,
+  "releases": 2256,
+  "keychannels": 8,
+  "fixture_author_declares_real_brd": true,
+  "setup": {
+    "fixture": "NORMAL",
+    "stored_shuffle": [
+      null
+    ],
+    "randomoption_default": 0,
+    "keyboard_or_controller": null,
+    "audio_rate": null,
+    "input_offset": null,
+    "per_note_judgments_present": false
+  },
+  "zero_offset_one_rate_diagnostic": {
+    "isolated_chart_heads": 1316,
+    "unique_same_key_presses": 1311,
+    "signed_press_minus_chart_median_ms": 1.7327368409993937,
+    "first_quartile_median_ms": 2.5181578940021154,
+    "last_quartile_median_ms": 2.47815789300887
+  },
+  "fitted_models": 0
+}

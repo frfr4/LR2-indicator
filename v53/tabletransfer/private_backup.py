@@ -32,6 +32,11 @@ def pack(root, archive, kind):
     trees=[root]
     if kind=="jackruns":
         trees=[root/"jackruns-20261204",root/"radarlearn-20261204/jackruns/sources"]
+    elif kind=="fingerqueue":
+        trees=[root/"fingerqueue-20261204",root/"jackroles-recovery-20261204"]
+        evidence=root/"fingerqueue-evidence-20261204"
+        if evidence.is_dir():
+            trees.append(evidence)
     if any(archive.is_relative_to(tree) for tree in trees) or archive.exists():
         raise ValueError("새 묶음은 입력 트리 바깥의 새 파일명을 사용합니다")
     if kind=="jackruns":
@@ -39,6 +44,11 @@ def pack(root, archive, kind):
                   "validation/alternation-receipt.json","counterfactual/windows.json")
         if not all((trees[0]/name).is_file() for name in required) or not (trees[1]/"train.tsv").is_file():
             raise ValueError("동결한 재타 연구와 분리된 근거 폴더가 필요합니다")
+    elif kind=="fingerqueue":
+        required=((trees[0],"training.json"),(trees[0],"validation/result.json"),(trees[0],"frozen.json"),
+                  (trees[1],"frozen.json"),(trees[1],"public/results.json"))
+        if not all((tree/name).is_file() for tree,name in required):
+            raise ValueError("게이지 및 레이더의 동결 평가가 필요합니다")
     elif kind=="radarlearn":
         required=("validation/sealed.json","validation/external-sealed.json","data/charts.tsv",
                   "data/external/native.tsv","delta/frozen.json","multiaxis/frozen.json",
@@ -149,7 +159,7 @@ if __name__=="__main__":
         a=sub.add_parser(name)
         if name=="pack":
             a.add_argument("root",type=Path)
-            a.add_argument("kind",choices=("inputs","runs","radarlearn","jackruns"))
+            a.add_argument("kind",choices=("inputs","runs","radarlearn","jackruns","fingerqueue"))
         a.add_argument("archive",type=Path)
         if name=="restore":
             a.add_argument("target",type=Path)

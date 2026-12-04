@@ -47,3 +47,5 @@ blind30/followup.md, tech_scale.md, tech_sensitivity.md, peak_delay.md와 techgr
 
 2026-12-04 18:50 KST · 짤연타와 축연타
 같은 레인 4타 이상 축연타와 다른 레인의 2·3타 묶음 교대를 구분했다. 새 132개 명세에서 두 후보를 동결하고 기각했다. 별도 13개 신규 원곡 포함, 실제 구절 판독과 게임 점수 근거를 구분한다. radarlearn/jackruns/인수인계.TXT 및 README.md에서 이어간다.
+
+2026-12-04 KST 추가 CPU 학습. fingerqueue/인수인계.TXT 및 fingerqueue/README.md에 손가락별 회복·그립 동기화의 실제 적합, 808·801·778 평가와 BEST, 동작별 비선형 레이더, 체크포인트 복구 및 한 명령 재생 절차를 기록했다. 연구 후보는 모두 미채택이다.

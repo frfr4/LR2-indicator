@@ -1,0 +1,16 @@
+2026-12-04 KST · 독립 CPU 학습 및 목표 오차
+
+원본 OpenLR2 09b666a9595d81a1f13126bcf1c1850afa83381b, 작업 브랜치 radar-v53-recovery-20261202, 이 연구 전 마지막 작업점 998ccf4. 난도와 게이지의 제품 기준은 v53S, Windows 플레이판은 v53P.
+
+1. 이번 요청은 이용 한도 소모를 줄이며 자체적으로 학습하고 목표까지의 거리를 확인하는 것이다. 먼저 README.md, validation/README.md, ../radarlearn/jackroles/recovery/README.md를 본다. 두 학습은 독립 CPU 프로세스에서 끝까지 실행했고 추가 지시를 기다리는 작업은 없다. 재개 명령은 README.md에 있다.
+2. 게이지 실제 2,835차분·6배치·2장비의 자기 손가락 복귀와 그립 동기화를 측정했다. 엄격 훈련군 1,568차분·1,071원곡에서 80설정과 게이지별 적합 658회. 손가락 혼자 준비되는 경우를 대조로 사용했다. 보호 평가 후보 1개, 808 및 확장 원곡을 제외한 801·778개를 확인했다. 808의 엄격 적중 EASY 66/258, HARD 58/255 그대로, 미공개 HARD BEST 오차 증가. 25~28은 EASY 1/7, HARD 7/31. 제품 채택은 기각했다.
+3. 레이더는 실물 7,188개의 재타마다 앞선 손가락 타격의 회복을 재생했다. 2,067차분에서 실제 6설정 90개 축별 적합, S 없는 3개 진단. 전훈련에서 추가 계수 0, 정정된 최근 주축 21/27 유지. 새 설정 수에 독립 실행기 검산·과거 학습을 더하지 않는다.
+4. 현재 공개 스냅샷의 1,249개 유효 차분 MD5는 전부 기존 타건 집합 안이다. 원곡 수를 늘린 이전 S 학습곡선과 이번 적중률만으로 엄격 목표 도달 시점을 산출할 수 없다. 다음에 새 자료로 적합할 때는 원곡 경계를 먼저 고정하고, 실제 플레이의 노트별 타건·실수를 차분 단위 BEST에서 복원한 정답처럼 사용하지 않는다. 특정 미러·입력 장치·자동 연주 여부를 기록 없이 가정하지 않는다.
+
+기존 PRIVATE 자료는 v53/workspace, ../인수인계.TXT 및 ../radarlearn/jackroles/인수인계.TXT 순서로 복원한다. 이번 비공개 게이지·레이더 증분 openlr2-fingerqueue-recovery-20261204.tar.gz은 899파일·11,339,884바이트, SHA-256 87bf78dd3355098772ff7b062334a7ce654bc8643fecde528004a0a67dffcc42. 빈 경로에 899파일 복원·재복원 추가 0파일. 실제 플레이어·차분별 정답·예측·체크포인트는 공개하지 않는다.
+
+python -BS v53/tabletransfer/private_backup.py verify "$BACKUPS/openlr2-fingerqueue-recovery-20261204.tar.gz"
+python -BS v53/tabletransfer/private_backup.py restore "$BACKUPS/openlr2-fingerqueue-recovery-20261204.tar.gz" "$PRIVATE"
+python -BS v53/tabletransfer/fingerqueue/verify.py
+
+20:31 KST 최종 묶음 openlr2-fingerqueue-final-20261204.tar.gz, SHA-256 83102a9f1b430fb7f389a26cf961f33467d0fed9df16fe226b80ef959fa155b9, 13,705,220바이트. 게이지·레이더 동결 예측과 중단점, 재개 시 최초 지문 보호를 추가한 버전의 동일 예측 대조, 해시가 일치한 NORMAL 공개 리플레이 원자료와 검산을 함께 보관했다. 위 두 복구 명령의 파일명을 이 최종 파일명으로 사용하면 이번 연구 전체를 한 번에 복원한다. 빈 폴더에 1,245파일 복원, 재복원 추가 0개. 공개 원천은 replay/README.md, 실물 로그의 재현은 replay/verify.py를 사용한다. 배속·장비·수동 연주 여부·노트별 판정이 확정되지 않은 이 한 건을 게이지·주축 실측 정답으로 넣지 않았다.
