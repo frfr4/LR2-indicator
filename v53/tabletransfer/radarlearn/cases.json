@@ -1,0 +1,729 @@
+{
+  "assessed_blind": 30,
+  "eligible_blind": 27,
+  "historical": 97,
+  "same_md5": 3,
+  "same_expanded_families": 8,
+  "named_tech_same_md5": 0,
+  "named_tech_same_families": 0,
+  "score_source": {
+    "native": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+    "multiaxis": "dbaecbcf2e9a4c01552e1ab89a60c1417c6aa9453df59f598c38c8953fa2f206",
+    "phrases": "210e4ee894abfc6c0081deb2abc0f372630a17117555485e39b309326c5f616f",
+    "returns": "3861b9478ae821c469724cb689b720a56d20f4ac7185850f005eb2f5d7febce5",
+    "delta": "94875dc69f9cf2a57b4d402aff8fcf2d2a3061a675f01d021fcf152f15ea5de5"
+  },
+  "distribution": {
+    "S": {
+      "n": 6420,
+      "tech_sole_lead": 83,
+      "tech_tied_lead": 0,
+      "tech_only_above_eighty_percent": 1,
+      "tech_lead_by_at_least_100": 0,
+      "tech_ge1000": 3,
+      "tech_ge1500": 1,
+      "tech_ge1000_and_lead": 0,
+      "tech_ge1500_and_lead": 0,
+      "tech_median": 364.225,
+      "tech_p95": 710.0479999999997,
+      "tech_p99": 780.4024999999999,
+      "tech_max": 1795.5
+    },
+    "multiaxis": {
+      "n": 6420,
+      "tech_sole_lead": 56,
+      "tech_tied_lead": 0,
+      "tech_only_above_eighty_percent": 1,
+      "tech_lead_by_at_least_100": 0,
+      "tech_ge1000": 3,
+      "tech_ge1500": 1,
+      "tech_ge1000_and_lead": 0,
+      "tech_ge1500_and_lead": 0,
+      "tech_median": 369.6700901898813,
+      "tech_p95": 711.04397233205,
+      "tech_p99": 783.3039343055149,
+      "tech_max": 1681.4812432973217
+    },
+    "phrases": {
+      "n": 6420,
+      "tech_sole_lead": 77,
+      "tech_tied_lead": 0,
+      "tech_only_above_eighty_percent": 1,
+      "tech_lead_by_at_least_100": 0,
+      "tech_ge1000": 3,
+      "tech_ge1500": 1,
+      "tech_ge1000_and_lead": 0,
+      "tech_ge1500_and_lead": 0,
+      "tech_median": 364.225,
+      "tech_p95": 710.0479999999997,
+      "tech_p99": 780.4024999999999,
+      "tech_max": 1795.5
+    },
+    "returns": {
+      "n": 6420,
+      "tech_sole_lead": 55,
+      "tech_tied_lead": 0,
+      "tech_only_above_eighty_percent": 1,
+      "tech_lead_by_at_least_100": 0,
+      "tech_ge1000": 3,
+      "tech_ge1500": 1,
+      "tech_ge1000_and_lead": 0,
+      "tech_ge1500_and_lead": 0,
+      "tech_median": 364.225,
+      "tech_p95": 710.0479999999997,
+      "tech_p99": 780.4024999999999,
+      "tech_max": 1795.5
+    },
+    "delta": {
+      "n": 6420,
+      "tech_sole_lead": 144,
+      "tech_tied_lead": 0,
+      "tech_only_above_eighty_percent": 7,
+      "tech_lead_by_at_least_100": 5,
+      "tech_ge1000": 3,
+      "tech_ge1500": 0,
+      "tech_ge1000_and_lead": 0,
+      "tech_ge1500_and_lead": 0,
+      "tech_median": 367.6588939704093,
+      "tech_p95": 729.9058752506836,
+      "tech_p99": 811.105130639872,
+      "tech_max": 1253.7014259626628
+    }
+  },
+  "panels": {
+    "S": {
+      "blind_named": {
+        "charts": 6,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 3
+      },
+      "blind_sole": {
+        "charts": 2,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 1
+      },
+      "historical_named_six": {
+        "charts": 1,
+        "tech_top1": 1,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "historical_named_eight": {
+        "charts": 1,
+        "tech_top1": 1,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "blind_all": [
+        21,
+        27
+      ],
+      "historical_all": [
+        96,
+        97
+      ]
+    },
+    "multiaxis": {
+      "blind_named": {
+        "charts": 6,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 3
+      },
+      "blind_sole": {
+        "charts": 2,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 1
+      },
+      "historical_named_six": {
+        "charts": 1,
+        "tech_top1": 1,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "historical_named_eight": {
+        "charts": 1,
+        "tech_top1": 1,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "blind_all": [
+        21,
+        27
+      ],
+      "historical_all": [
+        93,
+        97
+      ]
+    },
+    "phrases": {
+      "blind_named": {
+        "charts": 6,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 3
+      },
+      "blind_sole": {
+        "charts": 2,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 1
+      },
+      "historical_named_six": {
+        "charts": 1,
+        "tech_top1": 1,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "historical_named_eight": {
+        "charts": 1,
+        "tech_top1": 1,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "blind_all": [
+        20,
+        27
+      ],
+      "historical_all": [
+        95,
+        97
+      ]
+    },
+    "returns": {
+      "blind_named": {
+        "charts": 6,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 3
+      },
+      "blind_sole": {
+        "charts": 2,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 1
+      },
+      "historical_named_six": {
+        "charts": 1,
+        "tech_top1": 0,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "historical_named_eight": {
+        "charts": 1,
+        "tech_top1": 0,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "blind_all": [
+        19,
+        27
+      ],
+      "historical_all": [
+        88,
+        97
+      ]
+    },
+    "delta": {
+      "blind_named": {
+        "charts": 6,
+        "tech_top1": 0,
+        "tech_top2": 1,
+        "tech_top3": 3
+      },
+      "blind_sole": {
+        "charts": 2,
+        "tech_top1": 0,
+        "tech_top2": 0,
+        "tech_top3": 1
+      },
+      "historical_named_six": {
+        "charts": 1,
+        "tech_top1": 0,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "historical_named_eight": {
+        "charts": 1,
+        "tech_top1": 0,
+        "tech_top2": 1,
+        "tech_top3": 1
+      },
+      "blind_all": [
+        21,
+        27
+      ],
+      "historical_all": [
+        95,
+        97
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": 2,
+      "title": "G.N. [A]",
+      "models": {
+        "S": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 922.68,
+          "lead_over_second": 121.25,
+          "TECH": 531.46,
+          "JACK": 922.68,
+          "DELAY": 801.43,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -391.2199999999999
+        },
+        "multiaxis": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 917.1768524488026,
+          "lead_over_second": 106.30002838555902,
+          "TECH": 512.0030143912564,
+          "JACK": 917.1768524488026,
+          "DELAY": 810.8768240632436,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -405.17383805754616
+        },
+        "phrases": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 922.68,
+          "lead_over_second": 42.42747876453575,
+          "TECH": 531.46,
+          "JACK": 922.68,
+          "DELAY": 880.2525212354642,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -391.2199999999999
+        },
+        "returns": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 913.1052439874403,
+          "lead_over_second": 111.67524398744035,
+          "TECH": 531.46,
+          "JACK": 913.1052439874403,
+          "DELAY": 801.43,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -381.64524398744027
+        },
+        "delta": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 922.68,
+          "lead_over_second": 121.25,
+          "TECH": 521.4053809641936,
+          "JACK": 922.68,
+          "DELAY": 801.43,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -401.2746190358064
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "PrayStation [HARD]",
+      "models": {
+        "S": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 257.94,
+          "lead_over_second": 68.81,
+          "TECH": 165.61,
+          "JACK": 257.94,
+          "DELAY": 111.27,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -92.32999999999998
+        },
+        "multiaxis": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 270.72927241422036,
+          "lead_over_second": 65.20480715927388,
+          "TECH": 176.9019653212815,
+          "JACK": 270.72927241422036,
+          "DELAY": 118.3006744112562,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -93.82730709293887
+        },
+        "phrases": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 257.94,
+          "lead_over_second": 68.81,
+          "TECH": 165.61,
+          "JACK": 257.94,
+          "DELAY": 126.64887660005954,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -92.32999999999998
+        },
+        "returns": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 276.6711736054021,
+          "lead_over_second": 87.5411736054021,
+          "TECH": 165.61,
+          "JACK": 276.6711736054021,
+          "DELAY": 111.27,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -111.06117360540208
+        },
+        "delta": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 257.94,
+          "lead_over_second": 68.81,
+          "TECH": 161.15904423120386,
+          "JACK": 257.94,
+          "DELAY": 111.27,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -96.78095576879613
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Jack-the-Ripper◆ [29Another]",
+      "models": {
+        "S": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 274.25,
+          "lead_over_second": 25.419999999999987,
+          "TECH": 211.3,
+          "JACK": 274.25,
+          "DELAY": 161.19,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -62.94999999999999
+        },
+        "multiaxis": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 286.3635307703124,
+          "lead_over_second": 25.816379248287944,
+          "TECH": 210.8313990201577,
+          "JACK": 286.3635307703124,
+          "DELAY": 169.37311983525728,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -75.53213175015472
+        },
+        "phrases": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 274.25,
+          "lead_over_second": 25.419999999999987,
+          "TECH": 211.3,
+          "JACK": 274.25,
+          "DELAY": 178.33606563848736,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -62.94999999999999
+        },
+        "returns": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 341.3537555712884,
+          "lead_over_second": 92.52375557128838,
+          "TECH": 211.3,
+          "JACK": 341.3537555712884,
+          "DELAY": 161.19,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -130.05375557128838
+        },
+        "delta": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 274.25,
+          "lead_over_second": 25.419999999999987,
+          "TECH": 189.59915930602284,
+          "JACK": 274.25,
+          "DELAY": 161.19,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -84.65084069397716
+        }
+      }
+    },
+    {
+      "id": 17,
+      "title": "Granblaze 【Sympho】",
+      "models": {
+        "S": {
+          "leaders": [
+            "NOTES"
+          ],
+          "leader_points": 417.61,
+          "lead_over_second": 179.34,
+          "TECH": 217.5,
+          "JACK": 157.14,
+          "DELAY": 238.27,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -200.11
+        },
+        "multiaxis": {
+          "leaders": [
+            "NOTES"
+          ],
+          "leader_points": 424.14711313192225,
+          "lead_over_second": 181.09874507934677,
+          "TECH": 230.77418730421385,
+          "JACK": 164.90523962807558,
+          "DELAY": 243.04836805257548,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -193.3729258277084
+        },
+        "phrases": {
+          "leaders": [
+            "NOTES"
+          ],
+          "leader_points": 417.61,
+          "lead_over_second": 154.2979940280689,
+          "TECH": 217.5,
+          "JACK": 157.14,
+          "DELAY": 263.3120059719311,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -200.11
+        },
+        "returns": {
+          "leaders": [
+            "NOTES"
+          ],
+          "leader_points": 417.61,
+          "lead_over_second": 179.34,
+          "TECH": 217.5,
+          "JACK": 204.7786727987508,
+          "DELAY": 238.27,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -200.11
+        },
+        "delta": {
+          "leaders": [
+            "NOTES"
+          ],
+          "leader_points": 417.61,
+          "lead_over_second": 179.34,
+          "TECH": 215.92368345316163,
+          "JACK": 157.14,
+          "DELAY": 238.27,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -201.68631654683838
+        }
+      }
+    },
+    {
+      "id": 20,
+      "title": "Fate/fete (MANIAC+)",
+      "models": {
+        "S": {
+          "leaders": [
+            "SCRATCH"
+          ],
+          "leader_points": 658.56,
+          "lead_over_second": 123.26999999999998,
+          "TECH": 245.56,
+          "JACK": 201.48,
+          "DELAY": 266.6,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -412.99999999999994
+        },
+        "multiaxis": {
+          "leaders": [
+            "SCRATCH"
+          ],
+          "leader_points": 658.56,
+          "lead_over_second": 131.95826175253762,
+          "TECH": 246.69256342811647,
+          "JACK": 205.90572137870345,
+          "DELAY": 264.98245846783544,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -411.86743657188345
+        },
+        "phrases": {
+          "leaders": [
+            "SCRATCH"
+          ],
+          "leader_points": 658.56,
+          "lead_over_second": 123.26999999999998,
+          "TECH": 245.56,
+          "JACK": 201.48,
+          "DELAY": 293.9259853061482,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -412.99999999999994
+        },
+        "returns": {
+          "leaders": [
+            "SCRATCH"
+          ],
+          "leader_points": 658.56,
+          "lead_over_second": 123.26999999999998,
+          "TECH": 245.56,
+          "JACK": 230.8395701990352,
+          "DELAY": 266.6,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -412.99999999999994
+        },
+        "delta": {
+          "leaders": [
+            "SCRATCH"
+          ],
+          "leader_points": 658.56,
+          "lead_over_second": 123.26999999999998,
+          "TECH": 217.57099228534778,
+          "JACK": 201.48,
+          "DELAY": 266.6,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -440.9890077146522
+        }
+      }
+    },
+    {
+      "id": 22,
+      "title": "tenkiame [SUPER SQUALL]",
+      "models": {
+        "S": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 993.27,
+          "lead_over_second": 149.17999999999995,
+          "TECH": 790.18,
+          "JACK": 993.27,
+          "DELAY": 633.15,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -203.09000000000003
+        },
+        "multiaxis": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 986.7153965867722,
+          "lead_over_second": 163.82264054093628,
+          "TECH": 775.145388649984,
+          "JACK": 986.7153965867722,
+          "DELAY": 647.9759405710631,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -211.5700079367881
+        },
+        "phrases": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 993.27,
+          "lead_over_second": 149.17999999999995,
+          "TECH": 790.18,
+          "JACK": 993.27,
+          "DELAY": 692.3991072218288,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -203.09000000000003
+        },
+        "returns": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 1065.1611722142504,
+          "lead_over_second": 221.0711722142504,
+          "TECH": 790.18,
+          "JACK": 1065.1611722142504,
+          "DELAY": 633.15,
+          "tech_rank": 4,
+          "tech_over_strongest_other": -274.9811722142505
+        },
+        "delta": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 993.27,
+          "lead_over_second": 149.17999999999995,
+          "TECH": 752.3950540920393,
+          "JACK": 993.27,
+          "DELAY": 633.15,
+          "tech_rank": 5,
+          "tech_over_strongest_other": -240.87494590796064
+        }
+      }
+    },
+    {
+      "id": 23,
+      "title": "Back 2 Oldskool [Dead Or Alive]",
+      "models": {
+        "S": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 376.96,
+          "lead_over_second": 77.56,
+          "TECH": 276.85,
+          "JACK": 376.96,
+          "DELAY": 87.74,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -100.10999999999996
+        },
+        "multiaxis": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 384.77941808677303,
+          "lead_over_second": 85.37941808677306,
+          "TECH": 281.23361574576296,
+          "JACK": 384.77941808677303,
+          "DELAY": 89.5210040066672,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -103.54580234101007
+        },
+        "phrases": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 376.96,
+          "lead_over_second": 77.56,
+          "TECH": 276.85,
+          "JACK": 376.96,
+          "DELAY": 98.17252772085784,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -100.10999999999996
+        },
+        "returns": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 438.8301294522848,
+          "lead_over_second": 139.4301294522848,
+          "TECH": 276.85,
+          "JACK": 438.8301294522848,
+          "DELAY": 87.74,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -161.98012945228476
+        },
+        "delta": {
+          "leaders": [
+            "JACK"
+          ],
+          "leader_points": 376.96,
+          "lead_over_second": 77.56,
+          "TECH": 267.22240275638785,
+          "JACK": 376.96,
+          "DELAY": 87.74,
+          "tech_rank": 3,
+          "tech_over_strongest_other": -109.73759724361213
+        }
+      }
+    }
+  ]
+}

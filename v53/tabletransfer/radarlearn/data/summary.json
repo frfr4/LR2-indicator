@@ -1,0 +1,167 @@
+{
+  "external_charts_sha256": "2cb38b6386f5bbfbce4338622135150005dc36deac45cc4b6e05117d1090aeed",
+  "external_confirm_evidence": {
+    "context": 217,
+    "mention": 300,
+    "positive": 3
+  },
+  "external_confirm_hard": 0,
+  "external_confirm_label_sha256": "07334e0f637349745d6e32b5e49844fdf32f9f66ee2033f480104ae513bd8331",
+  "external_confirm_labels": 520,
+  "external_families": {
+    "example_eval": 7,
+    "external_confirm": 300,
+    "quarantine": 44,
+    "related_blind30": 6,
+    "related_confirm": 39,
+    "related_legacy_eval": 174,
+    "related_select": 36,
+    "related_train": 145
+  },
+  "external_native": 768,
+  "external_native_sha256": "987de8b608dcca521206ed5de6230a170e2828b532ef2e8258733abe100aeef2",
+  "external_planned": 768,
+  "external_roles": {
+    "example_eval": 7,
+    "external_confirm": 301,
+    "quarantine": 59,
+    "related_blind30": 6,
+    "related_confirm": 39,
+    "related_legacy_eval": 175,
+    "related_select": 36,
+    "related_train": 145
+  },
+  "gachi_full_current": 862,
+  "gachi_old_still_registered": 407,
+  "gachi_prior_catalog": 407,
+  "gachi_registration_new_to_v1": {
+    "blind30": 0,
+    "confirm": 3,
+    "legacy_eval": 16,
+    "select": 2,
+    "train": 5
+  },
+  "historical_panels": {
+    "arm": 397,
+    "examples": 2,
+    "held": 428,
+    "prior_external": 6,
+    "prior_table_gauge": 2201,
+    "review101": 101,
+    "special": 363,
+    "user": 101
+  },
+  "native_charts": 6420,
+  "new_graph_train_or_select_overlap": {
+    "blind30": 0,
+    "confirm": 8,
+    "legacy_eval": 21
+  },
+  "nominated": 7,
+  "nominated_also_drawn": 2,
+  "old_crosswalk_sha256": "b47a5036b018c9aa107a84ca3f231e1fbcf7ee7d38c3135f576aa5ed5907e1e0",
+  "relative_sources_sha256": "300c707d5539ef7457596b1aa52827f74fa33feaf3c3140d92561a2f6a9ec4ca",
+  "retrieval": {
+    "ok": 763,
+    "unconfirmed_SP7": 5
+  },
+  "roles": {
+    "blind30": {
+      "charts": 99,
+      "declared_tech": 0,
+      "evidence": {
+        "context": 13,
+        "mention": 25,
+        "positive": 41
+      },
+      "explicit_primary": 0,
+      "families": 30,
+      "hard": 48,
+      "labeled": 52,
+      "labeled_outside_prior_2835": 24,
+      "labels": 79,
+      "labels_sha256": "6ce5060a0136ec332dc3e38ba2f8632cb5a8483287cca71553719130449e20e0",
+      "unlabeled": 47
+    },
+    "confirm": {
+      "charts": 545,
+      "declared_tech": 0,
+      "evidence": {
+        "context": 47,
+        "mention": 118,
+        "positive": 295
+      },
+      "explicit_primary": 0,
+      "families": 311,
+      "hard": 93,
+      "labeled": 324,
+      "labeled_outside_prior_2835": 221,
+      "labels": 460,
+      "labels_sha256": "d5bc4753d98c5a4b709dc637292e4dda175ee7ebfbd643c88492103b282fcd02",
+      "unlabeled": 221
+    },
+    "legacy_eval": {
+      "charts": 2821,
+      "declared_tech": 0,
+      "evidence": {
+        "context": 811,
+        "mention": 666,
+        "positive": 1320
+      },
+      "explicit_primary": 0,
+      "families": 1291,
+      "hard": 640,
+      "labeled": 1826,
+      "labeled_outside_prior_2835": 540,
+      "labels": 2797,
+      "labels_sha256": "f2a3815d446ddb30d9cf8a1642bb2d0d97f60210873763017a5097bd051c8d6f",
+      "unlabeled": 995
+    },
+    "select": {
+      "charts": 543,
+      "declared_tech": 0,
+      "evidence": {
+        "context": 66,
+        "mention": 142,
+        "positive": 288
+      },
+      "explicit_primary": 0,
+      "families": 321,
+      "hard": 90,
+      "labeled": 326,
+      "labeled_outside_prior_2835": 215,
+      "labels": 496,
+      "labels_sha256": "cbd41bcd26c2ab19377e2b82982cb366343f5e4be2ebb4481e996a0156fa7531",
+      "unlabeled": 217
+    },
+    "train": {
+      "charts": 2412,
+      "declared_tech": 0,
+      "evidence": {
+        "context": 229,
+        "mention": 499,
+        "positive": 1255
+      },
+      "explicit_primary": 0,
+      "families": 1419,
+      "hard": 365,
+      "labeled": 1370,
+      "labeled_outside_prior_2835": 895,
+      "labels": 1983,
+      "labels_sha256": "2252463c876eff8c2ac9491c0b1ca0926b1789616fe14a8cac5c5248ff53bc0e",
+      "unlabeled": 1042
+    }
+  },
+  "source_sha256": {
+    "gachi.json": "8c0b086c855af0bf36586ffeef4b6ff8658023f8220a8d67de394830c80a1e41",
+    "getaji.json": "2ed8213f5fc6bf5b719057182ce087efd24460d6fd21b5565510c21d99d8f559",
+    "insane.json": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "khibine.json": "a4ca06e833a25bab51fe5d13922dfe3ed50aab7570adc2410b3d772cdf797886",
+    "mochi.json": "96f10e88789a674aebfd9b5dd214869b8949c784bea4a6e1ad9cf49fae3b99fb",
+    "normal2.json": "c22fda6e634256b5e734d4be07df1683219f485e58d1c724995187718faeebef",
+    "overjoy.json": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9",
+    "satellite.json": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "stella.json": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6"
+  },
+  "split_sha256": "febac32b584b4abfb112b6b84480632edf11782f823efc500c423e616c2d5348"
+}

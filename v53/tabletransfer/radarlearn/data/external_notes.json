@@ -1,0 +1,211 @@
+{
+  "usage": "post_freeze_reference_only",
+  "fits": 0,
+  "primary_labels": 0,
+  "split_sha256": "febac32b584b4abfb112b6b84480632edf11782f823efc500c423e616c2d5348",
+  "sources": {
+    "khibine": {
+      "url": "https://khibine.tobiiro.jp/table.html",
+      "sha256": "a4ca06e833a25bab51fe5d13922dfe3ed50aab7570adc2410b3d772cdf797886",
+      "rows": 4000,
+      "unique_md5": 3994,
+      "inventory": {
+        "valid_md5": 3997,
+        "has_comment_or_tag": 1970,
+        "simple_pattern_only_rows": 25
+      },
+      "md5_overlap_rows": {
+        "outside": 3198,
+        "confirm": 72,
+        "legacy_eval": 345,
+        "select": 89,
+        "train": 279,
+        "blind30": 14
+      }
+    },
+    "normal2": {
+      "url": "https://bmsnormal2.syuriken.jp/table.html",
+      "sha256": "c22fda6e634256b5e734d4be07df1683219f485e58d1c724995187718faeebef",
+      "rows": 4776,
+      "unique_md5": 4752,
+      "inventory": {
+        "valid_md5": 4752,
+        "has_comment_or_tag": 4126,
+        "simple_pattern_only_rows": 1620
+      },
+      "md5_overlap_rows": {
+        "outside": 4620,
+        "train": 53,
+        "confirm": 14,
+        "legacy_eval": 53,
+        "select": 12
+      }
+    },
+    "getaji": {
+      "url": "https://getaji-bms-library.pages.dev/table_data.json",
+      "sha256": "2ed8213f5fc6bf5b719057182ce087efd24460d6fd21b5565510c21d99d8f559",
+      "rows": 9003,
+      "unique_md5": 8961,
+      "inventory": {
+        "valid_md5": 8961,
+        "has_comment_or_tag": 7347,
+        "simple_pattern_only_rows": 3033
+      },
+      "md5_overlap_rows": {
+        "outside": 7620,
+        "legacy_eval": 667,
+        "select": 115,
+        "train": 432,
+        "confirm": 108,
+        "blind30": 19
+      }
+    },
+    "minna": {
+      "url": "https://auno653.github.io/minnanakayoku/",
+      "sha256": "ae168383e1f4c5f1f863034f80fb4708d90d5c703a31329a067077f4fb7554b1",
+      "rows": 419,
+      "unique_md5": 419,
+      "inventory": {
+        "valid_md5": 419,
+        "has_comment_or_tag": 418,
+        "simple_pattern_only_rows": 41
+      },
+      "md5_overlap_rows": {
+        "outside": 324,
+        "legacy_eval": 49,
+        "confirm": 3,
+        "train": 33,
+        "select": 10
+      }
+    }
+  },
+  "event_sources": {
+    "seventeen": {
+      "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=127&num=324",
+      "sha256": "9ed82ac6fb6886e477a861579b40be98007ddd4fba8d5aaa186d64298ebe2730",
+      "table_link_and_comment_match": true
+    },
+    "techimo": {
+      "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=140&num=343",
+      "sha256": "591e94409191a49c27f1b0c9cacebd4a7e6f667a99784c8101d78f99575decd2",
+      "table_link_and_comment_match": true
+    },
+    "f0": {
+      "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=144&num=46",
+      "sha256": "cc82ca346d91b9731c897287492925a9a31c94790d7bd04f134732a9856e56ae",
+      "table_link_and_comment_match": true
+    },
+    "stellar": {
+      "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=144&num=41",
+      "sha256": "9b6a57d735b04b5c7a0db810e36e887a40b8547ccaf46e221bdaed583183e974",
+      "table_link_and_comment_match": true
+    }
+  },
+  "roles": {
+    "outside": {
+      "distinct_md5": 75,
+      "md5_per_role": {
+        "strong": 6,
+        "mention": 50,
+        "pattern": 21
+      }
+    },
+    "train": {
+      "distinct_md5": 4,
+      "md5_per_role": {
+        "strong": 0,
+        "mention": 1,
+        "pattern": 3
+      }
+    },
+    "select": {
+      "distinct_md5": 1,
+      "md5_per_role": {
+        "strong": 0,
+        "mention": 0,
+        "pattern": 1
+      }
+    }
+  },
+  "by_source": {
+    "khibine": {
+      "distinct_md5": 0,
+      "md5_per_role": {
+        "strong": 0,
+        "mention": 0,
+        "pattern": 0
+      }
+    },
+    "normal2": {
+      "distinct_md5": 12,
+      "md5_per_role": {
+        "strong": 2,
+        "mention": 10,
+        "pattern": 1
+      }
+    },
+    "getaji": {
+      "distinct_md5": 60,
+      "md5_per_role": {
+        "strong": 0,
+        "mention": 37,
+        "pattern": 23
+      }
+    },
+    "minna": {
+      "distinct_md5": 4,
+      "md5_per_role": {
+        "strong": 0,
+        "mention": 4,
+        "pattern": 0
+      }
+    },
+    "event_f0": {
+      "distinct_md5": 1,
+      "md5_per_role": {
+        "strong": 1,
+        "mention": 0,
+        "pattern": 0
+      }
+    },
+    "event_seventeen": {
+      "distinct_md5": 1,
+      "md5_per_role": {
+        "strong": 1,
+        "mention": 0,
+        "pattern": 0
+      }
+    },
+    "event_stellar": {
+      "distinct_md5": 1,
+      "md5_per_role": {
+        "strong": 1,
+        "mention": 0,
+        "pattern": 0
+      }
+    },
+    "event_techimo": {
+      "distinct_md5": 1,
+      "md5_per_role": {
+        "strong": 1,
+        "mention": 0,
+        "pattern": 1
+      }
+    }
+  },
+  "strong_in_train_select_already_axis_tech_in_v1": 0,
+  "nominated_bms": {
+    "total": 7,
+    "native_overlap": 0,
+    "md5_sp7_verified": 7,
+    "families": 7,
+    "old_family_status": {
+      "no_known_link": 4,
+      "legacy_eval": 2,
+      "select": 1
+    },
+    "external_split_sha256": "2cb38b6386f5bbfbce4338622135150005dc36deac45cc4b6e05117d1090aeed",
+    "manifest_sha256": "45e4a3a4a545b9b07a1d7a54bc91b29dd0df73a8a34d876914efbd18d68227b3"
+  },
+  "evidence_sha256": "967dafc642ee45e4dbd864e09f6d19b5e275b271f66404ce0c0b721b295e74bc"
+}
