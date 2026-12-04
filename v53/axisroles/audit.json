@@ -1,0 +1,407 @@
+{
+  "OJ": {
+    "1": {
+      "candidate": {
+        "mae": 55.50742658294328,
+        "median": 33.988706604222216,
+        "n": 9,
+        "over100": 2,
+        "p90": 150.94932712760323,
+        "worst": 152.90999999999997
+      },
+      "rated_held": 9,
+      "timed": 37
+    },
+    "2": {
+      "candidate": {
+        "mae": 39.66961918760127,
+        "median": 36.41598017137369,
+        "n": 15,
+        "over100": 0,
+        "p90": 79.85010113578267,
+        "worst": 90.6667648787294
+      },
+      "rated_held": 15,
+      "timed": 50
+    },
+    "3": {
+      "candidate": {
+        "mae": 69.22154828620748,
+        "median": 29.973076677853896,
+        "n": 14,
+        "over100": 3,
+        "p90": 132.02500000000003,
+        "worst": 409.3800000000001
+      },
+      "rated_held": 14,
+      "timed": 56
+    },
+    "4": {
+      "candidate": {
+        "mae": 61.747490222507324,
+        "median": 28.87790390614566,
+        "n": 23,
+        "over100": 3,
+        "p90": 122.7060000000001,
+        "worst": 396.0799999999999
+      },
+      "rated_held": 23,
+      "timed": 51
+    },
+    "5": {
+      "candidate": {
+        "mae": 80.49228451601448,
+        "median": 68.67000000000013,
+        "n": 16,
+        "over100": 2,
+        "p90": 167.43827612811577,
+        "worst": 271.5
+      },
+      "rated_held": 16,
+      "timed": 36
+    },
+    "6": {
+      "candidate": {
+        "mae": 159.62750000000003,
+        "median": 144.745,
+        "n": 4,
+        "over100": 4,
+        "p90": 230.66700000000003,
+        "worst": 248.97000000000003
+      },
+      "rated_held": 4,
+      "timed": 14
+    },
+    "7": {
+      "candidate": {
+        "mae": 260.9100000000001,
+        "median": 260.9100000000001,
+        "n": 1,
+        "over100": 1,
+        "p90": 260.9100000000001,
+        "worst": 260.9100000000001
+      },
+      "rated_held": 1,
+      "timed": 6
+    },
+    "8": {
+      "candidate": {
+        "n": 0
+      },
+      "rated_held": 0,
+      "timed": 3
+    }
+  },
+  "all_101_review_families_disjoint": true,
+  "development_S_components": [
+    37.52957447565586,
+    79.22760490304431,
+    3.583208237986272,
+    30.48979182156134,
+    17.692420785804817,
+    4.491347209050139
+  ],
+  "development_S_loss": 60.939515539081256,
+  "disjoint_grip_grid": {
+    "controller": {
+      "0": {
+        "bpm150_max": 27.80728668318952,
+        "bpm150_min": 3.926488186779374,
+        "positive": 21,
+        "shapes": 21
+      },
+      "1": {
+        "bpm150_max": 22.4902595773926,
+        "bpm150_min": 6.526031169375507,
+        "positive": 48,
+        "shapes": 48
+      },
+      "2": {
+        "bpm150_max": 18.14260514958105,
+        "bpm150_min": 10.93358637427309,
+        "positive": 36,
+        "shapes": 36
+      }
+    },
+    "keyboard": {
+      "0": {
+        "bpm150_max": 27.81106776332866,
+        "bpm150_min": 3.926488186779374,
+        "positive": 21,
+        "shapes": 21
+      },
+      "1": {
+        "bpm150_max": 22.497909851640074,
+        "bpm150_min": 6.526031169375507,
+        "positive": 48,
+        "shapes": 48
+      },
+      "2": {
+        "bpm150_max": 20.553132025240913,
+        "bpm150_min": 10.93358637427309,
+        "positive": 36,
+        "shapes": 36
+      }
+    }
+  },
+  "frozen_ablation": {
+    "without_anchor_return": {
+      "held": {
+        "mae": 55.235754437319486,
+        "median": 41.71635197200979,
+        "n": 428,
+        "over100": 59,
+        "p90": 120.51221766072332,
+        "worst": 409.3800000000001
+      },
+      "returns": 383,
+      "specialist": 284
+    },
+    "without_bilateral_change": {
+      "held": {
+        "mae": 55.46369124995786,
+        "median": 41.031103559330376,
+        "n": 428,
+        "over100": 60,
+        "p90": 121.93391961912333,
+        "worst": 409.3800000000001
+      },
+      "returns": 382,
+      "specialist": 289
+    },
+    "without_hand_change": {
+      "held": {
+        "mae": 55.4470514755314,
+        "median": 41.29052801640701,
+        "n": 428,
+        "over100": 59,
+        "p90": 120.05368320233228,
+        "worst": 409.3800000000001
+      },
+      "returns": 382,
+      "specialist": 291
+    }
+  },
+  "historical_examples_disjoint": true,
+  "reference_free245_family_disjoint": true,
+  "resumed_last_two_identical": true,
+  "role_changes": [
+    {
+      "S": [
+        645.23,
+        645.11
+      ],
+      "S_role": "JACK",
+      "candidate": [
+        652.5,
+        651.73
+      ],
+      "id": "23-02",
+      "new_role": "JACK",
+      "title": "kyrka [MEISTER]",
+      "truth": "JACK"
+    },
+    {
+      "S": [
+        317.59,
+        475.13
+      ],
+      "S_role": "CHORD",
+      "candidate": [
+        321.78,
+        492.64
+      ],
+      "id": "15-10",
+      "new_role": "CHORD",
+      "title": "月と狼と砂糖菓子",
+      "truth": "NOTES+CHORD"
+    },
+    {
+      "S": [
+        662.39,
+        362.85
+      ],
+      "S_role": "NOTES",
+      "candidate": [
+        663.86,
+        409.63
+      ],
+      "id": "26-04",
+      "new_role": "NOTES",
+      "title": "人形楽団　～ Puppet Ensemble ・∀・ ～",
+      "truth": "NOTES"
+    }
+  ],
+  "specialist_by_axis": {
+    "CHORD": {
+      "S": 0,
+      "candidate": 0,
+      "lost_to": {},
+      "n": 0
+    },
+    "DELAY": {
+      "S": 49,
+      "candidate": 48,
+      "lost_to": {
+        "CHORD": 1
+      },
+      "n": 65
+    },
+    "JACK": {
+      "S": 25,
+      "candidate": 25,
+      "lost_to": {},
+      "n": 47
+    },
+    "NOTES": {
+      "S": 216,
+      "candidate": 209,
+      "lost_to": {
+        "CHORD": 7
+      },
+      "n": 247
+    },
+    "SCRATCH": {
+      "S": 3,
+      "candidate": 3,
+      "lost_to": {},
+      "n": 4
+    },
+    "TECH": {
+      "S": 0,
+      "candidate": 0,
+      "lost_to": {},
+      "n": 0
+    }
+  },
+  "specialist_changes": [
+    {
+      "S": "NOTES",
+      "S_return_scores": [
+        700.23,
+        713.28
+      ],
+      "candidate": "CHORD",
+      "md5": "05e493cef2ff307aba146c8cb3be8ddd",
+      "return_scores": [
+        703.43,
+        744.88
+      ],
+      "target": "NOTES",
+      "title": "リクロスフェイト[INSANE]"
+    },
+    {
+      "S": "NOTES",
+      "S_return_scores": [
+        619.06,
+        641.15
+      ],
+      "candidate": "CHORD",
+      "md5": "1810130fde5b434f4008a215b57f82cc",
+      "return_scores": [
+        622.66,
+        654.53
+      ],
+      "target": "NOTES",
+      "title": "俗物フェスティバル -Despair-"
+    },
+    {
+      "S": "NOTES",
+      "S_return_scores": [
+        565.31,
+        772.37
+      ],
+      "candidate": "CHORD",
+      "md5": "3b2c57ea210b0758c459b343eb39707a",
+      "return_scores": [
+        566.67,
+        802.07
+      ],
+      "target": "NOTES",
+      "title": "Agilion [EXTREME]"
+    },
+    {
+      "S": "NOTES",
+      "S_return_scores": [
+        638.04,
+        703.91
+      ],
+      "candidate": "CHORD",
+      "md5": "450ac5435f537aba33ddc34dc06a7404",
+      "return_scores": [
+        640.46,
+        727.27
+      ],
+      "target": "NOTES",
+      "title": "アリスの空虚で愉快な人形劇 [Hexagon]"
+    },
+    {
+      "S": "NOTES",
+      "S_return_scores": [
+        421.79,
+        683.31
+      ],
+      "candidate": "CHORD",
+      "md5": "4f8dbc1b122c133f1366c6cb8203491c",
+      "return_scores": [
+        424.77,
+        706.33
+      ],
+      "target": "NOTES",
+      "title": "+i m a z i n e x o+"
+    },
+    {
+      "S": "DELAY",
+      "S_return_scores": [
+        618.88,
+        649.06
+      ],
+      "candidate": "CHORD",
+      "md5": "a87c666d3232097ac5359d6913ad5b23",
+      "return_scores": [
+        623.55,
+        660.55
+      ],
+      "target": "DELAY",
+      "title": "carnation [for expert]"
+    },
+    {
+      "S": "NOTES",
+      "S_return_scores": [
+        523.53,
+        553.28
+      ],
+      "candidate": "CHORD",
+      "md5": "b188cbde1a1582b563ec3d48bb7deca8",
+      "return_scores": [
+        527.53,
+        564.72
+      ],
+      "target": "NOTES",
+      "title": "Celestial Axes"
+    },
+    {
+      "S": "NOTES",
+      "S_return_scores": [
+        412.8,
+        582.4
+      ],
+      "candidate": "CHORD",
+      "md5": "e4ffcf1067e6dc3213e1f1eea7ae9e88",
+      "return_scores": [
+        415.16,
+        605.33
+      ],
+      "target": "NOTES",
+      "title": "Σxilio [yumether]"
+    }
+  ],
+  "trial_log_sha256": "9c21c3c212a5dfec847e6678a1e74241a155ce01b763bf35c1f95c45bc61ae58",
+  "worst_held": {
+    "S": 1208.48,
+    "candidate": 1208.48,
+    "md5": "d68f92b4205aa2313dcc73245624a1d2",
+    "target": 799.0999999999999,
+    "title": "DTD Emperor[鬼]"
+  }
+}
