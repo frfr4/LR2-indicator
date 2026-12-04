@@ -55,7 +55,7 @@ def main(signal,old,new):
             return [round(np.median(a),2),round(np.mean(a),2),int(sum(a>100)),round(np.median(peak[q][sel]-ref[sel]),2)]
         rows.append([label,sum(use),sum(use&settled),sum(sel),sum(use&changes),*state(0),*state(1),
                      sum(sel&(err[1]<err[0])),sum(sel&(err[1]>err[0])),
-                     *[round(np.median(z[use,a]),2) if use.any() else '' for z in result for a in (3,4)]])
+                     *[round(np.median(z[use,a]),2) if use.any() else '' for z in result for a in (3,4)],sum(use&~known)])
     for label,use in [('clock',allrows),('high',d.high[ids]),('high_outside_fit',d.high[ids]&~train),
              ('fit',train),('outside_fit',known&~train),('nondevelopment',control),
              ('complete_nondevelopment',control&settled),('high_complete',d.high[ids]&settled),
@@ -71,15 +71,15 @@ def main(signal,old,new):
         for c,e in zip([0,15,20,25,30,35],[15,20,25,30,35,np.inf]):
             group(f'bpm16_{a}_{b}_rate_{c}_{e}',(speed>=a)&(speed<b)&(rate>=c)&(rate<e))
     emit('cohorts.tsv',['group','onsets','complete','HARD_known','top6_changes',
-        *[v+'_'+s for v in 'OP' for s in ('MedAE','MAE','gt100','median_bias')],'closer','farther','O_med_JACK','O_med_CHORD','P_med_JACK','P_med_CHORD'],rows)
+        *[v+'_'+s for v in 'OP' for s in ('MedAE','MAE','gt100','median_bias')],'closer','farther','O_med_JACK','O_med_CHORD','P_med_JACK','P_med_CHORD','onsets_without_HARD'],rows)
     def detail(i):
         j=ids[i]
         return [keys[i],title[i],split[i],int(train[i]),p[keys[i]][-1],d.stats[j]['walkure_hard'],d.stats[j]['oj'],
            *np.round(x[i,[56,42,59,57,58,60,61]],4),joined(d.p[j]),joined(d.tags[j]),*[NAMES[w[i]] for w in winners],
-           *[v for z in result for v in z[i]],*[round(e[i],2) if known[i] else '' for e in err]]
+           *[v for z in result for v in z[i]],*[round(e[i],2) if known[i] else '' for e in err],int(known[i])]
     header=['md5','title','split','fit','source','HARD','oj','repeat_bpm16','effective_keys_per_s','maximizing_span_s',
             'mean_width_on_returns','multi_return_fraction','single_rate','paired_rate','primary_review','tags','O_top6','P_top6',
-            *[v+'_'+a for v in 'OP' for a in AXES],'O_abs_error','P_abs_error']
+            *[v+'_'+a for v in 'OP' for a in AXES],'O_abs_error','P_abs_error','HARD_known']
     emit('all.tsv.gz',header,[detail(i) for i in range(len(ids))])
     emit('review.tsv',header,[detail(i) for i in np.flatnonzero(d.p[ids].any(1))])
     emit('nondevelopment.tsv',header,[detail(i) for i in np.argsort(err[0]-err[1]) if control[i]])
