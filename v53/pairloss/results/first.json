@@ -1,0 +1,132 @@
+{
+  "baseline": [
+    {
+      "mae": 0.9417857142857143,
+      "max": 6.0,
+      "median": 0.645,
+      "n": 196,
+      "p90": 1.855,
+      "strict": 50
+    },
+    {
+      "mae": 0.7546938775510205,
+      "max": 5.43,
+      "median": 0.545,
+      "n": 196,
+      "p90": 1.575,
+      "strict": 56
+    },
+    {
+      "mae": 0.8089285714285714,
+      "max": 4.78,
+      "median": 0.655,
+      "n": 196,
+      "p90": 1.64
+    }
+  ],
+  "baseline_file_sha256": "fdc54b3a4a4ca097fc67cda935fa6112b79e30da8f2f9358a5c03dd6fd7b1868",
+  "candidate": [
+    {
+      "mae": 1.090765306122449,
+      "max": 6.32,
+      "median": 0.765,
+      "n": 196,
+      "p90": 2.385,
+      "strict": 44
+    },
+    {
+      "mae": 1.0370918367346937,
+      "max": 4.76,
+      "median": 0.88,
+      "n": 196,
+      "p90": 2.145,
+      "strict": 28
+    },
+    {
+      "mae": 0.8798979591836735,
+      "max": 4.99,
+      "median": 0.65,
+      "n": 196,
+      "p90": 1.825
+    }
+  ],
+  "challenge_charts": 387,
+  "frozen": {
+    "challenge_families": 268,
+    "confirmation_fold_fits": 96,
+    "fingerprint": "ce3e52a8485842f225e06a2bf8588ec2c82264c888328a84af261ce2ae908c3d",
+    "ids": [
+      7487,
+      7231
+    ],
+    "selection_families": 1128,
+    "selection_fold_fits": 73728,
+    "settings_per_gauge": 9216,
+    "shortlist": [
+      [
+        63,
+        319,
+        575,
+        2367,
+        2623,
+        2879,
+        4671,
+        4927,
+        5183,
+        6975,
+        7231,
+        7487
+      ],
+      [
+        2687,
+        2879,
+        4671,
+        4735,
+        4927,
+        5183,
+        6975,
+        7039,
+        7231,
+        7295,
+        7487,
+        7551
+      ]
+    ]
+  },
+  "gate": false,
+  "mean_abs_correction": [
+    0.8463949537608239,
+    1.131444640640536
+  ],
+  "models": [
+    {
+      "anchor_pairs": 9490,
+      "delta_sha": "0ac98c0ff3fcaf3d25f418ebdd7f66909a28cfdbdbaa53453bfd0f9adb763851",
+      "id": 7487,
+      "pair": 2.88,
+      "pairs": 14928,
+      "ridge": 1.0,
+      "stars_per_log_odds": 1.710478597427337,
+      "support": 250,
+      "trust": 0.0,
+      "view": 9
+    },
+    {
+      "anchor_pairs": 9548,
+      "delta_sha": "921c942d7c57f12ea56f1eee07d107992d8ec37d8c40e52f20555008f194755c",
+      "id": 7231,
+      "pair": 2.88,
+      "pairs": 19480,
+      "ridge": 1.0,
+      "stars_per_log_odds": 1.25831552700666,
+      "support": 100,
+      "trust": 0.0,
+      "view": 9
+    }
+  ],
+  "selection_metric": "difference in standalone MAE + 0.15*difference in p90",
+  "signs": [
+    165.0,
+    163.0
+  ]
+}
