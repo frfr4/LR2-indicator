@@ -24,3 +24,5 @@ python -BS v53/tabletransfer/fingerqueue/verify.py
 이전 공통 자료·openlr2-fingerqueue-final-20261204.tar.gz이 있는 비공개 환경 위에 openlr2-review1-20261204.tar.gz을 복원한다. 93파일·2,098,263바이트, SHA-256 f89e059cb9a5221630e857e49fc1fe3909c45c0f73ac9e617827e1c261798876. 별도 빈 경로에서 93개 복원, 같은 경로에 재실행하여 0개 추가. 과거 묶음에서 공통 입력 6개를 별도 복원해 전이 후보 18개 적합 체크포인트 재사용, 동결 OOF/결정/검증 결과 5개 바이트 일치, C++ 12,256개 원시 출력과 동일인 BEST 15셀·36쌍 분모를 검산했다.
 python -BS v53/tabletransfer/private_backup.py verify "$BACKUPS/openlr2-review1-20261204.tar.gz"
 python -BS v53/tabletransfer/private_backup.py restore "$BACKUPS/openlr2-review1-20261204.tar.gz" "$PRIVATE"
+
+2026-12-04 21:10 KST. 3A EASY의 중살 구간 최저 잔량과 중후살 종료 직후 잔량에 대해 첫 클리어권 경험 기준이 추가되었다. 3번 EASY·HARD 순서는 유지된다. 실제 판정 시계 및 정확한 구간 경계는 미지정이다. 위 93파일 묶음에는 당시 response-3까지 들어 있다. 최신 비공개 판본은 gauge-blind-pairs-20261204/response-4.json (SHA-256 b74c9624c94e798170cb23b9b36b5f26d62b5f45ed5e249352a3651edcbc6b0d)이다. 단일 파일 증분 openlr2-review1-response4-20261204.json.gz (SHA-256 2003971e4d06bc722bcee9bc7a60ee7c3f697e03db84ea654bf89e18b8c53406)을 gzip으로 풀어 위 경로에서 원문 지문을 확인한다. 압축 해제 결과와 원문 바이트 일치 검산 완료. 마디별 반례는 review1/survival/README.md의 ‘첫 클리어권의 잔량과 후반 실수 여유’를 참고한다.
