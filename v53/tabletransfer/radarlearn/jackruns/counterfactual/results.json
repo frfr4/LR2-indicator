@@ -1,0 +1,2489 @@
+{
+  "eligible_families": 1255,
+  "screened_families": 261,
+  "charts": 48,
+  "input_files": {
+    "strict_crosswalk": "b47a5036b018c9aa107a84ca3f231e1fbcf7ee7d38c3135f576aa5ed5907e1e0",
+    "external": "2cb38b6386f5bbfbce4338622135150005dc36deac45cc4b6e05117d1090aeed",
+    "native": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+    "edge_extractor": "5d469fb9f82ce11f819971dbfcdf607a1cfb49b756be5d63a7ba4526d35ee017",
+    "manifest": "e08bb81ad6442cbdc110bb8b27a37cc6c92858aac530cb6c8622855ea06e5ede",
+    "cpp": "91b5dec2339e1338598b21fde0a2245073a71ac45165539fe1a8afce59bd8338"
+  },
+  "physical": {
+    "families": 48,
+    "unaccompanied": 0,
+    "constant_accompaniment": 0,
+    "changing_accompaniment": 48,
+    "accompanied_every_row": 38,
+    "changing_every_transition": 47,
+    "isochronous_within_2us": 48,
+    "source_min_gap_ms": 60.06006005999609,
+    "source_max_gap_ms": 175.43859649200044,
+    "same_hand_original_layout": 17,
+    "whole_original_display_checks": 144,
+    "scores": 12096
+  },
+  "mean_both_starts": {
+    "4224-3333": {
+      "1234567": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.899455708235367,
+            "median": 4.453936692682191,
+            "p90": 20.93469379093153,
+            "min": -40.48494967652559,
+            "max": 52.005504201615764,
+            "mean": 5.659251509319991
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 2,
+            "equal": 0,
+            "higher": 46,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.0085953207600196,
+            "median": 16.280809154470905,
+            "p90": 34.98427290310494,
+            "min": -4.990719102415589,
+            "max": 72.64045390780545,
+            "mean": 17.91980555491406
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 14,
+            "equal": 0,
+            "higher": 34,
+            "abs_change_at_least_one_point": 40,
+            "abs_change_under_half_cent": 1,
+            "p10": -9.958533643503594,
+            "median": 1.810772221121681,
+            "p90": 12.64124712158314,
+            "min": -27.882404130664952,
+            "max": 24.05053346660287,
+            "mean": 1.7695228053728516
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 39,
+            "abs_change_under_half_cent": 0,
+            "p10": -5.930558730245604,
+            "median": 2.2535162143808947,
+            "p90": 21.843943172993008,
+            "min": -66.67755285364342,
+            "max": 60.05489524601404,
+            "mean": 3.8449471832156275
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 2,
+            "equal": 0,
+            "higher": 46,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 1,
+            "p10": 0.07506653346734425,
+            "median": 1.9554570850395407,
+            "p90": 14.993826819934743,
+            "min": -0.1840139517131547,
+            "max": 36.776891197213786,
+            "mean": 5.2901036449550025
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 15,
+            "equal": 0,
+            "higher": 33,
+            "abs_change_at_least_one_point": 35,
+            "abs_change_under_half_cent": 0,
+            "p10": -3.1360240206906553,
+            "median": 1.2291776170600883,
+            "p90": 8.367219035563252,
+            "min": -16.11448579536159,
+            "max": 26.07244128272191,
+            "mean": 2.205425036170579
+          }
+        }
+      },
+      "7654321": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.899455708235367,
+            "median": 4.453936692682191,
+            "p90": 20.93469379093153,
+            "min": -40.48494967652559,
+            "max": 52.005504201615764,
+            "mean": 5.659251509319991
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 2,
+            "equal": 0,
+            "higher": 46,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.0085953207600196,
+            "median": 16.280809154470905,
+            "p90": 34.98427290310494,
+            "min": -4.990719102415589,
+            "max": 72.64045390780545,
+            "mean": 17.91980555491406
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 14,
+            "equal": 0,
+            "higher": 34,
+            "abs_change_at_least_one_point": 40,
+            "abs_change_under_half_cent": 1,
+            "p10": -9.958533643503594,
+            "median": 1.810772221121681,
+            "p90": 12.64124712158314,
+            "min": -27.882404130664952,
+            "max": 24.05053346660287,
+            "mean": 1.7695228053728516
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 39,
+            "abs_change_under_half_cent": 0,
+            "p10": -5.93055873024557,
+            "median": 2.2535162143811647,
+            "p90": 21.843943172992933,
+            "min": -66.67755285364365,
+            "max": 60.05489524601387,
+            "mean": 3.8449471832155724
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 2,
+            "equal": 0,
+            "higher": 46,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 1,
+            "p10": 0.07506653346734425,
+            "median": 1.9554570850395407,
+            "p90": 14.993826819934743,
+            "min": -0.1840139517131547,
+            "max": 36.776891197213786,
+            "mean": 5.2901036449550025
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 15,
+            "equal": 0,
+            "higher": 33,
+            "abs_change_at_least_one_point": 35,
+            "abs_change_under_half_cent": 0,
+            "p10": -3.1360240206907917,
+            "median": 1.2291776170597473,
+            "p90": 8.367219035563059,
+            "min": -16.114485795361134,
+            "max": 26.072441282721343,
+            "mean": 2.2054250361705092
+          }
+        }
+      },
+      "1357246": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.994898318567183,
+            "median": 4.516737052160835,
+            "p90": 20.854645660761708,
+            "min": -40.48390030960171,
+            "max": 52.3421867501835,
+            "mean": 5.6164725420981725
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 4,
+            "equal": 0,
+            "higher": 44,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.6621189337588931,
+            "median": 18.571200440435288,
+            "p90": 35.3067885692453,
+            "min": -6.090140649378014,
+            "max": 59.888323895184364,
+            "mean": 18.168742216525278
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 14,
+            "equal": 0,
+            "higher": 34,
+            "abs_change_at_least_one_point": 39,
+            "abs_change_under_half_cent": 1,
+            "p10": -9.393284748465604,
+            "median": 1.4214988072092893,
+            "p90": 12.821921252890105,
+            "min": -27.584534381357713,
+            "max": 25.35401731999596,
+            "mean": 1.825926567598181
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 38,
+            "abs_change_under_half_cent": 0,
+            "p10": -5.484943866402909,
+            "median": 1.7725320168102598,
+            "p90": 20.158410369249268,
+            "min": -66.1043292599104,
+            "max": 58.094025664407354,
+            "mean": 3.779902047171268
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 6,
+            "equal": 0,
+            "higher": 42,
+            "abs_change_at_least_one_point": 29,
+            "abs_change_under_half_cent": 1,
+            "p10": -0.007962054353151869,
+            "median": 2.102908025362126,
+            "p90": 16.64017345392778,
+            "min": -0.6624047121608783,
+            "max": 24.718538193932545,
+            "mean": 4.93731697477549
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 17,
+            "equal": 0,
+            "higher": 31,
+            "abs_change_at_least_one_point": 34,
+            "abs_change_under_half_cent": 0,
+            "p10": -3.593114574842491,
+            "median": 1.1889290525042497,
+            "p90": 8.95690415650338,
+            "min": -18.479455181512776,
+            "max": 26.764191022599107,
+            "mean": 2.1743124730043792
+          }
+        }
+      },
+      "6427531": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.994898318567183,
+            "median": 4.516737052160835,
+            "p90": 20.854645660761708,
+            "min": -40.48390030960171,
+            "max": 52.3421867501835,
+            "mean": 5.6164725420981725
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 4,
+            "equal": 0,
+            "higher": 44,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.6621189337588931,
+            "median": 18.571200440435288,
+            "p90": 35.3067885692453,
+            "min": -6.090140649378014,
+            "max": 59.888323895184364,
+            "mean": 18.168742216525278
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 14,
+            "equal": 0,
+            "higher": 34,
+            "abs_change_at_least_one_point": 39,
+            "abs_change_under_half_cent": 1,
+            "p10": -9.393284748465604,
+            "median": 1.4214988072092893,
+            "p90": 12.821921252890105,
+            "min": -27.584534381357713,
+            "max": 25.35401731999596,
+            "mean": 1.825926567598181
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 38,
+            "abs_change_under_half_cent": 0,
+            "p10": -5.484943866402579,
+            "median": 1.7725320168103167,
+            "p90": 20.158410369249296,
+            "min": -66.10432925991034,
+            "max": 58.09402566440758,
+            "mean": 3.779902047171289
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 6,
+            "equal": 0,
+            "higher": 42,
+            "abs_change_at_least_one_point": 29,
+            "abs_change_under_half_cent": 1,
+            "p10": -0.007962054353151869,
+            "median": 2.102908025362126,
+            "p90": 16.64017345392778,
+            "min": -0.6624047121608783,
+            "max": 24.718538193932545,
+            "mean": 4.93731697477549
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 17,
+            "equal": 0,
+            "higher": 31,
+            "abs_change_at_least_one_point": 34,
+            "abs_change_under_half_cent": 0,
+            "p10": -3.5931145748425934,
+            "median": 1.1889290525039087,
+            "p90": 8.956904156503096,
+            "min": -18.47945518151198,
+            "max": 26.764191022598993,
+            "mean": 2.174312473004403
+          }
+        }
+      },
+      "1324657": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.901071808224931,
+            "median": 4.450576391145191,
+            "p90": 20.930891907487688,
+            "min": -40.484994788334575,
+            "max": 52.00786856376857,
+            "mean": 5.659375462553622
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 2,
+            "equal": 0,
+            "higher": 46,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.3669218551595226,
+            "median": 15.204744079399013,
+            "p90": 35.35248037004,
+            "min": -5.650050283306667,
+            "max": 74.67753620654575,
+            "mean": 17.690320903999424
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 14,
+            "equal": 0,
+            "higher": 34,
+            "abs_change_at_least_one_point": 40,
+            "abs_change_under_half_cent": 1,
+            "p10": -9.46694078092358,
+            "median": 1.593005241903569,
+            "p90": 12.92778557510598,
+            "min": -28.029726285693243,
+            "max": 24.74800146639629,
+            "mean": 1.6863407871451184
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 39,
+            "abs_change_under_half_cent": 0,
+            "p10": -5.947434039388428,
+            "median": 2.256870814665774,
+            "p90": 21.845529590159057,
+            "min": -66.67027962235358,
+            "max": 60.100747330026024,
+            "mean": 3.8370080124643127
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 1,
+            "equal": 0,
+            "higher": 47,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 1,
+            "p10": 0.0655911810897834,
+            "median": 1.9478769064841117,
+            "p90": 14.743144771909622,
+            "min": -0.2088790374942846,
+            "max": 36.91304410474879,
+            "mean": 5.289784058153362
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 15,
+            "equal": 0,
+            "higher": 33,
+            "abs_change_at_least_one_point": 33,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.9475635433840695,
+            "median": 1.163059885554759,
+            "p90": 8.415763242564688,
+            "min": -16.118467188114096,
+            "max": 26.181540401354084,
+            "mean": 2.245715267572719
+          }
+        }
+      },
+      "7564231": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.901071808224931,
+            "median": 4.450576391145191,
+            "p90": 20.930891907487688,
+            "min": -40.484994788334575,
+            "max": 52.00786856376857,
+            "mean": 5.659375462553622
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 2,
+            "equal": 0,
+            "higher": 46,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.3669218551595226,
+            "median": 15.204744079399013,
+            "p90": 35.35248037004,
+            "min": -5.650050283306667,
+            "max": 74.67753620654575,
+            "mean": 17.690320903999424
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 14,
+            "equal": 0,
+            "higher": 34,
+            "abs_change_at_least_one_point": 40,
+            "abs_change_under_half_cent": 1,
+            "p10": -9.46694078092358,
+            "median": 1.593005241903569,
+            "p90": 12.92778557510598,
+            "min": -28.029726285693243,
+            "max": 24.74800146639629,
+            "mean": 1.6863407871451184
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 39,
+            "abs_change_under_half_cent": 0,
+            "p10": -5.947434039388633,
+            "median": 2.2568708146655894,
+            "p90": 21.845529590159284,
+            "min": -66.67027962235431,
+            "max": 60.100747330026024,
+            "mean": 3.8370080124643047
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 1,
+            "equal": 0,
+            "higher": 47,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 1,
+            "p10": 0.0655911810897834,
+            "median": 1.9478769064841117,
+            "p90": 14.743144771909622,
+            "min": -0.2088790374942846,
+            "max": 36.91304410474879,
+            "mean": 5.289784058153362
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 15,
+            "equal": 0,
+            "higher": 33,
+            "abs_change_at_least_one_point": 33,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.9475635433841263,
+            "median": 1.1630598855543894,
+            "p90": 8.415763242564623,
+            "min": -16.118467188113982,
+            "max": 26.18154040135505,
+            "mean": 2.2457152675727547
+          }
+        }
+      }
+    },
+    "5115-3333": {
+      "1234567": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.2160633660647497,
+            "median": 12.799974639160766,
+            "p90": 27.141931499365526,
+            "min": -10.42000984996065,
+            "max": 64.59757425770167,
+            "mean": 13.958816005067286
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 6,
+            "equal": 0,
+            "higher": 42,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.29806206485168474,
+            "median": 12.598383859953664,
+            "p90": 29.357176378938394,
+            "min": -10.31633748812149,
+            "max": 65.4889355292155,
+            "mean": 15.710090627982238
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 32,
+            "equal": 0,
+            "higher": 16,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -8.47929062460113,
+            "median": -1.4069857967503907,
+            "p90": 6.601852068040365,
+            "min": -19.494249881465606,
+            "max": 14.480187103396474,
+            "mean": -1.5437412029009991
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 4,
+            "equal": 0,
+            "higher": 44,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.10120863168201595,
+            "median": 11.134127659093679,
+            "p90": 39.814012572345064,
+            "min": -33.8667812341352,
+            "max": 83.22103033508091,
+            "mean": 15.529972331819387
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.33121816854599045,
+            "median": 1.9072544375977714,
+            "p90": 14.889736353868297,
+            "min": -1.6226683720805681,
+            "max": 25.327217879564557,
+            "mean": 4.665612057487009
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 34,
+            "equal": 0,
+            "higher": 14,
+            "abs_change_at_least_one_point": 35,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.654264971670955,
+            "median": -1.4402336356968135,
+            "p90": 5.3786768808423915,
+            "min": -18.257400561940358,
+            "max": 7.694582699752459,
+            "mean": -1.6716295977999662
+          }
+        }
+      },
+      "7654321": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.2160633660647497,
+            "median": 12.799974639160766,
+            "p90": 27.141931499365526,
+            "min": -10.42000984996065,
+            "max": 64.59757425770167,
+            "mean": 13.958816005067286
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 6,
+            "equal": 0,
+            "higher": 42,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.29806206485168474,
+            "median": 12.598383859953664,
+            "p90": 29.357176378938394,
+            "min": -10.31633748812149,
+            "max": 65.4889355292155,
+            "mean": 15.710090627982238
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 32,
+            "equal": 0,
+            "higher": 16,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -8.47929062460113,
+            "median": -1.4069857967503907,
+            "p90": 6.601852068040365,
+            "min": -19.494249881465606,
+            "max": 14.480187103396474,
+            "mean": -1.5437412029009991
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 4,
+            "equal": 0,
+            "higher": 44,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.10120863168262986,
+            "median": 11.134127659093735,
+            "p90": 39.814012572345575,
+            "min": -33.86678123413458,
+            "max": 83.22103033508125,
+            "mean": 15.529972331819478
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.33121816854599045,
+            "median": 1.9072544375977714,
+            "p90": 14.889736353868297,
+            "min": -1.6226683720805681,
+            "max": 25.327217879564557,
+            "mean": 4.665612057487009
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 34,
+            "equal": 0,
+            "higher": 14,
+            "abs_change_at_least_one_point": 35,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.654264971671256,
+            "median": -1.4402336356972683,
+            "p90": 5.378676880842749,
+            "min": -18.25740056194053,
+            "max": 7.6945826997528,
+            "mean": -1.6716295977999136
+          }
+        }
+      },
+      "1357246": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.1901666775372748,
+            "median": 12.842733115525455,
+            "p90": 27.31960591197609,
+            "min": -10.555156297988276,
+            "max": 65.24584719697394,
+            "mean": 13.952130757745001
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 3,
+            "equal": 0,
+            "higher": 45,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.8359550523131647,
+            "median": 14.021929676096335,
+            "p90": 32.52932023419902,
+            "min": -5.07771330556065,
+            "max": 55.63996497487166,
+            "mean": 16.477195915215678
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 31,
+            "equal": 0,
+            "higher": 17,
+            "abs_change_at_least_one_point": 40,
+            "abs_change_under_half_cent": 0,
+            "p10": -8.270131510113973,
+            "median": -1.3091807950496275,
+            "p90": 6.73428078105528,
+            "min": -17.93347904066468,
+            "max": 14.368884053065273,
+            "mean": -1.6112383509574215
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.10336437637123203,
+            "median": 14.275629969056268,
+            "p90": 36.90415375018953,
+            "min": -37.701971148878386,
+            "max": 72.14133329204105,
+            "mean": 15.654630584467702
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 6,
+            "equal": 0,
+            "higher": 42,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.13707917503019756,
+            "median": 1.875203668499438,
+            "p90": 14.652105455376562,
+            "min": -3.3938221196785037,
+            "max": 21.21525921617399,
+            "mean": 4.328571697587002
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 32,
+            "equal": 0,
+            "higher": 16,
+            "abs_change_at_least_one_point": 34,
+            "abs_change_under_half_cent": 0,
+            "p10": -7.209430298010693,
+            "median": -0.8927126637580614,
+            "p90": 2.785521950731266,
+            "min": -19.11595049284398,
+            "max": 6.577625773572208,
+            "mean": -1.9489152778576944
+          }
+        }
+      },
+      "6427531": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.1901666775372748,
+            "median": 12.842733115525455,
+            "p90": 27.31960591197609,
+            "min": -10.555156297988276,
+            "max": 65.24584719697394,
+            "mean": 13.952130757745001
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 3,
+            "equal": 0,
+            "higher": 45,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.8359550523131647,
+            "median": 14.021929676096335,
+            "p90": 32.52932023419902,
+            "min": -5.07771330556065,
+            "max": 55.63996497487166,
+            "mean": 16.477195915215678
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 31,
+            "equal": 0,
+            "higher": 17,
+            "abs_change_at_least_one_point": 40,
+            "abs_change_under_half_cent": 0,
+            "p10": -8.270131510113973,
+            "median": -1.3091807950496275,
+            "p90": 6.73428078105528,
+            "min": -17.93347904066468,
+            "max": 14.368884053065273,
+            "mean": -1.6112383509574215
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.10336437637085118,
+            "median": 14.275629969055842,
+            "p90": 36.90415375018972,
+            "min": -37.70197114887827,
+            "max": 72.14133329204128,
+            "mean": 15.654630584467796
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 6,
+            "equal": 0,
+            "higher": 42,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.13707917503019756,
+            "median": 1.875203668499438,
+            "p90": 14.652105455376562,
+            "min": -3.3938221196785037,
+            "max": 21.21525921617399,
+            "mean": 4.328571697587002
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 32,
+            "equal": 0,
+            "higher": 16,
+            "abs_change_at_least_one_point": 34,
+            "abs_change_under_half_cent": 0,
+            "p10": -7.209430298010755,
+            "median": -0.8927126637578908,
+            "p90": 2.7855219507311864,
+            "min": -19.115950492843808,
+            "max": 6.577625773572095,
+            "mean": -1.9489152778576158
+          }
+        }
+      },
+      "1324657": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.211644354676493,
+            "median": 12.797549287237992,
+            "p90": 27.14865386692166,
+            "min": -10.433942396111206,
+            "max": 64.6001971661897,
+            "mean": 13.958005614769233
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.25214367564115114,
+            "median": 12.17873964312096,
+            "p90": 29.577001726065685,
+            "min": -11.707144284325807,
+            "max": 65.4889355292155,
+            "mean": 15.274728968565872
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 32,
+            "equal": 0,
+            "higher": 16,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -8.50858382890092,
+            "median": -1.3339660597319067,
+            "p90": 6.4787276743778195,
+            "min": -20.399575053045936,
+            "max": 14.39704522591947,
+            "mean": -1.5301640764047206
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 4,
+            "equal": 0,
+            "higher": 44,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.1008050189637288,
+            "median": 11.129404449071956,
+            "p90": 39.9212129879825,
+            "min": -34.11664507170087,
+            "max": 83.40530654512827,
+            "mean": 15.543391371312277
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.3197879005429172,
+            "median": 1.8654144591340298,
+            "p90": 16.345355294575374,
+            "min": -1.6721351961007542,
+            "max": 25.23172458589903,
+            "mean": 4.636978336721795
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 33,
+            "equal": 0,
+            "higher": 15,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.533293172291724,
+            "median": -1.107369952911199,
+            "p90": 4.464365665202456,
+            "min": -18.31982404583266,
+            "max": 7.608314167503522,
+            "mean": -1.6406064850921656
+          }
+        }
+      },
+      "7564231": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 46,
+            "abs_change_under_half_cent": 0,
+            "p10": 1.211644354676493,
+            "median": 12.797549287237992,
+            "p90": 27.14865386692166,
+            "min": -10.433942396111206,
+            "max": 64.6001971661897,
+            "mean": 13.958005614769233
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 5,
+            "equal": 0,
+            "higher": 43,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.25214367564115114,
+            "median": 12.17873964312096,
+            "p90": 29.577001726065685,
+            "min": -11.707144284325807,
+            "max": 65.4889355292155,
+            "mean": 15.274728968565872
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 32,
+            "equal": 0,
+            "higher": 16,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -8.50858382890092,
+            "median": -1.3339660597319067,
+            "p90": 6.4787276743778195,
+            "min": -20.399575053045936,
+            "max": 14.39704522591947,
+            "mean": -1.5301640764047206
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 4,
+            "equal": 0,
+            "higher": 44,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": 0.10080501896378564,
+            "median": 11.12940444907116,
+            "p90": 39.92121298798335,
+            "min": -34.11664507170093,
+            "max": 83.40530654512787,
+            "mean": 15.543391371312248
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.3197879005429172,
+            "median": 1.8654144591340298,
+            "p90": 16.345355294575374,
+            "min": -1.6721351961007542,
+            "max": 25.23172458589903,
+            "mean": 4.636978336721795
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 33,
+            "equal": 0,
+            "higher": 15,
+            "abs_change_at_least_one_point": 32,
+            "abs_change_under_half_cent": 0,
+            "p10": -6.5332931722914305,
+            "median": -1.107369952910915,
+            "p90": 4.464365665202237,
+            "min": -18.319824045832775,
+            "max": 7.608314167503295,
+            "mean": -1.6406064850922277
+          }
+        }
+      }
+    },
+    "5115-4224": {
+      "1234567": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 8,
+            "equal": 0,
+            "higher": 40,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.510016560374577,
+            "median": 6.93057975258877,
+            "p90": 17.89461021190478,
+            "min": -11.06270722994094,
+            "max": 49.174276114492585,
+            "mean": 8.299564495747292
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 23,
+            "equal": 0,
+            "higher": 25,
+            "abs_change_at_least_one_point": 43,
+            "abs_change_under_half_cent": 0,
+            "p10": -22.97930208462117,
+            "median": 0.6649852057264809,
+            "p90": 14.505467893995458,
+            "min": -34.62131778572723,
+            "max": 33.98116052756518,
+            "mean": -2.2097149269318206
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 38,
+            "equal": 0,
+            "higher": 10,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -17.389916928805004,
+            "median": -2.6983485307478787,
+            "p90": 6.068977667768888,
+            "min": -27.32643350037614,
+            "max": 27.353273289125212,
+            "mean": -3.313264008273851
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 36,
+            "abs_change_under_half_cent": 0,
+            "p10": -1.3101295599278473,
+            "median": 5.2806630342027745,
+            "p90": 31.136285670863167,
+            "min": -14.86656221413432,
+            "max": 79.57534190617088,
+            "mean": 11.685025148603762
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 29,
+            "abs_change_under_half_cent": 0,
+            "p10": -9.041892067587463,
+            "median": 0.037634361546452055,
+            "p90": 3.7547656084928325,
+            "min": -15.054257670719778,
+            "max": 12.93088311642532,
+            "mean": -0.6244915874679929
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 39,
+            "equal": 0,
+            "higher": 9,
+            "abs_change_at_least_one_point": 38,
+            "abs_change_under_half_cent": 0,
+            "p10": -14.097762677829838,
+            "median": -2.284655641525717,
+            "p90": 1.2237572957954397,
+            "min": -37.03241039453354,
+            "max": 23.420482376035807,
+            "mean": -3.877054633970545
+          }
+        }
+      },
+      "7654321": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 8,
+            "equal": 0,
+            "higher": 40,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.510016560374577,
+            "median": 6.93057975258877,
+            "p90": 17.89461021190478,
+            "min": -11.06270722994094,
+            "max": 49.174276114492585,
+            "mean": 8.299564495747292
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 23,
+            "equal": 0,
+            "higher": 25,
+            "abs_change_at_least_one_point": 43,
+            "abs_change_under_half_cent": 0,
+            "p10": -22.97930208462117,
+            "median": 0.6649852057264809,
+            "p90": 14.505467893995458,
+            "min": -34.62131778572723,
+            "max": 33.98116052756518,
+            "mean": -2.2097149269318206
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 38,
+            "equal": 0,
+            "higher": 10,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -17.389916928805004,
+            "median": -2.6983485307478787,
+            "p90": 6.068977667768888,
+            "min": -27.32643350037614,
+            "max": 27.353273289125212,
+            "mean": -3.313264008273851
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 36,
+            "abs_change_under_half_cent": 0,
+            "p10": -1.310129559927671,
+            "median": 5.280663034203087,
+            "p90": 31.1362856708632,
+            "min": -14.866562214134774,
+            "max": 79.57534190617093,
+            "mean": 11.685025148603904
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 29,
+            "abs_change_under_half_cent": 0,
+            "p10": -9.041892067587463,
+            "median": 0.037634361546452055,
+            "p90": 3.7547656084928325,
+            "min": -15.054257670719778,
+            "max": 12.93088311642532,
+            "mean": -0.6244915874679929
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 39,
+            "equal": 0,
+            "higher": 9,
+            "abs_change_at_least_one_point": 38,
+            "abs_change_under_half_cent": 0,
+            "p10": -14.09776267782991,
+            "median": -2.2846556415254895,
+            "p90": 1.223757295795562,
+            "min": -37.03241039453337,
+            "max": 23.420482376035807,
+            "mean": -3.8770546339704226
+          }
+        }
+      },
+      "1357246": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 8,
+            "equal": 0,
+            "higher": 40,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.764560887524562,
+            "median": 6.92803821036307,
+            "p90": 17.822761665475298,
+            "min": -11.272416792883462,
+            "max": 49.10033438404862,
+            "mean": 8.335658215646829
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 47,
+            "abs_change_under_half_cent": 0,
+            "p10": -18.81846916040595,
+            "median": 0.5720669227954289,
+            "p90": 16.604130310361,
+            "min": -40.33363212604341,
+            "max": 33.94853640747957,
+            "mean": -1.691546301309599
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 37,
+            "equal": 0,
+            "higher": 11,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -16.68813230697541,
+            "median": -2.850347029904455,
+            "p90": 5.382880808090803,
+            "min": -26.47829637055466,
+            "max": 27.50625315181665,
+            "mean": -3.4371649185556024
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 35,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.9186170795125093,
+            "median": 3.590706103533279,
+            "p90": 31.231908868493562,
+            "min": -14.291442313455718,
+            "max": 80.73706865425328,
+            "mean": 11.874728537296434
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 30,
+            "abs_change_under_half_cent": 0,
+            "p10": -7.788369265666563,
+            "median": -0.05474733682621036,
+            "p90": 5.234115915819275,
+            "min": -16.150327813255274,
+            "max": 12.27003442854732,
+            "mean": -0.608745277188488
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 40,
+            "equal": 0,
+            "higher": 8,
+            "abs_change_at_least_one_point": 37,
+            "abs_change_under_half_cent": 0,
+            "p10": -13.804976598413685,
+            "median": -2.5384591360875106,
+            "p90": 0.7125974255893875,
+            "min": -37.78682894276193,
+            "max": 21.352556410022544,
+            "mean": -4.123227750862074
+          }
+        }
+      },
+      "6427531": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 8,
+            "equal": 0,
+            "higher": 40,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.764560887524562,
+            "median": 6.92803821036307,
+            "p90": 17.822761665475298,
+            "min": -11.272416792883462,
+            "max": 49.10033438404862,
+            "mean": 8.335658215646829
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 47,
+            "abs_change_under_half_cent": 0,
+            "p10": -18.81846916040595,
+            "median": 0.5720669227954289,
+            "p90": 16.604130310361,
+            "min": -40.33363212604341,
+            "max": 33.94853640747957,
+            "mean": -1.691546301309599
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 37,
+            "equal": 0,
+            "higher": 11,
+            "abs_change_at_least_one_point": 44,
+            "abs_change_under_half_cent": 0,
+            "p10": -16.68813230697541,
+            "median": -2.850347029904455,
+            "p90": 5.382880808090803,
+            "min": -26.47829637055466,
+            "max": 27.50625315181665,
+            "mean": -3.4371649185556024
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 11,
+            "equal": 0,
+            "higher": 37,
+            "abs_change_at_least_one_point": 35,
+            "abs_change_under_half_cent": 0,
+            "p10": -0.9186170795130464,
+            "median": 3.590706103533222,
+            "p90": 31.23190886849377,
+            "min": -14.291442313455718,
+            "max": 80.73706865425328,
+            "mean": 11.874728537296507
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 30,
+            "abs_change_under_half_cent": 0,
+            "p10": -7.788369265666563,
+            "median": -0.05474733682621036,
+            "p90": 5.234115915819275,
+            "min": -16.150327813255274,
+            "max": 12.27003442854732,
+            "mean": -0.608745277188488
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 40,
+            "equal": 0,
+            "higher": 8,
+            "abs_change_at_least_one_point": 37,
+            "abs_change_under_half_cent": 0,
+            "p10": -13.804976598413452,
+            "median": -2.5384591360872832,
+            "p90": 0.7125974255889441,
+            "min": -37.786828942762554,
+            "max": 21.352556410021748,
+            "mean": -4.123227750862019
+          }
+        }
+      },
+      "1324657": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 8,
+            "equal": 0,
+            "higher": 40,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.514335570762176,
+            "median": 6.927720031633939,
+            "p90": 17.890150489661867,
+            "min": -11.061313275924277,
+            "max": 49.17252278584445,
+            "mean": 8.29863015221561
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 22,
+            "equal": 0,
+            "higher": 26,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -24.390129245590025,
+            "median": 0.25718875463936186,
+            "p90": 14.657654599150945,
+            "min": -39.04436091751362,
+            "max": 36.131439064610305,
+            "mean": -2.4155919354335498
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 37,
+            "equal": 0,
+            "higher": 11,
+            "abs_change_at_least_one_point": 42,
+            "abs_change_under_half_cent": 0,
+            "p10": -16.704190792196663,
+            "median": -2.5207646945418247,
+            "p90": 5.761356090191201,
+            "min": -27.066751856769173,
+            "max": 27.65362285274574,
+            "mean": -3.2165048635498388
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 36,
+            "abs_change_under_half_cent": 0,
+            "p10": -1.3133203738635273,
+            "median": 5.28458221232853,
+            "p90": 31.17569367694463,
+            "min": -14.884174571074368,
+            "max": 79.53983079671872,
+            "mean": 11.706383358847964
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 29,
+            "abs_change_under_half_cent": 0,
+            "p10": -9.283747054491105,
+            "median": 0.047621499280296575,
+            "p90": 4.4698167452739295,
+            "min": -15.443362642626767,
+            "max": 11.776628746659924,
+            "mean": -0.6528057214315671
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 39,
+            "equal": 0,
+            "higher": 9,
+            "abs_change_at_least_one_point": 38,
+            "abs_change_under_half_cent": 0,
+            "p10": -14.040149420611318,
+            "median": -2.3823959263608856,
+            "p90": 1.2368086217772918,
+            "min": -37.20561446563579,
+            "max": 23.151224843169075,
+            "mean": -3.886321752664885
+          }
+        }
+      },
+      "7564231": {
+        "piece": {
+          "JACK": {
+            "n": 48,
+            "lower": 8,
+            "equal": 0,
+            "higher": 40,
+            "abs_change_at_least_one_point": 45,
+            "abs_change_under_half_cent": 0,
+            "p10": -2.514335570762176,
+            "median": 6.927720031633939,
+            "p90": 17.890150489661867,
+            "min": -11.061313275924277,
+            "max": 49.17252278584445,
+            "mean": 8.29863015221561
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 22,
+            "equal": 0,
+            "higher": 26,
+            "abs_change_at_least_one_point": 41,
+            "abs_change_under_half_cent": 0,
+            "p10": -24.390129245590025,
+            "median": 0.25718875463936186,
+            "p90": 14.657654599150945,
+            "min": -39.04436091751362,
+            "max": 36.131439064610305,
+            "mean": -2.4155919354335498
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 37,
+            "equal": 0,
+            "higher": 11,
+            "abs_change_at_least_one_point": 42,
+            "abs_change_under_half_cent": 0,
+            "p10": -16.704190792196663,
+            "median": -2.5207646945418247,
+            "p90": 5.761356090191201,
+            "min": -27.066751856769173,
+            "max": 27.65362285274574,
+            "mean": -3.2165048635498388
+          }
+        },
+        "whole": {
+          "JACK": {
+            "n": 48,
+            "lower": 10,
+            "equal": 0,
+            "higher": 38,
+            "abs_change_at_least_one_point": 36,
+            "abs_change_under_half_cent": 0,
+            "p10": -1.31332037386359,
+            "median": 5.284582212328274,
+            "p90": 31.1756936769444,
+            "min": -14.884174571074368,
+            "max": 79.53983079671849,
+            "mean": 11.706383358847944
+          },
+          "TECH": {
+            "n": 48,
+            "lower": 24,
+            "equal": 0,
+            "higher": 24,
+            "abs_change_at_least_one_point": 29,
+            "abs_change_under_half_cent": 0,
+            "p10": -9.283747054491105,
+            "median": 0.047621499280296575,
+            "p90": 4.4698167452739295,
+            "min": -15.443362642626767,
+            "max": 11.776628746659924,
+            "mean": -0.6528057214315671
+          },
+          "CHORD": {
+            "n": 48,
+            "lower": 39,
+            "equal": 0,
+            "higher": 9,
+            "abs_change_at_least_one_point": 38,
+            "abs_change_under_half_cent": 0,
+            "p10": -14.04014942061129,
+            "median": -2.382395926360715,
+            "p90": 1.2368086217771581,
+            "min": -37.2056144656371,
+            "max": 23.15122484316862,
+            "mean": -3.886321752664982
+          }
+        }
+      }
+    }
+  },
+  "geometry": {
+    "same_hand": {
+      "piece": {
+        "JACK": {
+          "n": 17,
+          "lower": 2,
+          "equal": 0,
+          "higher": 15,
+          "abs_change_at_least_one_point": 17,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.18890302993870112,
+          "median": 14.759465761891121,
+          "p90": 32.13455177733877,
+          "min": -7.232030792733866,
+          "max": 42.75458600190151,
+          "mean": 14.888104746842936
+        },
+        "TECH": {
+          "n": 17,
+          "lower": 3,
+          "equal": 0,
+          "higher": 14,
+          "abs_change_at_least_one_point": 16,
+          "abs_change_under_half_cent": 0,
+          "p10": -3.0351497158898693,
+          "median": 10.578976203610075,
+          "p90": 29.426643508030473,
+          "min": -6.6379329046327555,
+          "max": 38.05630041420636,
+          "mean": 13.53387759590386
+        },
+        "CHORD": {
+          "n": 17,
+          "lower": 9,
+          "equal": 0,
+          "higher": 8,
+          "abs_change_at_least_one_point": 16,
+          "abs_change_under_half_cent": 0,
+          "p10": -12.34710439474452,
+          "median": -1.9007020139297879,
+          "p90": 8.285532292011126,
+          "min": -19.494249881465606,
+          "max": 14.480187103396474,
+          "mean": -1.8539165053245208
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 17,
+          "lower": 0,
+          "equal": 0,
+          "higher": 17,
+          "abs_change_at_least_one_point": 14,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.6750699586220037,
+          "median": 12.110686841423103,
+          "p90": 46.854529080788495,
+          "min": 0.23876283867218717,
+          "max": 83.22103033508091,
+          "mean": 19.37710680084694
+        },
+        "TECH": {
+          "n": 17,
+          "lower": 3,
+          "equal": 0,
+          "higher": 14,
+          "abs_change_at_least_one_point": 12,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.4625753288947635,
+          "median": 2.114685202490591,
+          "p90": 16.160904854546473,
+          "min": -1.0117410566667786,
+          "max": 19.555722450163046,
+          "mean": 4.4315137869724675
+        },
+        "CHORD": {
+          "n": 17,
+          "lower": 12,
+          "equal": 0,
+          "higher": 5,
+          "abs_change_at_least_one_point": 13,
+          "abs_change_under_half_cent": 0,
+          "p10": -9.47943260227139,
+          "median": -0.8390491198501877,
+          "p90": 6.055727157458523,
+          "min": -18.257400561940358,
+          "max": 7.305996580674218,
+          "mean": -1.720706569851358
+        }
+      }
+    },
+    "opposite_hands": {
+      "piece": {
+        "JACK": {
+          "n": 31,
+          "lower": 3,
+          "equal": 0,
+          "higher": 28,
+          "abs_change_at_least_one_point": 29,
+          "abs_change_under_half_cent": 0,
+          "p10": 1.7984452762921137,
+          "median": 12.624012864232782,
+          "p90": 23.522877188953032,
+          "min": -10.42000984996065,
+          "max": 64.59757425770167,
+          "mean": 13.449206049899995
+        },
+        "TECH": {
+          "n": 31,
+          "lower": 3,
+          "equal": 0,
+          "higher": 28,
+          "abs_change_at_least_one_point": 28,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.10261325387870102,
+          "median": 12.716543885284665,
+          "p90": 29.117022544131792,
+          "min": -10.31633748812149,
+          "max": 65.4889355292155,
+          "mean": 16.903497774605867
+        },
+        "CHORD": {
+          "n": 31,
+          "lower": 23,
+          "equal": 0,
+          "higher": 8,
+          "abs_change_at_least_one_point": 25,
+          "abs_change_under_half_cent": 0,
+          "p10": -5.074522825392421,
+          "median": -1.3514385217364122,
+          "p90": 3.8390336085425645,
+          "min": -16.18590975800575,
+          "max": 9.457228308634399,
+          "mean": -1.3736450693139066
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 31,
+          "lower": 4,
+          "equal": 0,
+          "higher": 27,
+          "abs_change_at_least_one_point": 27,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.3126010007106572,
+          "median": 10.157568476764254,
+          "p90": 39.69480079584696,
+          "min": -33.8667812341352,
+          "max": 49.32991935184202,
+          "mean": 13.42025342944944
+        },
+        "TECH": {
+          "n": 31,
+          "lower": 7,
+          "equal": 0,
+          "higher": 24,
+          "abs_change_at_least_one_point": 20,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.22327847055203165,
+          "median": 1.6998236727049516,
+          "p90": 14.19982336389478,
+          "min": -1.6226683720805681,
+          "max": 25.327217879564557,
+          "mean": 4.793988528414338
+        },
+        "CHORD": {
+          "n": 31,
+          "lower": 22,
+          "equal": 0,
+          "higher": 9,
+          "abs_change_at_least_one_point": 22,
+          "abs_change_under_half_cent": 0,
+          "p10": -6.551993895291844,
+          "median": -1.5327657720647494,
+          "p90": 0.6386555094868527,
+          "min": -11.014633105896678,
+          "max": 7.694582699752459,
+          "mean": -1.6447164195782353
+        }
+      }
+    },
+    "accompaniment_changes": {
+      "piece": {
+        "JACK": {
+          "n": 48,
+          "lower": 5,
+          "equal": 0,
+          "higher": 43,
+          "abs_change_at_least_one_point": 46,
+          "abs_change_under_half_cent": 0,
+          "p10": 1.2160633660647497,
+          "median": 12.799974639160766,
+          "p90": 27.141931499365526,
+          "min": -10.42000984996065,
+          "max": 64.59757425770167,
+          "mean": 13.958816005067286
+        },
+        "TECH": {
+          "n": 48,
+          "lower": 6,
+          "equal": 0,
+          "higher": 42,
+          "abs_change_at_least_one_point": 44,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.29806206485168474,
+          "median": 12.598383859953664,
+          "p90": 29.357176378938394,
+          "min": -10.31633748812149,
+          "max": 65.4889355292155,
+          "mean": 15.710090627982238
+        },
+        "CHORD": {
+          "n": 48,
+          "lower": 32,
+          "equal": 0,
+          "higher": 16,
+          "abs_change_at_least_one_point": 41,
+          "abs_change_under_half_cent": 0,
+          "p10": -8.47929062460113,
+          "median": -1.4069857967503907,
+          "p90": 6.601852068040365,
+          "min": -19.494249881465606,
+          "max": 14.480187103396474,
+          "mean": -1.5437412029009991
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 48,
+          "lower": 4,
+          "equal": 0,
+          "higher": 44,
+          "abs_change_at_least_one_point": 41,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.10120863168201595,
+          "median": 11.134127659093679,
+          "p90": 39.814012572345064,
+          "min": -33.8667812341352,
+          "max": 83.22103033508091,
+          "mean": 15.529972331819387
+        },
+        "TECH": {
+          "n": 48,
+          "lower": 10,
+          "equal": 0,
+          "higher": 38,
+          "abs_change_at_least_one_point": 32,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.33121816854599045,
+          "median": 1.9072544375977714,
+          "p90": 14.889736353868297,
+          "min": -1.6226683720805681,
+          "max": 25.327217879564557,
+          "mean": 4.665612057487009
+        },
+        "CHORD": {
+          "n": 48,
+          "lower": 34,
+          "equal": 0,
+          "higher": 14,
+          "abs_change_at_least_one_point": 35,
+          "abs_change_under_half_cent": 0,
+          "p10": -6.654264971670955,
+          "median": -1.4402336356968135,
+          "p90": 5.3786768808423915,
+          "min": -18.257400561940358,
+          "max": 7.694582699752459,
+          "mean": -1.6716295977999662
+        }
+      }
+    },
+    "accompaniment_constant_or_absent": {
+      "piece": {
+        "JACK": {
+          "n": 0
+        },
+        "TECH": {
+          "n": 0
+        },
+        "CHORD": {
+          "n": 0
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 0
+        },
+        "TECH": {
+          "n": 0
+        },
+        "CHORD": {
+          "n": 0
+        }
+      }
+    },
+    "all_rows_have_other_keys": {
+      "piece": {
+        "JACK": {
+          "n": 38,
+          "lower": 4,
+          "equal": 0,
+          "higher": 34,
+          "abs_change_at_least_one_point": 36,
+          "abs_change_under_half_cent": 0,
+          "p10": 1.2160633660647497,
+          "median": 13.991037375753109,
+          "p90": 28.717546926156448,
+          "min": -7.232030792733866,
+          "max": 64.59757425770167,
+          "mean": 15.254937402167588
+        },
+        "TECH": {
+          "n": 38,
+          "lower": 5,
+          "equal": 0,
+          "higher": 33,
+          "abs_change_at_least_one_point": 34,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.29806206485168474,
+          "median": 12.598383859953664,
+          "p90": 29.344828204898814,
+          "min": -10.31633748812149,
+          "max": 65.4889355292155,
+          "mean": 15.813764245979707
+        },
+        "CHORD": {
+          "n": 38,
+          "lower": 29,
+          "equal": 0,
+          "higher": 9,
+          "abs_change_at_least_one_point": 33,
+          "abs_change_under_half_cent": 0,
+          "p10": -7.715549331278342,
+          "median": -1.9735197881130802,
+          "p90": 2.2386714242837793,
+          "min": -19.494249881465606,
+          "max": 5.99857817601864,
+          "mean": -2.679854747421696
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 38,
+          "lower": 3,
+          "equal": 0,
+          "higher": 35,
+          "abs_change_at_least_one_point": 31,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.10120863168201595,
+          "median": 11.527678764645856,
+          "p90": 42.19576684393033,
+          "min": -6.347446704200252,
+          "max": 83.22103033508091,
+          "mean": 16.778261427499917
+        },
+        "TECH": {
+          "n": 38,
+          "lower": 9,
+          "equal": 0,
+          "higher": 29,
+          "abs_change_at_least_one_point": 25,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.3759507791420446,
+          "median": 1.661944621150667,
+          "p90": 15.412692038297655,
+          "min": -1.6226683720805681,
+          "max": 25.327217879564557,
+          "mean": 4.516975493394897
+        },
+        "CHORD": {
+          "n": 38,
+          "lower": 30,
+          "equal": 0,
+          "higher": 8,
+          "abs_change_at_least_one_point": 27,
+          "abs_change_under_half_cent": 0,
+          "p10": -6.654264971670955,
+          "median": -1.662348172178227,
+          "p90": 0.6047465864771996,
+          "min": -17.18338130870677,
+          "max": 7.371724006202214,
+          "mean": -2.304849706636716
+        }
+      }
+    },
+    "some_rows_without_other_keys": {
+      "piece": {
+        "JACK": {
+          "n": 10,
+          "lower": 1,
+          "equal": 0,
+          "higher": 9,
+          "abs_change_at_least_one_point": 10,
+          "abs_change_under_half_cent": 0,
+          "p10": 1.4511985959942197,
+          "median": 10.130868446206264,
+          "p90": 17.52683253970344,
+          "min": -10.42000984996065,
+          "max": 18.88837787639946,
+          "mean": 9.033554696086137
+        },
+        "TECH": {
+          "n": 10,
+          "lower": 1,
+          "equal": 0,
+          "higher": 9,
+          "abs_change_at_least_one_point": 10,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.8223435776066731,
+          "median": 11.082215351064914,
+          "p90": 30.010950331139245,
+          "min": -6.6379329046327555,
+          "max": 38.05630041420636,
+          "mean": 15.316130879591867
+        },
+        "CHORD": {
+          "n": 10,
+          "lower": 3,
+          "equal": 0,
+          "higher": 7,
+          "abs_change_at_least_one_point": 8,
+          "abs_change_under_half_cent": 0,
+          "p10": -10.02665712580264,
+          "median": 5.403804195714237,
+          "p90": 9.959524188110604,
+          "min": -15.173279334241158,
+          "max": 14.480187103396474,
+          "mean": 2.7734902662776486
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 10,
+          "lower": 1,
+          "equal": 0,
+          "higher": 9,
+          "abs_change_at_least_one_point": 10,
+          "abs_change_under_half_cent": 0,
+          "p10": -2.3422302670545485,
+          "median": 10.957019776295397,
+          "p90": 34.616128700171906,
+          "min": -33.8667812341352,
+          "max": 37.20224341990934,
+          "mean": 10.786473768233373
+        },
+        "TECH": {
+          "n": 10,
+          "lower": 1,
+          "equal": 0,
+          "higher": 9,
+          "abs_change_at_least_one_point": 7,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.02204724633515979,
+          "median": 4.191254090070217,
+          "p90": 14.811931314013226,
+          "min": -0.4029318481000246,
+          "max": 15.162053993361042,
+          "mean": 5.230431001037036
+        },
+        "CHORD": {
+          "n": 10,
+          "lower": 4,
+          "equal": 0,
+          "higher": 6,
+          "abs_change_at_least_one_point": 8,
+          "abs_change_under_half_cent": 0,
+          "p10": -4.371070887189688,
+          "median": 2.076497048451273,
+          "p90": 7.344855192582043,
+          "min": -18.257400561940358,
+          "max": 7.694582699752459,
+          "mean": 0.7346068157796836
+        }
+      }
+    },
+    "all_other_masks_change": {
+      "piece": {
+        "JACK": {
+          "n": 47,
+          "lower": 5,
+          "equal": 0,
+          "higher": 42,
+          "abs_change_at_least_one_point": 45,
+          "abs_change_under_half_cent": 0,
+          "p10": 1.021936062655629,
+          "median": 12.97593641408875,
+          "p90": 27.29062148510324,
+          "min": -10.42000984996065,
+          "max": 64.59757425770167,
+          "mean": 14.196871201841995
+        },
+        "TECH": {
+          "n": 47,
+          "lower": 6,
+          "equal": 0,
+          "higher": 41,
+          "abs_change_at_least_one_point": 43,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.3036344087933002,
+          "median": 12.480223834622663,
+          "p90": 29.437227657207256,
+          "min": -10.31633748812149,
+          "max": 65.4889355292155,
+          "mean": 15.772431239492041
+        },
+        "CHORD": {
+          "n": 47,
+          "lower": 32,
+          "equal": 0,
+          "higher": 15,
+          "abs_change_at_least_one_point": 41,
+          "abs_change_under_half_cent": 0,
+          "p10": -8.618650565908672,
+          "median": -1.4625330717643692,
+          "p90": 6.802943365380926,
+          "min": -19.494249881465606,
+          "max": 14.480187103396474,
+          "mean": -1.5799564580210275
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 47,
+          "lower": 4,
+          "equal": 0,
+          "higher": 43,
+          "abs_change_at_least_one_point": 40,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.10084498706455634,
+          "median": 12.110686841423103,
+          "p90": 39.853749831177765,
+          "min": -33.8667812341352,
+          "max": 83.22103033508091,
+          "mean": 15.835705836364978
+        },
+        "TECH": {
+          "n": 47,
+          "lower": 10,
+          "equal": 0,
+          "higher": 37,
+          "abs_change_at_least_one_point": 31,
+          "abs_change_under_half_cent": 0,
+          "p10": -0.34146297991085245,
+          "median": 1.6998236727049516,
+          "p90": 14.92863887379583,
+          "min": -1.6226683720805681,
+          "max": 25.327217879564557,
+          "mean": 4.690151246000724
+        },
+        "CHORD": {
+          "n": 47,
+          "lower": 34,
+          "equal": 0,
+          "higher": 13,
+          "abs_change_at_least_one_point": 35,
+          "abs_change_under_half_cent": 0,
+          "p10": -6.688355330463992,
+          "median": -1.5327657720647494,
+          "p90": 5.445260552820263,
+          "min": -18.257400561940358,
+          "max": 7.694582699752459,
+          "mean": -1.7082274979186947
+        }
+      }
+    },
+    "some_other_masks_repeat": {
+      "piece": {
+        "JACK": {
+          "n": 1,
+          "lower": 0,
+          "equal": 0,
+          "higher": 1,
+          "abs_change_at_least_one_point": 1,
+          "abs_change_under_half_cent": 0,
+          "p10": 2.7702217566558716,
+          "median": 2.7702217566558716,
+          "p90": 2.7702217566558716,
+          "min": 2.7702217566558716,
+          "max": 2.7702217566558716,
+          "mean": 2.7702217566558716
+        },
+        "TECH": {
+          "n": 1,
+          "lower": 0,
+          "equal": 0,
+          "higher": 1,
+          "abs_change_at_least_one_point": 1,
+          "abs_change_under_half_cent": 0,
+          "p10": 12.780081887021682,
+          "median": 12.780081887021682,
+          "p90": 12.780081887021682,
+          "min": 12.780081887021682,
+          "max": 12.780081887021682,
+          "mean": 12.780081887021682
+        },
+        "CHORD": {
+          "n": 1,
+          "lower": 0,
+          "equal": 0,
+          "higher": 1,
+          "abs_change_at_least_one_point": 0,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.1583757877403329,
+          "median": 0.1583757877403329,
+          "p90": 0.1583757877403329,
+          "min": 0.1583757877403329,
+          "max": 0.1583757877403329,
+          "mean": 0.1583757877403329
+        }
+      },
+      "whole": {
+        "JACK": {
+          "n": 1,
+          "lower": 0,
+          "equal": 0,
+          "higher": 1,
+          "abs_change_at_least_one_point": 1,
+          "abs_change_under_half_cent": 0,
+          "p10": 1.1604976181766347,
+          "median": 1.1604976181766347,
+          "p90": 1.1604976181766347,
+          "min": 1.1604976181766347,
+          "max": 1.1604976181766347,
+          "mean": 1.1604976181766347
+        },
+        "TECH": {
+          "n": 1,
+          "lower": 0,
+          "equal": 0,
+          "higher": 1,
+          "abs_change_at_least_one_point": 1,
+          "abs_change_under_half_cent": 0,
+          "p10": 3.5122701973423887,
+          "median": 3.5122701973423887,
+          "p90": 3.5122701973423887,
+          "min": 3.5122701973423887,
+          "max": 3.5122701973423887,
+          "mean": 3.5122701973423887
+        },
+        "CHORD": {
+          "n": 1,
+          "lower": 0,
+          "equal": 0,
+          "higher": 1,
+          "abs_change_at_least_one_point": 0,
+          "abs_change_under_half_cent": 0,
+          "p10": 0.04847170778026566,
+          "median": 0.04847170778026566,
+          "p90": 0.04847170778026566,
+          "min": 0.04847170778026566,
+          "max": 0.04847170778026566,
+          "mean": 0.04847170778026566
+        }
+      }
+    }
+  },
+  "direction_sensitivity": {
+    "4224-3333": {
+      "piece": {
+        "JACK": {
+          "opposite_sign_by_start_original": 0,
+          "opposite_sign_by_layout_after_mean": 0,
+          "symmetric_absolute_difference_median": 0.2780542586374537,
+          "piece_whole_opposite_original": 10
+        },
+        "TECH": {
+          "opposite_sign_by_start_original": 8,
+          "opposite_sign_by_layout_after_mean": 2,
+          "symmetric_absolute_difference_median": 7.49531683733332,
+          "piece_whole_opposite_original": 4
+        },
+        "CHORD": {
+          "opposite_sign_by_start_original": 4,
+          "opposite_sign_by_layout_after_mean": 0,
+          "symmetric_absolute_difference_median": 0.4371431828949852,
+          "piece_whole_opposite_original": 13
+        }
+      },
+      "whole": {
+        "JACK": {
+          "opposite_sign_by_start_original": 6,
+          "opposite_sign_by_layout_after_mean": 4,
+          "symmetric_absolute_difference_median": 0.3751763676600035,
+          "piece_whole_opposite_original": 10
+        },
+        "TECH": {
+          "opposite_sign_by_start_original": 11,
+          "opposite_sign_by_layout_after_mean": 6,
+          "symmetric_absolute_difference_median": 0.9404952842777163,
+          "piece_whole_opposite_original": 4
+        },
+        "CHORD": {
+          "opposite_sign_by_start_original": 8,
+          "opposite_sign_by_layout_after_mean": 6,
+          "symmetric_absolute_difference_median": 0.6210342361557082,
+          "piece_whole_opposite_original": 13
+        }
+      }
+    },
+    "5115-3333": {
+      "piece": {
+        "JACK": {
+          "opposite_sign_by_start_original": 0,
+          "opposite_sign_by_layout_after_mean": 0,
+          "symmetric_absolute_difference_median": 0.0998001487444995,
+          "piece_whole_opposite_original": 5
+        },
+        "TECH": {
+          "opposite_sign_by_start_original": 8,
+          "opposite_sign_by_layout_after_mean": 5,
+          "symmetric_absolute_difference_median": 8.4111595656343,
+          "piece_whole_opposite_original": 10
+        },
+        "CHORD": {
+          "opposite_sign_by_start_original": 4,
+          "opposite_sign_by_layout_after_mean": 1,
+          "symmetric_absolute_difference_median": 0.5979052474011581,
+          "piece_whole_opposite_original": 8
+        }
+      },
+      "whole": {
+        "JACK": {
+          "opposite_sign_by_start_original": 1,
+          "opposite_sign_by_layout_after_mean": 1,
+          "symmetric_absolute_difference_median": 0.6099423023379273,
+          "piece_whole_opposite_original": 5
+        },
+        "TECH": {
+          "opposite_sign_by_start_original": 9,
+          "opposite_sign_by_layout_after_mean": 4,
+          "symmetric_absolute_difference_median": 1.3373859129580126,
+          "piece_whole_opposite_original": 10
+        },
+        "CHORD": {
+          "opposite_sign_by_start_original": 5,
+          "opposite_sign_by_layout_after_mean": 7,
+          "symmetric_absolute_difference_median": 0.8257214363667913,
+          "piece_whole_opposite_original": 8
+        }
+      }
+    },
+    "5115-4224": {
+      "piece": {
+        "JACK": {
+          "opposite_sign_by_start_original": 0,
+          "opposite_sign_by_layout_after_mean": 0,
+          "symmetric_absolute_difference_median": 0.08237076687821343,
+          "piece_whole_opposite_original": 10
+        },
+        "TECH": {
+          "opposite_sign_by_start_original": 16,
+          "opposite_sign_by_layout_after_mean": 11,
+          "symmetric_absolute_difference_median": 10.556662068176468,
+          "piece_whole_opposite_original": 7
+        },
+        "CHORD": {
+          "opposite_sign_by_start_original": 1,
+          "opposite_sign_by_layout_after_mean": 2,
+          "symmetric_absolute_difference_median": 0.42577093319896164,
+          "piece_whole_opposite_original": 9
+        }
+      },
+      "whole": {
+        "JACK": {
+          "opposite_sign_by_start_original": 5,
+          "opposite_sign_by_layout_after_mean": 5,
+          "symmetric_absolute_difference_median": 0.6097225059075981,
+          "piece_whole_opposite_original": 10
+        },
+        "TECH": {
+          "opposite_sign_by_start_original": 14,
+          "opposite_sign_by_layout_after_mean": 6,
+          "symmetric_absolute_difference_median": 1.8814955185435451,
+          "piece_whole_opposite_original": 7
+        },
+        "CHORD": {
+          "opposite_sign_by_start_original": 5,
+          "opposite_sign_by_layout_after_mean": 3,
+          "symmetric_absolute_difference_median": 0.5882892818140704,
+          "piece_whole_opposite_original": 9
+        }
+      }
+    }
+  },
+  "original_layout_median_scores": {
+    "source": {
+      "piece": {
+        "JACK": 0.0,
+        "TECH": 33.44172205491693,
+        "CHORD": 0.0
+      },
+      "whole": {
+        "JACK": 463.1257802393486,
+        "TECH": 506.5926396368438,
+        "CHORD": 449.2153764902006
+      }
+    },
+    "3333": {
+      "piece": {
+        "JACK": 130.9760631081785,
+        "TECH": 47.41282783261934,
+        "CHORD": 177.98298411981264
+      },
+      "whole": {
+        "JACK": 569.7597507172828,
+        "TECH": 510.96789468216514,
+        "CHORD": 517.5565583302226
+      }
+    },
+    "4224": {
+      "piece": {
+        "JACK": 132.75273229160075,
+        "TECH": 67.46324490912083,
+        "CHORD": 179.2053705528468
+      },
+      "whole": {
+        "JACK": 569.1636367471881,
+        "TECH": 512.1800860012977,
+        "CHORD": 517.9501613354191
+      }
+    },
+    "5115": {
+      "piece": {
+        "JACK": 140.3763917572613,
+        "TECH": 65.29214140743684,
+        "CHORD": 174.09004288441355
+      },
+      "whole": {
+        "JACK": 584.6878731006979,
+        "TECH": 512.0083414811897,
+        "CHORD": 514.9635818436528
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source_sha256": "c669b3b865ca5b0dc6b7e53a8aac56ab0c875259d98ae3610a3506e657ce176e",
+  "probe_sha256": "88c24f146c27737d206fd57081bf3a6d92104beef57f097671d3e9c642d4153d",
+  "rows": 7188,
+  "controls": 2835,
+  "fields": [
+    "rows",
+    "switches",
+    "full_grip",
+    "multiple_projections",
+    "continued",
+    "parallel_anchor",
+    "peak_hz",
+    "l4_hz",
+    "full_l4",
+    "projected_only_l4",
+    "continued_l4",
+    "parallel_l4"
+  ],
+  "features_sha256": "f62af234a979a92a04cf9b14a58c2fd708bf387f19cd82e0021969c58acd37fb"
+}

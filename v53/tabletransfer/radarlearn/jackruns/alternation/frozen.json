@@ -1,0 +1,82 @@
+{
+  "identity": "bf258cd9b82d9bde121767e8feea5d5527e2deba3a1afa6d801bbada31647df5",
+  "inputs": {
+    "fit.py": "4e47cf68c0f5efebf31e46921097412827e2ede41ad81709472bf25c8f4ed1c0",
+    "protocol.md": "1eaebc519d502e3899ab4be26b17d37a3d76d693765eb6df84cfcb1620100dfe",
+    "jackruns-20261204/alternation/features.tsv": "f62af234a979a92a04cf9b14a58c2fd708bf387f19cd82e0021969c58acd37fb",
+    "jackruns-20261204/alternation/contrasts.tsv": "f928cbc5bbd2be6685ff94690441e4fc17583e703a45471e96312d5966bf3b93",
+    "tabletransfer/native.tsv": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+    "radarlearn-20261204/data/external/native.tsv": "987de8b608dcca521206ed5de6230a170e2828b532ef2e8258733abe100aeef2",
+    "radarlearn-20261204/data/select/labels.tsv": "cbd41bcd26c2ab19377e2b82982cb366343f5e4be2ebb4481e996a0156fa7531",
+    "radarlearn-20261204/data/train/hard.tsv": "615de6181f2ded78c87722e14009f37ad41f6d6f3c5b3f88340ee6324bef459d",
+    "radarlearn-20261204/data/select/hard.tsv": "f937fc9eaf57ce79f6b28ae73f6ca2a5273c116899049683c3b6e9335c5fab3e",
+    "radarlearn-20261204/data/external/old-crosswalk.tsv": "b47a5036b018c9aa107a84ca3f231e1fbcf7ee7d38c3135f576aa5ed5907e1e0",
+    "radarlearn-20261204/data/external/charts.tsv": "2cb38b6386f5bbfbce4338622135150005dc36deac45cc4b6e05117d1090aeed"
+  },
+  "settings": 36,
+  "fits": 144,
+  "distinct_final_fits": 36,
+  "strict_train": 2067,
+  "strict_select": 458,
+  "select_positive_total": 243,
+  "S_select_positive_top2": 220,
+  "select_hard": 79,
+  "S_peak_mae": 35.10443992868423,
+  "S_select_hits": 0,
+  "select_pairs": 216,
+  "S_dev_hits": 0,
+  "dev_pairs": 540,
+  "gates": 32,
+  "selected": {
+    "number": 26,
+    "features": [
+      "S_TECH",
+      "full_l4",
+      "projected_only_l4",
+      "continued_l4",
+      "parallel_l4"
+    ],
+    "strength": 0.03,
+    "ridge": 0.1,
+    "fold_coefficients": [
+      [
+        0.9666468967728382,
+        1.0511491339542562,
+        0.0,
+        0.7033074222672162,
+        1.1094932793473973
+      ],
+      [
+        0.9669386907815947,
+        1.0419584768509063,
+        0.0,
+        0.7015773928419489,
+        1.1224782874846535
+      ],
+      [
+        0.9676415901830376,
+        1.2597073881008038,
+        0.0,
+        0.6331288143896887,
+        1.2264056021514085
+      ]
+    ],
+    "coefficients": [
+      0.9670469786426027,
+      1.110697804485113,
+      0.0,
+      0.6810875774937393,
+      1.1508890558637321
+    ],
+    "oof_pairs": 540,
+    "oof_hits": 540,
+    "select_pairs": 216,
+    "select_hits": 216,
+    "positive_top2": 221,
+    "peak_mae": 35.10443992868423,
+    "passed": true,
+    "drift": 7.157837534023698
+  },
+  "predictions_sha256": "4a4e9c7817a02dc3db1165d3261e7b568317c931f19e9a5210d85562fd86d4ae",
+  "external_sha256": "2f9b5f35f74ff0cbd4f9151f68b3530121c5c19ef2c99cd8edd1b58bdef5a767"
+}

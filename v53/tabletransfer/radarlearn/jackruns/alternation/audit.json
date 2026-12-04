@@ -1,0 +1,32 @@
+{
+  "cpp": {
+    "catalog": {
+      "rows": 6420,
+      "unchanged": 44940,
+      "max_difference": 2.2737367544323206e-13,
+      "predictions_sha256": "4a4e9c7817a02dc3db1165d3261e7b568317c931f19e9a5210d85562fd86d4ae"
+    },
+    "external": {
+      "rows": 768,
+      "unchanged": 5376,
+      "max_difference": 1.1368683772161603e-13,
+      "predictions_sha256": "2f9b5f35f74ff0cbd4f9151f68b3530121c5c19ef2c99cd8edd1b58bdef5a767"
+    }
+  },
+  "occurrence": {
+    "training_original": {
+      "rows": 2412,
+      "at_least_one": 2411,
+      "full_grip": 682,
+      "repeated": 2403,
+      "with_parallel_anchor": 881
+    },
+    "all": {
+      "rows": 7188,
+      "at_least_one": 7184,
+      "full_grip": 2135,
+      "repeated": 7148,
+      "with_parallel_anchor": 2573
+    }
+  }
+}
