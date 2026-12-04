@@ -1,3 +1,28 @@
+OpenLR2 v53P Windows x64 선곡 레이더 시험판 · 2026-12-04 09:05 KST
+
+최신 시험판은 OpenLR2_v53P_Windows_x64_candidate.zip이다. 게임을 닫고 WMIX FHD 설치 폴더를 백업한다. ZIP의 실행 파일과 LR2files를 기존 항목과 같은 위치에 풀고 OpenLR2_indicator Patched.exe를 실행한다. DB 삭제나 측정기 별도 실행은 필요 없다. 이전 O는 보존했다. ZIP 내 인수인계는 v53/cadence/인수인계.TXT와 같다.
+
+게임 기반 GOMazk/OpenLR2 09b666a9595d81a1f13126bcf1c1850afa83381b
+P 소스와 배포 표 3b3ab8737e83fb58cf8ac721a484c3cb30fff71a
+전수 검증 2bb09bc879bb2cd0455f01c40a323f2317190ea1 · 연습 사례 43a56b1fb411fa1fbc9e892e26e8005d630a84ac
+Windows 성공 https://github.com/frfr4/LR2-indicator/actions/runs/47231568103
+ZIP 커밋 a93963b020a85623270f0deb6a26ee679cde1dff
+Windows artifact 15788085046 · 11,299,062 bytes · 154개 경로 CRC 통과
+ZIP SHA-256 ba56e187875cf65cea3eb8652b0757d14b3222d448177e3bf10f9013b960b1f4
+게임 SHA-256 4915e217f9e0f7993d24f52ff8590a5719a784388630395634f13db8e6bebf1e
+측정기 SHA-256 fc562d3fb2afee98d275f8e66db2b4b7202d66c14cd90f28771f3a2c229be71e
+표 SHA-256 8a2badb4acfa3fc5625249de859d306959ad605de581d47257e7390196e2196f
+캐시 radar_v53p_0b0584475fa45f0b_chart · charts-v53p.tsv
+화면 artifact 15787815363 · software 76장, DX11 76장 · DX9 초기화 불가
+공개 브랜치 ZIP을 다시 받아 Actions 원본과 바이트 일치 확인. 게임과 측정기, 표, 인수인계 외에 O와 달라진 파일 없음.
+
+사용자는 예로 든 한두 곡이나 특정 난도·BPM 구간만 맞추는 방식을 금지했다. 제보는 가설을 세우는 출발점이다. 같은 동작을 가진 다양한 차분과 반대 사례를 모으고 전체 난도, 속도와 밀도, 지속시간, 장비와 실제 플레이 기록에서 전후 변화를 확인한다. 묵염 HYPER는 극단 동작 확인에만 쓴다. L9와 삼바랜드 역시 개별 목표값을 정하지 않는다.
+
+1·4·12초처럼 몇 가지 고정 길이의 밀도만 재는 계산을 쓰지 않는다. 2·6·30초도 예시다. 길이 목록을 늘리거나 다른 몇 초로 바꿔 해결하지 않는다. 실제 타건 간격과 동시 입력 수, 반복과 교체, 지속과 회복을 모든 길이에서 반영하고 임의의 중간 길이와 긴 구간도 시험한다. 플레이어가 느끼는 BPM에 관한 여러 사례를 조사하고 실제 재입력 속도와 밀도에 따른 비례 관계를 검증한다.
+
+v53/cadence/README.md와 players.md, results/cohorts.tsv, results/nondevelopment.tsv, results/contributions.tsv, results/reversals.tsv를 먼저 본다. 타건 시각 2,835개 중 스크래치 홀드가 불완전한 195개는 잠정이다. 확정 2,640개, 기존 요약 포함 잠정 3,598개다. 게임에서 로컬 원본을 읽으면 다시 계산한다. HARD 신뢰군 1,090개 중 100점 초과 104→82개, 개발 밖 245개 중앙절대오차 39.43→40.95점, 가속 역전 JACK 4개와 CHORD 0개다. Born과 SIREN OF DAWN의 공통 단위 변동, 연타·화음군 주축 4개 손실과 End Time -Extra-의 복합축 약화를 다른 유사 사례와 대조한다. 실제 키보드·비트콘 플레이와 DX9 검증은 남았다.
+
+이전 기록
 OpenLR2 v53O Windows x64 선곡 레이더 시험판 · 2026-12-03 22:58 KST
 
 최신 시험판은 이 폴더의 OpenLR2_v53O_Windows_x64_candidate.zip이다. 게임을 종료하고 WMIX FHD 설치 폴더를 백업한다. ZIP의 실행 파일과 LR2files를 기존 항목과 같은 위치에 풀고 OpenLR2_indicator Patched.exe를 실행한다. DB 삭제나 OpenLR2HandRisk.exe 별도 실행은 필요 없다. ZIP 안의 인수인계.TXT는 v53/returns/인수인계.TXT와 같다. N도 보존했다.
