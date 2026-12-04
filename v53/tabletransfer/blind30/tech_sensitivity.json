@@ -1,0 +1,180 @@
+{
+  "new_fits": 0,
+  "seed": "tech-saturation-diagnostic-v1/",
+  "unique_native": 361,
+  "raw_sha256": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+  "union_sha256": "39c7e77edb4eed20d9754d48b0da181b09ec1714e9bbeb65f7a6b7ec215935ad",
+  "all_native_display_error": 0.0,
+  "independent_raw_baseline_max": 0.0,
+  "blind_30_axis_scores_matched": 240,
+  "fixed_sets": {
+    "unlabelled_hash_sample": {
+      "charts": 240,
+      "above": 59,
+      "equal": 181,
+      "below": 0,
+      "median": 0.0,
+      "p90": 11.472,
+      "maximum": 126.95,
+      "over_1000": [
+        0,
+        0
+      ],
+      "over_1500": [
+        0,
+        0
+      ],
+      "tech_leads": [
+        4,
+        4
+      ]
+    },
+    "legacy": {
+      "charts": 97,
+      "above": 9,
+      "equal": 88,
+      "below": 0,
+      "median": 0.0,
+      "p90": 0.0,
+      "maximum": 13.46,
+      "over_1000": [
+        0,
+        0
+      ],
+      "over_1500": [
+        0,
+        0
+      ],
+      "tech_leads": [
+        1,
+        1
+      ]
+    },
+    "blind30": {
+      "charts": 30,
+      "above": 7,
+      "equal": 23,
+      "below": 0,
+      "median": 0.0,
+      "p90": 25.286,
+      "maximum": 236.74,
+      "over_1000": [
+        1,
+        1
+      ],
+      "over_1500": [
+        0,
+        1
+      ],
+      "tech_leads": [
+        0,
+        0
+      ]
+    },
+    "high": {
+      "charts": 4,
+      "above": 4,
+      "equal": 0,
+      "below": 0,
+      "median": 222.4,
+      "p90": 534.128,
+      "maximum": 661.58,
+      "over_1000": [
+        3,
+        3
+      ],
+      "over_1500": [
+        1,
+        3
+      ],
+      "tech_leads": [
+        1,
+        1
+      ]
+    }
+  },
+  "legacy_six_axes": {
+    "n": 97,
+    "base": 96,
+    "tangent": 96,
+    "lost": 0,
+    "gained": 0
+  },
+  "legacy_archived_six_axes": {
+    "n": 97,
+    "base": 97,
+    "tangent": 97,
+    "lost": 0,
+    "gained": 0
+  },
+  "blind30_initial_strict": {
+    "base": [
+      20,
+      27
+    ],
+    "tangent": [
+      20,
+      27
+    ],
+    "gained": 0,
+    "lost": 0
+  },
+  "blind30_revised_strict": {
+    "base": [
+      21,
+      27
+    ],
+    "tangent": [
+      21,
+      27
+    ],
+    "gained": 0,
+    "lost": 0
+  },
+  "high_diagnostic": [
+    {
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "tech_before": 1795.5,
+      "tech_after": 2003.56,
+      "leading_before": [
+        "CHORD"
+      ],
+      "leading_after": [
+        "CHORD"
+      ]
+    },
+    {
+      "md5": "8269c811d5fe331566baaa93c1f43baf",
+      "tech_before": 1469.28,
+      "tech_after": 2130.86,
+      "leading_before": [
+        "STAMINA"
+      ],
+      "leading_after": [
+        "STAMINA"
+      ]
+    },
+    {
+      "md5": "ec1598e752ce393aa8dced158bf6e39c",
+      "tech_before": 1271.86,
+      "tech_after": 1508.6,
+      "leading_before": [
+        "STAMINA"
+      ],
+      "leading_after": [
+        "STAMINA"
+      ]
+    },
+    {
+      "md5": "178809ea23abd9cc44613421a55733f6",
+      "tech_before": 914.76,
+      "tech_after": 927.89,
+      "leading_before": [
+        "TECH"
+      ],
+      "leading_after": [
+        "TECH"
+      ]
+    }
+  ]
+}

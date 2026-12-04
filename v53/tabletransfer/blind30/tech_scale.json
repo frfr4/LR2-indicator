@@ -1,0 +1,274 @@
+{
+  "native_sha256": "0f3c512166e7b4f457c8b049a2d7ec3986282fdd907c17190ce03fa88494391d",
+  "table_sha256": {
+    "satellite": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "stella": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6",
+    "insane": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "overjoy": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9"
+  },
+  "groups": {
+    "all_native": {
+      "charts": 6420,
+      "percentiles": {
+        "0.5": 364.225,
+        "0.9": 671.441,
+        "0.99": 780.4025,
+        "0.999": 918.8619
+      },
+      "top_tech": [
+        {
+          "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+          "title": "幽雅に咲かせ、墨染の桜[HYPER]",
+          "tech": 1795.5,
+          "highest": [
+            "chord"
+          ],
+          "highest_score": 4438.91
+        },
+        {
+          "md5": "8269c811d5fe331566baaa93c1f43baf",
+          "title": "愛歌「ネグラドルナ」 [MODEL 8+]",
+          "tech": 1469.28,
+          "highest": [
+            "stamina"
+          ],
+          "highest_score": 3386.44
+        },
+        {
+          "md5": "ec1598e752ce393aa8dced158bf6e39c",
+          "title": "戦歌「オルグラリヤ」",
+          "tech": 1271.86,
+          "highest": [
+            "stamina"
+          ],
+          "highest_score": 3142.15
+        }
+      ],
+      "tech_highest_including_ties": 83,
+      "highest_tech_when_it_leads": {
+        "md5": "178809ea23abd9cc44613421a55733f6",
+        "title": "White Christmas [I]",
+        "tech": 914.76,
+        "highest": [
+          "tech"
+        ],
+        "highest_score": 914.76
+      },
+      "thresholds": {
+        "1000": {
+          "at_or_above": 3,
+          "strictly_above": 3,
+          "another_axis_strictly_higher": 3,
+          "highest_combinations_above": {
+            "chord": 1,
+            "stamina": 2
+          }
+        },
+        "1500": {
+          "at_or_above": 1,
+          "strictly_above": 1,
+          "another_axis_strictly_higher": 1,
+          "highest_combinations_above": {
+            "chord": 1
+          }
+        }
+      }
+    },
+    "insane_or_overjoy": {
+      "charts": 1410,
+      "percentiles": {
+        "0.5": 296.125,
+        "0.9": 621.712,
+        "0.99": 778.874,
+        "0.999": 1388.5352
+      },
+      "top_tech": [
+        {
+          "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+          "title": "幽雅に咲かせ、墨染の桜[HYPER]",
+          "tech": 1795.5,
+          "highest": [
+            "chord"
+          ],
+          "highest_score": 4438.91
+        },
+        {
+          "md5": "8269c811d5fe331566baaa93c1f43baf",
+          "title": "愛歌「ネグラドルナ」 [MODEL 8+]",
+          "tech": 1469.28,
+          "highest": [
+            "stamina"
+          ],
+          "highest_score": 3386.44
+        },
+        {
+          "md5": "ec1598e752ce393aa8dced158bf6e39c",
+          "title": "戦歌「オルグラリヤ」",
+          "tech": 1271.86,
+          "highest": [
+            "stamina"
+          ],
+          "highest_score": 3142.15
+        }
+      ],
+      "tech_highest_including_ties": 12,
+      "highest_tech_when_it_leads": {
+        "md5": "178809ea23abd9cc44613421a55733f6",
+        "title": "White Christmas [I]",
+        "tech": 914.76,
+        "highest": [
+          "tech"
+        ],
+        "highest_score": 914.76
+      },
+      "thresholds": {
+        "1000": {
+          "at_or_above": 3,
+          "strictly_above": 3,
+          "another_axis_strictly_higher": 3,
+          "highest_combinations_above": {
+            "chord": 1,
+            "stamina": 2
+          }
+        },
+        "1500": {
+          "at_or_above": 1,
+          "strictly_above": 1,
+          "another_axis_strictly_higher": 1,
+          "highest_combinations_above": {
+            "chord": 1
+          }
+        }
+      }
+    },
+    "insane": {
+      "charts": 1035,
+      "percentiles": {
+        "0.5": 246.99,
+        "0.9": 505.924,
+        "0.99": 634.6438,
+        "0.999": 700.798
+      },
+      "top_tech": [
+        {
+          "md5": "10420967a85371e65db57967e6c696cd",
+          "title": "Doppelganger [Hi]",
+          "tech": 733.28,
+          "highest": [
+            "chord"
+          ],
+          "highest_score": 806.23
+        },
+        {
+          "md5": "6aa7a93d4f578ba072151d4110c815fb",
+          "title": "あめふりこねこ[29Another]",
+          "tech": 701.97,
+          "highest": [
+            "tech"
+          ],
+          "highest_score": 701.97
+        },
+        {
+          "md5": "45b002bfe981461be80d75b45df9446f",
+          "title": "new earth [terra nova]",
+          "tech": 667.5,
+          "highest": [
+            "chord"
+          ],
+          "highest_score": 700.39
+        }
+      ],
+      "tech_highest_including_ties": 11,
+      "highest_tech_when_it_leads": {
+        "md5": "6aa7a93d4f578ba072151d4110c815fb",
+        "title": "あめふりこねこ[29Another]",
+        "tech": 701.97,
+        "highest": [
+          "tech"
+        ],
+        "highest_score": 701.97
+      },
+      "thresholds": {
+        "1000": {
+          "at_or_above": 0,
+          "strictly_above": 0,
+          "another_axis_strictly_higher": 0,
+          "highest_combinations_above": {}
+        },
+        "1500": {
+          "at_or_above": 0,
+          "strictly_above": 0,
+          "another_axis_strictly_higher": 0,
+          "highest_combinations_above": {}
+        }
+      }
+    },
+    "overjoy": {
+      "charts": 413,
+      "percentiles": {
+        "0.5": 553.24,
+        "0.9": 703.786,
+        "0.99": 929.4044,
+        "0.999": 1661.0974
+      },
+      "top_tech": [
+        {
+          "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+          "title": "幽雅に咲かせ、墨染の桜[HYPER]",
+          "tech": 1795.5,
+          "highest": [
+            "chord"
+          ],
+          "highest_score": 4438.91
+        },
+        {
+          "md5": "8269c811d5fe331566baaa93c1f43baf",
+          "title": "愛歌「ネグラドルナ」 [MODEL 8+]",
+          "tech": 1469.28,
+          "highest": [
+            "stamina"
+          ],
+          "highest_score": 3386.44
+        },
+        {
+          "md5": "ec1598e752ce393aa8dced158bf6e39c",
+          "title": "戦歌「オルグラリヤ」",
+          "tech": 1271.86,
+          "highest": [
+            "stamina"
+          ],
+          "highest_score": 3142.15
+        }
+      ],
+      "tech_highest_including_ties": 2,
+      "highest_tech_when_it_leads": {
+        "md5": "178809ea23abd9cc44613421a55733f6",
+        "title": "White Christmas [I]",
+        "tech": 914.76,
+        "highest": [
+          "tech"
+        ],
+        "highest_score": 914.76
+      },
+      "thresholds": {
+        "1000": {
+          "at_or_above": 3,
+          "strictly_above": 3,
+          "another_axis_strictly_higher": 3,
+          "highest_combinations_above": {
+            "chord": 1,
+            "stamina": 2
+          }
+        },
+        "1500": {
+          "at_or_above": 1,
+          "strictly_above": 1,
+          "another_axis_strictly_higher": 1,
+          "highest_combinations_above": {
+            "chord": 1
+          }
+        }
+      }
+    }
+  }
+}

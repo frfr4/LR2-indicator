@@ -35,3 +35,5 @@ python -B -S v53/tabletransfer/blind30/draw.py "$PRIVATE/tabletransfer" "$REPRO/
 ```
 
 2026-12-04에 30개 판정이 도착했다. 동결 당시 목록과 빈 CSV는 계속 같은 번호를 사용한다. [사용자 판정과 S·두 동결 후보의 집계](review.md)
+
+최초 판정 이후 사용자가 전곡 주축을 정정하거나 현 표시를 허용한 경우는 별도로 집계했다. [사후 정정·허용, 구절과 TECH 검산](followup.md)

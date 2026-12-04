@@ -1,0 +1,53 @@
+{
+  "work_all": {
+    "n": 2835,
+    "median": 6.758504978543354,
+    "min": 6.745666566327661e-08,
+    "max": 30.479188431279777
+  },
+  "nonzero_work": 2835,
+  "s_tech_rho": 0.771387132313213,
+  "s_peak_rho": 0.6630755410481918,
+  "named_panels": {
+    "all": {
+      "historical_primary_tech": {
+        "n": 1,
+        "median": 4.27357055619643,
+        "min": 4.27357055619643,
+        "max": 4.27357055619643
+      },
+      "historical_named_other": {
+        "n": 96,
+        "median": 5.633843093005131,
+        "min": 6.745666566327661e-08,
+        "max": 21.415756755709776
+      },
+      "positive_higher_fraction": 0.3020833333333333
+    },
+    "panel_excluding_30": {
+      "historical_primary_tech": {
+        "n": 1,
+        "median": 4.27357055619643,
+        "min": 4.27357055619643,
+        "max": 4.27357055619643
+      },
+      "historical_named_other": {
+        "n": 89,
+        "median": 5.685406629977574,
+        "min": 6.745666566327661e-08,
+        "max": 12.814866870750635
+      },
+      "positive_higher_fraction": 0.3146067415730337
+    },
+    "development": {
+      "historical_primary_tech": {
+        "n": 0
+      },
+      "historical_named_other": {
+        "n": 0
+      },
+      "positive_higher_fraction": null
+    }
+  },
+  "direction_source": "기존 공개 주축에서 명시된 차분만 비교하며 미언급을 음성으로 세지 않음"
+}

@@ -1,0 +1,18 @@
+{
+  "frozen_s_sha256": "ef9130a65d8db49a4cf952e274ee5bd89a8a8bc4a89efee4545ae07f978ecb70",
+  "assessed_charts": 30,
+  "feedback_items": 7,
+  "initial_hits_total": [
+    20,
+    27
+  ],
+  "revised_explicit_primary_hits_total": [
+    21,
+    27
+  ],
+  "revised_plus_accepted_current_display": [
+    22,
+    27
+  ],
+  "unconfirmed_close_margin_counted_as_hit": false
+}
