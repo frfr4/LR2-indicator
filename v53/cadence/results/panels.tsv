@@ -1,0 +1,11 @@
+cohort	charts	families	O_top1	O_top2	O_within80	O_tie	P_top1	P_top2	P_within80	P_tie	gains	losses	change_pp	resample_low	resample_high
+single_table	363	244	295	348	358	0	295	347	359	0	6	6	0.0	-2.046	1.977
+single_JACK	47	44	26	41	43	0	26	39	43	0	3	3	0.0	-10.417	10.209
+single_NOTES	247	170	214	243	246	0	216	244	247	0	3	1	0.81	-0.787	2.449
+single_DELAY	65	51	51	60	65	0	50	60	65	0	0	1	-1.538	-5.085	0.0
+single_SCRATCH	4	4	4	4	4	0	3	4	4	0	0	1	-25.0	-75.0	0.0
+arm	397	352	384	393	396	0	380	391	396	0	0	4	-1.008	-2.051	-0.247
+user_single_JACK	10	9	10	10	10	0	10	10	10	0	0	0	0.0	0.0	0.0
+user_including_JACK	18	17	16	17	18	0	16	17	18	0	0	0	0.0	0.0	0.0
+user_single_CHORD	15	15	15	15	15	0	15	15	15	0	0	0	0.0	0.0	0.0
+user_including_CHORD	18	18	17	17	17	0	17	17	17	0	0	0	0.0	0.0	0.0
