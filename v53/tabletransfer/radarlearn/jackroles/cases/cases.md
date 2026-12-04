@@ -40,3 +40,5 @@ R=v53/tabletransfer/radarlearn/jackroles
 python -BS "$R/cases/ranges.py" "$PRIVATE" "$PRIVATE/jackroles-20261204/v2/extract" > "$PRIVATE/jackroles-20261204/ranges-check.json"
 cmp "$R/cases/ranges.json" "$PRIVATE/jackroles-20261204/ranges-check.json"
 ```
+
+같은 명령에 `--chart "파일.bms" --range 18.4 19.4`를 붙이면 임의의 7키 BMS 구간을 분석한다. 이 인터페이스의 구간은 BMS 시계의 초 단위이며 양끝의 타건행을 포함한다. 원본 파일명을 바꾸지 않고 내용 MD5로 카탈로그의 분기 시드를 재현한다. 출력의 `projected_handoffs_with_accompaniment`는 원래 7키의 21개 레인 쌍에서 두 대상 레인 사이에 반주만 있는 건반행이 끼어도 직접 관측할 수 있는 2·3타 인계다. 전곡에서 묶음 경계를 먼저 정하고 지정 구간 안에서 끝나는 3묶음이 있을 때만 표시한다. 23번은 이 필드에 `33 → 77 → 33`과 중간 반주 2행이 나온다. 이 근거는 7키 전곡 TECH 계산에는 합산하지 않는다.

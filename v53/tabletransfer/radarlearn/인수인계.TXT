@@ -21,3 +21,5 @@ python -B -S v53/tabletransfer/private_backup.py restore "$BACKUPS/openlr2-radar
 최종 비공개 증분 openlr2-radarlearn-final-20261204.tar.gz는 3,444파일·85,375,403바이트이며 SHA-256은 7edb77c7de3f0ea121d9efd5f289699d076dde464e9e551d186a7e23cc5bb9f6이다. 빈 디렉터리 복원에서 전체 3,444파일의 SHA가 같고 재복원 추가 0파일. 압축 내 파일 목록·모든 해시가 실제 작업 트리와 일치했다. 이동한 복원 폴더의 상대경로로 외부 원본 768개의 MD5와 네 후보 공통 외부 결과를 재검산했고 공개 results.json 및 Delta 외부 예측 TSV가 원래 결과와 바이트 단위로 같았다. 구성과 집계 지문은 별도 보관하며 GitHub에는 실행 개별 집계까지만 올렸다.
 
 체크포인트에서 GitHub 공개 각 설정을 복원하는 절차는 ledger.md를 본다. 공개 파일 검산은 python -B -S v53/tabletransfer/radarlearn/ledger.py --verify, 비공개 실험대장 전체 재생은 위 NumPy/SciPy 환경에서 실행한다. 192구절의 원본 게이지 정보를 포함한 마지막 묶음에서 4개 TSV·파일지문 JSON도 다시 생성해 바이트 일치를 확인했다.
+
+2026-12-04 KST · 최신 7키 재타 구절 분석은 jackroles/인수인계.TXT에서 이어간다. 세 동작의 실물 타건과 4키 원생 비교군, 동결한 네 후보의 점수, 국소 JACK 수정의 일부 개선과 미채택 사유가 있다. 기존 S 게이지와 Windows v53P를 사용한다.

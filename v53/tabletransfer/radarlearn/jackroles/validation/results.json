@@ -1,0 +1,2382 @@
+{
+  "baseline": {
+    "confirm": {
+      "charts": 545,
+      "families": 311,
+      "primary": [
+        0,
+        0
+      ],
+      "positive": [
+        212,
+        272
+      ],
+      "mention": [
+        54,
+        80
+      ],
+      "reference_peak": {
+        "charts": 93,
+        "mae": 29.63994780840281,
+        "median": 25.530885667054264,
+        "p90": 58.692632184991496,
+        "worst": 146.025939343748,
+        "over100": 1
+      }
+    },
+    "expanded_confirm": {
+      "charts": 537,
+      "families": 308,
+      "primary": [
+        0,
+        0
+      ],
+      "positive": [
+        209,
+        268
+      ],
+      "mention": [
+        54,
+        79
+      ],
+      "reference_peak": {
+        "charts": 93,
+        "mae": 29.63994780840281,
+        "median": 25.530885667054264,
+        "p90": 58.692632184991496,
+        "worst": 146.025939343748,
+        "over100": 1
+      }
+    },
+    "isolated_confirm": {
+      "charts": 450,
+      "families": 267,
+      "primary": [
+        0,
+        0
+      ],
+      "positive": [
+        184,
+        233
+      ],
+      "mention": [
+        26,
+        33
+      ],
+      "reference_peak": {
+        "charts": 80,
+        "mae": 28.25371233221548,
+        "median": 25.03778035855504,
+        "p90": 56.703197463929925,
+        "worst": 97.45786503203828,
+        "over100": 0
+      }
+    },
+    "external_confirm": {
+      "charts": 301,
+      "families": 300,
+      "primary": [
+        0,
+        0
+      ],
+      "positive": [
+        2,
+        3
+      ],
+      "mention": [
+        81,
+        205
+      ],
+      "reference_peak": {
+        "charts": 0
+      }
+    },
+    "example_eval": {
+      "charts": 7,
+      "families": 7,
+      "primary": [
+        0,
+        0
+      ],
+      "positive": [
+        0,
+        0
+      ],
+      "mention": [
+        0,
+        2
+      ],
+      "reference_peak": {
+        "charts": 0
+      }
+    },
+    "historical": {
+      "user_top1": [
+        96,
+        97
+      ],
+      "user_named_tech": [
+        1,
+        1
+      ],
+      "user_legacy_range": [
+        63,
+        97
+      ],
+      "user_named_high": [
+        94,
+        97
+      ],
+      "primary_above_secondary_pairs": [
+        56,
+        59
+      ],
+      "specialist_top1": [
+        293,
+        363
+      ],
+      "jack_or_chord": [
+        381,
+        397
+      ],
+      "specialist_by_axis": {
+        "NOTES": [
+          216,
+          247
+        ],
+        "TECH": [
+          0,
+          0
+        ],
+        "DELAY": [
+          49,
+          65
+        ],
+        "JACK": [
+          25,
+          47
+        ],
+        "CHORD": [
+          0,
+          0
+        ],
+        "SCRATCH": [
+          3,
+          4
+        ]
+      },
+      "peak": {
+        "charts": 428,
+        "mae": 55.238457690773615,
+        "median": 41.93521105062577,
+        "p90": 118.63598881132187,
+        "worst": 409.3800000000001,
+        "over100": 58
+      }
+    },
+    "historical_outside_blind": {
+      "user_top1": [
+        89,
+        90
+      ],
+      "user_named_tech": [
+        1,
+        1
+      ],
+      "user_legacy_range": [
+        58,
+        90
+      ],
+      "user_named_high": [
+        87,
+        90
+      ],
+      "primary_above_secondary_pairs": [
+        51,
+        54
+      ],
+      "specialist_top1": [
+        293,
+        363
+      ],
+      "jack_or_chord": [
+        378,
+        394
+      ],
+      "specialist_by_axis": {
+        "NOTES": [
+          216,
+          247
+        ],
+        "TECH": [
+          0,
+          0
+        ],
+        "DELAY": [
+          49,
+          65
+        ],
+        "JACK": [
+          25,
+          47
+        ],
+        "CHORD": [
+          0,
+          0
+        ],
+        "SCRATCH": [
+          3,
+          4
+        ]
+      },
+      "peak": {
+        "charts": 404,
+        "mae": 53.565994932603246,
+        "median": 40.856735234578736,
+        "p90": 112.1376725442106,
+        "worst": 409.3800000000001,
+        "over100": 49
+      }
+    },
+    "historical_expanded": {
+      "user_top1": [
+        96,
+        97
+      ],
+      "user_named_tech": [
+        1,
+        1
+      ],
+      "user_legacy_range": [
+        63,
+        97
+      ],
+      "user_named_high": [
+        94,
+        97
+      ],
+      "primary_above_secondary_pairs": [
+        56,
+        59
+      ],
+      "specialist_top1": [
+        291,
+        360
+      ],
+      "jack_or_chord": [
+        377,
+        393
+      ],
+      "specialist_by_axis": {
+        "NOTES": [
+          215,
+          245
+        ],
+        "TECH": [
+          0,
+          0
+        ],
+        "DELAY": [
+          49,
+          65
+        ],
+        "JACK": [
+          25,
+          47
+        ],
+        "CHORD": [
+          0,
+          0
+        ],
+        "SCRATCH": [
+          2,
+          3
+        ]
+      },
+      "peak": {
+        "charts": 425,
+        "mae": 54.87259589036602,
+        "median": 41.92052822628261,
+        "p90": 117.22703620394466,
+        "worst": 409.3800000000001,
+        "over100": 56
+      }
+    },
+    "blind30": {
+      "initial": {
+        "primary_or_joint": [
+          20,
+          27
+        ],
+        "single_TECH": [
+          0,
+          2
+        ],
+        "joint_both_top2": [
+          1,
+          1
+        ],
+        "explicit_primary_top3": {
+          "NOTES": [
+            12,
+            12
+          ],
+          "DELAY": [
+            6,
+            6
+          ],
+          "TECH": [
+            3,
+            6
+          ],
+          "JACK": [
+            6,
+            6
+          ],
+          "SCRATCH": [
+            3,
+            4
+          ],
+          "CHORD": [
+            1,
+            2
+          ],
+          "SOF-LAN": [
+            0,
+            1
+          ]
+        }
+      },
+      "revised_explicit": {
+        "primary_or_joint": [
+          21,
+          27
+        ],
+        "single_TECH": [
+          0,
+          2
+        ],
+        "joint_both_top2": [
+          1,
+          1
+        ],
+        "explicit_primary_top3": {
+          "NOTES": [
+            11,
+            11
+          ],
+          "DELAY": [
+            6,
+            6
+          ],
+          "JACK": [
+            7,
+            7
+          ],
+          "TECH": [
+            3,
+            6
+          ],
+          "SCRATCH": [
+            3,
+            4
+          ],
+          "CHORD": [
+            1,
+            2
+          ],
+          "SOF-LAN": [
+            0,
+            1
+          ]
+        }
+      },
+      "with_permission": [
+        22,
+        27
+      ]
+    }
+  },
+  "candidates": {
+    "v1": {
+      "held_sha256": "500d449b5aa8dbf585c22f07ad9aec38c3db479ade98d38f736174aa1e70fa6a",
+      "frozen_inputs": {
+        "frozen.json": "5052672e3062c4ac68be852ee6900c46964ce2512482ca71165a66f2b17a2e07",
+        "predictions.tsv": "d48ffa3861803d74a7be978a2e8f45eace637e04e10d01d66a1302fc44aa104b",
+        "external-predictions.tsv": "403e2e571586296caeeae017d17f4d9b80179c162a95dc8babb80ebd0ce2df38"
+      },
+      "raw": {
+        "changed_axis_cells_gt_1e_8": 0,
+        "maximum_delta": 0.0,
+        "changed_native_leaders": 0
+      },
+      "display_leader_changes_in_6420": 0,
+      "protected": {
+        "confirm": {
+          "charts": 545,
+          "families": 311,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            212,
+            272
+          ],
+          "mention": [
+            54,
+            80
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          }
+        },
+        "expanded_confirm": {
+          "charts": 537,
+          "families": 308,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            209,
+            268
+          ],
+          "mention": [
+            54,
+            79
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          }
+        },
+        "isolated_confirm": {
+          "charts": 450,
+          "families": 267,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            184,
+            233
+          ],
+          "mention": [
+            26,
+            33
+          ],
+          "reference_peak": {
+            "charts": 80,
+            "mae": 28.25371233221548,
+            "median": 25.03778035855504,
+            "p90": 56.703197463929925,
+            "worst": 97.45786503203828,
+            "over100": 0
+          }
+        },
+        "external_confirm": {
+          "charts": 301,
+          "families": 300,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            2,
+            3
+          ],
+          "mention": [
+            81,
+            205
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "example_eval": {
+          "charts": 7,
+          "families": 7,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            0,
+            0
+          ],
+          "mention": [
+            0,
+            2
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "historical": {
+          "user_top1": [
+            96,
+            97
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            63,
+            97
+          ],
+          "user_named_high": [
+            94,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            56,
+            59
+          ],
+          "specialist_top1": [
+            293,
+            363
+          ],
+          "jack_or_chord": [
+            381,
+            397
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              216,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              25,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              3,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 428,
+            "mae": 55.238457690773615,
+            "median": 41.93521105062577,
+            "p90": 118.63598881132187,
+            "worst": 409.3800000000001,
+            "over100": 58
+          },
+          "family_delta_and_ci": {
+            "charts": 428,
+            "families": 294,
+            "S_chart_mean": 55.238457690773615,
+            "candidate_chart_mean": 55.238457690773615,
+            "family_delta": 0.0,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "historical_outside_blind": {
+          "user_top1": [
+            89,
+            90
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            58,
+            90
+          ],
+          "user_named_high": [
+            87,
+            90
+          ],
+          "primary_above_secondary_pairs": [
+            51,
+            54
+          ],
+          "specialist_top1": [
+            293,
+            363
+          ],
+          "jack_or_chord": [
+            378,
+            394
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              216,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              25,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              3,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 404,
+            "mae": 53.565994932603246,
+            "median": 40.856735234578736,
+            "p90": 112.1376725442106,
+            "worst": 409.3800000000001,
+            "over100": 49
+          },
+          "family_delta_and_ci": {
+            "charts": 404,
+            "families": 285,
+            "S_chart_mean": 53.565994932603246,
+            "candidate_chart_mean": 53.565994932603246,
+            "family_delta": 0.0,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "historical_expanded": {
+          "user_top1": [
+            96,
+            97
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            63,
+            97
+          ],
+          "user_named_high": [
+            94,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            56,
+            59
+          ],
+          "specialist_top1": [
+            291,
+            360
+          ],
+          "jack_or_chord": [
+            377,
+            393
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              215,
+              245
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              25,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              2,
+              3
+            ]
+          },
+          "peak": {
+            "charts": 425,
+            "mae": 54.87259589036602,
+            "median": 41.92052822628261,
+            "p90": 117.22703620394466,
+            "worst": 409.3800000000001,
+            "over100": 56
+          },
+          "family_delta_and_ci": {
+            "charts": 425,
+            "families": 289,
+            "S_chart_mean": 54.87259589036602,
+            "candidate_chart_mean": 54.87259589036602,
+            "family_delta": 0.0,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "blind30": {
+          "initial": {
+            "primary_or_joint": [
+              20,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              1,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                12,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "JACK": [
+                6,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "primary_or_joint": [
+              21,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              1,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                11,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                7,
+                7
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "with_permission": [
+            22,
+            27
+          ]
+        }
+      }
+    },
+    "v2": {
+      "held_sha256": "0302da558dadb1a0763a9436b3cb1582af6f46128f65fbfe774187c6a527e230",
+      "frozen_inputs": {
+        "frozen.json": "bec51983c603f61710407b6ccdef356a24c0261d52fa0528cc4bc4f45b9d7dbd",
+        "predictions.tsv": "d48ffa3861803d74a7be978a2e8f45eace637e04e10d01d66a1302fc44aa104b",
+        "external-predictions.tsv": "403e2e571586296caeeae017d17f4d9b80179c162a95dc8babb80ebd0ce2df38"
+      },
+      "raw": {
+        "changed_axis_cells_gt_1e_8": 0,
+        "maximum_delta": 0.0,
+        "changed_native_leaders": 0
+      },
+      "display_leader_changes_in_6420": 0,
+      "protected": {
+        "confirm": {
+          "charts": 545,
+          "families": 311,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            212,
+            272
+          ],
+          "mention": [
+            54,
+            80
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          }
+        },
+        "expanded_confirm": {
+          "charts": 537,
+          "families": 308,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            209,
+            268
+          ],
+          "mention": [
+            54,
+            79
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 29.63994780840281,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          }
+        },
+        "isolated_confirm": {
+          "charts": 450,
+          "families": 267,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            184,
+            233
+          ],
+          "mention": [
+            26,
+            33
+          ],
+          "reference_peak": {
+            "charts": 80,
+            "mae": 28.25371233221548,
+            "median": 25.03778035855504,
+            "p90": 56.703197463929925,
+            "worst": 97.45786503203828,
+            "over100": 0
+          }
+        },
+        "external_confirm": {
+          "charts": 301,
+          "families": 300,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            2,
+            3
+          ],
+          "mention": [
+            81,
+            205
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "example_eval": {
+          "charts": 7,
+          "families": 7,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            0,
+            0
+          ],
+          "mention": [
+            0,
+            2
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "historical": {
+          "user_top1": [
+            96,
+            97
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            63,
+            97
+          ],
+          "user_named_high": [
+            94,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            56,
+            59
+          ],
+          "specialist_top1": [
+            293,
+            363
+          ],
+          "jack_or_chord": [
+            381,
+            397
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              216,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              25,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              3,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 428,
+            "mae": 55.238457690773615,
+            "median": 41.93521105062577,
+            "p90": 118.63598881132187,
+            "worst": 409.3800000000001,
+            "over100": 58
+          },
+          "family_delta_and_ci": {
+            "charts": 428,
+            "families": 294,
+            "S_chart_mean": 55.238457690773615,
+            "candidate_chart_mean": 55.238457690773615,
+            "family_delta": 0.0,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "historical_outside_blind": {
+          "user_top1": [
+            89,
+            90
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            58,
+            90
+          ],
+          "user_named_high": [
+            87,
+            90
+          ],
+          "primary_above_secondary_pairs": [
+            51,
+            54
+          ],
+          "specialist_top1": [
+            293,
+            363
+          ],
+          "jack_or_chord": [
+            378,
+            394
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              216,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              25,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              3,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 404,
+            "mae": 53.565994932603246,
+            "median": 40.856735234578736,
+            "p90": 112.1376725442106,
+            "worst": 409.3800000000001,
+            "over100": 49
+          },
+          "family_delta_and_ci": {
+            "charts": 404,
+            "families": 285,
+            "S_chart_mean": 53.565994932603246,
+            "candidate_chart_mean": 53.565994932603246,
+            "family_delta": 0.0,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "historical_expanded": {
+          "user_top1": [
+            96,
+            97
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            63,
+            97
+          ],
+          "user_named_high": [
+            94,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            56,
+            59
+          ],
+          "specialist_top1": [
+            291,
+            360
+          ],
+          "jack_or_chord": [
+            377,
+            393
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              215,
+              245
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              25,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              2,
+              3
+            ]
+          },
+          "peak": {
+            "charts": 425,
+            "mae": 54.87259589036602,
+            "median": 41.92052822628261,
+            "p90": 117.22703620394466,
+            "worst": 409.3800000000001,
+            "over100": 56
+          },
+          "family_delta_and_ci": {
+            "charts": 425,
+            "families": 289,
+            "S_chart_mean": 54.87259589036602,
+            "candidate_chart_mean": 54.87259589036602,
+            "family_delta": 0.0,
+            "family_delta_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "blind30": {
+          "initial": {
+            "primary_or_joint": [
+              20,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              1,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                12,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                6,
+                6
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "primary_or_joint": [
+              21,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              1,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                11,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                7,
+                7
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "with_permission": [
+            22,
+            27
+          ]
+        }
+      }
+    },
+    "source": {
+      "held_sha256": "534f8deda917d9bdb19582feadecf5302cd1a33bbf5a6bf362af3c888ce49568",
+      "frozen_inputs": {
+        "frozen.json": "a1eab55b0a3f51b858cc861c4d6f865bce317a949eb26f72224d7532bc8a062e",
+        "predictions.tsv": "7ea24e6f28993da429e52ecab3556e12c721c63b14e933fcb2e9d08ace615779"
+      },
+      "raw": {
+        "changed_axis_cells_gt_1e_8": 21120,
+        "maximum_delta": 1912202.9305330915,
+        "changed_native_leaders": 4192
+      },
+      "display_leader_changes_in_6420": 4192,
+      "protected": {
+        "confirm": {
+          "charts": 545,
+          "families": 311,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            67,
+            272
+          ],
+          "mention": [
+            11,
+            80
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 165.8041056860168,
+            "median": 63.7220982238174,
+            "p90": 263.3830486930042,
+            "worst": 2808.70640140581,
+            "over100": 34
+          }
+        },
+        "expanded_confirm": {
+          "charts": 537,
+          "families": 308,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            67,
+            268
+          ],
+          "mention": [
+            11,
+            79
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 165.8041056860168,
+            "median": 63.7220982238174,
+            "p90": 263.3830486930042,
+            "worst": 2808.70640140581,
+            "over100": 34
+          }
+        },
+        "isolated_confirm": {
+          "charts": 450,
+          "families": 267,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            62,
+            233
+          ],
+          "mention": [
+            5,
+            33
+          ],
+          "reference_peak": {
+            "charts": 80,
+            "mae": 156.49929860024025,
+            "median": 61.732017239136326,
+            "p90": 232.90532400994022,
+            "worst": 2808.70640140581,
+            "over100": 28
+          }
+        },
+        "external_confirm": {
+          "charts": 301,
+          "families": 300,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            0,
+            3
+          ],
+          "mention": [
+            18,
+            205
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "example_eval": {
+          "charts": 7,
+          "families": 7,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            0,
+            0
+          ],
+          "mention": [
+            1,
+            2
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "historical": {
+          "user_top1": [
+            44,
+            97
+          ],
+          "user_named_tech": [
+            0,
+            1
+          ],
+          "user_legacy_range": [
+            31,
+            97
+          ],
+          "user_named_high": [
+            57,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            41,
+            59
+          ],
+          "specialist_top1": [
+            84,
+            363
+          ],
+          "jack_or_chord": [
+            360,
+            397
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              53,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              27,
+              65
+            ],
+            "JACK": [
+              0,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              4,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 428,
+            "mae": 207.34848126718114,
+            "median": 90.91213479270178,
+            "p90": 307.00158445293437,
+            "worst": 5207.862039479172,
+            "over100": 204
+          },
+          "family_delta_and_ci": {
+            "charts": 428,
+            "families": 294,
+            "S_chart_mean": 55.238457690773615,
+            "candidate_chart_mean": 207.34848126718114,
+            "family_delta": 172.96833408470937,
+            "family_delta_bootstrap_95": [
+              119.61926196804234,
+              234.46227765824727
+            ]
+          }
+        },
+        "historical_outside_blind": {
+          "user_top1": [
+            41,
+            90
+          ],
+          "user_named_tech": [
+            0,
+            1
+          ],
+          "user_legacy_range": [
+            30,
+            90
+          ],
+          "user_named_high": [
+            53,
+            90
+          ],
+          "primary_above_secondary_pairs": [
+            37,
+            54
+          ],
+          "specialist_top1": [
+            84,
+            363
+          ],
+          "jack_or_chord": [
+            357,
+            394
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              53,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              27,
+              65
+            ],
+            "JACK": [
+              0,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              4,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 404,
+            "mae": 214.42203471522086,
+            "median": 92.39573542990564,
+            "p90": 356.2803706963663,
+            "worst": 5207.862039479172,
+            "over100": 194
+          },
+          "family_delta_and_ci": {
+            "charts": 404,
+            "families": 285,
+            "S_chart_mean": 53.565994932603246,
+            "candidate_chart_mean": 214.42203471522086,
+            "family_delta": 178.05998217536376,
+            "family_delta_bootstrap_95": [
+              123.19072488379403,
+              241.68165576161013
+            ]
+          }
+        },
+        "historical_expanded": {
+          "user_top1": [
+            44,
+            97
+          ],
+          "user_named_tech": [
+            0,
+            1
+          ],
+          "user_legacy_range": [
+            31,
+            97
+          ],
+          "user_named_high": [
+            57,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            41,
+            59
+          ],
+          "specialist_top1": [
+            83,
+            360
+          ],
+          "jack_or_chord": [
+            357,
+            393
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              53,
+              245
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              27,
+              65
+            ],
+            "JACK": [
+              0,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              3,
+              3
+            ]
+          },
+          "peak": {
+            "charts": 425,
+            "mae": 207.18032001325773,
+            "median": 90.82810145351374,
+            "p90": 297.456650458789,
+            "worst": 5207.862039479172,
+            "over100": 202
+          },
+          "family_delta_and_ci": {
+            "charts": 425,
+            "families": 289,
+            "S_chart_mean": 54.87259589036602,
+            "candidate_chart_mean": 207.18032001325773,
+            "family_delta": 174.37036729266114,
+            "family_delta_bootstrap_95": [
+              120.72810905685256,
+              235.04839987080527
+            ]
+          }
+        },
+        "blind30": {
+          "initial": {
+            "primary_or_joint": [
+              7,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              0,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                11,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "TECH": [
+                5,
+                6
+              ],
+              "JACK": [
+                0,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                2,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "primary_or_joint": [
+              7,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              0,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                10,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                0,
+                7
+              ],
+              "TECH": [
+                5,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                2,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "with_permission": [
+            7,
+            27
+          ]
+        }
+      }
+    },
+    "local": {
+      "held_sha256": "3c19523ee4d8fcc47d03a0893329441e41e6cdcebbc1dd4d98d516149ac8a08a",
+      "frozen_inputs": {
+        "frozen.json": "e866caa97e7bafba46af5946d3c462189eb58270ecb49999b097cf5efa2d8c81",
+        "predictions.tsv": "3980d73720a5093af2f40d211e09e06b4b710309f728b248006a153e50ed2772"
+      },
+      "raw": {
+        "changed_axis_cells_gt_1e_8": 4023,
+        "maximum_delta": 164.13743670169913,
+        "changed_native_leaders": 60
+      },
+      "display_leader_changes_in_6420": 61,
+      "protected": {
+        "confirm": {
+          "charts": 545,
+          "families": 311,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            211,
+            272
+          ],
+          "mention": [
+            54,
+            80
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 29.82123813098345,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          }
+        },
+        "expanded_confirm": {
+          "charts": 537,
+          "families": 308,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            208,
+            268
+          ],
+          "mention": [
+            54,
+            79
+          ],
+          "reference_peak": {
+            "charts": 93,
+            "mae": 29.82123813098345,
+            "median": 25.530885667054264,
+            "p90": 58.692632184991496,
+            "worst": 146.025939343748,
+            "over100": 1
+          }
+        },
+        "isolated_confirm": {
+          "charts": 450,
+          "families": 267,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            183,
+            233
+          ],
+          "mention": [
+            26,
+            33
+          ],
+          "reference_peak": {
+            "charts": 80,
+            "mae": 28.464462332215476,
+            "median": 25.03778035855504,
+            "p90": 56.703197463929925,
+            "worst": 97.45786503203828,
+            "over100": 0
+          }
+        },
+        "external_confirm": {
+          "charts": 301,
+          "families": 300,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            2,
+            3
+          ],
+          "mention": [
+            81,
+            205
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "example_eval": {
+          "charts": 7,
+          "families": 7,
+          "primary": [
+            0,
+            0
+          ],
+          "positive": [
+            0,
+            0
+          ],
+          "mention": [
+            0,
+            2
+          ],
+          "reference_peak": {
+            "charts": 0
+          }
+        },
+        "historical": {
+          "user_top1": [
+            96,
+            97
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            63,
+            97
+          ],
+          "user_named_high": [
+            94,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            56,
+            59
+          ],
+          "specialist_top1": [
+            292,
+            363
+          ],
+          "jack_or_chord": [
+            381,
+            397
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              216,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              24,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              3,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 428,
+            "mae": 54.846205320172565,
+            "median": 41.549404247333754,
+            "p90": 117.13821489223865,
+            "worst": 409.3800000000001,
+            "over100": 58
+          },
+          "family_delta_and_ci": {
+            "charts": 428,
+            "families": 294,
+            "S_chart_mean": 55.238457690773615,
+            "candidate_chart_mean": 54.846205320172565,
+            "family_delta": -0.35639233996797376,
+            "family_delta_bootstrap_95": [
+              -0.7537290475601435,
+              -0.07452099643055898
+            ]
+          }
+        },
+        "historical_outside_blind": {
+          "user_top1": [
+            89,
+            90
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            58,
+            90
+          ],
+          "user_named_high": [
+            87,
+            90
+          ],
+          "primary_above_secondary_pairs": [
+            51,
+            54
+          ],
+          "specialist_top1": [
+            292,
+            363
+          ],
+          "jack_or_chord": [
+            378,
+            394
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              216,
+              247
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              24,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              3,
+              4
+            ]
+          },
+          "peak": {
+            "charts": 404,
+            "mae": 53.252321629095206,
+            "median": 40.064867634911764,
+            "p90": 112.30474297958656,
+            "worst": 409.3800000000001,
+            "over100": 49
+          },
+          "family_delta_and_ci": {
+            "charts": 404,
+            "families": 285,
+            "S_chart_mean": 53.565994932603246,
+            "candidate_chart_mean": 53.252321629095206,
+            "family_delta": -0.35378016824766406,
+            "family_delta_bootstrap_95": [
+              -0.7367253949748606,
+              -0.07188462244747179
+            ]
+          }
+        },
+        "historical_expanded": {
+          "user_top1": [
+            96,
+            97
+          ],
+          "user_named_tech": [
+            1,
+            1
+          ],
+          "user_legacy_range": [
+            63,
+            97
+          ],
+          "user_named_high": [
+            94,
+            97
+          ],
+          "primary_above_secondary_pairs": [
+            56,
+            59
+          ],
+          "specialist_top1": [
+            290,
+            360
+          ],
+          "jack_or_chord": [
+            377,
+            393
+          ],
+          "specialist_by_axis": {
+            "NOTES": [
+              215,
+              245
+            ],
+            "TECH": [
+              0,
+              0
+            ],
+            "DELAY": [
+              49,
+              65
+            ],
+            "JACK": [
+              24,
+              47
+            ],
+            "CHORD": [
+              0,
+              0
+            ],
+            "SCRATCH": [
+              2,
+              3
+            ]
+          },
+          "peak": {
+            "charts": 425,
+            "mae": 54.477574679501906,
+            "median": 41.486566290337265,
+            "p90": 115.90211292565508,
+            "worst": 409.3800000000001,
+            "over100": 56
+          },
+          "family_delta_and_ci": {
+            "charts": 425,
+            "families": 289,
+            "S_chart_mean": 54.87259589036602,
+            "candidate_chart_mean": 54.477574679501906,
+            "family_delta": -0.3548916307401996,
+            "family_delta_bootstrap_95": [
+              -0.734283558186905,
+              -0.04181355880215615
+            ]
+          }
+        },
+        "blind30": {
+          "initial": {
+            "primary_or_joint": [
+              20,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              1,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                12,
+                12
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "JACK": [
+                6,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "revised_explicit": {
+            "primary_or_joint": [
+              21,
+              27
+            ],
+            "single_TECH": [
+              0,
+              2
+            ],
+            "joint_both_top2": [
+              1,
+              1
+            ],
+            "explicit_primary_top3": {
+              "NOTES": [
+                11,
+                11
+              ],
+              "DELAY": [
+                6,
+                6
+              ],
+              "JACK": [
+                7,
+                7
+              ],
+              "TECH": [
+                3,
+                6
+              ],
+              "SCRATCH": [
+                3,
+                4
+              ],
+              "CHORD": [
+                1,
+                2
+              ],
+              "SOF-LAN": [
+                0,
+                1
+              ]
+            }
+          },
+          "with_permission": [
+            22,
+            27
+          ]
+        }
+      }
+    }
+  },
+  "physical": {
+    "v1": {
+      "version": "v1",
+      "coefficients": {
+        "TECH": 0.0,
+        "CHORD": 0.0,
+        "JACK": 0.0
+      },
+      "speed": {
+        "native": {
+          "charts": 6420,
+          "pairs": 77040,
+          "decrease": 0,
+          "equal": 0,
+          "minimum": 0.8413273527172613,
+          "max_JACK_change_vs_raw_S": 0.0
+        },
+        "external": {
+          "charts": 768,
+          "pairs": 9216,
+          "decrease": 0,
+          "equal": 0,
+          "minimum": 0.08226248070604836,
+          "max_JACK_change_vs_raw_S": 0.0
+        },
+        "synthetic": {
+          "charts": 74,
+          "pairs": 888,
+          "decrease": 0,
+          "equal": 120,
+          "minimum": 0.0,
+          "max_JACK_change_vs_raw_S": 0.0
+        },
+        "legacy": {
+          "pairs": 468,
+          "decrease": 0,
+          "equal": 36,
+          "minimum": 0.0
+        }
+      },
+      "clocks": {
+        "all_charts": 7353,
+        "real": 6420,
+        "external": 768,
+        "synthetic": 74,
+        "legacy": 91,
+        "changes": 0,
+        "max_relative": 5.040753541260337e-13,
+        "executable_sha256": "346388a10a40135453d0da03a88c61e199e917aabfe0f42c0bd8f57458f551ae",
+        "costs_sha256": "4516a62141be2bdfeecd3a6c53dfc4956191896a09af6f69f8ae8243c4e42c2f",
+        "synthetic_detail_sha256": "809e6977620a25ec72a1c68c67bfd9a85e3969c6f60f5bde30724984cb833d34"
+      },
+      "native_cpp_frozen_max": 0.0,
+      "feature_replay_max": 0.0,
+      "s_clock_sha256": "a45f347009b163665b9ee11f8791f7947dfe7928ab0c9615f0d28e6b70eb93cb",
+      "pure_speed_examples": 3,
+      "physical_conditions": 79,
+      "unique_synthetic": 74,
+      "frozen_sha256": "5052672e3062c4ac68be852ee6900c46964ce2512482ca71165a66f2b17a2e07",
+      "candidate_values": 21564
+    },
+    "v2": {
+      "version": "v2",
+      "coefficients": {
+        "TECH": 0.0,
+        "CHORD": 0.0,
+        "JACK": 0.0
+      },
+      "speed": {
+        "native": {
+          "charts": 6420,
+          "pairs": 77040,
+          "decrease": 0,
+          "equal": 0,
+          "minimum": 0.8413273527172613,
+          "max_JACK_change_vs_raw_S": 0.0
+        },
+        "external": {
+          "charts": 768,
+          "pairs": 9216,
+          "decrease": 0,
+          "equal": 0,
+          "minimum": 0.08226248070604836,
+          "max_JACK_change_vs_raw_S": 0.0
+        },
+        "synthetic": {
+          "charts": 74,
+          "pairs": 888,
+          "decrease": 0,
+          "equal": 120,
+          "minimum": 0.0,
+          "max_JACK_change_vs_raw_S": 0.0
+        },
+        "legacy": {
+          "pairs": 468,
+          "decrease": 0,
+          "equal": 36,
+          "minimum": 0.0
+        }
+      },
+      "clocks": {
+        "all_charts": 7353,
+        "real": 6420,
+        "external": 768,
+        "synthetic": 74,
+        "legacy": 91,
+        "changes": 0,
+        "max_relative": 5.040753541260337e-13,
+        "executable_sha256": "4af130038930ef69020e717f3ebbe0433125b807d751ac52db57c40a104ababc",
+        "costs_sha256": "c8e5651995b32a89072ec4e38829a4062c292fab6f2fec2301b3d967a3ac9322",
+        "synthetic_detail_sha256": "09fa8555c651416610a274897defb7ed9230b6e7e257113256351e21fa84b55f"
+      },
+      "native_cpp_frozen_max": 0.0,
+      "feature_replay_max": 0.0,
+      "s_clock_sha256": "a45f347009b163665b9ee11f8791f7947dfe7928ab0c9615f0d28e6b70eb93cb",
+      "pure_speed_examples": 3,
+      "physical_conditions": 79,
+      "unique_synthetic": 74,
+      "frozen_sha256": "bec51983c603f61710407b6ccdef356a24c0261d52fa0528cc4bc4f45b9d7dbd",
+      "candidate_values": 21564
+    }
+  },
+  "gauge": {
+    "native_charts": 74,
+    "gauge_conditions": 30,
+    "equal_poor_adjacent_pairs": 24,
+    "equal_hard": 24,
+    "available_easy_adjacent_pairs": 21,
+    "nonincreasing_easy": 21
+  },
+  "archived_controls": {
+    "total_adjacent": 1401,
+    "layouts_and_actions": 582,
+    "verifier": "v53/fingering/archive_check.py"
+  },
+  "local_speed": {
+    "home": {
+      "charts": 7188,
+      "pairs": 14376,
+      "raw_speed_reversals": 0,
+      "smallest_delta": 0.0822649849490229,
+      "prediction_sha256": "3980d73720a5093af2f40d211e09e06b4b710309f728b248006a153e50ed2772"
+    },
+    "check": {
+      "charts": 12,
+      "pairs": 144,
+      "raw_speed_reversals": 0,
+      "smallest_delta": 2.201755011437683
+    },
+    "controls": {
+      "charts": 86,
+      "pairs": 1032,
+      "raw_speed_reversals": 0,
+      "smallest_delta": 0.0
+    },
+    "other128": {
+      "charts": 128,
+      "additional_layouts": 5,
+      "pairs": 1280,
+      "reversals": 0,
+      "minimum": 0.6675827175011744
+    },
+    "legacy": {
+      "legacy_pairs": 468,
+      "legacy_reversals": 0,
+      "legacy_minimum": 0.0,
+      "isolated_max_difference": 0.0
+    }
+  },
+  "source_speed": {
+    "real": {
+      "charts": 7188,
+      "pairs": 86256,
+      "ties": 0,
+      "declines": 0,
+      "max_layout_jack_delta": 2.842170943040401e-14
+    },
+    "synthetic": {
+      "charts": 74,
+      "pairs": 888,
+      "ties": 708,
+      "declines": 0,
+      "max_layout_jack_delta": 0.0
+    }
+  },
+  "source_legacy_speed": {
+    "pairs": 468,
+    "decreases": 0,
+    "ties": 324,
+    "minimum": 0.0,
+    "direct_replay_max": 0.0,
+    "synthetic_conditions": 79,
+    "synthetic_sha256": "b4ddfe73cf9eccf8335d7d25ca2564afe9242e8469c541522dd145ec6625df6e"
+  },
+  "source_chord_extreme": {
+    "source_score": 1912937.3172603254,
+    "eligible_min_gap_s": 8.403909006915455e-06,
+    "left_keys": 8,
+    "right_keys": 85,
+    "head_rows": 824
+  },
+  "synthetic_controls_sha256": "2cde68e7bd7ee49a0b547dfd92c6e3ca21dd770fbcdc06f25b1d51c3494b4cab"
+}

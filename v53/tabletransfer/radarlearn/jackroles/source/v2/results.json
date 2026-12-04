@@ -1,0 +1,147 @@
+{
+  "protocol": "fixed price, source-v1 CHORD gap diagnostic",
+  "fits": 0,
+  "strict_train": 2067,
+  "families": 1255,
+  "source_sha256": "16775404bb7f4537d85308bfc80e337a154bb1531283e3fca24e2af12558ef57",
+  "train_sha256": "208f753d8e30ed289b5045b15ae745de30b16e81df83bc0fba3ac59517dac703",
+  "train_chord": {
+    "S": {
+      "median": 353.57088495281516,
+      "p95": 788.3207585839218,
+      "max": 1132.261651897773
+    },
+    "source_v1": {
+      "median": 646.716011948061,
+      "p95": 1806.6021747496343,
+      "max": 187956.34696571864
+    },
+    "source_v2": {
+      "median": 263.22850200620184,
+      "p95": 531.0119771977047,
+      "max": 1505.8573145041807
+    }
+  },
+  "diagnostic_previously_seen": {
+    "in_train": false,
+    "s": 734.3867272337696,
+    "v1": 1912937.3172603254,
+    "v2": 381.9126360873419
+  },
+  "synthetic": {
+    "unrelated_before_1_ticks": {
+      "chord_v1": 13996.558312569601,
+      "chord_v2": 166.63079773335778,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "unrelated_before_2_ticks": {
+      "chord_v1": 6931.79559772441,
+      "chord_v2": 166.63079773335778,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "unrelated_before_4_ticks": {
+      "chord_v1": 3434.3141191042405,
+      "chord_v2": 166.63079773335778,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "unrelated_before_20_ticks": {
+      "chord_v1": 674.9090888389836,
+      "chord_v2": 166.63079773335778,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_2_12hz_rest_0.5": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_2_12hz_rest_1.0": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_2_24hz_rest_0.5": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_2_24hz_rest_1.0": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_3_12hz_rest_0.5": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_3_12hz_rest_1.0": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_3_24hz_rest_0.5": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "isolated_3_24hz_rest_1.0": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    },
+    "solo_long-12": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 341.9355978084171,
+      "unchanged_tech_cost": 0.0
+    },
+    "handoff2-12": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 67.32205599330084
+    },
+    "handoff3-12": {
+      "chord_v1": 0.0,
+      "chord_v2": 0.0,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 60.70305097689249
+    },
+    "fixed_chord-12": {
+      "chord_v1": 565.534366326284,
+      "chord_v2": 565.534366326284,
+      "unchanged_jack": 341.9355978084171,
+      "unchanged_tech_cost": 0.0
+    },
+    "blocks4-12": {
+      "chord_v1": 523.5746309488909,
+      "chord_v2": 513.4971560109168,
+      "unchanged_jack": 242.8739675226606,
+      "unchanged_tech_cost": 0.0
+    },
+    "rotate_common-12": {
+      "chord_v1": 378.12639786064517,
+      "chord_v2": 166.89759307631473,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 82.71520112625187
+    },
+    "disjoint-12": {
+      "chord_v1": 388.51144878483535,
+      "chord_v2": 128.33401375759198,
+      "unchanged_jack": 0.0,
+      "unchanged_tech_cost": 0.0
+    }
+  }
+}

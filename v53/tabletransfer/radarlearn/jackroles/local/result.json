@@ -1,0 +1,222 @@
+{
+  "frozen_sha256": "e866caa97e7bafba46af5946d3c462189eb58270ecb49999b097cf5efa2d8c81",
+  "candidate_count": 1,
+  "train_fits": 0,
+  "sources": 7188,
+  "jack_change": {
+    "lower_over_1e-8": 4023,
+    "higher_over_1e-8": 0,
+    "mean": -3.8670666040370967,
+    "median": -0.41935750725347276,
+    "minimum": -164.13743670169913,
+    "maximum": 0.0
+  },
+  "home": {
+    "charts": 7188,
+    "pairs": 14376,
+    "raw_speed_reversals": 0,
+    "smallest_delta": 0.0822649849490229,
+    "prediction_sha256": "3980d73720a5093af2f40d211e09e06b4b710309f728b248006a153e50ed2772"
+  },
+  "other128": {
+    "charts": 128,
+    "additional_layouts": 5,
+    "pairs": 1280,
+    "reversals": 0,
+    "minimum": 0.6675827175011744
+  },
+  "direct_native_comparison": {
+    "charts": 12,
+    "pairs": 144,
+    "raw_speed_reversals": 0,
+    "smallest_delta": 2.201755011437683
+  },
+  "synthetic_three_speeds": {
+    "charts": 86,
+    "pairs": 1032,
+    "raw_speed_reversals": 0,
+    "smallest_delta": 0.0
+  },
+  "synthetic": {
+    "legacy_pairs": 468,
+    "legacy_reversals": 0,
+    "legacy_minimum": 0.0,
+    "isolated_short": [
+      {
+        "taps": 2,
+        "hz": 12,
+        "rest_s": 0.5,
+        "s_jack": 66.23444730948053,
+        "local_jack": 66.23444730948053
+      },
+      {
+        "taps": 2,
+        "hz": 12,
+        "rest_s": 1.0,
+        "s_jack": 39.7781931588052,
+        "local_jack": 39.7781931588052
+      },
+      {
+        "taps": 2,
+        "hz": 24,
+        "rest_s": 0.5,
+        "s_jack": 97.10365254648609,
+        "local_jack": 97.10365254648609
+      },
+      {
+        "taps": 2,
+        "hz": 24,
+        "rest_s": 1.0,
+        "s_jack": 60.62575912189301,
+        "local_jack": 60.62575912189301
+      },
+      {
+        "taps": 3,
+        "hz": 12,
+        "rest_s": 0.5,
+        "s_jack": 106.90266602451865,
+        "local_jack": 106.90266602451865
+      },
+      {
+        "taps": 3,
+        "hz": 12,
+        "rest_s": 1.0,
+        "s_jack": 73.96506635816554,
+        "local_jack": 73.96506635816554
+      },
+      {
+        "taps": 3,
+        "hz": 24,
+        "rest_s": 0.5,
+        "s_jack": 147.23290814698836,
+        "local_jack": 147.23290814698836
+      },
+      {
+        "taps": 3,
+        "hz": 24,
+        "rest_s": 1.0,
+        "s_jack": 103.92570968422129,
+        "local_jack": 103.92570968422129
+      }
+    ],
+    "isolated_max_difference": 0.0,
+    "shared_controls": [
+      {
+        "case": "solo_long-6",
+        "s_jack_shown": 103.06,
+        "local_jack": 103.06409414813017
+      },
+      {
+        "case": "handoff2-6",
+        "s_jack_shown": 69.9,
+        "local_jack": 66.63533443656297
+      },
+      {
+        "case": "handoff3-6",
+        "s_jack_shown": 84.76,
+        "local_jack": 84.75750738234665
+      },
+      {
+        "case": "fixed_chord-6",
+        "s_jack_shown": 0.0,
+        "local_jack": 0.0
+      },
+      {
+        "case": "rotate_common-6",
+        "s_jack_shown": 64.19,
+        "local_jack": 46.753833866344536
+      },
+      {
+        "case": "disjoint-6",
+        "s_jack_shown": 0.0,
+        "local_jack": 0.0
+      },
+      {
+        "case": "anchored_chord-6",
+        "s_jack_shown": 74.27,
+        "local_jack": 74.26643866735742
+      },
+      {
+        "case": "solo_long-12",
+        "s_jack_shown": 341.94,
+        "local_jack": 341.9355978084171
+      },
+      {
+        "case": "handoff2-12",
+        "s_jack_shown": 186.85,
+        "local_jack": 168.12806590214933
+      },
+      {
+        "case": "handoff3-12",
+        "s_jack_shown": 213.35,
+        "local_jack": 187.62311035937503
+      },
+      {
+        "case": "fixed_chord-12",
+        "s_jack_shown": 0.0,
+        "local_jack": 0.0
+      },
+      {
+        "case": "rotate_common-12",
+        "s_jack_shown": 186.68,
+        "local_jack": 113.784882490296
+      },
+      {
+        "case": "disjoint-12",
+        "s_jack_shown": 0.0,
+        "local_jack": 0.0
+      },
+      {
+        "case": "anchored_chord-12",
+        "s_jack_shown": 237.42,
+        "local_jack": 237.41614518527322
+      },
+      {
+        "case": "solo_long-24",
+        "s_jack_shown": 932.81,
+        "local_jack": 932.8054616548548
+      },
+      {
+        "case": "handoff2-24",
+        "s_jack_shown": 459.26,
+        "local_jack": 410.18778750368017
+      },
+      {
+        "case": "handoff3-24",
+        "s_jack_shown": 485.96,
+        "local_jack": 482.0992781302128
+      },
+      {
+        "case": "fixed_chord-24",
+        "s_jack_shown": 0.0,
+        "local_jack": 0.0
+      },
+      {
+        "case": "rotate_common-24",
+        "s_jack_shown": 421.85,
+        "local_jack": 200.2414465182278
+      },
+      {
+        "case": "disjoint-24",
+        "s_jack_shown": 0.0,
+        "local_jack": 0.0
+      },
+      {
+        "case": "anchored_chord-24",
+        "s_jack_shown": 590.38,
+        "local_jack": 590.3785830368581
+      }
+    ]
+  },
+  "clocks": {
+    "charts": 7188,
+    "two_adjacent_rates": 14376,
+    "both_adjacent_shape_exact": 3561,
+    "shape_exact_pairs": 8756,
+    "shape_differs_pairs": 5620,
+    "all_six_layouts_shape_exact_pairs": 52536,
+    "common_knot_ticks_identical_pairs": 13662,
+    "common_knot_ticks_differ_pairs": 714,
+    "affected_charts": 523
+  }
+}

@@ -23,7 +23,8 @@
       "short_handoff": 6.223614832885863,
       "chord_core": 13.033474986326166,
       "long_anchor": 6.089809322588792
-    }
+    },
+    "projected_handoffs_with_accompaniment": []
   },
   {
     "number": 22,
@@ -49,7 +50,8 @@
       "short_handoff": 8.720101401842603,
       "chord_core": 0.0,
       "long_anchor": 0.0
-    }
+    },
+    "projected_handoffs_with_accompaniment": []
   },
   {
     "number": 22,
@@ -75,7 +77,8 @@
       "short_handoff": 0.0,
       "chord_core": 16.408552837557284,
       "long_anchor": 9.928519625852761
-    }
+    },
+    "projected_handoffs_with_accompaniment": []
   },
   {
     "number": 23,
@@ -101,7 +104,21 @@
       "short_handoff": 0.0,
       "chord_core": 4.713024519586787,
       "long_anchor": 0.0
-    }
+    },
+    "projected_handoffs_with_accompaniment": [
+      {
+        "blocks": [
+          "33",
+          "77",
+          "33"
+        ],
+        "other_rows": 2,
+        "timeline_s": [
+          18.4,
+          19.4
+        ]
+      }
+    ]
   },
   {
     "number": 23,
@@ -127,7 +144,8 @@
       "short_handoff": 3.2669639919662212,
       "chord_core": 10.822841841606877,
       "long_anchor": 4.660827776524033
-    }
+    },
+    "projected_handoffs_with_accompaniment": []
   },
   {
     "number": 23,
@@ -153,7 +171,8 @@
       "short_handoff": 0.0,
       "chord_core": 10.016456457228857,
       "long_anchor": 4.335347193582411
-    }
+    },
+    "projected_handoffs_with_accompaniment": []
   },
   {
     "number": 25,
@@ -178,6 +197,7 @@
       "short_handoff": 0.0,
       "chord_core": 0.0,
       "long_anchor": 9.11802822781911
-    }
+    },
+    "projected_handoffs_with_accompaniment": []
   }
 ]
