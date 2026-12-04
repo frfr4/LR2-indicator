@@ -5,13 +5,14 @@ from install_t import HERE
 from pathlib import Path
 import subprocess,sys,sqlite3,tempfile,hashlib,zipfile
 
-def main(exe,old):
-    tab=table(HERE/'results/charts-v53t.tsv.gz')
+def main(exe,old,*,here=HERE,cache=cache_table,tag='T'):
+    filename=f'charts-v53{tag.lower()}.tsv'
+    tab=table(here/'results'/(filename+'.gz'))
     with tempfile.TemporaryDirectory() as folder:
         work=Path(folder)
         # These reduced regression fixtures retain the original chart IDs in
         # their filenames. Authenticate the actual test archive as in Windows.
-        archive=HERE.parents[1]/'v44/data.zip'
+        archive=here.parents[1]/'v44/data.zip'
         assert hashlib.sha256(archive.read_bytes()).hexdigest()=='3907a26d935080a0b9a9f24d1f1553913bc448f23dc154a88e34fb20cc7bf454'
         with zipfile.ZipFile(archive) as z:
             for name in z.namelist():
@@ -24,7 +25,7 @@ def main(exe,old):
             temp=work/name;temp.mkdir()
             output=temp/'test.tsv'
             if name in ('timed','summary'):
-                with (temp/'charts-v53t.tsv').open('w') as dst:
+                with (temp/filename).open('w') as dst:
                     for chart in charts:
                         r=tab[chart.stem]
                         assert r[-1]=='timed'
@@ -33,7 +34,7 @@ def main(exe,old):
             subprocess.run([program,temp,output,*charts],check=True)
             if name!='S':
                 with sqlite3.connect(temp/'local.db') as db:
-                    count=db.execute(f'SELECT COUNT(*) FROM {cache_table()} WHERE mode=7').fetchone()[0]
+                    count=db.execute(f'SELECT COUNT(*) FROM {cache()} WHERE mode=7').fetchone()[0]
                     assert count==(0 if name=='timed' else 6)
                 db.close()
             return [line.split() for line in output.read_text().splitlines()]
@@ -43,5 +44,5 @@ def main(exe,old):
             for r,b in zip(rows,prior,strict=True):
                 t=tab[r[0]]
                 assert r[0]==b[0] and r[1:9]==t[1:9] and r[9:11]==[t[13],t[12]] and r[11:]==b[11:],(mode,r,b,t)
-            print(mode,len(rows),'restarts, all axes, both T estimates and density')
+            print(mode,len(rows),f'restarts, all axes, both {tag} estimates and density')
 if __name__=='__main__':main(*[Path(v).resolve() for v in sys.argv[1:]])

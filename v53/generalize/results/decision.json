@@ -1,0 +1,42 @@
+{
+  "baseline": "S",
+  "candidate": "U15_00",
+  "comparison": {
+    "EASY_mae": [
+      0.96209,
+      0.98155
+    ],
+    "HARD-EASY_mae": [
+      0.74294,
+      0.74357
+    ],
+    "HARD_mae": [
+      0.83478,
+      0.85576
+    ],
+    "easy_brier": [
+      0.0863208,
+      0.086706
+    ],
+    "easy_unrated_brier": [
+      0.1017568,
+      0.1016855
+    ],
+    "hard_brier": [
+      0.0779297,
+      0.0780728
+    ],
+    "hard_unrated_brier": [
+      0.1069191,
+      0.1065132
+    ]
+  },
+  "keep": "S",
+  "larger_errors": [
+    "EASY_mae",
+    "HARD_mae",
+    "HARD-EASY_mae",
+    "easy_brier",
+    "hard_brier"
+  ]
+}

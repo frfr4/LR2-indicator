@@ -4,8 +4,7 @@ from players_fit import borrowed,joined,expit
 from training import latent
 from evaluate_t import tables
 
-def main():
-    d=load();s,t=tables(d)
+def evaluate(d,s,t,tag='T',write=save):
     u,i,v=joined(d);records=[];labels=[]
     for j,lamp in enumerate(['easy','hard']):
         with np.load('s_skill_'+lamp+'.npz') as f:x,n=f['x'],f['count']
@@ -29,13 +28,16 @@ def main():
                     *np.round([err.mean(),np.median(err),np.quantile(err,.9)],5)]
         records.append([lamp,who.sum(),len(np.unique(ii)),len(ii),len(np.unique(uu)),round(scale,5),use.sum(),
                         len(np.unique(d['family'][use])),*scores(s),*scores(t)])
-    save('unrated.tsv',['lamp','outside_unrated','observed_charts','records','players','common_slope','proxy_n','proxy_families',
-        *[m+'_'+k for m in ['S','T'] for k in ['brier','chart_brier','proxy_mae','proxy_median','proxy_p90']]],records)
+    write('unrated.tsv',['lamp','outside_unrated','observed_charts','records','players','common_slope','proxy_n','proxy_families',
+        *[m+'_'+k for m in ['S',tag] for k in ['brier','chart_brier','proxy_mae','proxy_median','proxy_p90']]],records)
     y=np.stack(labels,axis=1);use=np.isfinite(y).all(1)
     def gap(a):return np.diff(a[use],axis=1)[:,0]
     vals=[]
-    for m,a in [('S',s),('T',t)]:
+    for m,a in [('S',s),(tag,t)]:
         err=abs(gap(a)-gap(y))
         vals.append([m,use.sum(),*np.round([gap(y).mean(),gap(a).mean(),err.mean(),np.median(err)],5)])
-    save('unrated_gap.tsv',['model','n','proxy_mean','prediction_mean','mae','median'],vals)
+    write('unrated_gap.tsv',['model','n','proxy_mean','prediction_mean','mae','median'],vals)
+def main():
+    d=load()
+    evaluate(d,*tables(d))
 if __name__=='__main__':main()

@@ -1,0 +1,11 @@
+{
+  "cache": "radar_v53u_ce22ff1f4939bbee_chart",
+  "catalog_sha256": "dfe18b61278dc818404ce5031d79f7e9ecb41ff8c00eb830601922a27afb14c6",
+  "charts": 6238,
+  "clocks": 2835,
+  "display_differences": 0,
+  "native_vs_original_max": 5.535553064817123e-07,
+  "native_vs_packed_max": 4.087397087459976e-12,
+  "speed_pairs": 5670,
+  "speed_reversals": 0
+}

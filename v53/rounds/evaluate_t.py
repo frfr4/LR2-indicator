@@ -3,14 +3,14 @@ from common import *
 from players_fit import joined,expit
 from report_s import read,groups
 from training import latent,stars
-def tables(d):
+def tables(d, candidate=OUT/'charts-v53t.tsv.gz'):
     ans=[]
-    for path in [S/'results/charts-v53s.tsv.gz',OUT/'charts-v53t.tsv.gz']:
+    for path in [S/'results/charts-v53s.tsv.gz',candidate]:
         a=read_table(path)[d['T']]
         assert np.array_equal(a[:,0],d['md'])
         ans.append(a[:,13:11:-1].astype(float))
     return ans
-def report(d,prev,new,spread):
+def report(d,prev,new,spread,tag='T',write=save):
     meta={row['md5']:row for row in read(HERE.parent/'cadence/results/all.tsv.gz')}
     Y=d['Y'];dev=d['dev'];rows=[];unc=[];bad=[]
     rng=np.random.default_rng(53020)
@@ -41,20 +41,20 @@ def report(d,prev,new,spread):
         for key,values in [('largest',err[1]),('regressions',err[1]-err[0])]:
             for i in sorted(np.flatnonzero(outside),key=lambda i:-values[i])[:20]:
                 bad.append([lamp,key,d['md'][i],d['titles'][i],target[i],col(prev)[i],col(new)[i],err[0][i],err[1][i]])
-    save('lamp_errors.tsv',['lamp','outside_group','n',*[m+'_'+x for m in ['S','T'] for x in
+    write('lamp_errors.tsv',['lamp','outside_group','n',*[m+'_'+x for m in ['S',tag] for x in
             ['mae','median','p90','rmse','max','strict']],'better','worse'],rows)
-    save('uncertainty.tsv',['lamp','n','families','delta_MAE','family_p025','family_p975','reference_mean','S_mean','T_mean'],unc)
-    save('worst.tsv',['lamp','rank_by','md5','title','reference','S','T','S_abs','T_abs'],bad)
+    write('uncertainty.tsv',['lamp','n','families','delta_MAE','family_p025','family_p975','reference_mean','S_mean',tag+'_mean'],unc)
+    write('worst.tsv',['lamp','rank_by','md5','title','reference','S',tag,'S_abs',tag+'_abs'],bad)
     def format_row(i):
         return [d['md'][i],d['titles'][i],int(dev[i]),round(100*spread[i],4),*prev[i],*new[i],
                *[v if np.isfinite(v) else 'NA' for v in Y[i]]]
-    head=['md5','title','development','layout_span_pct','S_easy','S_hard','T_easy','T_hard','reference_easy','reference_hard']
-    save('lamps.tsv.gz',head,[format_row(i) for i in range(len(dev))])
-    save('inversions.tsv',head,[format_row(i) for i in np.flatnonzero(new[:,0]>new[:,1])])
+    head=['md5','title','development','layout_span_pct','S_easy','S_hard',tag+'_easy',tag+'_hard','reference_easy','reference_hard']
+    write('lamps.tsv.gz',head,[format_row(i) for i in range(len(dev))])
+    write('inversions.tsv',head,[format_row(i) for i in np.flatnonzero(new[:,0]>new[:,1])])
     index={key:i for i,key in enumerate(d['md'])}
     for subset in ['examples','field-notes','neighbours']:
-        save(subset+'.tsv',head,[format_row(index[r['md5']]) for r in read(S/'results'/(subset+'.tsv'))])
-def players(d,prev,new,spread):
+        write(subset+'.tsv',head,[format_row(index[r['md5']]) for r in read(S/'results'/(subset+'.tsv'))])
+def players(d,prev,new,spread,tag='T',write=save):
     u,i,v=joined(d);rows=[];pairs=[]
     high=spread>=np.quantile(spread[d['dev']],.75)
     baseline=read(S/'results/players.tsv')
@@ -101,9 +101,9 @@ def players(d,prev,new,spread):
                     direction=delta[mask]*(z[y[mask],j]-z[x[mask],j])
                     row.extend([sum(direction>0),sum(direction==0),round(np.mean(direction>0),6)])
                 pairs.append(row)
-    save('players.tsv',['lamp','group','players','charts','records','observed','S_brier','T_brier',
-        'reference_brier','S_chart_mean','T_chart_mean','reference_chart_mean'],rows)
-    save('pairs.tsv',['lamp','shared_ge','group','n',*[label+'_'+k for label in ['S','T','reference']
+    write('players.tsv',['lamp','group','players','charts','records','observed','S_brier',tag+'_brier',
+        'reference_brier','S_chart_mean',tag+'_chart_mean','reference_chart_mean'],rows)
+    write('pairs.tsv',['lamp','shared_ge','group','n',*[label+'_'+k for label in ['S',tag,'reference']
         for k in ('agree','tie','fraction')]],pairs)
 def main():
     d=load();a,b=tables(d)
