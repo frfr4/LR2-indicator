@@ -218,5 +218,63 @@
     "common_knot_ticks_identical_pairs": 13662,
     "common_knot_ticks_differ_pairs": 714,
     "affected_charts": 523
+  },
+  "clock_boundary_scores": {
+    "total_rate_layout_pairs": 86256,
+    "equal_knot_tick_shape_pairs": 81972,
+    "different_knot_tick_shape_pairs": 4284,
+    "directly_replayed_exception_charts": 523,
+    "two_speed_pairs_all_layouts_on_exception_charts": 6276,
+    "direct_reversals_on_exception_charts": 0,
+    "smallest_raw_delta_on_exception_charts": 1.5636971811577212
+  },
+  "remaining_five_layouts": {
+    "charts": 7188,
+    "pairs": 71880,
+    "raw_speed_reversals": 0,
+    "smallest_delta": 0.08226248070604836
+  },
+  "full_speed": {
+    "all": {
+      "charts": 7188,
+      "pairs": 86256,
+      "lower": 0,
+      "equal": 0,
+      "increase": 86256,
+      "minimum_delta": 0.08226248070604836
+    },
+    "four_tables": {
+      "charts": 6350,
+      "pairs": 76200,
+      "lower": 0,
+      "equal": 0,
+      "increase": 76200,
+      "minimum_delta": 0.521561323072234
+    },
+    "original6420": {
+      "charts": 6420,
+      "pairs": 77040,
+      "lower": 0,
+      "equal": 0,
+      "increase": 77040,
+      "minimum_delta": 0.521561323072234
+    },
+    "additional768": {
+      "charts": 768,
+      "pairs": 9216,
+      "lower": 0,
+      "equal": 0,
+      "increase": 9216,
+      "minimum_delta": 0.08226248070604836
+    },
+    "separate_native_check_values": 216,
+    "layout_minimum": {
+      "1234567": 0.0822649849490229,
+      "7654321": 0.0822649849490229,
+      "1357246": 0.08226248070604836,
+      "6427531": 0.08226248070604836,
+      "1324657": 0.0822649849490229,
+      "7564231": 0.0822649849490229
+    }
   }
 }

@@ -68,6 +68,11 @@ def verify():
     failure = diagnostic["diagnostic_previously_seen"]
     assert diagnostic["fits"] == 0 and not failure["in_train"]
     assert round(failure["v1"], 2) == 1912937.32 and round(failure["v2"], 2) == 381.91
+    native = read("local/result.json")["full_speed"]
+    assert native["all"]["pairs"] == native["all"]["charts"] * 6 * 2 == 86256
+    assert native["original6420"]["pairs"] + native["additional768"]["pairs"] == native["all"]["pairs"]
+    assert native["all"]["lower"] == 0 and len(native["layout_minimum"]) == 6
+    assert native["separate_native_check_values"] == 12 * 6 * 3
     run_path(str(HERE / "validation" / "verify.py"), run_name="__main__")
     print("7키 구절의 코드잭·축연타·짤연타 및 실제 적합 횟수 일치")
 
