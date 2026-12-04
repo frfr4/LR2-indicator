@@ -38,3 +38,5 @@ python -BS v53/etterna/fourkey/verify_prism.py
 ```sh
 python v53/etterna/fourkey/verify_prism.py --sources /path/to/simfiles --chart-id 258773
 ```
+
+원본 노트 대조를 통과한 105차분에서는 Prism API가 제공하는 타건 시각 자체를 순정 515에 넣어 한 번 더 계산했다. 각 시각의 건반을 마스크로 묶고 첫 입력 시각을 0초로 옮겨 선곡 MSD의 1.0배를 꺼냈다. 차분마다 순정·Prism의 여덟 수치를 각각 정렬해 대응 위치의 절대차 중 최대를 취하면 0.4475~8.2935점이었다. 105개 모두에서 단순한 열 이름 교환으로는 수치를 재현할 수 없었다. [원본 응답 지문과 차분별 차이](prism-ms515.tsv)
