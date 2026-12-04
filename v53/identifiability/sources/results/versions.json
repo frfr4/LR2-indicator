@@ -1,0 +1,22 @@
+{
+  "upstream_OpenLR2_commit": "09b666a9595d81a1f13126bcf1c1850afa83381b",
+  "installed_calculator": "v53S",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "flags": [
+    "-O2",
+    "-std=c++17"
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "cpp_sha256": "4e15407f092878d402907c0485a631a29b4404e6223979eae0bf11580b4da5ea",
+  "installed_header_sha256": {
+    "model44.hpp": "3d0ad71fe2fde8cf2783e234e605f0145d7000abfa1d4e34d759c6b9e11a36ce",
+    "read_sp7.hpp": "676e0b27be22c9028276ea2ee3f69386bc84af74c6b5c7ce60ff541b996eedbd",
+    "v37_measure.hpp": "4bd504f3c179cf8be37f16854270f5b4a87d6b213a603b458afd0c948970f04f",
+    "gauge_reference.hpp": "d5e3a239a4583ecb7189ca679933efebaa5ecb3b306f403e4fb16f257221626c",
+    "effort.hpp": "8aec4b186b4ff4ba5a2eef90134eb262eb3b4bfaad6328b49187d57466d7cc19"
+  },
+  "v52_artifact_index_sha256": "e9b27245d5268d9beb7550f8e9762eeb9bf23916cbf353489823f9d8ca3987da",
+  "v53_artifact_index_sha256": "a3fc1e077e8724b1e5dd8e767c7cc94ec9395cf456785722ba235b2534a4fb7b",
+  "publisher_revision": "8e7f5e49207ee49326c0d3dc75a246506bffb48e"
+}

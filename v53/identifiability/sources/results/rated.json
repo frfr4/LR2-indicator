@@ -1,0 +1,148 @@
+{
+  "scope": "rated",
+  "available_targets": 991,
+  "decoded": 991,
+  "raw_head_count_equal": 991,
+  "raw_total_equal": 989,
+  "effective_total_equal": 991,
+  "exact_key_clock": 991,
+  "exact_full_clock": 991,
+  "same_family_controls": {
+    "any_LN": {
+      "mixed_families": 21,
+      "cross_status_chart_pairs": 31
+    },
+    "key_LN": {
+      "mixed_families": 16,
+      "cross_status_chart_pairs": 23
+    },
+    "scratch_LN": {
+      "mixed_families": 14,
+      "cross_status_chart_pairs": 17
+    },
+    "scratch": {
+      "mixed_families": 1,
+      "cross_status_chart_pairs": 2
+    },
+    "tempo_changes": {
+      "mixed_families": 13,
+      "cross_status_chart_pairs": 16
+    },
+    "stops": {
+      "mixed_families": 2,
+      "cross_status_chart_pairs": 2
+    }
+  },
+  "source_clock_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+  "decoder_census_sha256": "4e15407f092878d402907c0485a631a29b4404e6223979eae0bf11580b4da5ea",
+  "groups": {
+    "all": {
+      "charts": 991,
+      "families": 716,
+      "families_with_multiple_charts": 189,
+      "easy": 991,
+      "hard": 981,
+      "both": 981,
+      "without_ratings": 0
+    },
+    "rated": {
+      "charts": 991,
+      "families": 716,
+      "families_with_multiple_charts": 189,
+      "easy": 991,
+      "hard": 981,
+      "both": 981,
+      "without_ratings": 0
+    },
+    "key_LN": {
+      "charts": 77,
+      "families": 72,
+      "families_with_multiple_charts": 5,
+      "easy": 77,
+      "hard": 75,
+      "both": 75,
+      "without_ratings": 0
+    },
+    "scratch": {
+      "charts": 987,
+      "families": 713,
+      "families_with_multiple_charts": 189,
+      "easy": 987,
+      "hard": 977,
+      "both": 977,
+      "without_ratings": 0
+    },
+    "scratch_LN": {
+      "charts": 59,
+      "families": 57,
+      "families_with_multiple_charts": 2,
+      "easy": 59,
+      "hard": 59,
+      "both": 59,
+      "without_ratings": 0
+    },
+    "any_LN": {
+      "charts": 110,
+      "families": 103,
+      "families_with_multiple_charts": 7,
+      "easy": 110,
+      "hard": 108,
+      "both": 108,
+      "without_ratings": 0
+    },
+    "tempo_changes": {
+      "charts": 254,
+      "families": 187,
+      "families_with_multiple_charts": 44,
+      "easy": 254,
+      "hard": 247,
+      "both": 247,
+      "without_ratings": 0
+    },
+    "stops": {
+      "charts": 37,
+      "families": 30,
+      "families_with_multiple_charts": 6,
+      "easy": 37,
+      "hard": 34,
+      "both": 34,
+      "without_ratings": 0
+    },
+    "v53_replay_inputs": {
+      "charts": 43,
+      "families": 40,
+      "families_with_multiple_charts": 2,
+      "easy": 43,
+      "hard": 40,
+      "both": 40,
+      "without_ratings": 0
+    },
+    "publisher": {
+      "charts": 0,
+      "families": 0,
+      "families_with_multiple_charts": 0,
+      "easy": 0,
+      "hard": 0,
+      "both": 0,
+      "without_ratings": 0
+    },
+    "rated_author_link": {
+      "charts": 24,
+      "families": 24,
+      "families_with_multiple_charts": 0,
+      "easy": 24,
+      "hard": 24,
+      "both": 24,
+      "without_ratings": 0
+    },
+    "score_viewer": {
+      "charts": 991,
+      "families": 716,
+      "families_with_multiple_charts": 189,
+      "easy": 991,
+      "hard": 981,
+      "both": 981,
+      "without_ratings": 0
+    }
+  }
+}

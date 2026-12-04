@@ -1,0 +1,16 @@
+{
+  "charts": {
+    "requested": 2027,
+    "md5_verified": 2027,
+    "missing": 0,
+    "bytes": 147844289,
+    "sha256_of_sha256sums": "58309d65e47a1b48d9fe28c891d612805e20e7f8af413b59143ab5d7c3011ae5"
+  },
+  "external": {
+    "requested": 808,
+    "md5_verified": 808,
+    "missing": 0,
+    "bytes": 67171470,
+    "sha256_of_sha256sums": "9562f890447aaaaaa4a949d6f4a6a55007675b9faf55654f748f48656a282ee5"
+  }
+}

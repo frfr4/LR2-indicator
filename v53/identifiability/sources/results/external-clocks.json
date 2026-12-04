@@ -1,0 +1,7 @@
+{
+  "scope": "external-clocks",
+  "requested": 808,
+  "exact_key_clock": 808,
+  "exact_full_clock": 808,
+  "source_clock_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7"
+}
