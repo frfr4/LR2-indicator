@@ -1,0 +1,110 @@
+{
+  "schema": "v56-notes-prefit-protocol-1",
+  "status": "frozen_before_new_fits",
+  "baseline_product": "v54",
+  "common_protocol": "v56/protocol.md",
+  "candidate_fits_at_freeze": 0,
+  "evidence": {
+    "historical_roles": 91,
+    "families": 87,
+    "baseline_direct_winner_matches": 89,
+    "all_historical_exposed": true,
+    "device_layout_rate_judge": "unknown; not imputed",
+    "human_role_input_sha256": "2b946f823ba2c25bb6adccab61e61738aa42242873ae0aa82fb82971131da55f",
+    "source_clock_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+    "fixed_catalogue_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e",
+    "new_human_labels": 0,
+    "current_motion_seeds": [
+      "SweeT DiscoverY",
+      "volcanic",
+      "compressed eyes"
+    ],
+    "seed_use": "causal inspection only; no new numeric targets, primary labels or independent accuracy",
+    "heart_liberte": "gauge-only diagnostic, never physical underestimation targets",
+    "unsupported_LN": "not a cause or target for current motion learning; historical cohort retained, no post-hoc exclusions"
+  },
+  "model": {
+    "prediction": "nonnegative linear coefficients on native physical terms, intercept0",
+    "native_terms": [
+      "motor value from v54 attributed reading",
+      "motor * log1p(motor / native centre)",
+      "sqrt(motor * native rate unit * attributed peak^1.4)",
+      "sqrt(motor * native work unit * attributed work^.65)"
+    ],
+    "native_history": "v54 full keyboard pressure and articulation history preserved before event attribution; no erased or reconnected rows",
+    "prior": "fixed deployed4 common conversion coefficients, newphysicaltermpriors0; parameter penalty not prediction blending or score clipping",
+    "forbidden": [
+      "song/MD5/table score exceptions",
+      "old-score maxima/blends",
+      "other-axis subtraction",
+      "finalscore sorting",
+      "newnumeric targets from motionseeds",
+      "synthetic/AI observations as human labels"
+    ],
+    "newfeatures": "fresh2/wide/follower event loads; JS/HS and changing grip context; per-hand replacement; all-strike antecedent load read only at genuine NOTES events",
+    "regularizations": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "normalization": "training-fold term RMS to unit effect per100 score only",
+    "loss": "family-total-weight1 squared hinge on historical primary order, margin.01; comparison axes fixed only in loss, never input",
+    "coefficient_constraint": "nonnegative",
+    "optimizer": "L-BFGS-B, maxiter20000, ftol1e-13, gtol1e-9, maxls60",
+    "folds": "same5 family IDs frozen in role-regression.json; variant/layout/device never crossfold; same source-chart roles only",
+    "perround_solves": 18,
+    "planned_rounds": 4,
+    "planned_solves": 72,
+    "save": "all60fold and12full coefficients, trainingIDs/families, normalization, raw/direct/OOF/catalogue predictions private"
+  },
+  "round_plan": [
+    {
+      "id": "R1",
+      "scope": "native4 physical coefficients with deployedprior",
+      "reason": "v55 fullreplacement lost oldroles and priorhandburden"
+    },
+    {
+      "id": "R2",
+      "scope": "native4 plus fresh2/wide/follower observations",
+      "reason": "separate fresh chord transfers from genericdensity; retainnativehistory"
+    },
+    {
+      "id": "R3",
+      "scope": "R2 plus repeatedJS/HS and grip/finger observation channels",
+      "reason": "must be refined using previousround failures and3seeds; freeze explicitrecord beforefit"
+    },
+    {
+      "id": "R4",
+      "scope": "R3 plus all-strike prior handload observations",
+      "reason": "must inspect doublecounting of nativepressure and previousround failures; freeze beforefit"
+    }
+  ],
+  "selection": "perround rank familyOOF winner agreement, then normalized regret mean, then smaller model, then declared regularization order; do not select on fullfit gates or seed scores",
+  "evaluation": {
+    "roles": 91,
+    "family_count": 87,
+    "catalogue": 2640,
+    "available_clocks": 2835,
+    "metadata": "same insane/satellite/stella fixedbands and unknown18 included",
+    "gates": "all group winner/within80 counts no decrease, regret mean/p90/max no increase, no new old89 failures, epsilon1e-9 only",
+    "OOF": "development only, not independent improvement over historically exposedv54",
+    "matrix": "20existing synthetic plus3approved seeds plus8oldmotion fixtures (oldfixtures are controls, not approved newlearningseeds),6layouts x2devices x.98/1/1.02",
+    "recovery": "same actual-second prefix fixture at BPM60/133/360,6layouts x2devices, rest.5/1.5/4/16; all positivebaseline responses mustremainpositive",
+    "physical": [
+      "pureNOTESzero",
+      "canonicalJS/HSpositive",
+      "scratchaddition invariance",
+      "unrelatedpuresuffix invariance",
+      "no new NOTES speed inversions",
+      "JACK raw/display pure-speednondecrease",
+      "TOTAL risk separation diagnostic"
+    ],
+    "adoption": "any failed or missingrequired gate meansrecords only; nativecandidate integration and wholecomparisonrequired before adoption",
+    "fullcatalogue_note": "otheraxes unchanged offline copy is not nativeintegration proof"
+  },
+  "privacy": {
+    "private": "originalBMS, rawlabels, individualpredictions, fittedcoefficients",
+    "public": "methods, protocols, code, inputfingerprints, aggregatefailures"
+  },
+  "windows_builds_planned": 0
+}
