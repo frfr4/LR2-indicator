@@ -1,0 +1,145 @@
+{
+  "baseline_between_candidate_binaries": {
+    "conditions": 1412,
+    "field_mismatches": 0,
+    "private_audit_sha256": "a007966949aa6fe0b41ed84c2f30b0cec969bc95edbfca6d1f975f1480c10492"
+  },
+  "candidate": "recovery",
+  "collision": {
+    "cause": "The synthetic-controls builder and chart-probe builder used the same recovery-build-provenance.json filename. Their binaries and proof schemas differ.",
+    "immutable_executed_chart_binary_sha256": "030f6d7a2e9ea6fa0b593aa46c7afe2b7de550487245495f3ff547dba538e99f",
+    "initial_chart_binary_remained_unchanged": true,
+    "initial_chart_proof_bytes_recovered": false,
+    "initial_chart_proof_sha256_recorded_before_overwrite": "548d68afd4fcfe33788be50ed2fc8332a67b1635c29ed0331d14192e60231433",
+    "source_header_remained_unchanged": true,
+    "synthetic_controls_proof_preserved": true,
+    "synthetic_controls_proof_sha256": "6f4f6ce10185dd785e124ea1422af09aaeb62191f3de87ea7483e0b3d356d628"
+  },
+  "date_kst": "2026-12-05",
+  "final_input_sha256": "0a8f06950ab09d90a72d99a858d4d3338128ed6db056068a6c3454338f849783",
+  "final_public_artifacts": {
+    "recovery-corpus.json": "09981ea56bbedd773a4f1c7f6c699ca0dc19b86e4ff6632adc6a8af98022cc7f",
+    "recovery-matrix.json": "91388a815dcb9bed087f216780ebb49ed6e85f03d18f91ffba2bc5bae956fc88"
+  },
+  "fits_performed": 0,
+  "initial_input_sha256": "453ba65c4e1bc318d1c7a5fd824b422e9c0eee1f67c02feccacad07d5179d639",
+  "initial_native_measurement_conditions": 1412,
+  "initial_native_measurement_processes": 919,
+  "initial_native_wall_seconds_reported": {
+    "corpus": 137.7,
+    "matrix": 94.1
+  },
+  "initial_state": "All 890 corpus and 522 matrix native conditions completed and passed numerical contracts. Final provenance verification blocked public finalization after the proof file was overwritten.",
+  "matrix_layouts": 6,
+  "matrix_rates": [
+    0.98,
+    1.0,
+    1.02
+  ],
+  "matrix_repeated_originals": 29,
+  "new_human_accuracy_claim": false,
+  "preserved_artifact_location": "Private archive; only filenames and checksums are published.",
+  "preserved_artifacts": [
+    {
+      "archived_file": "input.453ba65c4e1bc318d1c7a5fd824b422e9c0eee1f67c02feccacad07d5179d639.json",
+      "original_name": "input.json",
+      "sha256": "453ba65c4e1bc318d1c7a5fd824b422e9c0eee1f67c02feccacad07d5179d639"
+    },
+    {
+      "archived_file": "recovery-corpus.6dbb4ac18039bfb2f3072cd61e56651e979b047feafb6435a81f0eff24b2431a.json",
+      "original_name": "recovery-corpus.json",
+      "sha256": "6dbb4ac18039bfb2f3072cd61e56651e979b047feafb6435a81f0eff24b2431a"
+    },
+    {
+      "archived_file": "corpus-cache-ledger.ad12a5f68ee898ed18621cbef62502a735e04094016a1b7636b8863f8fb2892d.json",
+      "original_name": "corpus-cache-ledger.json",
+      "sha256": "ad12a5f68ee898ed18621cbef62502a735e04094016a1b7636b8863f8fb2892d"
+    },
+    {
+      "archived_file": "matrix-cache-ledger.772c8e62a0575614fa8b6b86f47927e135523e5b9fc4fa7ff317f1f4dd56ef93.json",
+      "original_name": "matrix-cache-ledger.json",
+      "sha256": "772c8e62a0575614fa8b6b86f47927e135523e5b9fc4fa7ff317f1f4dd56ef93"
+    },
+    {
+      "archived_file": "corpus-failures.37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570.json",
+      "original_name": "corpus-failures.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "archived_file": "matrix-failures.37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570.json",
+      "original_name": "matrix-failures.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "archived_file": "matrix-speed-pairs.61ff3c52d8e149ff4f941730ee071f5c4292a39624ff36afc85fa296a1daeae2.json",
+      "original_name": "matrix-speed-pairs.json",
+      "sha256": "61ff3c52d8e149ff4f941730ee071f5c4292a39624ff36afc85fa296a1daeae2"
+    },
+    {
+      "archived_file": "matrix-identity-mismatches.37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570.json",
+      "original_name": "matrix-identity-mismatches.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "archived_file": "recovery_pressure.e4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763.hpp",
+      "original_name": "recovery_pressure.hpp",
+      "sha256": "e4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763"
+    },
+    {
+      "archived_file": "recovery_probe.698bcff3e6f64c4a2fe4901205eb9cd6e87cda8811a90eb1b426c1f45f7cbd86.cpp",
+      "original_name": "recovery_probe.cpp",
+      "sha256": "698bcff3e6f64c4a2fe4901205eb9cd6e87cda8811a90eb1b426c1f45f7cbd86"
+    },
+    {
+      "archived_file": "recovery-matrix.unfinalized.50ae561038481ea331cb92b912d02b793e3e45740d062c7ab65ffc07d5b37fae.json",
+      "original_name": "recovery-matrix.json (computed, unpublished)",
+      "sha256": "50ae561038481ea331cb92b912d02b793e3e45740d062c7ab65ffc07d5b37fae"
+    }
+  ],
+  "private_archive_index_sha256": "2b7dcba04b4d272c3303296f51b6e54870e09ab6a04f56e3ebc8fea0b9a66dd3",
+  "purpose": "Separate actual first-run native measurements from a subsequent cache-only provenance repair. Final summary execution fields describe their own invocation only.",
+  "rejected_pressure_candidate_is_separate": true,
+  "repair": {
+    "all_103_dependency_hashes_equal_initial_run": true,
+    "all_numerical_aggregates_equal_initial_computation": true,
+    "cached_conditions_revalidated": 1412,
+    "cached_process_outputs_revalidated": 919,
+    "dedicated_chart_proof_filename": "recovery-chart-build-provenance.json",
+    "dedicated_chart_proof_sha256": "7490a1ed78fc228e16bc42580453d15e99cf3f7812f080be43aa042b658595bc",
+    "dependency_hash_encoding": "SHA256 of UTF-8 sorted-key compact JSON plus one newline",
+    "exact_binary_reproduction_confirmed": true,
+    "native_measurement_processes_started": 0,
+    "native_source_dependencies": 103,
+    "new_fit_or_parameter_search": false,
+    "source_dependency_map_sha256": "65eefe1cc6e3abaf259788e7b5c88b4fbad36a160a88604a35079dc48ec11a9a",
+    "unique_originals_rehashed": 890
+  },
+  "schema": "openlr2.jackcalibration.execution_history.provenance_repair.v1",
+  "stage_history": [
+    {
+      "conditions": 890,
+      "initial_conditions_computed": 890,
+      "initial_ledger_sha256": "ad12a5f68ee898ed18621cbef62502a735e04094016a1b7636b8863f8fb2892d",
+      "initial_native_measurement_processes": 890,
+      "originals": 890,
+      "repair_cached_conditions_revalidated": 890,
+      "repair_cached_process_outputs_revalidated": 890,
+      "repair_ledger_sha256": "795c494e517234f334eb50597bdb893c75835e804b9c17511f0469931420bd09",
+      "repair_native_measurement_processes": 0,
+      "stage": "corpus"
+    },
+    {
+      "conditions": 522,
+      "initial_conditions_computed": 522,
+      "initial_ledger_sha256": "772c8e62a0575614fa8b6b86f47927e135523e5b9fc4fa7ff317f1f4dd56ef93",
+      "initial_native_measurement_processes": 29,
+      "originals": 29,
+      "repair_cached_conditions_revalidated": 522,
+      "repair_cached_process_outputs_revalidated": 29,
+      "repair_ledger_sha256": "07aad856bb8cc1a36241eab09bb952e4efc164538c4a6bf2d287d5cf00499395",
+      "repair_native_measurement_processes": 0,
+      "stage": "matrix"
+    }
+  ],
+  "unique_originals": 890
+}

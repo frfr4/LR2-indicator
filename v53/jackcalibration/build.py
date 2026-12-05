@@ -19,7 +19,7 @@ def main():
     p.add_argument("native_s", type=Path)
     p.add_argument("destination", type=Path)
     p.add_argument("provenance", type=Path)
-    p.add_argument("--tool", default="chart_probe", choices=("native_path", "native_pressure", "chart_probe", "recovery_probe"))
+    p.add_argument("--tool", default="chart_probe", choices=("native_path", "native_pressure", "chart_probe", "recovery_probe", "product_probe", "cache_probe"))
     args = p.parse_args()
     native = args.native_s.resolve()
     destination = args.destination.resolve()

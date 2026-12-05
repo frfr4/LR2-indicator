@@ -1,0 +1,75 @@
+--- a/LR2/chart_radar/tempo_q.hpp
++++ b/LR2/chart_radar/tempo_q.hpp
+@@ -1,5 +1,6 @@
+ #pragma once
+ #include "contact.hpp"
++#include "jack_recovery_scope.inl"
+ 
+ // Keep the action model on a shape clock. The caller's speed enters
+ // through a positive measure over that clock, never through a re-ranked
+@@ -42,7 +43,9 @@
+         const double stretch=std::exp(-u);
+         for(auto& r:rows)r.t*=stretch;
+         const auto x=returns_o::observeAt(rows,Motion{},rows,total);
+-        return {independentReturn?returns_o::effortAt(3,x[3],true):0.,returns_o::effortAt(4,x[4],true)};
++        auto jack=x[3];
++        jack_recovery::scope(rows,jack);
++        return {independentReturn?returns_o::effortAt(3,jack,true):0.,returns_o::effortAt(4,x[4],true)};
+     }
+ };
+ 
+--- a/LR2/chart_radar/catalog.hpp
++++ b/LR2/chart_radar/catalog.hpp
+@@ -49,10 +49,10 @@
+         if (status!=SQLITE_OK) {cache.reset();return;}
+         sqlite3_busy_timeout(ptr,350);
+         sqlite3_exec(ptr,"PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL",nullptr,nullptr,nullptr);
+-        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53s_11f9f99114b3356a_chart (hash TEXT,mode INTEGER,"
++        if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_v53sj_SOURCE_chart (hash TEXT,mode INTEGER,"
+                 "a INTEGER,b INTEGER,c INTEGER,d INTEGER,e INTEGER,f INTEGER,g INTEGER,h INTEGER,"
+                 "end_spike INTEGER,shortfall INTEGER,hard REAL,easy REAL,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)!=SQLITE_OK) {cache.reset();return;}
+-        readCache(ptr,"SELECT * FROM radar_v53s_11f9f99114b3356a_chart",entries);
++        readCache(ptr,"SELECT * FROM radar_v53sj_SOURCE_chart",entries);
+         if (sqlite3_exec(ptr,"CREATE TABLE IF NOT EXISTS radar_hard_poor_v1 "
+                 "(hash TEXT,mode INTEGER,cents INTEGER,PRIMARY KEY(hash,mode))",nullptr,nullptr,nullptr)==SQLITE_OK) {
+             auto q=query(ptr,"SELECT hash,mode,cents FROM radar_hard_poor_v1");
+@@ -95,6 +95,10 @@
+             while(sqlite3_step(q.get())==SQLITE_ROW && sqlite3_column_text(q.get(),0))
+                 gaugeKinds.emplace(reinterpret_cast<const char*>(sqlite3_column_text(q.get(),0)),sqlite3_column_int(q.get(),1));
+         }
++        // S JACK scores must be recomputed from the original 7-key clock.
++        // Other key modes never used the revised JACK path and stay reusable.
++        auto v53sModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53s_11f9f99114b3356a_chart'");
++        if(sqlite3_step(v53sModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53s_11f9f99114b3356a_chart WHERE mode<>7",entries);
+         auto v53rModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53r_5f6d3f83902870fa_chart'");
+         if(sqlite3_step(v53rModes.get())==SQLITE_ROW)readCache(ptr,"SELECT * FROM radar_v53r_5f6d3f83902870fa_chart WHERE mode<>7",entries);
+         auto v53qModes=query(ptr,"SELECT 1 FROM sqlite_master WHERE type='table' AND name='radar_v53q_dd311408164fe7bd_chart'");
+@@ -240,7 +244,7 @@
+         const auto path=std::filesystem::u8path(file);
+         readTable(path,baseline);
+         readTable(path.parent_path()/"charts-v40.tsv",legacy,&poor);
+-        readTable(path.parent_path()/"charts-v53s.tsv",entries,&poor,false);
++        readTable(path.parent_path()/"charts-v53sj.tsv",entries,&poor,false);
+         readSummaries(path.parent_path()/"selection-v47.tsv");
+         std::ifstream ids(path.parent_path()/"physical-v26.tsv");
+         std::string id,hash;
+@@ -386,7 +390,7 @@
+             }
+             if (cache) {
+                 try {
+-                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53s_11f9f99114b3356a_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
++                    auto put=query(cache.get(),"INSERT OR REPLACE INTO radar_v53sj_SOURCE_chart VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
+                     sqlite3_bind_text(put.get(),1,hash.c_str(),-1,SQLITE_TRANSIENT);
+                     sqlite3_bind_int(put.get(),2,mode);
+                     for (int i=0;i<Count;++i) sqlite3_bind_int64(put.get(),3+i,displayCents(value[i]));
+--- a/LR2/chart_radar/tests/v47_runtime_check.cpp
++++ b/LR2/chart_radar/tests/v47_runtime_check.cpp
+@@ -45,7 +45,7 @@
+     {
+         std::ofstream f(dir/"clear-v43.tsv");
+         f<<hidden<<" . 1357 . 1600\n"<<overridden<<" -102 1357 . 1600\n";
+-        std::ofstream table(dir/"charts-v53s.tsv");
++        std::ofstream table(dir/"charts-v53sj.tsv");
+         for(const auto& id:{overridden,regular})
+             table<<id<<" 1 2 3 4 5 6 7 8 0 0 0 15.00 -1.00\n";
+         std::ofstream summaries(dir/"selection-v47.tsv");

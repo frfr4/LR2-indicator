@@ -1,0 +1,1632 @@
+{
+  "schema": "openlr2.jackcalibration.recovery_corpus.v1",
+  "candidate_name": "recovery",
+  "build": {
+    "binary_sha256": "030f6d7a2e9ea6fa0b593aa46c7afe2b7de550487245495f3ff547dba538e99f",
+    "build_provenance_sha256": "7490a1ed78fc228e16bc42580453d15e99cf3f7812f080be43aa042b658595bc",
+    "source_dependency_count": 103,
+    "source_dependencies_sha256": "65eefe1cc6e3abaf259788e7b5c88b4fbad36a160a88604a35079dc48ec11a9a",
+    "probe_source": "repository/v53/jackcalibration/recovery_probe.cpp",
+    "probe_sha256": "698bcff3e6f64c4a2fe4901205eb9cd6e87cda8811a90eb1b426c1f45f7cbd86",
+    "candidate_headers": {
+      "repository/v53/jackcalibration/recovery_pressure.hpp": "e4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763"
+    },
+    "candidate_header_sha256": "e4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763",
+    "runner_sha256": "2076ae493aabbed76c9a3beaa223451d8915c9b89e5387f16fd14924a1a08124"
+  },
+  "input_provenance": {
+    "notes_manifest_sha256": "ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51",
+    "strategy_manifest_sha256": "93e6dba0fb0fc60636218d05d5bd68810e8d72a19add4ce1f5065f1c0642c588",
+    "panel_sha256": "c4da15b1661688d8210da6decfbf6d24f64f434d9de6dd55fb7cf0b13771e580",
+    "grouping_table_sha256": {
+      "insane": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+      "satellite": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+      "stella": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6",
+      "overjoy": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9"
+    },
+    "grouping_rule": "Uniform exact-MD5 join to all four frozen difficulty snapshots for every original; no role labels or score selection.",
+    "conditional_prior_originals_at_fixed_seed_zero": 3,
+    "panel_unresolved_family_charts": 3
+  },
+  "fits_performed": 0,
+  "score_used_for_selection": false,
+  "runner_modifies_product": false,
+  "axis_order": [
+    "NOTES",
+    "TECH",
+    "DELAY",
+    "JACK",
+    "CHORD",
+    "STAMINA",
+    "SCRATCH",
+    "SOF-LAN"
+  ],
+  "workers": 4,
+  "limitations": [
+    "These are computational candidate comparisons, not new human difficulty or error measurements.",
+    "A pressure attribution rule and its native return predicates do not establish human JACK accuracy.",
+    "The original corpus was collected mainly for NOTES/DELAY source coverage, not JACK population prevalence.",
+    "Specialist registration and explicit source clauses are positive context/presence evidence, never exhaustive primary-axis or absolute-score truth.",
+    "Micro-jack registration does not imply exactly two/three hits or absence of sustained four-plus returns.",
+    "Source-relative low bands do not certify player HARD/recommendation 1-3 coverage.",
+    "Table membership overlaps; layout/rate repetitions and two device observations are not independent songs.",
+    "Original historical train/test splits are unavailable; current family separation is not proof of historical non-exposure.",
+    "The rejected uniform 0.97 JACK candidate is separate; it is neither applied nor refitted here."
+  ],
+  "conditional_source_policy": "Full corpus retains existing conditional sources at decoder seed 0; matrix panel excludes conditional sources. Other random branches are not certified.",
+  "expected_originals": 890,
+  "completed_originals": 890,
+  "failed_originals": 0,
+  "all_expected_completed": true,
+  "actual_rates": [
+    1.0
+  ],
+  "actual_layouts": [
+    "1234567"
+  ],
+  "input_routing_sha256": "0a8f06950ab09d90a72d99a858d4d3338128ed6db056068a6c3454338f849783",
+  "cache_ledger_sha256": "795c494e517234f334eb50597bdb893c75835e804b9c17511f0469931420bd09",
+  "invariants": {
+    "conditions_checked": 890,
+    "axis_order": [
+      "NOTES",
+      "TECH",
+      "DELAY",
+      "JACK",
+      "CHORD",
+      "STAMINA",
+      "SCRATCH",
+      "SOF-LAN"
+    ],
+    "non_jack_axis_changes": {
+      "NOTES": 0,
+      "TECH": 0,
+      "DELAY": 0,
+      "CHORD": 0,
+      "STAMINA": 0,
+      "SCRATCH": 0,
+      "SOF-LAN": 0
+    },
+    "non_jack_axis_max_abs_difference": 0,
+    "gauge_neutral_action_max_abs_difference": 0,
+    "unrounded_gauge_changed_conditions": 0,
+    "rounded_easy_hard_changed_conditions": 0
+  },
+  "all": {
+    "conditions": 890,
+    "jack_unrounded_s": {
+      "count": 890,
+      "minimum": 39.014895589444755,
+      "p10": 131.33933428025523,
+      "median": 380.22851127475394,
+      "mean": 420.16767859135376,
+      "p90": 759.2821993878313,
+      "p99": 1019.9385487805549,
+      "maximum": 1246.0401278288093
+    },
+    "jack_unrounded_candidate": {
+      "count": 890,
+      "minimum": 39.014895589444755,
+      "p10": 131.33933428025523,
+      "median": 380.2285112608774,
+      "mean": 420.16704258966973,
+      "p90": 759.2821777894078,
+      "p99": 1019.9385487805549,
+      "maximum": 1246.0401278288093
+    },
+    "jack_candidate_minus_s": {
+      "count": 890,
+      "minimum": -0.1691080855333098,
+      "p10": -8.776372524010862e-05,
+      "median": 0.0,
+      "mean": -0.0006360016840206783,
+      "p90": 0.0,
+      "p99": 0.0,
+      "maximum": 0.0
+    },
+    "jack_relative_change_percent_baseline_positive": {
+      "count": 890,
+      "minimum": -0.11202581183538118,
+      "p10": -2.7777685290830686e-05,
+      "median": 0.0,
+      "mean": -0.00024688171097243664,
+      "p90": 0.0,
+      "p99": 0.0,
+      "maximum": 0.0
+    },
+    "baseline_zero": 0,
+    "baseline_zero_candidate_positive": 0,
+    "strictly_decreased": 125,
+    "exactly_unchanged": 765,
+    "strictly_increased": 0,
+    "displayed_jack_change": {
+      "count": 890,
+      "minimum": -0.1599999999999966,
+      "p10": 0.0,
+      "median": 0.0,
+      "mean": -0.000629213483146006,
+      "p90": 0.0,
+      "p99": 0.0,
+      "maximum": 0.0
+    },
+    "within_chart_axis_rank": {
+      "s": {
+        "count": 890,
+        "minimum": 1.0,
+        "p10": 2.0,
+        "median": 4.0,
+        "mean": 3.9629213483146066,
+        "p90": 6.0,
+        "p99": 7.0,
+        "maximum": 7.0
+      },
+      "candidate": {
+        "count": 890,
+        "minimum": 1.0,
+        "p10": 2.0,
+        "median": 4.0,
+        "mean": 3.9629213483146066,
+        "p90": 6.0,
+        "p99": 7.0,
+        "maximum": 7.0
+      },
+      "candidate_minus_s_rank": {
+        "count": 890,
+        "minimum": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "top_tied_or_sole_s": 52,
+      "top_tied_or_sole_candidate": 52,
+      "top_status_lost": 0,
+      "top_status_gained": 0,
+      "is_accuracy_measure": false
+    },
+    "between_chart_unrounded_jack_ordering": {
+      "spearman_with_average_ties": 0.9999999659559069,
+      "absolute_rank_change": {
+        "count": 890,
+        "minimum": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": 0.0044943820224719105,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 1.0
+      },
+      "pairs_untied_in_both": 395605,
+      "discordant_pairs": 2,
+      "discordant_fraction_of_untied_pairs": 5.055547831801924e-06,
+      "new_tied_pairs": 0,
+      "previously_tied_pairs_separated": 0
+    }
+  },
+  "table_band_groups": [
+    {
+      "table": "insane",
+      "band": "high",
+      "conditions": 85,
+      "jack_unrounded_s": {
+        "count": 85,
+        "minimum": 130.18537689473993,
+        "p10": 252.58148380950604,
+        "median": 439.7750043670231,
+        "mean": 458.25167805674687,
+        "p90": 683.3604277895762,
+        "p99": 778.389252418973,
+        "maximum": 922.6827477383144
+      },
+      "jack_unrounded_candidate": {
+        "count": 85,
+        "minimum": 130.18537689473993,
+        "p10": 252.58148380950604,
+        "median": 439.77441853633513,
+        "mean": 458.25149671330337,
+        "p90": 683.3604277895762,
+        "p99": 778.389252418973,
+        "maximum": 922.6827477383144
+      },
+      "jack_candidate_minus_s": {
+        "count": 85,
+        "minimum": -0.006453628772874254,
+        "p10": -3.8715279413281674e-05,
+        "median": 0.0,
+        "mean": -0.00018134344353551142,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 85,
+        "minimum": -0.0015096437749773095,
+        "p10": -1.0954253093498066e-05,
+        "median": 0.0,
+        "mean": -4.169943733135702e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 14,
+      "exactly_unchanged": 71,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 85,
+        "minimum": -0.009999999999990905,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.00023529411764684484,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 85,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.835294117647059,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 85,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.835294117647059,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 85,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 6,
+        "top_tied_or_sole_candidate": 6,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 85,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 3570,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "insane",
+      "band": "low",
+      "conditions": 71,
+      "jack_unrounded_s": {
+        "count": 71,
+        "minimum": 42.84800703080612,
+        "p10": 76.68423080148973,
+        "median": 139.6403054886122,
+        "mean": 155.92843075574615,
+        "p90": 243.49702096781309,
+        "p99": 422.228327583904,
+        "maximum": 476.55070148793027
+      },
+      "jack_unrounded_candidate": {
+        "count": 71,
+        "minimum": 42.84800703080612,
+        "p10": 76.68423080148973,
+        "median": 139.6402754183838,
+        "mean": 155.92565819124655,
+        "p90": 243.49702096781309,
+        "p99": 422.228327583904,
+        "maximum": 476.55070148793027
+      },
+      "jack_candidate_minus_s": {
+        "count": 71,
+        "minimum": -0.1691080855333098,
+        "p10": -0.00036544537033478264,
+        "median": 0.0,
+        "mean": -0.0027725644995945553,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 71,
+        "minimum": -0.11202581183538118,
+        "p10": -0.0002605628340646149,
+        "median": 0.0,
+        "mean": -0.0018229099431600947,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 13,
+      "exactly_unchanged": 58,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 71,
+        "minimum": -0.1599999999999966,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.002676056338027737,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 71,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.9014084507042255,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 71,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.9014084507042255,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 71,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 4,
+        "top_tied_or_sole_candidate": 4,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 71,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 2485,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "insane",
+      "band": "middle",
+      "conditions": 76,
+      "jack_unrounded_s": {
+        "count": 76,
+        "minimum": 104.39860416736781,
+        "p10": 162.75821365174593,
+        "median": 306.6504033986869,
+        "mean": 313.1102495940318,
+        "p90": 441.9254494610361,
+        "p99": 576.6279345585357,
+        "maximum": 626.2785293829986
+      },
+      "jack_unrounded_candidate": {
+        "count": 76,
+        "minimum": 104.39860416736781,
+        "p10": 162.75821365174593,
+        "median": 306.6504033986869,
+        "mean": 313.11019173981094,
+        "p90": 441.9248543741838,
+        "p99": 576.6279345585357,
+        "maximum": 626.2785293829986
+      },
+      "jack_candidate_minus_s": {
+        "count": 76,
+        "minimum": -0.0013185526112238222,
+        "p10": -2.952162958536064e-10,
+        "median": 0.0,
+        "mean": -5.785422086926486e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 76,
+        "minimum": -0.00032008141203077045,
+        "p10": -1.0931811011971604e-10,
+        "median": 0.0,
+        "mean": -1.4483121272747038e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 9,
+      "exactly_unchanged": 67,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 76,
+        "minimum": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 76,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 3.5,
+          "mean": 3.6184210526315788,
+          "p90": 6.0,
+          "p99": 6.0,
+          "maximum": 6.0
+        },
+        "candidate": {
+          "count": 76,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 3.5,
+          "mean": 3.6184210526315788,
+          "p90": 6.0,
+          "p99": 6.0,
+          "maximum": 6.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 76,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 4,
+        "top_tied_or_sole_candidate": 4,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 76,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 2850,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "overjoy",
+      "band": "extreme",
+      "conditions": 19,
+      "jack_unrounded_s": {
+        "count": 19,
+        "minimum": 130.18537689473993,
+        "p10": 361.5463308641268,
+        "median": 463.61213161749185,
+        "mean": 588.861728861838,
+        "p90": 1099.1737510438109,
+        "p99": 1227.9909283878906,
+        "maximum": 1246.0401278288093
+      },
+      "jack_unrounded_candidate": {
+        "count": 19,
+        "minimum": 130.18537689473993,
+        "p10": 361.5463308641268,
+        "median": 463.61213161749185,
+        "mean": 588.8614510506969,
+        "p90": 1099.1737510438109,
+        "p99": 1227.9909283878906,
+        "maximum": 1246.0401278288093
+      },
+      "jack_candidate_minus_s": {
+        "count": 19,
+        "minimum": -0.005233190715216551,
+        "p10": -9.044192495366588e-06,
+        "median": 0.0,
+        "mean": -0.00027781114093123076,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 19,
+        "minimum": -0.0005779479832379586,
+        "p10": -2.4659563524487282e-06,
+        "median": 0.0,
+        "mean": -3.1067250789484326e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 2,
+      "exactly_unchanged": 17,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 19,
+        "minimum": -0.009999999999990905,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.0005263157894732055,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 19,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 5.0,
+          "mean": 4.2105263157894735,
+          "p90": 6.0,
+          "p99": 6.82,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 19,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 5.0,
+          "mean": 4.2105263157894735,
+          "p90": 6.0,
+          "p99": 6.82,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 19,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 1,
+        "top_tied_or_sole_candidate": 1,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 19,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 171,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "satellite",
+      "band": "high",
+      "conditions": 113,
+      "jack_unrounded_s": {
+        "count": 113,
+        "minimum": 62.29451493552777,
+        "p10": 166.34714792727462,
+        "median": 333.0546857493295,
+        "mean": 334.3118255824248,
+        "p90": 498.68388020545956,
+        "p99": 613.9138133558466,
+        "maximum": 629.7314913498142
+      },
+      "jack_unrounded_candidate": {
+        "count": 113,
+        "minimum": 62.29451493552777,
+        "p10": 166.34714773003896,
+        "median": 333.0546857493295,
+        "mean": 334.31175001056994,
+        "p90": 498.6836582322118,
+        "p99": 613.9138133558466,
+        "maximum": 629.7314913498142
+      },
+      "jack_candidate_minus_s": {
+        "count": 113,
+        "minimum": -0.0035240862949308394,
+        "p10": -7.944933486214712e-07,
+        "median": 0.0,
+        "mean": -7.557185484399543e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 113,
+        "minimum": -0.001001169174286165,
+        "p10": -4.661184704879411e-07,
+        "median": 0.0,
+        "mean": -2.1440585571172577e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 14,
+      "exactly_unchanged": 99,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 113,
+        "minimum": -0.009999999999990905,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -8.849557522115845e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 113,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 4.176991150442478,
+          "p90": 6.0,
+          "p99": 6.8799999999999955,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 113,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 4.176991150442478,
+          "p90": 6.0,
+          "p99": 6.8799999999999955,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 113,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 2,
+        "top_tied_or_sole_candidate": 2,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 113,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 6328,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "satellite",
+      "band": "low",
+      "conditions": 90,
+      "jack_unrounded_s": {
+        "count": 90,
+        "minimum": 40.505821497943835,
+        "p10": 71.90055698684816,
+        "median": 127.8285996623403,
+        "mean": 140.32999444394912,
+        "p90": 221.36552397699333,
+        "p99": 336.49429282444964,
+        "maximum": 521.1911018661235
+      },
+      "jack_unrounded_candidate": {
+        "count": 90,
+        "minimum": 40.505821497943835,
+        "p10": 71.90055698684816,
+        "median": 127.8285996623403,
+        "mean": 140.32809387334623,
+        "p90": 221.36552397699333,
+        "p99": 336.49429282444964,
+        "maximum": 521.1911018661235
+      },
+      "jack_candidate_minus_s": {
+        "count": 90,
+        "minimum": -0.1691080855333098,
+        "p10": -6.667295338047527e-07,
+        "median": 0.0,
+        "mean": -0.001900570602880849,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 90,
+        "minimum": -0.11202581183538118,
+        "p10": -3.73511559459415e-07,
+        "median": 0.0,
+        "mean": -0.0012610050280347106,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 9,
+      "exactly_unchanged": 81,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 90,
+        "minimum": -0.1599999999999966,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.00177777777777774,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 90,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.7666666666666666,
+          "p90": 5.0,
+          "p99": 6.109999999999999,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 90,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.7666666666666666,
+          "p90": 5.0,
+          "p99": 6.109999999999999,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 90,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 5,
+        "top_tied_or_sole_candidate": 5,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 90,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 4005,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "satellite",
+      "band": "middle",
+      "conditions": 91,
+      "jack_unrounded_s": {
+        "count": 91,
+        "minimum": 44.4738741396985,
+        "p10": 130.63876738083192,
+        "median": 213.09162129164224,
+        "mean": 240.13060708545947,
+        "p90": 408.0856260453128,
+        "p99": 543.6541605270047,
+        "maximum": 557.0278228376236
+      },
+      "jack_unrounded_candidate": {
+        "count": 91,
+        "minimum": 44.4738741396985,
+        "p10": 130.63876738083192,
+        "median": 213.09162129164224,
+        "mean": 240.13001347714285,
+        "p90": 408.0856260453128,
+        "p99": 543.6541605270047,
+        "maximum": 557.0278228376236
+      },
+      "jack_candidate_minus_s": {
+        "count": 91,
+        "minimum": -0.03896703164957671,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.0005936083166260972,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 91,
+        "minimum": -0.008104776232553679,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.0001725717837198758,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 9,
+      "exactly_unchanged": 82,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 91,
+        "minimum": -0.040000000000020464,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.0006593406593409966,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 91,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 4.142857142857143,
+          "p90": 6.0,
+          "p99": 6.0,
+          "maximum": 6.0
+        },
+        "candidate": {
+          "count": 91,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 4.142857142857143,
+          "p90": 6.0,
+          "p99": 6.0,
+          "maximum": 6.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 91,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 2,
+        "top_tied_or_sole_candidate": 2,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 91,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 4095,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "stella",
+      "band": "high",
+      "conditions": 102,
+      "jack_unrounded_s": {
+        "count": 102,
+        "minimum": 240.51090738260748,
+        "p10": 467.6414992327408,
+        "median": 753.2103215632831,
+        "mean": 734.6591758496346,
+        "p90": 968.4668083803647,
+        "p99": 1124.5108805071836,
+        "maximum": 1141.9057866114576
+      },
+      "jack_unrounded_candidate": {
+        "count": 102,
+        "minimum": 240.51051127475992,
+        "p10": 467.6414992327408,
+        "median": 753.2102173439998,
+        "mean": 734.6589601274582,
+        "p90": 968.4668083803647,
+        "p99": 1124.5108805071836,
+        "maximum": 1141.9057866114576
+      },
+      "jack_candidate_minus_s": {
+        "count": 102,
+        "minimum": -0.0063295548410451374,
+        "p10": -0.0002478257025586572,
+        "median": 0.0,
+        "mean": -0.00021572217646476644,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 102,
+        "minimum": -0.000721825467497883,
+        "p10": -3.445548041103307e-05,
+        "median": 0.0,
+        "mean": -2.5884425616632336e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 19,
+      "exactly_unchanged": 83,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 102,
+        "minimum": -0.009999999999990905,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.0001960784313723707,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 102,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.823529411764706,
+          "p90": 5.0,
+          "p99": 6.0,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 102,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.823529411764706,
+          "p90": 5.0,
+          "p99": 6.0,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 102,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 10,
+        "top_tied_or_sole_candidate": 10,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 102,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 5151,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "stella",
+      "band": "low",
+      "conditions": 141,
+      "jack_unrounded_s": {
+        "count": 141,
+        "minimum": 155.41528367900048,
+        "p10": 256.83911734194027,
+        "median": 438.23943256900685,
+        "mean": 443.4560636932588,
+        "p90": 622.4813434522339,
+        "p99": 786.4747505234956,
+        "maximum": 841.1497134972195
+      },
+      "jack_unrounded_candidate": {
+        "count": 141,
+        "minimum": 155.41528367900048,
+        "p10": 256.83911734194027,
+        "median": 438.23719718242324,
+        "mean": 443.45565807954944,
+        "p90": 622.4813434522339,
+        "p99": 786.4747505234956,
+        "maximum": 841.1497134972195
+      },
+      "jack_candidate_minus_s": {
+        "count": 141,
+        "minimum": -0.039213422975763024,
+        "p10": -1.2025137891669146e-05,
+        "median": 0.0,
+        "mean": -0.00040561370932816015,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 141,
+        "minimum": -0.008487634219578322,
+        "p10": -3.7382654749507083e-06,
+        "median": 0.0,
+        "mean": -9.835408159886307e-05,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 17,
+      "exactly_unchanged": 124,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 141,
+        "minimum": -0.03999999999996362,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.00042553191489323,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 141,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 5.0,
+          "mean": 4.50354609929078,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 141,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 5.0,
+          "mean": 4.50354609929078,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 141,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 2,
+        "top_tied_or_sole_candidate": 2,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 141,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 9870,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    },
+    {
+      "table": "stella",
+      "band": "middle",
+      "conditions": 142,
+      "jack_unrounded_s": {
+        "count": 142,
+        "minimum": 179.2516471896465,
+        "p10": 440.6021226461875,
+        "median": 651.0932661415446,
+        "mean": 632.6054469692729,
+        "p90": 808.1677539183509,
+        "p99": 928.2209828695244,
+        "maximum": 963.9075046767891
+      },
+      "jack_unrounded_candidate": {
+        "count": 142,
+        "minimum": 179.2515009506647,
+        "p10": 440.6021226461875,
+        "median": 651.0932661415446,
+        "mean": 632.6040349210415,
+        "p90": 808.1677539183509,
+        "p99": 928.2209828687639,
+        "maximum": 963.9075046767891
+      },
+      "jack_candidate_minus_s": {
+        "count": 142,
+        "minimum": -0.10902410258859163,
+        "p10": -0.00017100298521484088,
+        "median": 0.0,
+        "mean": -0.0014120482313652585,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "jack_relative_change_percent_baseline_positive": {
+        "count": 142,
+        "minimum": -0.03616758434092926,
+        "p10": -3.115839910972085e-05,
+        "median": 0.0,
+        "mean": -0.00034515816923830054,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "baseline_zero": 0,
+      "baseline_zero_candidate_positive": 0,
+      "strictly_decreased": 21,
+      "exactly_unchanged": 121,
+      "strictly_increased": 0,
+      "displayed_jack_change": {
+        "count": 142,
+        "minimum": -0.11000000000001364,
+        "p10": 0.0,
+        "median": 0.0,
+        "mean": -0.0013380281690144689,
+        "p90": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "within_chart_axis_rank": {
+        "s": {
+          "count": 142,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.9014084507042255,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate": {
+          "count": 142,
+          "minimum": 1.0,
+          "p10": 2.0,
+          "median": 4.0,
+          "mean": 3.9014084507042255,
+          "p90": 6.0,
+          "p99": 7.0,
+          "maximum": 7.0
+        },
+        "candidate_minus_s_rank": {
+          "count": 142,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "top_tied_or_sole_s": 10,
+        "top_tied_or_sole_candidate": 10,
+        "top_status_lost": 0,
+        "top_status_gained": 0,
+        "is_accuracy_measure": false
+      },
+      "between_chart_unrounded_jack_ordering": {
+        "spearman_with_average_ties": 1.0,
+        "absolute_rank_change": {
+          "count": 142,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "pairs_untied_in_both": 10011,
+        "discordant_pairs": 0,
+        "discordant_fraction_of_untied_pairs": 0.0,
+        "new_tied_pairs": 0,
+        "previously_tied_pairs_separated": 0
+      }
+    }
+  ],
+  "new_original_physical_evidence_only": {
+    "conditions": 17,
+    "heads": {
+      "count": 17,
+      "minimum": 209,
+      "p10": 975.6,
+      "median": 2340,
+      "mean": 2409.0588235294117,
+      "p90": 4105.000000000001,
+      "p99": 6039.76,
+      "maximum": 6118
+    },
+    "total": {
+      "count": 17,
+      "minimum": 189,
+      "p10": 288.0,
+      "median": 530,
+      "mean": 609.1176470588235,
+      "p90": 1126.6,
+      "p99": 1276.0,
+      "maximum": 1300
+    },
+    "scope": {
+      "blocks": {
+        "count": 17,
+        "minimum": 1,
+        "p10": 1.0,
+        "median": 2,
+        "mean": 4.294117647058823,
+        "p90": 8.200000000000003,
+        "p99": 22.24,
+        "maximum": 24
+      },
+      "observed_rows": {
+        "count": 17,
+        "minimum": 160,
+        "p10": 621.8,
+        "median": 852,
+        "mean": 1016.7058823529412,
+        "p90": 1418.8000000000002,
+        "p99": 2391.88,
+        "maximum": 2549
+      },
+      "selected_rows": {
+        "count": 17,
+        "minimum": 146,
+        "p10": 616.4,
+        "median": 852,
+        "mean": 1015.0588235294117,
+        "p90": 1418.8000000000002,
+        "p99": 2391.88,
+        "maximum": 2549
+      },
+      "supported_blocks": {
+        "count": 17,
+        "minimum": 1,
+        "p10": 1.0,
+        "median": 2,
+        "mean": 2.6470588235294117,
+        "p90": 5.0,
+        "p99": 9.2,
+        "maximum": 10
+      }
+    },
+    "selected_keyboard_row_fraction": {
+      "count": 17,
+      "minimum": 0.9125,
+      "p10": 0.9926229390509465,
+      "median": 1.0,
+      "mean": 0.9937741539354794,
+      "p90": 1.0,
+      "p99": 1.0,
+      "maximum": 1.0
+    },
+    "scope_domain": "One observation at the actual transformed chart clock, not aggregate coverage of every tempo-integral sample. Counter meanings are defined by the compiled candidate source.",
+    "scope_is_independent_four_plus_ground_truth": false,
+    "hands_fourth": {
+      "keyboard": {
+        "chord": {
+          "count": 17,
+          "minimum": 0,
+          "p10": 3.01729536718202,
+          "median": 12.793778766453169,
+          "mean": 11.1868256799201,
+          "p90": 19.726262777701585,
+          "p99": 23.261789167464652,
+          "maximum": 23.499603154338356
+        },
+        "effort": {
+          "count": 17,
+          "minimum": 13.64386489811561,
+          "p10": 17.349685525897378,
+          "median": 44.33415754677163,
+          "mean": 44.31732401264281,
+          "p90": 67.55888692205238,
+          "p99": 106.6109417364049,
+          "maximum": 113.19387493204927
+        },
+        "endurance": {
+          "count": 17,
+          "minimum": 2.0213803527586585,
+          "p10": 6.192881853908076,
+          "median": 19.120976239535448,
+          "mean": 18.98898807767467,
+          "p90": 30.72118270289171,
+          "p99": 53.915115441908526,
+          "maximum": 58.255245190781665
+        },
+        "pivot": {
+          "count": 17,
+          "minimum": 0,
+          "p10": 0.10707385746266039,
+          "median": 1.3259602145870302,
+          "mean": 1.5767503405728804,
+          "p90": 3.1588217635308657,
+          "p99": 4.168766158166875,
+          "maximum": 4.319231056845125
+        },
+        "return": {
+          "count": 17,
+          "minimum": 3.6393042424741857,
+          "p10": 4.681044303942138,
+          "median": 9.58460691496885,
+          "mean": 9.29371853737437,
+          "p90": 12.782370664228837,
+          "p99": 21.23601019157313,
+          "maximum": 22.52009804073248
+        },
+        "separate": {
+          "count": 17,
+          "minimum": 0,
+          "p10": 2.0111562561652856,
+          "median": 4.647806583834441,
+          "mean": 4.466157943475824,
+          "p90": 7.55214075125765,
+          "p99": 9.34129268547898,
+          "maximum": 9.54880054405926
+        },
+        "skew": {
+          "count": 17,
+          "minimum": 4.566505384693287,
+          "p10": 4.889009897910267,
+          "median": 7.131035214734334,
+          "mean": 8.947133879385401,
+          "p90": 15.299766995711611,
+          "p99": 18.82320504763726,
+          "maximum": 19.135017830669614
+        },
+        "turn": {
+          "count": 17,
+          "minimum": 1.040382840413643,
+          "p10": 1.147457644441771,
+          "median": 1.6198413573026715,
+          "mean": 1.7881885976620742,
+          "p90": 2.5577495819138223,
+          "p99": 4.22827241665319,
+          "maximum": 4.501153348055351
+        },
+        "wheel": {
+          "count": 17,
+          "minimum": 0.4596436305058888,
+          "p10": 3.9566095712270632,
+          "median": 9.700456897404994,
+          "mean": 9.384224007191758,
+          "p90": 15.117355601703547,
+          "p99": 18.210974390140393,
+          "maximum": 18.507795318138104
+        }
+      },
+      "beat_controller": {
+        "chord": {
+          "count": 17,
+          "minimum": 0,
+          "p10": 2.8835796443844646,
+          "median": 12.671021096639397,
+          "mean": 11.036832272373953,
+          "p90": 19.531566217678108,
+          "p99": 23.00938806224743,
+          "maximum": 23.24136238603235
+        },
+        "effort": {
+          "count": 17,
+          "minimum": 13.796675196381665,
+          "p10": 17.393430171099286,
+          "median": 44.41643640826387,
+          "mean": 44.78578518647801,
+          "p90": 67.4294319633836,
+          "p99": 106.43181563097352,
+          "maximum": 112.94578907534883
+        },
+        "endurance": {
+          "count": 17,
+          "minimum": 2.3133566748896848,
+          "p10": 6.227868387554971,
+          "median": 19.183684550117214,
+          "mean": 19.141361561047596,
+          "p90": 30.828802442904973,
+          "p99": 54.06316948819409,
+          "maximum": 58.410165561908
+        },
+        "pivot": {
+          "count": 17,
+          "minimum": 0,
+          "p10": 0.10707385746266039,
+          "median": 1.3259602145870302,
+          "mean": 1.5767503405728804,
+          "p90": 3.1588217635308657,
+          "p99": 4.168766158166875,
+          "maximum": 4.319231056845125
+        },
+        "return": {
+          "count": 17,
+          "minimum": 3.6393042424741857,
+          "p10": 4.681044303942138,
+          "median": 9.58460691496885,
+          "mean": 9.29371853737437,
+          "p90": 12.782370664228837,
+          "p99": 21.23601019157313,
+          "maximum": 22.52009804073248
+        },
+        "separate": {
+          "count": 17,
+          "minimum": 0.10671053594742641,
+          "p10": 1.1677006054876218,
+          "median": 3.1287656123337366,
+          "mean": 3.2289476146722103,
+          "p90": 6.093264848043445,
+          "p99": 6.757454765177529,
+          "maximum": 6.802929458684567
+        },
+        "skew": {
+          "count": 17,
+          "minimum": 4.927754202956704,
+          "p10": 5.098480476627225,
+          "median": 7.348090307291794,
+          "mean": 9.015850133442925,
+          "p90": 15.314860658044083,
+          "p99": 18.826764705915995,
+          "maximum": 19.138692531552135
+        },
+        "turn": {
+          "count": 17,
+          "minimum": 1.040382840413643,
+          "p10": 1.147457644441771,
+          "median": 1.6198413573026715,
+          "mean": 1.7881885976620742,
+          "p90": 2.5577495819138223,
+          "p99": 4.22827241665319,
+          "maximum": 4.501153348055351
+        },
+        "wheel": {
+          "count": 17,
+          "minimum": 1.0897103674608661,
+          "p10": 6.491502483828425,
+          "median": 16.070986740589653,
+          "mean": 15.563908200224096,
+          "p90": 25.103523499543673,
+          "p99": 30.165069741020467,
+          "maximum": 30.50641362684719
+        }
+      }
+    }
+  },
+  "new_originals": 17,
+  "source_registration_is_accuracy_target": false,
+  "originals_with_no_four_table_membership": 11,
+  "execution": {
+    "native_processes_started_in_this_invocation": 0,
+    "native_conditions_computed_in_this_invocation": 0,
+    "cached_process_outputs_revalidated": 890,
+    "cached_conditions_revalidated": 890
+  }
+}

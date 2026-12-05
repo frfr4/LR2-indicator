@@ -1,0 +1,11 @@
+{
+  "legacy_runtime_gate_passed": true,
+  "source": "native/LR2/chart_radar/tests/v47_runtime_check.cpp",
+  "source_sha256": "0c2f2f521c69d60b840ec8e4da8bab6649a47fdbff1631e7a0c987b31b45d5c4",
+  "binary_sha256": "63ab3aaf19240af96dc3658fb6e2e4bf04f2235fa0571c4cf94ddfb451abcfba",
+  "stdout": "v47 chart and cache paths, public lamps, gauge rules and stagger controls passed",
+  "active_fixture": "charts-v53sj.tsv",
+  "new_native_processes": 1,
+  "fits_performed": 0,
+  "windows_build": false
+}

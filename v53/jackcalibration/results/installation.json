@@ -1,0 +1,36 @@
+{
+  "schema": "jack-installed-source-integration-1",
+  "fits_performed": 0,
+  "installed_source_matches_research": true,
+  "original_charts_checked": 35,
+  "fixed_panel_originals": 29,
+  "posthoc_fixture_count_before_deduplication": 5,
+  "reference_routing_sha256": "0a8f06950ab09d90a72d99a858d4d3338128ed6db056068a6c3454338f849783",
+  "fixture_selection_sha256": "bded19a3ffb53c7e05ad26234c1f4f9ba3b86f406571b85d2c0b1cb52b03764e",
+  "reference_binary_sha256": "030f6d7a2e9ea6fa0b593aa46c7afe2b7de550487245495f3ff547dba538e99f",
+  "baseline_unmodified": true,
+  "baseline_files_compared": 150,
+  "changed_source_files": [
+    "LR2/chart_radar/catalog.hpp",
+    "LR2/chart_radar/tempo_q.hpp",
+    "LR2/chart_radar/tests/v47_runtime_check.cpp"
+  ],
+  "installed_support_verbatim_matches": true,
+  "installer_idempotent": true,
+  "cache_table": "radar_v53sj_7cf790500fb6610e_chart",
+  "cache": {
+    "old_s_7key_rejected": true,
+    "old_s_tsv_rejected": true,
+    "non7_preserved": true,
+    "native_recalculation_matches": true,
+    "gauge_metadata_matches": true,
+    "new_cache_roundtrip": true,
+    "old_s_rows_unchanged": true
+  },
+  "native_patch_sha256": "3fb6cc8fffabfc2eadd8bf582311e0a9283bd0b5ffb0d09eb864d4b509568a1b",
+  "installer_sha256": "bbe4e28c3d36e3b81fa86bf37d5b5d130e1593236dfd430135641045f9425e73",
+  "integration_code_sha256": "2201ac739e8c1fe407d883ebe2b317fc654f0e6e6217995164b15b3e0fe73087",
+  "product_build_provenance_sha256": "4bc7de47a46ae5d2d7fe754f4d3523907cc32531fdf93b98c83d46632daba2c0",
+  "cache_build_provenance_sha256": "716bd934bbfe80a0f7c3727a45250c857b691e5cbe8bf055f4b9902e46e564a3",
+  "windows_game_or_zip_build": false
+}

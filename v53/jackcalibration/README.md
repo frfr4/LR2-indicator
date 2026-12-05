@@ -1,23 +1,52 @@
-# JACK 전반 점검
+# JACK 전반 점검과 제한적 소스 수정
 
-2026-12-05 KST. 사용자 요청은 현재 S의 JACK이 전반적으로 조금 높게 나오는 문제를 확인하고 고치는 것이다. 앞선 NOTES/DELAY 이진 등록 분류기를 JACK 정답으로 쓰지 않는다.
+**분리된 구절의 공통 압력이 다른 구절의 JACK에 붙는 경로를 제한하는 소스 수정만 채택했다. 전반적인 JACK 고평가의 해결은 아직 확인하지 못했다.** Windows 플레이판은 S이며 이번 작업에서 게임 빌드·ZIP 게시를 하지 않았다.
 
-## 현재 체크포인트
+[결과와 채택 판단](RESULTS.md) · [재개 인수인계](인수인계.TXT) · [평가 규약](protocol.md)
 
-제품은 **S 유지**다. 새 Windows 빌드·패키지·ZIP 게시를 시작하지 않았다. 이 체크포인트의 새 적합은 **0회**다. 원인 계측과 후보 비교를 실제 학습으로 세지 않는다.
+## 결과
 
-**13:47 KST 추가:** 재입력 사이 구간에만 압력을 귀속하는 첫 국소화 후보도 기각했다. 실제 890원본·522배치/배속 조건에서 다른 축/게이지와 가속은 보존했으나, 과거 판정 원본144개에서 JACK 주축과 전문표 회귀가 있었다. [원인과 기전](native-findings.md) · [전수](results/pressure-corpus.json) · [배치/속도](results/pressure-matrix.json) · [기존 판정 원본 회귀](historical-regression.md). 충분히 떨어진 별개 구절의 간섭만 막는 더 좁은 후속 후보를 준비 중이다.
+고유 원본1,007개를 확인했다. 현재890개와 이미 사용한 판정144개의 중복27개를 뺀 수다. 동결29원곡의6배치×3배속522조건도 비교했다. 새로운 모형 적합은0회이며, 기존 판정의 반복 평가를 새 외부 인간 평가로 부르지 않는다.
 
-- [평가 규약](protocol.md): 원본 시계, 여섯 배치, 키보드/비트콘, 낮은 구간·극단, 가속 단조성, 다른 축/게이지 분리를 확인한다.
-- [과거 수정 이력과 0.97 후보 기각](findings-history.md): 사전 고정한 JACK 최종 눈금 0.97은 공개 기존 주축 97/97→96/97, JACK 전문표 1위 25/47→21/47로 회귀했다. 다른 축소율을 재탐색하지 않았다. [전체 집계](results/catalog-unit.json).
-- [기존 원본 분포](results/existing-corpus.json): NOTES/DELAY 연구의 863개/750 metadata 원곡과 앞선 연구의 추가 고유 차분 10개를 확보했다. 이 표본은 JACK의 대표 모집단이 아니다.
-- [원인 계측기](native_path.cpp): 현재 S 호출 경로와 재구성한 식의 일치를 확인한다. 동일 키 4타 뒤 16초 쉬고 별개 화음을 붙인 대조에서 JACK 42.595529→53.126477을 재현했다. 앞 연타 motor는 같고 전곡 Pressure가 바뀌었다. Pressure24열만 원래 구절 값으로 바꾸는 인과 진단은 42.598265로 돌아왔다. 이 개입은 제품 후보가 아니다.
-- [전수 진단 실행기](audit_corpus.py): 873개 원본 MD5/SHA를 검사하고 native 경로의 표·구간별 집계를 만들었다. 873개 모두 완료했고 실패는 0이다. 원본·개별 진단은 저장소 밖에 둔다. [전수 집계](results/native-corpus.json).
+| 후보 | 판단 |
+|---|---|
+| JACK 최종 단위0.97 | 기존 JACK 주축과 전문표 회귀로 기각 |
+| 재입력 사이 구간에만 압력 귀속 | 기전 간섭은 줄였지만 실제 주축과 느린 축/반주 회귀로 기각 |
+| 긴 건반 head 공백으로 분리된 구절만 구분 | 특정 구절 간 압력 간섭의 소스 수정으로 한정해 채택 |
 
-## 다음 판단
+채택판은 합성4타+16초 뒤 별개 화음에서53.126477→42.598265로 수정한다. 원래4타는42.595529다. 실제890개에서는 표시변화17개, 최대표시감액0.16점, 반올림전평균감액0.000636점이다. 이 작은 실곡 영향을 전반적인 고평가 해결로 확대하지 않는다. 다른7축과 EASY/HARD 변화0, 인접배속348쌍의반올림전/후역전0, 과거단독JACK10/10과전문표기존순위는보존됐다.
 
-첫 국소화 후보는 `Clock::sample`의 JACK 읽기 복사본에서만 사용해 게이지가 읽는 원래 관측을 분리했다. 그러나 기존 모터의 0.38초 조건으로 연타 주변의 연속 부담까지 제한하면 느린 축과 빠른 반주가 함께 있는 일부 대조 및 실제 기존 주축이 훼손됐다. 다음 후보는 기존 키별 이력 reset의 1.5초 기준을 재사용해 **건반 head가 없는 긴 공백으로 분리된 구절**만 나눈다. 이는 생리학적 완전 회복이나 scratch/LN 유지까지 판정한다는 뜻이 아니다. 연속 구절 전체의 부담을 보존하면서 JACK 근거가 없는 별개 구절만 압력 귀속에서 제외하는 제한적인 수정을 검토한다. 후속 후보의 구현 검증이나 채택은 아직 완료 전이다.
+## 실제 소스 적용
 
-30 metadata 원곡의 실제 패널을 동결해 모두 수집했다. 사전 형식 규칙에서 조건분기 1개를 제외하고 29개가 남았다. 기존 본표 구간 대조 9개·Overjoy 3개와 새 연타 전문표 원본 17개다. 출처·구간·MD5·원곡 정보로만 선정했으며 S/후보 점수로 고르지 않았다. 제외 후 대체는 없고, 미니잭 등록을 4타 이상 축연타의 확정 정답으로 바꾸지 않는다. 해결되지 않은 원곡 연결 3개는 독립 보호 원곡으로 주장하지 않는다.
+기존 S 복원은 별도의 기준 재현 경로로 그대로 유지한다. **새 소스가 필요한 경우 복원된 S의 별도 사본에 아래 설치기를 추가 적용한다.** 이 명령은 빌드나 워크플로를 시작하지 않는다.
 
-44개 workflow의 push 조건에서 이 연구 브랜치에 매칭하는 항목은 0개다. [실행 경로 점검](results/workflow-check.json). 최신 상태와 재현 경로는 [인수인계](인수인계.TXT)에 기록한다.
+```bash
+python v53/jackcalibration/install.py /absolute/path/to/restored-S-copy
+```
+
+S 원본 파일의 SHA를 확인하고 `tempo_q.hpp`, `catalog.hpp`, 기존 runtime fixture의 TSV 이름을 수정한 뒤 helper를 추가한다. 이미 같은 수정이 적용돼 있으면 내용을 확인하고 변경 없이 끝난다.
+
+| 항목 | 값 |
+|---|---|
+| 기준 upstream | `09b666a9595d81a1f13126bcf1c1850afa83381b` |
+| 기준 S 체크포인트 | `82eae2638a42c0db131bcdb0096f54e34d65618b` |
+| recovery 헤더 SHA256 | `e4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763` |
+| 새7키 점수 캐시 | `radar_v53sj_7cf790500fb6610e_chart` |
+| 새 선택적 배포표 이름 | `charts-v53sj.tsv` |
+
+새 배포표는 이번에 만들지 않았다. 기존 S의7키 점수 캐시와 S TSV는 새 점수로 재사용하지 않고 선곡 시 원본에서 계산한다. 다른 키 모드와 게이지 통계는 유지한다. **S TSV를 새 이름으로 바꾸는 것은 새 모델 계산이 아니다.** 다음 Windows 빌드를 명시적으로 요청받으면 S 복원 후 이 설치기를 적용하고 새 캐시/runtime 검사를 사용해야 한다. 기존 S 카탈로그6,238행의 점수 일치를 새 모델의 검사로 요구하지 않는다.
+
+## 재현 코드와 검증 자료
+
+- 원본 수집: [corpus_sources.py](corpus_sources.py), [corpus.py](corpus.py), [regression_sources.py](regression_sources.py). 원본과 개별 근거는 저장소 밖에 보관한다.
+- 기준 계측: [native_path.cpp](native_path.cpp), [audit_corpus.py](audit_corpus.py).
+- 기각 후보: [catalog_unit.py](catalog_unit.py), [native_pressure.hpp](native_pressure.hpp), [chart_probe.cpp](chart_probe.cpp), [historical-regression.md](historical-regression.md).
+- 채택한 기전: [recovery-design.md](recovery-design.md), [recovery_pressure.hpp](recovery_pressure.hpp), [recovery-findings.md](recovery-findings.md).
+- 실제 원본 평가: [recovery_probe.cpp](recovery_probe.cpp), [run_comparison.py](run_comparison.py), [recovery_regression.py](recovery_regression.py).
+- 소스 적용과 통합: [native.patch](native.patch), [install.py](install.py), [product_probe.cpp](product_probe.cpp), [cache_probe.cpp](cache_probe.cpp), [integration.py](integration.py).
+
+`recovery_probe`는 **수정하지 않은 기준S**에 대해 연구 후보를 비교한다. 설치된 새 소스에는 `product_probe`와 `cache_probe`를 사용한다. 둘을 혼용하지 않는다. Linux 진단 컴파일은 [build.py](build.py)가 실제 의존성103개 또는110개와 바이너리 SHA를 기록한다.
+
+[전수890](results/recovery-corpus.json) · [522배치/속도](results/recovery-matrix.json) · [144기존판정](results/recovery-historical-regression.json) · [35원본 설치 경로 일치](results/installation.json) · [runtime](results/legacy-runtime.json) · [실제 실행/증명서 복구 이력](results/execution-history/provenance-repair.json)
+
+연구 브랜치 push와 매칭하는 Windows workflow는44개중0개다. 캐시 구분과 소스 설치·검산까지 완료했으며 Windows/game 빌드·패키징·ZIP·태그·dispatch는 실행하지 않았다.

@@ -1,49 +1,66 @@
-2026-12-05 13:47 KST · JACK 전반 점검 두 번째 중간 체크포인트
+2026-12-05 14:04 KST · JACK 전반 점검 완료 및 제한적 소스 수정
 
-최신 상태: 아래13:33 기록 이후 첫국소압력(U)후보도 기각했다.
-동결U헤더SHA444467f147632420601a92d7763143f2baea388b1f6397bbcfd0695d252859f1.
-chart_probe binary dbfc92a6155238f9c4067c280a0671b5ecb14ebe56f7089efb85d5ef0300c1b4.
-890실제원본+29×6배치×3속도522조건 계산완료, 실패0. 다른7축/게이지입력/반올림전게이지/표시램프변화0, 인접배속348쌍의S/후보역전0.
-그러나 500ms느린축+50ms반주에서기존1.837268→후보0.725591 추가하락. 기존단독8.673309→반주1.837268 문제와분리한다.
-과거공개주축97+전문표47=144원본 모두 exactMD5 재확보·native평가. 현재890과27중복,신규복원117. freshS주축96→95/97,JACK10→9/10,전문표1위25→21/47 회귀로기각.
-카탈로그주축97과fresh96차이는summary10행의SCRATCH만달라진기준차이. JACK포함다른7축은144모두센트일치. 데이터제외없음.
-공식4표membership을890전체에동일join하여집계만정정, 추가native실행0. OJ등록은19개(처음partial6개집계수정).
-새적합은계속0. 논리조건/재계산/원곡중복을실제학습·새독립검증으로부르지않는다.
+사용자 요청
+JACK이 전반적으로 조금 높다는 피드백을 전체적으로 확인하고 수정한다. 앞선 NOTES/DELAY 학습과 별도 요청이다. 최종 답변에서 이 수정이 전반적 JACK 고평가를 해결했다고 말하면 안 된다.
 
-다음후보: judge_engine가새recovery_pressure.hpp를준비중. 키별Groups reset의1.5s를재사용해건반head공백>1.5s블록으로분리한뒤, nativeindependentReturn근거(single행또는블록내adjacent공통키)가있는2행이상블록전체pressure를보존. 연속손부담을잘라내지않고분리된무관화음구절의간섭만고친다. scratch-only/LN유지의실제휴식까지판정하는것은아님. 전체globalgate/motor의다른의미한계도그대로다.
-새header/probe/집계는U후보파일과분리해보존하고동결후같은890/522/144개발회귀로재평가한다. 아직채택되지않았다.
+최종 판단
+1. 최종 JACK 눈금0.97: 기각. 과거 단독JACK 주축10→9, 전문표JACK1위25→21.
+2. 재입력 사이의 좁은구간U로 압력 제한: 기각. 실제원본 주축10→9, 전문표25→21, 느린축+반주 추가감액 발생.
+3. 건반 head 공백>1.5s로 분리된 구절만 구분하는 recovery 후보: 특정 구절간압력간섭 수정으로만 소스 채택. 실제890에서 평균−0.000636점/최대−0.169108점, 표시변화17개/최대−0.16점. Qualia JACK383.76도 그대로다. 전반적 체감 고평가의 해결은 미완이다.
 
---- 13:33 체크포인트 기록 ---
+현재 채택 소스와 배포 상태
+- 브랜치 research-v53-jack-calibration-20261205
+- 새 소스는 S 복원 후 v53/jackcalibration/install.py를 추가 적용한다.
+- v53/workspace/restore_s.py는 재현용 기준S이므로 기존동작을 변경하지 않았다.
+- Windows 플레이판/ZIP은 기존S. 새 Windows/game 빌드, 패키징, 게시, tag, dispatch 없음.
+- 복원 upstream09b666a9595d81a1f13126bcf1c1850afa83381b, 기준S82eae2638a42c0db131bcdb0096f54e34d65618b.
+- recovery_pressure.hpp SHAe4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763.
+- 새캐시 radar_v53sj_7cf790500fb6610e_chart. 새선택적표 charts-v53sj.tsv는 이번에 생성하지 않았다.
+- S7키캐시/TSV는 새최종점수로 읽지 않고 원본으로 재계산한다. non7과S게이지통계는 유지한다. 기존S표를새이름으로복사하면안된다.
+- 다음 명시적 Windows 빌드 요청에는 S복원→새install.py를 적용하고 cache_probe/갱신runtime gate를 사용한다. S기존6,238행카탈로그일치gate를 그대로 새모델에 적용하지 않는다.
 
-요청: JACK이 전반적으로 조금 높다는 사용자 피드백. S 전체 경로와 여러 표/범위를 확인하고 좁은 수정 후보를 검증한다. 이전 NOTES/DELAY 연구 완료점은 4f77eb4912e72614a25d161c54ea861e556d1e38이다.
-브랜치: research-v53-jack-calibration-20261205
-현재 제품/Windows 플레이판: S 유지. 새 빌드, ZIP, 태그, dispatch 없음.
-이번 새 적합: 0. 기전 진단, 스칼라 비교, 배치/배속 반복은 fit 아님.
+변경 경로
+Clock.sample의 x[3] 사본에만 jack_recovery.scope를 적용하고 JACK effortAt에 전달한다. x[4] CHORD와actual-clock 원래관측/게이지는불변이다. helper는 검산헤더의Scope본문을verbatim추출한다. native.patch는tempo_q.hpp/catalog.hpp/옛runtime검사의TSV이름만수정한다. 설치기는원본SHA/중복적용을검사하며 빌드를시작하지않는다.
 
-완료:
-1. 현재 S JACK은 returns_o::observe → tempo_q::measure → Clock.sample/effortAt → Gesture+2 → balance.scaled(3) 경로다. 마지막 balance는 JACK에 peak/work를 다시 더하지 않는다.
-2. 0.97 최종 단위 후보를 고정한 뒤 공개 카탈로그 6,238개와 이미 사용한 공개 판정 패널을 평가했다. 기존 주축 97/97→96/97, 전문표 JACK1위25/47→21/47 회귀로 기각. 다른 factor를 추가 탐색하지 않는다. 코드 catalog_unit.py, 집계 results/catalog-unit.json, 이력 findings-history.md.
-3. 합성 31종×3속도=93조건에서 기존 S 경로와 분석식 일치, 가속 역전0. 4타 prefix+16초휴식+다른레인의 빠른 화음에서 JACK42.595529→53.126477, motor39.522546 그대로. Pressure24열만 prefix관측으로 바꾸는 개입은42.598265. 이 반사실은 원인 진단이지 제품 알고리즘이 아니다.
-4. 기존 863 원본/750 metadata 원곡과 strategy 추가 고유10개 확보. 공식 연타 전문표로 최대18개 새 원본을 보충하는30원곡 패널은 점수를 보기 전에 고정했다. raw/판정/경로는 private에 보관.
+수정 범위와 수치
+- 같은키100ms4타 JACK42.595529, 16초 뒤무관disjoint화음 추가시S53.126477→새42.598265. 다른JACKmotor변화없는pressure유입이원인이었다.
+- 기본합성93, 느린축12, prepared경계3을구분해서기록했다. 느린축12는S와동일, 기본가속역전0.
+- 현재890원본 + 과거판정144원본, 중복27 제외 고유1,007원본. 890집단에는OJ등록19개. 본표구간은인간리커맨드1–3정답과동일개념아님.
+- 29원곡×6배치×0.98/1/1.02=522조건. 348인접속도비교에서S/후보반올림전후역전0.
+- 다른7축/게이지입력/반올림전게이지/표시램프변화0.
+- 과거단독JACK10/10, 전문표top125/47·top239/47·강축43/47 보존. 기존native주축96/97도보존.
+- 옛카탈로그주축97과native96의차이는summary10행의SCRATCH뿐이며후보효과아님. JACK포함다른7축은144모두카탈로그센트일치. 평가제외없음.
+- 조건분기기존3개는seed0한분기. 새패널조건분기1개제외·대체0. 원곡연결미해결3개는독립보호검증주장금지.
+- 신규적합0. 두후보의890/522/144반복평가와합성/재컴파일/캐시재집계는학습횟수아님. 과거144는이미사용한개발패널이다.
 
-진행:
-- audit_corpus.py로873원본 전체의native_path 실제 호출 완료, 실패0. 원본체크섬과바이너리 지문 검사, 표/구간별 공개 집계 results/native-corpus.json을 보존했다.
-- judge_engine 작업의 native_pressure.hpp 후보는 Clock.sample의 JACK 복사본 Pressure24를 실제재입력 구간 합집합에 속하는 cadence impulse로만 산출하는 방식이다. 전체 원본 row로 상태를 계산하고 구간안반주/동시화음을 남긴다. 기존 .38초 감지조건을 재사용한다. prepared/grouping 블렌딩 보존을 반드시 확인한다.
-- root의 chart_probe.cpp는 m복사본의 Rehit Gesture+2만 후보값으로 대체하고 실제 v44.scores, player_s.estimate, chartLamps를 비교한다. 아직 이 체크포인트에서는 candidate header/전체컴파일 및 검증완료가 아니다.
-- 추가원본다운로드, 고유family감사,30원곡6배치×3배속 검산과기존873범위대조가 남아 있다.
+설치 검증 완료
+- 최종 별도소스 /workspace/scratch/6bdf760bd1b0/OpenLR2-JACK-final
+- 기준S /workspace/scratch/6bdf760bd1b0/OpenLR2-S 는보존.
+- 원래150파일중 runtime2개+fixture1개수정/helper1개추가.
+- installed product_probe35원본이researchcandidate의8축/비반올림JACK/게이지와exact일치.
+- 캐시fixture:S7키/TSV거부,non7보존,native계산일치,새cache재열기,oldS행보존PASS.
+- 옛v47_runtime_check의fixture파일명갱신후실행PASS.
+- 최종product binarya7e742ba1856cde3a8870423d54bb854d90e2267dcca3b2aeebcff3a62016cb2.
+- research binary030f6d7a2e9ea6fa0b593aa46c7afe2b7de550487245495f3ff547dba538e99f. 수정하지않은S에서만recovery_probe를컴파일한다. 설치소스에는product_probe/cache_probe를사용한다.
 
-재현 환경:
-native S: /workspace/scratch/6bdf760bd1b0/OpenLR2-S (수정하지 않음)
-upstream:09b666a9595d81a1f13126bcf1c1850afa83381b
-S 기준:82eae2638a42c0db131bcdb0096f54e34d65618b
-private root:/workspace/scratch/6bdf760bd1b0/openlr2-private/jackcalibration-20261205
-이 경로는 현재 실행환경의 위치이며 원본/개별판정은 Git에 들어있지 않다. 다른 환경에서 복원했다고 가정하면 안 된다.
+재현 증거와 파일 충돌 처리
+전체입력/native출력은private jackcalibration-20261205에있다. 원본/개별판정/trace는공개Git에없다. 다른환경에서이개인입력을복원했다고가정하면안된다.
+Recovery의합성도구와chart도구가recovery-build-provenance.json이름을중복사용해최종후검산이공개저장을차단했다. 실행은immutable030f6d바이너리였고원본/헤더는바뀌지않았다. 별도recovery-chart-build-provenance.json으로재컴파일해동일binary와103dependency digest65eefe1cc6e3abaf259788e7b5c88b4fbad36a160a88604a35079dc48ec11a9a를재현했다.
+최초919nativeprocess=890+29,1,412조건=890+522를완료했고cache-only재집계919/1,412에서새native0/수치변화0이다. 최초input453ba65c4e1bc318d1c7a5fd824b422e9c0eee1f67c02feccacad07d5179d639는바이트보존,최종input0a8f06950ab09d90a72d99a858d4d3338128ed6db056068a6c3454338f849783. 두후보의S기준1,412조건도exact일치했다.
 
-미해결/오해 금지:
-- 전곡pressure누출이 모든 JACK 과대평가를 설명한다는 근거는 없다.
-- 옛 공개97판정은 최신비공개수정판/신규독립검증이 아니다.
-- 0.97은 인간최적계수로학습한값이 아니며 기각했다.
-- 같은키4타와 four-onset stop(주변4행속중앙2타)을 혼동하지 않는다.
-- S 고정2키반복의JACK0은 기존의미한계이며 고정화음의JACK공존을 검증했다고하지 않는다.
-- 글로벌independentReturn gate는 멀리떨어진단타에영향받는 작은 사례가 있다. 이번pressure후보로자동해결됐다고하지 않는다.
-- 제품수정/채택/정확도개선은 아직 완료가 아니다. 실제 결과를 보고판단하고 실패도보존한다.
+남은 문제
+- 전반적JACK과대의실측오차/적절한감액률은새정답으로확정하지못했다.
+- 4타이상지속축/2·3타인계/쉼뒤복귀의최종역할분리미완.
+- 고정화음반복에서JACK0이되는기존한계.
+- 느린축8.67이빠른반주추가로S1.84가되는기존전체시계한계. 새후보는그값을보존했을뿐해결안됨.
+- globalindependentReturn gate는유지. changing-disjoint+single8.678102→6.694525 잔여간섭.
+- 1.5초는키별그룹reset에서온건반head공백이며생리학적완전회복/scratch-only/LN지속판정아님.
+- 이전NOTES/DELAY역할분류후보는여전히기각상태이며이번JACK수정으로해결했다고하지않는다.
+
+읽을 문서
+RESULTS.md / README.md / recovery-design.md / recovery-findings.md
+results/recovery-corpus.json / recovery-matrix.json / recovery-historical-regression.json
+results/installation.json / legacy-runtime.json / recovery-chart-build.json
+results/execution-history/provenance-repair.json
+과거기각:findings-history.md / native-findings.md / historical-regression.md
+진행중체크포인트462261ca,91e00aaf를이미GitHub에반영했고완료기록을이어붙인다.

@@ -1,0 +1,240 @@
+{
+  "accuracy_improvement_claimed": false,
+  "acquisition_or_support_unavailable": 0,
+  "actual_fits": 0,
+  "adoption_decision_is_separate": true,
+  "candidate_changes": {
+    "charts": 144,
+    "display_decreases": 5,
+    "display_increases": 0,
+    "eight_axes": {
+      "leader_set_changes": 0,
+      "transitions": {}
+    },
+    "jack_change": {
+      "max": 0.0,
+      "mean": -0.0006944444444444445,
+      "median": 0.0,
+      "min": -0.04,
+      "n": 144
+    },
+    "six_axes": {
+      "leader_set_changes": 0,
+      "transitions": {}
+    }
+  },
+  "candidate_header_sha256": "e4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763",
+  "candidate_name": "recovery-block-pressure",
+  "candidate_unrounded_increases_gt_1e_minus8": 0,
+  "catalog_comparison": {
+    "all_mismatch_rows_archived_as_summary": true,
+    "charts_with_any_display_axis_mismatch": 10,
+    "display_jack_mismatches": 0,
+    "max_absolute_display_axis_difference": 91.08,
+    "max_absolute_raw_jack_difference": 4.956973498337902e-09,
+    "mismatch_axes": {
+      "SCRATCH": 10
+    },
+    "mismatch_exclusions": 0,
+    "per_chart_details_private": true
+  },
+  "chart_build_provenance_sha256": "6f4f6ce10185dd785e124ea1422af09aaeb62191f3de87ea7483e0b3d356d628",
+  "cohort_overlap_is_repeated_computation_not_new_sample": true,
+  "completed_originals": 144,
+  "computed_summary_sha256": "4b85223210bb7f7ed91f94ed8b93cc84358d757603a4e8cb62b0e87236e5f19f",
+  "evaluation_panel": "Known historical public 97-primary/47-JACK panel, not new human accuracy.",
+  "evaluator_source_sha256": "a2fafe409903a17fa9f077fe6e811d9cea81d38f2c30659744c9bbc5e43a8032",
+  "failed_native_originals": 0,
+  "historical_panel_reused_from_prior_candidate": true,
+  "new_independent_human_panels": 0,
+  "reused_historical_panel_sets": 1,
+  "input_routing_sha256": "7ea4aba992a1033c3e8f38d28694533a34d7759872ac5819ee26d96598ccc016",
+  "jack_specialist47": {
+    "archived_catalog_S": {
+      "charts": 47,
+      "jack_tied_top1": 25,
+      "jack_top2": 39,
+      "jack_within80pct": 43
+    },
+    "candidate": {
+      "charts": 47,
+      "jack_tied_top1": 25,
+      "jack_top2": 39,
+      "jack_within80pct": 43
+    },
+    "fresh_native_S": {
+      "charts": 47,
+      "jack_tied_top1": 25,
+      "jack_top2": 39,
+      "jack_within80pct": 43
+    },
+    "requested": 47
+  },
+  "layout": "1234567",
+  "limitations": [
+    "This is a previously used regression panel; evidence is not a fresh holdout.",
+    "Missing/unsupported originals are listed privately and not replaced or counted as evaluated.",
+    "Archived S and fresh native S are separate baselines; disagreement never excludes a completed original.",
+    "One original layout/rate is evaluated here; six-layout/speed controls are a separate repeated-measurement audit.",
+    "Source-table registration and historical named axes do not provide human JACK absolute scores.",
+    "No candidate parameter is tuned by this evaluation."
+  ],
+  "native_binary_sha256": "030f6d7a2e9ea6fa0b593aa46c7afe2b7de550487245495f3ff547dba538e99f",
+  "native_cache_reuses_total": 0,
+  "native_completed_calls_total": 144,
+  "native_submissions_total": 144,
+  "new_native_submissions_this_run": 144,
+  "preservation": {
+    "gauge_actions_changed": 0,
+    "other_seven_axes_changed": 0,
+    "rounded_lamps_changed": 0,
+    "unrounded_gauge_changed": 0
+  },
+  "primary": {
+    "all_explicit_primary": {
+      "archived_catalog_S": {
+        "all_named_primary_in_80pct_strong_set": 94,
+        "any_named_tied_first": 97,
+        "charts": 97,
+        "legacy_first_argmax_named": 97,
+        "primary_above_secondary_pairs": 57,
+        "primary_secondary_pairs": 59,
+        "strong_set_within_primary_or_secondary": 63
+      },
+      "candidate": {
+        "all_named_primary_in_80pct_strong_set": 94,
+        "any_named_tied_first": 96,
+        "charts": 97,
+        "legacy_first_argmax_named": 96,
+        "primary_above_secondary_pairs": 56,
+        "primary_secondary_pairs": 59,
+        "strong_set_within_primary_or_secondary": 63
+      },
+      "fresh_native_S": {
+        "all_named_primary_in_80pct_strong_set": 94,
+        "any_named_tied_first": 96,
+        "charts": 97,
+        "legacy_first_argmax_named": 96,
+        "primary_above_secondary_pairs": 56,
+        "primary_secondary_pairs": 59,
+        "strong_set_within_primary_or_secondary": 63
+      }
+    },
+    "any_jack_primary": {
+      "archived_catalog_S": {
+        "all_named_primary_in_80pct_strong_set": 16,
+        "any_named_tied_first": 18,
+        "charts": 18,
+        "legacy_first_argmax_named": 18,
+        "primary_above_secondary_pairs": 9,
+        "primary_secondary_pairs": 10,
+        "strong_set_within_primary_or_secondary": 7
+      },
+      "candidate": {
+        "all_named_primary_in_80pct_strong_set": 16,
+        "any_named_tied_first": 18,
+        "charts": 18,
+        "legacy_first_argmax_named": 18,
+        "primary_above_secondary_pairs": 9,
+        "primary_secondary_pairs": 10,
+        "strong_set_within_primary_or_secondary": 7
+      },
+      "fresh_native_S": {
+        "all_named_primary_in_80pct_strong_set": 16,
+        "any_named_tied_first": 18,
+        "charts": 18,
+        "legacy_first_argmax_named": 18,
+        "primary_above_secondary_pairs": 9,
+        "primary_secondary_pairs": 10,
+        "strong_set_within_primary_or_secondary": 7
+      }
+    },
+    "joint_primary": {
+      "archived_catalog_S": {
+        "all_named_primary_in_80pct_strong_set": 10,
+        "any_named_tied_first": 13,
+        "charts": 13,
+        "legacy_first_argmax_named": 13,
+        "primary_above_secondary_pairs": 8,
+        "primary_secondary_pairs": 10,
+        "strong_set_within_primary_or_secondary": 6
+      },
+      "candidate": {
+        "all_named_primary_in_80pct_strong_set": 10,
+        "any_named_tied_first": 13,
+        "charts": 13,
+        "legacy_first_argmax_named": 13,
+        "primary_above_secondary_pairs": 8,
+        "primary_secondary_pairs": 10,
+        "strong_set_within_primary_or_secondary": 6
+      },
+      "fresh_native_S": {
+        "all_named_primary_in_80pct_strong_set": 10,
+        "any_named_tied_first": 13,
+        "charts": 13,
+        "legacy_first_argmax_named": 13,
+        "primary_above_secondary_pairs": 8,
+        "primary_secondary_pairs": 10,
+        "strong_set_within_primary_or_secondary": 6
+      }
+    },
+    "single_jack_primary": {
+      "archived_catalog_S": {
+        "all_named_primary_in_80pct_strong_set": 10,
+        "any_named_tied_first": 10,
+        "charts": 10,
+        "legacy_first_argmax_named": 10,
+        "primary_above_secondary_pairs": 2,
+        "primary_secondary_pairs": 2,
+        "strong_set_within_primary_or_secondary": 4
+      },
+      "candidate": {
+        "all_named_primary_in_80pct_strong_set": 10,
+        "any_named_tied_first": 10,
+        "charts": 10,
+        "legacy_first_argmax_named": 10,
+        "primary_above_secondary_pairs": 2,
+        "primary_secondary_pairs": 2,
+        "strong_set_within_primary_or_secondary": 4
+      },
+      "fresh_native_S": {
+        "all_named_primary_in_80pct_strong_set": 10,
+        "any_named_tied_first": 10,
+        "charts": 10,
+        "legacy_first_argmax_named": 10,
+        "primary_above_secondary_pairs": 2,
+        "primary_secondary_pairs": 2,
+        "strong_set_within_primary_or_secondary": 4
+      }
+    }
+  },
+  "prior_native_s_comparison": {
+    "compared_completed_originals": 144,
+    "compared_fields": [
+      "s",
+      "jack_unrounded",
+      "gauge_unrounded_s",
+      "lamps_s",
+      "heads",
+      "total",
+      "judge_rank",
+      "hands_fourth"
+    ],
+    "exact_s_baseline_mismatches": 0,
+    "previous_binary_sha256": "dbfc92a6155238f9c4067c280a0671b5ecb14ebe56f7089efb85d5ef0300c1b4",
+    "previous_panel": "Same 144 originals in the rejected U evaluation"
+  },
+  "rate": 1.0,
+  "regression_panel_sha256": "0b61f60acb74956b4c04d3b505618c43e99478025e14612d90279341140a43e2",
+  "requested_unique_originals": 144,
+  "schema": "openlr2.jackcalibration.old_regression.recovery.v1",
+  "supported_originals": 144,
+  "total_native_executions_for_same_panel_across_U_and_recovery": 288,
+  "unrounded_jack_change": {
+    "max": 0.0,
+    "mean": -0.0005781511935462428,
+    "median": 0.0,
+    "min": -0.031841034030094306,
+    "n": 144
+  }
+}
