@@ -1,0 +1,228 @@
+{
+  "branch": "research-v53-radar-clear-coherence-20261205",
+  "base_commit": "855497d7d1363360f187e6a786b7bb1fce17c0e2",
+  "workflow_count": 44,
+  "matching_push_workflows": 0,
+  "workflows": [
+    {
+      "path": ".github/workflows/OpenLR2-hard-poor.yml",
+      "sha256": "92d17a5240d9b42190a28e924596cd37808a0244a1065ef8653fda8c6fccb847",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-native.yml",
+      "sha256": "94f941a621f2a2cbd0aa49204ae68bfff2685d7d61462723d62c7f250d617628",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v34.yml",
+      "sha256": "5a0b1fefaa49e02ca24ac8237d4614f22f5ccd3aa4ac1f6e66da921162a1d581",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v37.yml",
+      "sha256": "8af50e76ac3fbc262d472be28c1dc66fb6afd048266b853bf01c1b81e16bacd6",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v38.yml",
+      "sha256": "36001ad3060e122be0bcaa90926969f5f989270b720c70cf692ddf7f69444450",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v381.yml",
+      "sha256": "6a3f0ddb7d5f0a283a272d90280a1ce6824889d9d267e892f8975f94208ee1e4",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v39.yml",
+      "sha256": "87328d61065e117ce45de92608349a68515fd8e492ab531b6a7efbad1b2ac77c",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v40.yml",
+      "sha256": "26107385f561778258d8eb4a58655c9ff9bbad6be67df10f31cc26a7c8510e08",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v41.yml",
+      "sha256": "b44056e102b791694bd687a8d8bfe2c5c754cd0e28454b6e6ef671821a21595e",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v42.yml",
+      "sha256": "340abfcfd07f5429e46f4ff94f4099db29ac0535584f1e64fee6f99c180a0e47",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v43.yml",
+      "sha256": "cd0794a9d523998ca21e19a263d89c41b04a1bafb2be6e9d33ddca1477e0e037",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v44.yml",
+      "sha256": "adcd304f66bafe00d3c3b074b6b457aee3d346b2cd3aacbbc4803f504ae5976d",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v45.yml",
+      "sha256": "1f029d0290037dee5c1e614403a18228b35d0a54d0a6accabea1b131fe0320dc",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v46.yml",
+      "sha256": "7a3510dddfa9aaa0d5a2c40072630fa7ab17e0f18ba488290ca77a129d01ea65",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v47.yml",
+      "sha256": "a14cc210f7b34b8271a6f15d13a86f366b05deae6d0082e696e59eb65d723566",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v49-check.yml",
+      "sha256": "fa6bd3af86a068c1f7509ac5a9aa9db41ceab22c55779ebf6220cfd53f833673",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v49.yml",
+      "sha256": "2244d30b7ddd09caaa8d8e7a9104a8cf5af292464bb4ed28cd6ea84077dc6804",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v50-measure.yml",
+      "sha256": "6b026e2b99a770dc2cb563215fb07ff6e1e2d2a543d0a4f72352e8ee86a3933a",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v50.yml",
+      "sha256": "0a1a9e44ca380c29cbc55e91ad43c8eb1eeb4755eb92501911727fcc04805939",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v51.yml",
+      "sha256": "dfbca4cd85f5bd5f8b8285a0040d32e89c4f2e40c0ca23fef941b58224905b4e",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v53-pattern.yml",
+      "sha256": "7b828e8b29a9059859aa0189a2a4fc033dca05c7ea2bb14f5c9f33f72e6ea1fd",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v53l2.yml",
+      "sha256": "ed36a47fe7a7125b1d7716602a2eeb321fb5fc430232de879dd639e5c5d2b5b2",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v53m.yml",
+      "sha256": "42bec8714e4fd4e6991fb7f23053da8655b4834d1a94832ca7cd0ed3f2c33b56",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v53n.yml",
+      "sha256": "fa233d5252926435f1f67a2367ccfb9d7ad72b4ddf97f3932d5ced9f3a85c6e8",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v53o.yml",
+      "sha256": "0cc655ed8cb903b7fcd120bd7c859cf2cf7ec65f0b57979b647d057e6e69c8eb",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v53p.yml",
+      "sha256": "0e26aec263a3389a3c6062083aa2adbe7789638aabb82c069257ca2449af08a6",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-radar-v53s.yml",
+      "sha256": "7375601ff301b8f36b577dada3a5d2d172aede109b49f7dae24ceda46bd32c68",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v38-ir.yml",
+      "sha256": "d1d28df54082cd072d5cfd5ef6a1b6a3e6f3a9efbbab17ef9cd6a81be6ef1a39",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v49-measure.yml",
+      "sha256": "e45027b55cf4f0e93de6ea27301f09efcd9eab312b4303c5a6d43c4484cdfdb6",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v50-anchors.yml",
+      "sha256": "9001e79bd468c0b1bdf619a0d188501750a2bad146028706951a8ca6c6437782",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v51-agreement.yml",
+      "sha256": "169f4d01f861db3578cbffa01842c97820eda528ac9d55bb58973bdb6af36a05",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v51-measure.yml",
+      "sha256": "43dcf86dbdebd74555e6e42cbe1a8c35aaccbc186925338cf2254db2ba9b01e1",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v52-history.yml",
+      "sha256": "0eddc1750c3dc344c4c9440b7c0ba848d3a842b087f5ed02c2b70e447feb8b9a",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v52-measure.yml",
+      "sha256": "191ba50014d8e604ecc1bc26b1f7ef405f07086d18538f0468dff1e02f2e5b6b",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v52-mina.yml",
+      "sha256": "3671917c692199599669837368febc4b7c7fa2d25ce6f4781c065fd25cda25bc",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v52-replay.yml",
+      "sha256": "4a93d26827835becceb1d2bc955b37c29eb0b88eac97ac896f07376551472256",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v52-training.yml",
+      "sha256": "c66e173c534bb58dc1400230a0963880be339de084e11fe06ab77b356d3d083e",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v53-family.yml",
+      "sha256": "d6af336aaa2fe5a456737bbac4ad08cda3a4f9efe4fa4eb0557d9f2cab791ae4",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v53-motion.yml",
+      "sha256": "0cb6cc243f113eb1e52ea4ebcfe2a6af5723317eb086b363f42302cc5439754c",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v53-source.yml",
+      "sha256": "2fb6eb9acc5099190fea19613e40de168a563f6d7d450ddcdef445fff7dff8c3",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/OpenLR2-v53-specialists.yml",
+      "sha256": "6e60685de53ef3ba220d75011d1a9eb1a1ef5acd468e77bfba2d7239cc7f503f",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/v43-lamp-inputs.yml",
+      "sha256": "f544970b811104d477d981be0c7c8bf635f7b1ce55aee020cf9cc516af52bd34",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/v53-recovery-preserve.yml",
+      "sha256": "409dbd73fad7eb3219904222838b887fd0fc3dbd4f1a9c70cfdd04958ca3aaea",
+      "push_matches_branch": false
+    },
+    {
+      "path": ".github/workflows/wmix-native.yml",
+      "sha256": "8d1a4bb2356630a10559e4016f17ae9072f1b899475d1911e457ec509c54f9ae",
+      "push_matches_branch": false
+    }
+  ]
+}
