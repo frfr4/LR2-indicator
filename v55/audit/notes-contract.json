@@ -1,0 +1,127 @@
+{
+  "schema": "v55-notes-synthetic-contract-audit-1",
+  "passed": true,
+  "source_sha256": {
+    "v55/notes/contracts.py": "7b5f217cc9eb523683f7b57a2e788ae424572f5a263895c17604968f22b2e5a4",
+    "v55/notes/train.py": "d30b8f406ad75212b459aca6cf002bba855da347a2b0b24fa9b5b70879aebec8",
+    "v55/notes/train_executed.py": "b89a37ced559e5b1322352c78db3e559d7ba252e39231f0ee65dbd231a3ac824",
+    "v55/notes/protocol.json": "0da602cccea0776a4304d738a3bbda019c6f9db967d073202008583933bb1686"
+  },
+  "preserved_executed_source_matches_training_lock": true,
+  "positive_control": {
+    "charts": 10,
+    "families": 5,
+    "prediction_bundle": true,
+    "family_folds": true,
+    "actual_metric_charts": 10
+  },
+  "rejected_cases": 17,
+  "cases": [
+    {
+      "name": "actual_metrics_NaN",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "metric scores: NaN or infinity is not an observation"
+    },
+    {
+      "name": "actual_metrics_positive_infinity",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "metric scores: NaN or infinity is not an observation"
+    },
+    {
+      "name": "actual_metrics_negative_infinity",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "metric scores: NaN or infinity is not an observation"
+    },
+    {
+      "name": "actual_metrics_missing_row",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "metric scores: expected shape (10, 8), got (9, 8)"
+    },
+    {
+      "name": "negative_score",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "negative: negative value violates nonnegative input/output"
+    },
+    {
+      "name": "identity_missing_row",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "ids: missing or extra rows"
+    },
+    {
+      "name": "identity_reordered",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "ids: row identity or order differs"
+    },
+    {
+      "name": "identity_duplicate",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "ids: duplicate row identity"
+    },
+    {
+      "name": "empty_primary",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "primary: each chart needs a declared and a comparison role"
+    },
+    {
+      "name": "no_comparison_role",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "primary: each chart needs a declared and a comparison role"
+    },
+    {
+      "name": "family_crossing_folds",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "family folds: deterministic frozen assignment differs"
+    },
+    {
+      "name": "noninteger_fold",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "family folds: expected integer fold from 0 through 4"
+    },
+    {
+      "name": "prediction_bundle_direct_raw",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "direct_raw: NaN or infinity is not an observation"
+    },
+    {
+      "name": "prediction_bundle_oof_raw",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "oof_raw: NaN or infinity is not an observation"
+    },
+    {
+      "name": "prediction_bundle_direct_scores",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "direct_scores: NaN or infinity is not an observation"
+    },
+    {
+      "name": "prediction_bundle_oof_scores",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "direct_scores: NaN or infinity is not an observation"
+    },
+    {
+      "name": "catalogue_nonfinite",
+      "rejected": true,
+      "exception": "ValueError",
+      "message": "catalogue scores: NaN or infinity is not an observation"
+    }
+  ],
+  "private_targets_read": false,
+  "actual_predictions_read": false,
+  "new_fits": 0,
+  "scope": "Post-fit robustness checks on synthetic inputs; they do not retroactively alter the 72 executed solves or prove human accuracy."
+}

@@ -1,0 +1,38 @@
+{
+  "base_protocol_sha256": "18b3e0b74669a65d30253a5c089b111d328699feba3c82cf4f82816b3deab22e",
+  "candidate": "MOTION_SUPPORTED",
+  "candidate_fits_at_lock": 0,
+  "candidate_results_viewed_at_lock": 0,
+  "cause": "The preceding MOTION_COST model expanded3 cost columns to21. HARD has only10..15 nonzero-cost training charts per fold for12 active added columns; changed kernel fits also lose strict hits on zero-cost validation charts. Keep the existing robust rule to isolate support-sensitive interaction stabilization.",
+  "change": "For each supervised head, let C be its actual training cost design (F for direct heads, asinh(F) for the paired recovery head). Added column k has n_eff=(sum C_ik^2)^2/sum C_ik^4 and coefficient L2 diagonal N/max(1,n_eff). The original three diagonals stay1. Zero columns remain inert. NNLS nonnegative prices and all original IRLS, losses, kernels and blends stay unchanged.",
+  "development_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "diagnosis_sha256": "dcef3c785296e06a535907a07ca203a1b19d06f8ba38c9ac7e17bc26dd5507a3",
+  "gate": "Exactly the amended base protocol, including all fixed denominators and diagnostics; no changed gate or numeric tolerance.",
+  "hyperparameters": "No searched or manually tuned penalty strength; no new robust/ridge/global-kernel trial. One candidate on the same two partitions.",
+  "hypothesis": "Train-only effective-support shrinkage of added cost coefficients may retain the broad interaction signal with less movement from rare/high-leverage cost rows.",
+  "input": "Exactly MOTION_COST21 cost columns, original signed3 columns and neutral163 coordinates; all six layouts and both devices retained. No representative-ID flags or validation-error weights.",
+  "locked_utc": "2026-12-05T12:59:57.226394+00:00",
+  "outside808_opened": false,
+  "planned_actual_lamp_fits": {
+    "R_reproduction_for_new_provenance_cache": 20,
+    "candidate": 20,
+    "total": 40
+  },
+  "prior_completed_actual_lamp_fits": {
+    "R_reproduction": 30,
+    "S_reproduction": 20,
+    "candidate": 80,
+    "total": 130
+  },
+  "product_updates": false,
+  "round": 5,
+  "schema": "v55-gauge-adaptive-protocol-1",
+  "source_sha256": {
+    "adaptive_diagnosis.py": "6256470267ff1d31a69fe7fe2b306994d7b7201503e0f7f73b5756562e4c14e4",
+    "evaluation.py": "c00644d5fe6d63e692935689296831df5291d70b10173dcf249cf2143c3fa214",
+    "objectives.py": "fa84bd8b5f51dbb89380779a3083c968f0883545de9a7436805c5ee7407420eb",
+    "run_supported.py": "43c8907998cf4b5a58307aeaf2f1f9b8c23034906a9c630f13702632ba627092",
+    "supported_cost.py": "92403441ea8fbe8c82b8fb4fb2b510e772e5dbe9f07f29e7a97ad3542b540f8b"
+  },
+  "support_scope": "Only eligible training families in that fold; paired head uses only paired training anchors. No held-out row contributes to N, moments, targets or penalty selection."
+}

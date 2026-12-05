@@ -1,0 +1,110 @@
+{
+  "R_model_centers_not_in_saved_main_checkpoints": true,
+  "R_scope": "R fit calls are separately counted in events; this center audit covers saved S/candidate components only.",
+  "auxiliary_validation_targets_absent": true,
+  "completed_runs": [
+    {
+      "cost_columns": 4,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MARGIN_LINK",
+      "report_sha256": "8bbd1b2421770faec3e95e39cbf00d3f82e43e94b69032f7e5a0d04e2410b669",
+      "split": 0
+    },
+    {
+      "cost_columns": 4,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MARGIN_LINK",
+      "report_sha256": "988d620b409f8a0db3af7a23071859fa5e56a0fdb4f5cadb91b6b55e4c73e79c",
+      "split": 1
+    },
+    {
+      "cost_columns": 4,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MARGIN",
+      "report_sha256": "af9dc2eb1255ea583e8c40eebe460cd6334c6ca454f258f65cd0d81f61c52303",
+      "split": 0
+    },
+    {
+      "cost_columns": 4,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MARGIN",
+      "report_sha256": "cea8125c73e3453d99ad63cd527d6e714b0613ab82eff79e8d9f09323a4c0e2f",
+      "split": 1
+    },
+    {
+      "cost_columns": 21,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MOTION_COST",
+      "report_sha256": "f32ee509cc7cf0a4a1cf68e0aec3818147b0f385f4f661375152ce3e1199a3da",
+      "split": 0
+    },
+    {
+      "cost_columns": 21,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MOTION_COST",
+      "report_sha256": "dff8169ea99a970960726a7da91dbf3d302d5526e253384b1bf8154269917dd4",
+      "split": 1
+    },
+    {
+      "cost_columns": 21,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MOTION_SUPPORTED",
+      "report_sha256": "104d4371e17e4d016e2de82dae3eabcb100f649d1e116ac2bf44420be7a7118b",
+      "split": 0
+    },
+    {
+      "cost_columns": 21,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "MOTION_SUPPORTED",
+      "report_sha256": "b6ea6bf1842e29a293ddaab08885f9db5a3c916f4db778c058ffbfbe3d2a6b71",
+      "split": 1
+    },
+    {
+      "cost_columns": 3,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "RECOVERY_LINK",
+      "report_sha256": "a4d3adf6560ec9e61d87d0b9114d7985f68327e8f3cee1265560017e78a45c64",
+      "split": 0
+    },
+    {
+      "cost_columns": 3,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "RECOVERY_LINK",
+      "report_sha256": "b8471926325bd8ce846f475421d8735cd560cabab87ddc94fc7bdcf058493e4b",
+      "split": 1
+    },
+    {
+      "cost_columns": 3,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "S",
+      "report_sha256": "961ecd04844477d8d26118de216868bb46b65d6413e1fd245cde28b5f8b6cb9b",
+      "split": 0
+    },
+    {
+      "cost_columns": 3,
+      "lamp_models": 10,
+      "mean_scale_centers_training_only_exact": true,
+      "model": "S",
+      "report_sha256": "8b72eca5c01604fd935229ba8adf40e76d3a4a2d9af2e413a8d722aedc100287",
+      "split": 1
+    }
+  ],
+  "families_disjoint": true,
+  "models": 120,
+  "new_fits": 0,
+  "outside808_opened": false,
+  "preserved_neutral_coordinates": 163,
+  "schema": "v55-gauge-training-check-1",
+  "source_sha256": "ac4e3428df5af5c0172796f4949d618be52d2b184602ff1e8a71fecf6d8d2c1f"
+}

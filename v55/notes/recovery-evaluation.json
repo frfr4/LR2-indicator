@@ -1,0 +1,33 @@
+{
+  "scope": "Post-fit structural diagnosis of frozen features, not a new fit or human label",
+  "device_feature_comparisons": 288,
+  "native_baseline_comparisons": 144,
+  "native_helper_evaluations": 216,
+  "original_source": "v54 actual-second rest fixture; body clocks preserved, preceding single masks legitimately change its first transition",
+  "baseline_by_actual_rest_seconds": {
+    "0.5": {
+      "unique_native_pairs": 36,
+      "positive": 36,
+      "minimum_raw_change": 2.3453162091345376,
+      "maximum_raw_change": 34.72738488082473
+    },
+    "1.5": {
+      "unique_native_pairs": 36,
+      "positive": 36,
+      "minimum_raw_change": 0.008444414027536595,
+      "maximum_raw_change": 26.58058047653094
+    },
+    "4.0": {
+      "unique_native_pairs": 36,
+      "positive": 28,
+      "minimum_raw_change": -0.001413088397384854,
+      "maximum_raw_change": 12.475685189630667
+    },
+    "16.0": {
+      "unique_native_pairs": 36,
+      "positive": 14,
+      "minimum_raw_change": -0.016440883052496247,
+      "maximum_raw_change": 0.19336244906889988
+    }
+  }
+}

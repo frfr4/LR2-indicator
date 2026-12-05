@@ -1,0 +1,886 @@
+{
+  "round": "R1",
+  "selected": "R1-ridge-0.001",
+  "actual_fits": 18,
+  "two_underrepresented_examples": {
+    "charts": 2,
+    "baseline_fixed": 0,
+    "candidate_fixed": 1,
+    "scope": "historical primary ordering in selected full-91 fitted model; aggregate only, development examples"
+  },
+  "historical_direct": {
+    "all": {
+      "charts": 91,
+      "families": 87,
+      "winner_agreement": 74,
+      "all_declared_primary_within80": 82,
+      "normalized_order_regret_mean": 0.027738190211523017,
+      "normalized_order_regret_p90": 0.08812713422642511,
+      "normalized_order_regret_max": 0.43176610759783707
+    },
+    "single_primary": {
+      "charts": 79,
+      "families": 75,
+      "winner_agreement": 64,
+      "all_declared_primary_within80": 75,
+      "normalized_order_regret_mean": 0.030635010796972572,
+      "normalized_order_regret_p90": 0.1037996130884468,
+      "normalized_order_regret_max": 0.43176610759783707
+    },
+    "multiple_primary": {
+      "charts": 12,
+      "families": 12,
+      "winner_agreement": 10,
+      "all_declared_primary_within80": 7,
+      "normalized_order_regret_mean": 0.009633061552463332,
+      "normalized_order_regret_p90": 0.046154498910983666,
+      "normalized_order_regret_max": 0.06431396206180039
+    },
+    "primary_NOTES": {
+      "charts": 39,
+      "families": 37,
+      "winner_agreement": 27,
+      "all_declared_primary_within80": 34,
+      "normalized_order_regret_mean": 0.04288313827114795,
+      "normalized_order_regret_p90": 0.16695815037479766,
+      "normalized_order_regret_max": 0.33053083911347775
+    },
+    "primary_TECH": {
+      "charts": 1,
+      "families": 1,
+      "winner_agreement": 1,
+      "all_declared_primary_within80": 1,
+      "normalized_order_regret_mean": 0.0,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.0
+    },
+    "primary_DELAY": {
+      "charts": 18,
+      "families": 18,
+      "winner_agreement": 16,
+      "all_declared_primary_within80": 15,
+      "normalized_order_regret_mean": 0.008468949793790304,
+      "normalized_order_regret_p90": 0.01929418861854016,
+      "normalized_order_regret_max": 0.08812713422642511
+    },
+    "primary_JACK": {
+      "charts": 18,
+      "families": 17,
+      "winner_agreement": 16,
+      "all_declared_primary_within80": 14,
+      "normalized_order_regret_mean": 0.00679980815468,
+      "normalized_order_regret_p90": 0.015384832970327918,
+      "normalized_order_regret_max": 0.06431396206180039
+    },
+    "primary_CHORD": {
+      "charts": 17,
+      "families": 17,
+      "winner_agreement": 15,
+      "all_declared_primary_within80": 15,
+      "normalized_order_regret_mean": 0.036636621147884886,
+      "normalized_order_regret_p90": 0.07642258076648248,
+      "normalized_order_regret_max": 0.43176610759783707
+    },
+    "primary_SCRATCH": {
+      "charts": 11,
+      "families": 11,
+      "winner_agreement": 10,
+      "all_declared_primary_within80": 10,
+      "normalized_order_regret_mean": 0.004662070597069056,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.051282776567759605
+    },
+    "insane_low": {
+      "charts": 24,
+      "families": 24,
+      "winner_agreement": 22,
+      "all_declared_primary_within80": 23,
+      "normalized_order_regret_mean": 0.004816530776231666,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.06431396206180039
+    },
+    "insane_middle": {
+      "charts": 16,
+      "families": 16,
+      "winner_agreement": 13,
+      "all_declared_primary_within80": 14,
+      "normalized_order_regret_mean": 0.030032828864727832,
+      "normalized_order_regret_p90": 0.07499721136108377,
+      "normalized_order_regret_max": 0.33053083911347775
+    },
+    "insane_high": {
+      "charts": 22,
+      "families": 22,
+      "winner_agreement": 17,
+      "all_declared_primary_within80": 21,
+      "normalized_order_regret_mean": 0.028392950370782846,
+      "normalized_order_regret_p90": 0.12787700317380926,
+      "normalized_order_regret_max": 0.303997171708244
+    },
+    "satellite_low": {
+      "charts": 12,
+      "families": 12,
+      "winner_agreement": 9,
+      "all_declared_primary_within80": 10,
+      "normalized_order_regret_mean": 0.05924580781170568,
+      "normalized_order_regret_p90": 0.18076352014722796,
+      "normalized_order_regret_max": 0.43176610759783707
+    },
+    "satellite_middle": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "satellite_high": {
+      "charts": 4,
+      "families": 4,
+      "winner_agreement": 4,
+      "all_declared_primary_within80": 4,
+      "normalized_order_regret_mean": 0.0,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.0
+    },
+    "stella_low": {
+      "charts": 3,
+      "families": 3,
+      "winner_agreement": 1,
+      "all_declared_primary_within80": 2,
+      "normalized_order_regret_mean": 0.14833837859336674,
+      "normalized_order_regret_p90": 0.27140133018096646,
+      "normalized_order_regret_max": 0.303997171708244
+    },
+    "stella_middle": {
+      "charts": 2,
+      "families": 2,
+      "winner_agreement": 2,
+      "all_declared_primary_within80": 2,
+      "normalized_order_regret_mean": 0.0,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.0
+    },
+    "stella_high": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "source_band_unknown": {
+      "charts": 18,
+      "families": 18,
+      "winner_agreement": 14,
+      "all_declared_primary_within80": 15,
+      "normalized_order_regret_mean": 0.030667496004196354,
+      "normalized_order_regret_p90": 0.11031108700979197,
+      "normalized_order_regret_max": 0.2617640661252902
+    }
+  },
+  "family_OOF_development": {
+    "all": {
+      "charts": 91,
+      "families": 87,
+      "winner_agreement": 74,
+      "all_declared_primary_within80": 81,
+      "normalized_order_regret_mean": 0.03384983025693146,
+      "normalized_order_regret_p90": 0.13277515345232388,
+      "normalized_order_regret_max": 0.6453578957015856
+    },
+    "single_primary": {
+      "charts": 79,
+      "families": 75,
+      "winner_agreement": 65,
+      "all_declared_primary_within80": 75,
+      "normalized_order_regret_mean": 0.03579782786131898,
+      "normalized_order_regret_p90": 0.15032320272899677,
+      "normalized_order_regret_max": 0.6453578957015856
+    },
+    "multiple_primary": {
+      "charts": 12,
+      "families": 12,
+      "winner_agreement": 9,
+      "all_declared_primary_within80": 6,
+      "normalized_order_regret_mean": 0.021674845229509482,
+      "normalized_order_regret_p90": 0.10614338546412912,
+      "normalized_order_regret_max": 0.13277515345232388
+    },
+    "primary_NOTES": {
+      "charts": 39,
+      "families": 37,
+      "winner_agreement": 28,
+      "all_declared_primary_within80": 35,
+      "normalized_order_regret_mean": 0.04308123202035193,
+      "normalized_order_regret_p90": 0.19107591729286133,
+      "normalized_order_regret_max": 0.3575104841784217
+    },
+    "primary_TECH": {
+      "charts": 1,
+      "families": 1,
+      "winner_agreement": 1,
+      "all_declared_primary_within80": 1,
+      "normalized_order_regret_mean": 0.0,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.0
+    },
+    "primary_DELAY": {
+      "charts": 18,
+      "families": 18,
+      "winner_agreement": 15,
+      "all_declared_primary_within80": 15,
+      "normalized_order_regret_mean": 0.015223690573970676,
+      "normalized_order_regret_p90": 0.042420549244278,
+      "normalized_order_regret_max": 0.14670344102968225
+    },
+    "primary_JACK": {
+      "charts": 18,
+      "families": 17,
+      "winner_agreement": 15,
+      "all_declared_primary_within80": 13,
+      "normalized_order_regret_mean": 0.01529989075024199,
+      "normalized_order_regret_p90": 0.042420549244278,
+      "normalized_order_regret_max": 0.13277515345232388
+    },
+    "primary_CHORD": {
+      "charts": 17,
+      "families": 17,
+      "winner_agreement": 15,
+      "all_declared_primary_within80": 14,
+      "normalized_order_regret_mean": 0.05553694493036586,
+      "normalized_order_regret_p90": 0.11950806724585365,
+      "normalized_order_regret_max": 0.6453578957015856
+    },
+    "primary_SCRATCH": {
+      "charts": 11,
+      "families": 11,
+      "winner_agreement": 10,
+      "all_declared_primary_within80": 9,
+      "normalized_order_regret_mean": 0.012070468495665808,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.13277515345232388
+    },
+    "insane_low": {
+      "charts": 24,
+      "families": 24,
+      "winner_agreement": 22,
+      "all_declared_primary_within80": 22,
+      "normalized_order_regret_mean": 0.010397458817490062,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.13277515345232388
+    },
+    "insane_middle": {
+      "charts": 16,
+      "families": 16,
+      "winner_agreement": 13,
+      "all_declared_primary_within80": 14,
+      "normalized_order_regret_mean": 0.03414184025082721,
+      "normalized_order_regret_p90": 0.09437947991740689,
+      "normalized_order_regret_max": 0.3575104841784217
+    },
+    "insane_high": {
+      "charts": 22,
+      "families": 22,
+      "winner_agreement": 17,
+      "all_declared_primary_within80": 22,
+      "normalized_order_regret_mean": 0.026102357232249872,
+      "normalized_order_regret_p90": 0.15051658207103594,
+      "normalized_order_regret_max": 0.19130289625239968
+    },
+    "satellite_low": {
+      "charts": 12,
+      "families": 12,
+      "winner_agreement": 9,
+      "all_declared_primary_within80": 9,
+      "normalized_order_regret_mean": 0.09090262540382514,
+      "normalized_order_regret_p90": 0.28356349540613873,
+      "normalized_order_regret_max": 0.6453578957015856
+    },
+    "satellite_middle": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "satellite_high": {
+      "charts": 4,
+      "families": 4,
+      "winner_agreement": 4,
+      "all_declared_primary_within80": 4,
+      "normalized_order_regret_mean": 0.0,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.0
+    },
+    "stella_low": {
+      "charts": 3,
+      "families": 3,
+      "winner_agreement": 1,
+      "all_declared_primary_within80": 3,
+      "normalized_order_regret_mean": 0.11860714069307712,
+      "normalized_order_regret_p90": 0.18577578794763233,
+      "normalized_order_regret_max": 0.19101917255297673
+    },
+    "stella_middle": {
+      "charts": 2,
+      "families": 2,
+      "winner_agreement": 2,
+      "all_declared_primary_within80": 2,
+      "normalized_order_regret_mean": 0.0,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.0
+    },
+    "stella_high": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "source_band_unknown": {
+      "charts": 18,
+      "families": 18,
+      "winner_agreement": 14,
+      "all_declared_primary_within80": 15,
+      "normalized_order_regret_mean": 0.03146914097376491,
+      "normalized_order_regret_p90": 0.10014975815851351,
+      "normalized_order_regret_max": 0.29115966760646983
+    }
+  },
+  "new_failures_among_baseline_89_matches": 16,
+  "formerly_failed_now_fixed": 1,
+  "historical_gate_failures_including_unknown": [
+    {
+      "gate": "no_new_historical_failures",
+      "count": 16
+    },
+    {
+      "group": "all",
+      "metric": "winner_agreement",
+      "baseline": 89,
+      "candidate": 74
+    },
+    {
+      "group": "all",
+      "metric": "all_declared_primary_within80",
+      "baseline": 88,
+      "candidate": 82
+    },
+    {
+      "group": "all",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.00029367903574989776,
+      "candidate": 0.027738190211523017
+    },
+    {
+      "group": "all",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.08812713422642511
+    },
+    {
+      "group": "all",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.015383631986022687,
+      "candidate": 0.43176610759783707
+    },
+    {
+      "group": "single_primary",
+      "metric": "winner_agreement",
+      "baseline": 77,
+      "candidate": 64
+    },
+    {
+      "group": "single_primary",
+      "metric": "all_declared_primary_within80",
+      "baseline": 79,
+      "candidate": 75
+    },
+    {
+      "group": "single_primary",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.00034066768146988146,
+      "candidate": 0.030635010796972572
+    },
+    {
+      "group": "single_primary",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.1037996130884468
+    },
+    {
+      "group": "single_primary",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.015383631986022687,
+      "candidate": 0.43176610759783707
+    },
+    {
+      "group": "multiple_primary",
+      "metric": "winner_agreement",
+      "baseline": 12,
+      "candidate": 10
+    },
+    {
+      "group": "multiple_primary",
+      "metric": "all_declared_primary_within80",
+      "baseline": 9,
+      "candidate": 7
+    },
+    {
+      "group": "multiple_primary",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.009633061552463332
+    },
+    {
+      "group": "multiple_primary",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.046154498910983666
+    },
+    {
+      "group": "multiple_primary",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.06431396206180039
+    },
+    {
+      "group": "primary_NOTES",
+      "metric": "winner_agreement",
+      "baseline": 37,
+      "candidate": 27
+    },
+    {
+      "group": "primary_NOTES",
+      "metric": "all_declared_primary_within80",
+      "baseline": 38,
+      "candidate": 34
+    },
+    {
+      "group": "primary_NOTES",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.000690542597574084,
+      "candidate": 0.04288313827114795
+    },
+    {
+      "group": "primary_NOTES",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.16695815037479766
+    },
+    {
+      "group": "primary_NOTES",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.015383631986022687,
+      "candidate": 0.33053083911347775
+    },
+    {
+      "group": "primary_DELAY",
+      "metric": "winner_agreement",
+      "baseline": 18,
+      "candidate": 16
+    },
+    {
+      "group": "primary_DELAY",
+      "metric": "all_declared_primary_within80",
+      "baseline": 16,
+      "candidate": 15
+    },
+    {
+      "group": "primary_DELAY",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.008468949793790304
+    },
+    {
+      "group": "primary_DELAY",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.01929418861854016
+    },
+    {
+      "group": "primary_DELAY",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.08812713422642511
+    },
+    {
+      "group": "primary_JACK",
+      "metric": "winner_agreement",
+      "baseline": 18,
+      "candidate": 16
+    },
+    {
+      "group": "primary_JACK",
+      "metric": "all_declared_primary_within80",
+      "baseline": 16,
+      "candidate": 14
+    },
+    {
+      "group": "primary_JACK",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.00679980815468
+    },
+    {
+      "group": "primary_JACK",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.015384832970327918
+    },
+    {
+      "group": "primary_JACK",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.06431396206180039
+    },
+    {
+      "group": "primary_CHORD",
+      "metric": "winner_agreement",
+      "baseline": 17,
+      "candidate": 15
+    },
+    {
+      "group": "primary_CHORD",
+      "metric": "all_declared_primary_within80",
+      "baseline": 16,
+      "candidate": 15
+    },
+    {
+      "group": "primary_CHORD",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.036636621147884886
+    },
+    {
+      "group": "primary_CHORD",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.07642258076648248
+    },
+    {
+      "group": "primary_CHORD",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.43176610759783707
+    },
+    {
+      "group": "primary_SCRATCH",
+      "metric": "winner_agreement",
+      "baseline": 11,
+      "candidate": 10
+    },
+    {
+      "group": "primary_SCRATCH",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.004662070597069056
+    },
+    {
+      "group": "primary_SCRATCH",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.051282776567759605
+    },
+    {
+      "group": "insane_low",
+      "metric": "winner_agreement",
+      "baseline": 23,
+      "candidate": 22
+    },
+    {
+      "group": "insane_low",
+      "metric": "all_declared_primary_within80",
+      "baseline": 24,
+      "candidate": 23
+    },
+    {
+      "group": "insane_low",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0006409846660842786,
+      "candidate": 0.004816530776231666
+    },
+    {
+      "group": "insane_low",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.015383631986022687,
+      "candidate": 0.06431396206180039
+    },
+    {
+      "group": "insane_middle",
+      "metric": "winner_agreement",
+      "baseline": 16,
+      "candidate": 13
+    },
+    {
+      "group": "insane_middle",
+      "metric": "all_declared_primary_within80",
+      "baseline": 15,
+      "candidate": 14
+    },
+    {
+      "group": "insane_middle",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.030032828864727832
+    },
+    {
+      "group": "insane_middle",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.07499721136108377
+    },
+    {
+      "group": "insane_middle",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.33053083911347775
+    },
+    {
+      "group": "insane_high",
+      "metric": "winner_agreement",
+      "baseline": 22,
+      "candidate": 17
+    },
+    {
+      "group": "insane_high",
+      "metric": "all_declared_primary_within80",
+      "baseline": 22,
+      "candidate": 21
+    },
+    {
+      "group": "insane_high",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.028392950370782846
+    },
+    {
+      "group": "insane_high",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.12787700317380926
+    },
+    {
+      "group": "insane_high",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.303997171708244
+    },
+    {
+      "group": "satellite_low",
+      "metric": "winner_agreement",
+      "baseline": 12,
+      "candidate": 9
+    },
+    {
+      "group": "satellite_low",
+      "metric": "all_declared_primary_within80",
+      "baseline": 12,
+      "candidate": 10
+    },
+    {
+      "group": "satellite_low",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.05924580781170568
+    },
+    {
+      "group": "satellite_low",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.18076352014722796
+    },
+    {
+      "group": "satellite_low",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.43176610759783707
+    },
+    {
+      "group": "stella_low",
+      "metric": "winner_agreement",
+      "baseline": 3,
+      "candidate": 1
+    },
+    {
+      "group": "stella_low",
+      "metric": "all_declared_primary_within80",
+      "baseline": 3,
+      "candidate": 2
+    },
+    {
+      "group": "stella_low",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0,
+      "candidate": 0.14833837859336674
+    },
+    {
+      "group": "stella_low",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.27140133018096646
+    },
+    {
+      "group": "stella_low",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.0,
+      "candidate": 0.303997171708244
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "winner_agreement",
+      "baseline": 17,
+      "candidate": 14
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "all_declared_primary_within80",
+      "baseline": 16,
+      "candidate": 15
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0005648024513454677,
+      "candidate": 0.030667496004196354
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.11031108700979197
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.01016644412421842,
+      "candidate": 0.2617640661252902
+    }
+  ],
+  "unknown_stratum_gate_failures": [
+    {
+      "group": "source_band_unknown",
+      "metric": "winner_agreement",
+      "baseline": 17,
+      "candidate": 14
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "all_declared_primary_within80",
+      "baseline": 16,
+      "candidate": 15
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "normalized_order_regret_mean",
+      "baseline": 0.0005648024513454677,
+      "candidate": 0.030667496004196354
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "normalized_order_regret_p90",
+      "baseline": 0.0,
+      "candidate": 0.11031108700979197
+    },
+    {
+      "group": "source_band_unknown",
+      "metric": "normalized_order_regret_max",
+      "baseline": 0.01016644412421842,
+      "candidate": 0.2617640661252902
+    }
+  ],
+  "whole_timed_catalogue": {
+    "charts": 2640,
+    "notes_decreased": 1926,
+    "notes_increased": 714,
+    "notes_unchanged": 0,
+    "notes_minimum_change": -946.4100000000001,
+    "notes_maximum_change": 185.04,
+    "other_seven_axes_max_change": 0.0,
+    "interpretation": "calculation changes only, no human error label or absolute-accuracy claim",
+    "other_seven_axes_scope": "copied unchanged offline columns, not a native candidate integration test",
+    "lamps_scope": "no candidate gauge calculation or product change"
+  },
+  "Qualia_diagnostic": {
+    "baseline_NOTES_display": 698.02,
+    "candidate_NOTES_raw": 319.96878020911686,
+    "candidate_NOTES_display": 319.97,
+    "NOTES_display_change": -378.04999999999995,
+    "unchanged_DELAY_display": 736.53,
+    "role_resolved": false,
+    "absolute_score_target_available": false
+  },
+  "physical_matrix": {
+    "conditions": 1008,
+    "pure_zero": {
+      "conditions": 180,
+      "nonzero": 0,
+      "maximum_raw": 0.0
+    },
+    "canonical_positive": {
+      "conditions": 108,
+      "not_positive": 0,
+      "minimum_raw": 206.30114393514006
+    },
+    "unresolved_patterns": {
+      "conditions": 288,
+      "positive": 108,
+      "not_a_negative_label_or_accuracy_test": true
+    },
+    "scratch_only_addition": {
+      "pairs": 36,
+      "raw_changes_over_epsilon": 0,
+      "raw_maximum_absolute_change": 0.0,
+      "display_changes": 0
+    },
+    "separate_pure_suffix": {
+      "pairs": 72,
+      "raw_changes_over_epsilon": 0,
+      "raw_maximum_absolute_change": 0.0,
+      "display_changes": 0
+    },
+    "notes_speed_raw": {
+      "adjacent_condition_pairs": 672,
+      "decreases": 0,
+      "new_inversions_vs_v54": 0,
+      "minimum_change": 0.0,
+      "maximum_change": 7.059513364586678
+    },
+    "notes_speed_display": {
+      "adjacent_condition_pairs": 672,
+      "decreases": 0,
+      "new_inversions_vs_v54": 0,
+      "minimum_change": 0.0,
+      "maximum_change": 7.059999999999945
+    },
+    "measured_motion_gates_passed": true
+  },
+  "prior_hand_recovery": {
+    "conditions": 288,
+    "baseline_positive_conditions": 228,
+    "positive_baseline_but_candidate_nonpositive": 228,
+    "candidate_negative_changes": 144,
+    "minimum_candidate_raw_change": -0.3094431044787598,
+    "maximum_candidate_raw_change": 0.0,
+    "physical_prior_recovery_gate_passed": false,
+    "by_actual_rest_seconds": {
+      "0.5": {
+        "conditions": 72,
+        "lost_positive_prior_response": 72,
+        "minimum_raw_change": -0.3094431044785324,
+        "maximum_raw_change": 0.0
+      },
+      "1.5": {
+        "conditions": 72,
+        "lost_positive_prior_response": 72,
+        "minimum_raw_change": -0.3094431044785324,
+        "maximum_raw_change": 0.0
+      },
+      "4.0": {
+        "conditions": 72,
+        "lost_positive_prior_response": 56,
+        "minimum_raw_change": -0.3094431044787598,
+        "maximum_raw_change": 0.0
+      },
+      "16.0": {
+        "conditions": 72,
+        "lost_positive_prior_response": 28,
+        "minimum_raw_change": -0.3094431044787598,
+        "maximum_raw_change": 0.0
+      }
+    }
+  },
+  "accepted": false,
+  "reason": "historical whole/group/tail regressions and prior physical-recovery failure; no product integration performed"
+}

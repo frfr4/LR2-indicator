@@ -36,6 +36,11 @@ def main(args):
         protocol_sha256=sha(HERE / "protocol.json"), evaluation_sha256=sha(Path(__file__).with_name("evaluation.py")),
         development_charts=2023, development_families=1394, splits={}, outside808_opened=False,
         new_fits_in_analysis=0, product_coefficients_changed=False)
+    if args.candidate_protocol:
+        specification = json.loads(args.candidate_protocol.read_text())
+        assert specification["base_protocol_sha256"] == result["protocol_sha256"]
+        assert specification["candidate"] == args.name
+        result["adaptive_protocol_sha256"] = sha(args.candidate_protocol)
     for split in (0, 1):
         old_report = json.loads((REPO / f"v54/gauge/corrected-results/S_split{split}.json").read_text())
         expected = predictions(old_report, args.previous / "fits-corrected", d["md"])
@@ -71,4 +76,5 @@ if __name__ == "__main__":
     p.add_argument("previous", type=Path)
     p.add_argument("private", type=Path)
     p.add_argument("--name", required=True)
+    p.add_argument("--candidate-protocol", type=Path)
     main(p.parse_args())

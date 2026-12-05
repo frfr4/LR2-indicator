@@ -17,6 +17,7 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS","1")
 os.environ.setdefault("OMP_NUM_THREADS","1")
 import numpy as np
 from scipy.optimize import minimize
+from contracts import finite_array, require_ids, require_primary, require_family_folds
 
 HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[1]
@@ -49,16 +50,21 @@ def pooled(rows):
     for md,r in groups.items():
         if {x["device"] for x in r}!={"keyboard","controller"} or len(r)!=2:
             raise ValueError("Expected exactly two source-layout hardware observations")
-        out[md]=np.mean([x["features"] for x in r],axis=0)
+        if any(x["layout"]!="1234567" or x["rate"]!=1. for x in r):
+            raise ValueError("Expected original source layout and unit speed")
+        out[md]=np.mean(finite_array("two-device features",[x["features"] for x in r],(2,60),nonnegative=True),axis=0)
     return out
 
 
 def primary_mask(rows):
-    return np.array([[name in r["primary"] for name in AXES] for r in rows],bool)
+    return require_primary(np.array([[name in r["primary"] for name in AXES] for r in rows],bool),len(rows))
 
 
 def metrics(scores,primary,families):
     # Historical comparison convention; not an independently calibrated truth.
+    scores=finite_array("metric scores",scores,(len(primary),8),nonnegative=True)
+    primary=require_primary(primary,len(scores))
+    if np.asarray(families).shape!=(len(scores),):raise ValueError("Metric family rows differ")
     skill=scores[:,COLS]
     winner=skill.argmax(1)
     hit=primary[np.arange(len(primary)),winner]
@@ -79,6 +85,7 @@ def group_masks(rows,metadata):
     n=len(rows);primary=primary_mask(rows)
     groups={"all":np.ones(n,bool),"single_primary":primary.sum(1)==1,"multiple_primary":primary.sum(1)>1}
     for i,name in enumerate(AXES):groups["primary_"+name]=primary[:,i]
+    known=np.zeros(n,bool)
     for table,records in metadata.items():
         levels={r.get("md5",""):r.get("level") for r in records}
         bounds=((1,8),(9,16),(17,25)) if table=="insane" else ((0,4),(5,8),(9,12))
@@ -88,6 +95,8 @@ def group_masks(rows,metadata):
                 except (ValueError,TypeError):return False
                 return low<=level<=high
             groups[table+"_"+band]=np.array([inside(r) for r in rows])
+            known|=groups[table+"_"+band]
+    groups["source_band_unknown"]=~known
     return groups
 
 
@@ -101,8 +110,11 @@ def evaluate(scores,rows,groups):
 
 
 def fit(x,rows,ridge):
+    if np.asarray(x).ndim!=2 or np.asarray(x).shape[1]==0:raise ValueError("Fit features require a nonempty matrix")
+    x=finite_array("fit features",x,(len(rows),np.asarray(x).shape[1]),nonnegative=True)
     primary=primary_mask(rows)
-    baseline=np.array([r["baseline"] for r in rows])[:,COLS]
+    baseline=finite_array("fit baseline",[r["baseline"] for r in rows],(len(rows),8),nonnegative=True)[:,COLS]
+    finite_array("ridge",[ridge],(1,),nonnegative=True)
     positive=primary[:,0]
     bound=np.zeros(len(rows))
     for i in range(len(rows)):
@@ -114,23 +126,31 @@ def fit(x,rows,ridge):
     weight=np.array([1./counts[r["family"]] for r in rows]);weight/=weight.sum()
     scale=np.sqrt(np.mean(x*x,axis=0));scale=np.where(scale>1.e-12,scale,1.)
     a=(100.*x/scale)/bound[:,None]
+    finite_array("scaled fit features",a,x.shape,nonnegative=True)
     def objective(coefficient):
+        finite_array("optimizer coefficient",coefficient,(x.shape[1],),nonnegative=True)
         residual=np.maximum(0.,.01-sign*(a@coefficient-1.))
         loss=float(weight@(residual*residual)+ridge*np.mean(coefficient*coefficient))
         gradient=-2.*a.T@(weight*residual*sign)+2.*ridge*coefficient/len(coefficient)
+        finite_array("objective",[loss],(1,),nonnegative=True)
+        finite_array("gradient",gradient,(x.shape[1],))
         return loss,gradient
     result=minimize(objective,np.zeros(x.shape[1]),method="L-BFGS-B",jac=True,
                     bounds=[(0.,None)]*x.shape[1],options={"maxiter":20000,"ftol":1.e-13,"gtol":1.e-9,"maxls":60})
     if not result.success:
         raise ValueError("Ranking optimizer failed: "+str(result.message))
     coefficient=100.*result.x/scale
+    finite_array("fitted coefficient",coefficient,(x.shape[1],),nonnegative=True)
     return coefficient,{"objective":float(result.fun),"iterations":int(result.nit),
                          "training_charts":len(rows),"training_families":len(counts),
                          "comparison_coordinates":"unchanged non-NOTES v54 skill values; not absolute NOTES labels"}
 
 
 def predictions(base,notes):
+    base=finite_array("prediction baseline",base,(len(notes),8),nonnegative=True)
+    notes=finite_array("prediction raw NOTES",notes,(len(base),),nonnegative=True)
     out=base.copy();out[:,0]=np.floor(notes*100.+.5)/100.
+    finite_array("prediction displayed scores",out,base.shape,nonnegative=True)
     return out
 
 
@@ -158,14 +178,23 @@ def main(args):
     feature_path=private/"clock-features.jsonl.gz"
     features=pooled(read_jsonl(feature_path))
     x=np.array([features[r["md5"]] for r in data]);base=np.array([r["baseline"] for r in data])
+    ids=[r["md5"] for r in data]
+    require_ids("role identities",ids,ids)
+    if len(data)!=91 or len(features)!=2835:raise ValueError("Frozen 91-role/2835-clock denominator differs")
+    finite_array("role features",x,(91,60),nonnegative=True)
+    finite_array("role baseline",base,(91,8),nonnegative=True)
     metadata={name:json.loads((args.gauge_private/"metadata"/(name+".json")).read_text()) for name in ("insane","satellite","stella")}
     groups=group_masks(data,metadata);primary=primary_mask(data);families=np.array([r["family"] for r in data])
     base_report=evaluate(base,data,groups);_,base_hits=metrics(base,primary,families)
     save(HERE/"baseline-role-regression.json",{"scope":"historically exposed regression; not independent accuracy","groups":base_report})
-    folds=np.array([r["fold"] for r in data]);ledger=[];rounds=[]
+    folds=require_family_folds(ids,[r["family"] for r in data],[r["fold"] for r in data]);ledger=[];rounds=[]
     catalog_raw=gzip.decompress((REPO/"v54/results/charts-v54.tsv.gz").read_bytes())
     catalog={r[0]:np.array(r[1:9],float) for line in catalog_raw.decode().splitlines() if (r:=line.split("\t"))}
     catalog_ids=sorted(catalog);all_x=np.array([features[md] for md in catalog_ids]);all_base=np.array([catalog[md] for md in catalog_ids])
+    if len(catalog_ids)!=2640:raise ValueError("Frozen 2640 timed denominator differs")
+    require_ids("catalogue identities",catalog_ids,catalog_ids)
+    finite_array("catalogue features",all_x,(2640,60),nonnegative=True)
+    finite_array("catalogue baseline",all_base,(2640,8),nonnegative=True)
     model_dir=private/"models";model_dir.mkdir(exist_ok=True)
     run_lock={"protocol_sha256":sha((HERE/"protocol.json").read_bytes()),"train_code_sha256":sha(Path(__file__).read_bytes()),
               "features_sha256":sha(feature_path.read_bytes()),"human_regression_private_sha256":sha((private/"role-regression.json").read_bytes()),
@@ -188,6 +217,7 @@ def main(args):
                 ledger.append(record)
                 with (private/"fit-ledger.jsonl").open("a") as stream:stream.write(json.dumps(record)+"\n")
             direct_raw=x[:,columns]@coef;direct=predictions(base,direct_raw);oof_scores=predictions(base,oof)
+            finite_array("OOF raw NOTES",oof,(91,),nonnegative=True)
             direct_report=evaluate(direct,data,groups);oof_report=evaluate(oof_scores,data,groups)
             _,direct_hits=metrics(direct,primary,families)
             failures=gates(base_report,direct_report,base_hits,direct_hits)

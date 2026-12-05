@@ -1,0 +1,52 @@
+{
+  "schema": "v55-representative-learning-completion-1",
+  "status": "completed_all_candidates_rejected_keep_v54",
+  "completed_utc": "2026-12-05T13:12:33+00:00",
+  "completed_kst": "2026-12-05 22:12 KST",
+  "branch": "research-v55-representative-errors-20261205",
+  "starting_commit": "adc7813da9da20f7093082669356e5b90628e61f",
+  "released_build_commit": "887dbc5cdfb09ecb27e23adefd4224066f28022e",
+  "product_cache": "radar_v54_da2f46ca2ac806fe_chart",
+  "product_catalogue_rows": 2640,
+  "gauge": {
+    "candidate_specifications": 5,
+    "candidate_lamp_fits": 100,
+    "S_reproduction_lamp_fits": 20,
+    "R_reproduction_lamp_fits": 50,
+    "total_lamp_fits": 170,
+    "adopted": 0
+  },
+  "notes": {
+    "feature_rounds": 4,
+    "parameter_settings": 12,
+    "OOF_fits": 60,
+    "whole_fits": 12,
+    "actual_fits": 72,
+    "catalogue_recomputations": 4,
+    "adopted": 0
+  },
+  "independent_audit_comparisons": 2112,
+  "existing_product_paths_unchanged": true,
+  "outside808_opened": false,
+  "new_human_evaluations": 0,
+  "new_BEST_accuracy_evaluations": 0,
+  "new_windows_builds": 0,
+  "product_candidate_integrations": 0,
+  "research_checkpoint_commits": [
+    "2525bd632194d8efea4338e58458c2b7c68f2db0",
+    "f8688cd3d59f984c95990e850620887602db1a7e",
+    "a0bf66f77f067b7268f4a6a3d0de8749c3f69fac"
+  ],
+  "report_sha256": {
+    "v55/README.md": "a524bec07a8cee17c4e347adf5cb2491ba576fbfd7bb345c015a5aae60e895b7",
+    "v55/인수인계.TXT": "63b505512df54246ef318219bfb65098a10a727f892a8b040b227a5ac74cbf3e",
+    "v55/protocol.md": "ec89eba0b2a906b8505de1de765607bc3b165708c56500b688529ac80b04a4ed",
+    "v55/gauge/completion.json": "038e27dc26130753f353cbbddd7f3d07e25e0fc72de666b16015fa8f900e5679",
+    "v55/gauge/execution.json": "1479e157f5203e7a59d5c18d44f24de70dc14a00355b9ec27ef437d14b0f419d",
+    "v55/notes/manifest.json": "ac186df2ed3492ce9467ebf5c4a8404604936dfc39282c2520768dc230a9ddae",
+    "v55/notes/evaluation-summary.json": "6641949866dbdf31e80bc1544ad6213cd69541d62bfef074274694040937134a",
+    "v55/audit/results-audit.json": "ab8f036b1547d7524de92c056d057d914108d91c43f3399312bb9cbb2eef000b",
+    "v55/audit/gate-comparisons.tsv": "a31319eab7108d88c941a18299b4a6576c78e66d02bf5dd3f15cec5d914bd00f",
+    "v55/notes-input-crosscheck.json": "49d62c76059e1e47708edcc47b2223c366ed761ba98a31754b31162781197e8f"
+  }
+}

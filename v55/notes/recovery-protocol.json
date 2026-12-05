@@ -1,0 +1,41 @@
+{
+  "schema": "v55-notes-additional-prefix-diagnosis-1",
+  "recorded_before_measurement_utc": "2026-12-05T13:03:27.281540+00:00",
+  "reason": "Frozen NOTES-only feature states may erase real preceding singles/JACK hand fatigue; parent code-review request, no new fit",
+  "existing_fixture": "v54/notes/event_isolation.cpp source() actual-second rest generator",
+  "bpms": [
+    60,
+    133,
+    360
+  ],
+  "layouts": [
+    "1234567",
+    "7654321",
+    "1357246",
+    "6427531",
+    "1324657",
+    "7564231"
+  ],
+  "rest_seconds": [
+    0.5,
+    1.5,
+    4.0,
+    16.0
+  ],
+  "prefixes": [
+    "singles",
+    "jack"
+  ],
+  "devices": [
+    "keyboard",
+    "controller"
+  ],
+  "baseline_v54_comparisons": 144,
+  "baseline_v54_helper_evaluations": 216,
+  "feature_comparisons": 288,
+  "features_per_side": 60,
+  "new_fits": 0,
+  "frozen_features_sha256": "91b7f3ae51006a882d4c0e304c14a9557700cd511078d6aaadd8cc3ae75d4739",
+  "test_code_sha256": "d8bf698bf0f663b1024bd3a110a9531d409d2be5441c6c92f44e879ae9ead563",
+  "interpretation": "Near-prior physical recovery is separate from unrelated suffix independence; unchanged source rows and timestamps on each paired body"
+}

@@ -1,0 +1,186 @@
+{
+  "actual_adaptive_lamp_fits": 40,
+  "actual_initial_lamp_fits": 130,
+  "actual_lamp_fits": 170,
+  "baseline_S_split_runs": 2,
+  "by_phase": {
+    "adaptive_fifth": {
+      "R_reproduction": 20,
+      "candidate": 20
+    },
+    "initial_four": {
+      "R_reproduction": 30,
+      "S_reproduction": 20,
+      "candidate": 80
+    }
+  },
+  "by_role": {
+    "R_reproduction": 50,
+    "S_reproduction": 20,
+    "candidate": 100
+  },
+  "candidate_split_runs": 10,
+  "completed_runs": [
+    {
+      "checkpoint": "bdee37ace8fc32f26ea921b8bc73b584e7e9a04ceafd8db2fc32fb78153edb37",
+      "completed_lamp_fits": {
+        "candidate": 10
+      },
+      "event_ledger_sha256": "09b00fc2aa5ca2c7cf5e874ec9cd29a689a441dc2f9f86a40169b0c5dcc3622d",
+      "model": "MARGIN_LINK",
+      "phase": "initial_four",
+      "prediction_sha256": "ad454ecdffa50a6452e601ed85655c6136fe5e3a9912b9dd8dc72bf1c8e764ff",
+      "result_sha256": "8bbd1b2421770faec3e95e39cbf00d3f82e43e94b69032f7e5a0d04e2410b669",
+      "split": 0
+    },
+    {
+      "checkpoint": "60775797c56c6023d861eeeb513ca09028fa7749410f2a3b96c2443d5d0b420c",
+      "completed_lamp_fits": {
+        "candidate": 10
+      },
+      "event_ledger_sha256": "8cc03a33edb4d0e3d7a05eda9983d1509d2e20e9342ae1ff9644a647e29980bd",
+      "model": "MARGIN_LINK",
+      "phase": "initial_four",
+      "prediction_sha256": "1082a152cd5819895a880a0021c132c772dccf96af77bdbb83bee4e6618e8515",
+      "result_sha256": "988d620b409f8a0db3af7a23071859fa5e56a0fdb4f5cadb91b6b55e4c73e79c",
+      "split": 1
+    },
+    {
+      "checkpoint": "68928c1826984147b4be051d7e9dc24498b047753d3a44c266315c7e79aa0477",
+      "completed_lamp_fits": {
+        "R_reproduction": 10,
+        "candidate": 10
+      },
+      "event_ledger_sha256": "d4164b7da7ed61ed54513230efc84ca441bb834f38549178635aeed647edc2ab",
+      "model": "MARGIN",
+      "phase": "initial_four",
+      "prediction_sha256": "fa336f6bb39d76634bce82daca20314b75da58ecb7e71901177269674977ab65",
+      "result_sha256": "af9dc2eb1255ea583e8c40eebe460cd6334c6ca454f258f65cd0d81f61c52303",
+      "split": 0
+    },
+    {
+      "checkpoint": "66f17e803c7fca8898ccd7d80d9eefcfb67b1bef25280c3c1c5417d717ec911c",
+      "completed_lamp_fits": {
+        "candidate": 10
+      },
+      "event_ledger_sha256": "e546576e5033a1643170fdee6662e580ec9f27d7c9ee0849a77d606f28462f39",
+      "model": "MARGIN",
+      "phase": "initial_four",
+      "prediction_sha256": "b2a5cb913cf6fe3b73fe6897e9d67101e0f88cbd59bdffa6d618a80eaa68a0ad",
+      "result_sha256": "cea8125c73e3453d99ad63cd527d6e714b0613ab82eff79e8d9f09323a4c0e2f",
+      "split": 1
+    },
+    {
+      "checkpoint": "fd7d9f6d0de607896d7150223fd6bab190115e79d5a0cfd4fd0644a356c70a77",
+      "completed_lamp_fits": {
+        "candidate": 10
+      },
+      "event_ledger_sha256": "4bf1317bfc8da4b345ca5bb78f2e25e52b98c08a9603a7bda8995e8d196420c3",
+      "model": "MOTION_COST",
+      "phase": "initial_four",
+      "prediction_sha256": "07b97781c1636b87d39986c6b04d8f54c0e300322fe5d3f2e41e5ec4166c95cc",
+      "result_sha256": "f32ee509cc7cf0a4a1cf68e0aec3818147b0f385f4f661375152ce3e1199a3da",
+      "split": 0
+    },
+    {
+      "checkpoint": "0393253928e9077282ea9a7c3b494e2f8a7af94a64ac2ffe10c002330c4a0393",
+      "completed_lamp_fits": {
+        "candidate": 10
+      },
+      "event_ledger_sha256": "855aded3c69b45450f180c62cd544abbaff7bb7d1afba685ff45ce1566376aae",
+      "model": "MOTION_COST",
+      "phase": "initial_four",
+      "prediction_sha256": "2b0ce77fa4f4c0a9d6d5ad20c11687409e89c70342838100341b90eed14843a8",
+      "result_sha256": "dff8169ea99a970960726a7da91dbf3d302d5526e253384b1bf8154269917dd4",
+      "split": 1
+    },
+    {
+      "checkpoint": "b3f919ab12dba8a3b4cdcafbebe2e16e4c62eadd4760d3f4363b5ad9819cb1c2",
+      "completed_lamp_fits": {
+        "R_reproduction": 10,
+        "candidate": 10
+      },
+      "event_ledger_sha256": "5a82c43fc19874bd668796588938adbbf2c625d90ba61af3d689e03c16822c0d",
+      "model": "MOTION_SUPPORTED",
+      "phase": "adaptive_fifth",
+      "prediction_sha256": "9a7fa77b61416a230fabdf6560627a286a6136dbaf4391a4d34b4bfba1683a82",
+      "result_sha256": "104d4371e17e4d016e2de82dae3eabcb100f649d1e116ac2bf44420be7a7118b",
+      "split": 0
+    },
+    {
+      "checkpoint": "4be9d80d904f846c056fede175ceef17314440d60829ff21b66cbdec32adea6d",
+      "completed_lamp_fits": {
+        "R_reproduction": 10,
+        "candidate": 10
+      },
+      "event_ledger_sha256": "6a46583d692d672df26eb574cb965029c1afb7818f53a68b4d506c098f4d7d21",
+      "model": "MOTION_SUPPORTED",
+      "phase": "adaptive_fifth",
+      "prediction_sha256": "3b049edfebda042fba7149699b00bd0a77fa765809a6ef6466654d68ca6999bd",
+      "result_sha256": "b6ea6bf1842e29a293ddaab08885f9db5a3c916f4db778c058ffbfbe3d2a6b71",
+      "split": 1
+    },
+    {
+      "checkpoint": "8d65d375f967cfcc15efb24edbf32f700f56e45b68d50b9adde5d5f204691d9d",
+      "completed_lamp_fits": {
+        "candidate": 10
+      },
+      "event_ledger_sha256": "290754af8e0299d738c2ec9c18600a9783d7b2683f1b159c7c79a8de7e0f2de5",
+      "model": "RECOVERY_LINK",
+      "phase": "initial_four",
+      "prediction_sha256": "3d5162d33d2238e7f4a3cd5c2c091198f3d232b18d560ce1be2cf6312dd5068f",
+      "result_sha256": "a4d3adf6560ec9e61d87d0b9114d7985f68327e8f3cee1265560017e78a45c64",
+      "split": 0
+    },
+    {
+      "checkpoint": "521d7e5dc7a630d9dd6845a4b9198d12be7f63638dd31d9a8fa1344c6c54dd01",
+      "completed_lamp_fits": {
+        "candidate": 10
+      },
+      "event_ledger_sha256": "d4df3a85c7b23ee6d8c6ec05930079d58f6eff2eb541c28fe8e4370e13aaa055",
+      "model": "RECOVERY_LINK",
+      "phase": "initial_four",
+      "prediction_sha256": "6be65c7bbdf7eb55a56866ac05f26f62b0a22ea1caca7177088b71cd320810b9",
+      "result_sha256": "b8471926325bd8ce846f475421d8735cd560cabab87ddc94fc7bdcf058493e4b",
+      "split": 1
+    },
+    {
+      "checkpoint": "664338e0da6869203752e0c48799b6c444519de891a462b68a19717239f4f5d2",
+      "completed_lamp_fits": {
+        "R_reproduction": 10,
+        "S_reproduction": 10
+      },
+      "event_ledger_sha256": "93a9bf46f2d06743cd5189eb7d70774304186feab5afa860e3535108d6c880df",
+      "model": "S",
+      "phase": "initial_four",
+      "prediction_sha256": "055101a1a06bfec7486f650a8813ff38dc8467decde2e6a341593521db7e5db3",
+      "result_sha256": "961ecd04844477d8d26118de216868bb46b65d6413e1fd245cde28b5f8b6cb9b",
+      "split": 0
+    },
+    {
+      "checkpoint": "74cc78bb520d760e0db8a88f5db55e2aac00e298ceffdd59d66c9f217cc676a5",
+      "completed_lamp_fits": {
+        "R_reproduction": 10,
+        "S_reproduction": 10
+      },
+      "event_ledger_sha256": "cc1525a18dca56483f3c1763a02382db0064cf5b26482c5f20c63f10a815ecc5",
+      "model": "S",
+      "phase": "initial_four",
+      "prediction_sha256": "d7b18f9cce2ed7621c79fe84a8e1dd43886f09d701788fc06f4c6fab7aa95131",
+      "result_sha256": "8b72eca5c01604fd935229ba8adf40e76d3a4a2d9af2e413a8d722aedc100287",
+      "split": 1
+    }
+  ],
+  "extra_R_reproduction_reason": "Ten additional unchanged R fits followed the pre-candidate protocol/source fingerprint amendment. They are not new candidate training.",
+  "ledger_sha256": "698129e6229314b28223820f11ee5da8592328effa4c2322d2ab239283628f9e",
+  "new_BEST_accuracy_evaluations": 0,
+  "new_native_candidate_adoptions": 0,
+  "outside808_accuracy_evaluations": 0,
+  "planned_adaptive_lamp_fits": 40,
+  "planned_initial_lamp_fits": 120,
+  "schema": "v55-gauge-actual-execution-ledger-1",
+  "source_sha256": "01599193c450de720dd8c0828ef9d81db8b17686f0ebd88bab428c0239cc737e",
+  "unique_candidate_specifications": 5,
+  "unit": "One completed lamp model fit. Internal robust optimizer iterations and the EASY paired recovery head are not separately counted. Each candidate has2splits x5folds x2lamps =20.",
+  "windows_builds": 0
+}

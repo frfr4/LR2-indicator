@@ -1,0 +1,134 @@
+{
+  "schema": "v55-notes-final-evaluation-1",
+  "actual_fits": 72,
+  "rounds": 4,
+  "settings": 12,
+  "selected": [
+    "R1-ridge-0.001",
+    "R2-ridge-0.001",
+    "R3-ridge-0.01",
+    "R4-ridge-0.001"
+  ],
+  "product_changed": false,
+  "adopted_candidates": 0,
+  "historical_role_regression": {
+    "charts": 91,
+    "families": 87,
+    "baseline_winner_agreement": 89,
+    "historically_exposed": 91,
+    "unknown_play_conditions": 91,
+    "new_human_evaluations": 0,
+    "independent_accuracy_claim": false
+  },
+  "unknown_stratum": {
+    "charts": 18,
+    "definition": "complement of membership in any frozen insane/satellite/stella low-middle-high band",
+    "in_original_all_group_and_fits": true,
+    "missing_only_from_original_group_report": true,
+    "baseline": {
+      "charts": 18,
+      "families": 18,
+      "winner_agreement": 17,
+      "all_declared_primary_within80": 16,
+      "normalized_order_regret_mean": 0.0005648024513454677,
+      "normalized_order_regret_p90": 0.0,
+      "normalized_order_regret_max": 0.01016644412421842
+    },
+    "models_predictions_selection_unchanged": true
+  },
+  "baseline_jack_speed": {
+    "scope": "unchanged native v54 measurement; candidate has no JACK path",
+    "native_chart_measurements": 504,
+    "unique_adjacent_speed_pairs": 336,
+    "raw_decreases": 0,
+    "display_decreases": 0,
+    "raw_minimum_change": 0.0,
+    "display_minimum_change": 0.0,
+    "native_candidate_integration_performed": false
+  },
+  "physical_matrix": {
+    "exact_originals": 8,
+    "synthetic_originals": 20,
+    "feature_conditions": 1008,
+    "native_measurements": 504,
+    "representatives_shared_with_archive": 5,
+    "representatives_only_fresh_native_matrix": 3
+  },
+  "additional_prefix_diagnosis": {
+    "native_helper_evaluations": 216,
+    "device_feature_comparisons": 288,
+    "fits": 0
+  },
+  "whole_timed_catalogue_per_round": 2640,
+  "catalogue_other_axes_invariance_is_offline_copy": true,
+  "round_results": [
+    {
+      "round": "R1",
+      "representatives_fixed_of_two": 1,
+      "historical_winner_agreement": 74,
+      "family_OOF_winner_agreement": 74,
+      "new_historical_failures": 16,
+      "all_gate_failure_entries": 68,
+      "unknown_gate_failure_entries": 5,
+      "Qualia_NOTES_display": 319.97,
+      "physical_matrix_passed": true,
+      "lost_prior_positive_conditions": 228,
+      "accepted": false
+    },
+    {
+      "round": "R2",
+      "representatives_fixed_of_two": 0,
+      "historical_winner_agreement": 79,
+      "family_OOF_winner_agreement": 77,
+      "new_historical_failures": 10,
+      "all_gate_failure_entries": 65,
+      "unknown_gate_failure_entries": 4,
+      "Qualia_NOTES_display": 565.1,
+      "physical_matrix_passed": true,
+      "lost_prior_positive_conditions": 228,
+      "accepted": false
+    },
+    {
+      "round": "R3",
+      "representatives_fixed_of_two": 1,
+      "historical_winner_agreement": 79,
+      "family_OOF_winner_agreement": 78,
+      "new_historical_failures": 11,
+      "all_gate_failure_entries": 66,
+      "unknown_gate_failure_entries": 4,
+      "Qualia_NOTES_display": 520.77,
+      "physical_matrix_passed": true,
+      "lost_prior_positive_conditions": 200,
+      "accepted": false
+    },
+    {
+      "round": "R4",
+      "representatives_fixed_of_two": 0,
+      "historical_winner_agreement": 82,
+      "family_OOF_winner_agreement": 80,
+      "new_historical_failures": 7,
+      "all_gate_failure_entries": 56,
+      "unknown_gate_failure_entries": 2,
+      "Qualia_NOTES_display": 695.78,
+      "physical_matrix_passed": true,
+      "lost_prior_positive_conditions": 87,
+      "accepted": false
+    }
+  ],
+  "unexecuted": [
+    "new human gameplay/phrase review",
+    "new absolute NOTES calibration",
+    "native candidate product integration",
+    "candidate cache rebuild",
+    "new Windows build or release",
+    "outside808 target evaluation"
+  ],
+  "limitations": [
+    "Historical chart-level primary labels do not determine absolute scores or every phrase/layout/device",
+    "Qualia 2-to-2 and offset role semantics remain unresolved",
+    "NOTES-only feature memory misses preceding non-NOTES physical fatigue",
+    "microsecond source-time canonicalization with 1ms gap guard differs from other native observation time constants",
+    "Feature bank observes original keyboard onsets, without dedicated LN-tail or offset grouping observations",
+    "Ranking loss comparison coordinates remain the unchanged v54 skill score scale"
+  ]
+}

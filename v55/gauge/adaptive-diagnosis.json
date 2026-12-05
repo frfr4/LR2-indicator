@@ -1,0 +1,529 @@
+{
+  "candidate": "MOTION_COST",
+  "input_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "interpretation": "HARD nonzero-cost support is scarce relative to twelve active interaction columns; changes also reach zero-cost validation charts through refitted kernel coefficients. Training robust diagnostics are implied weights from final residuals, not stored weights of the preceding optimizer step. This is adaptive development analysis, not causal proof or independent validation.",
+  "new_fits": 0,
+  "outside808_opened": false,
+  "schema": "v55-gauge-round5-diagnosis-1",
+  "source_sha256": "6256470267ff1d31a69fe7fe2b306994d7b7201503e0f7f73b5756562e4c14e4",
+  "strict_transitions": [
+    {
+      "gauge": "easy",
+      "lost_nonzero_cost": 21,
+      "lost_zero_cost": 0,
+      "maximum_error_among_lost": 0.51,
+      "split": 0,
+      "strict_gained": 15,
+      "strict_lost": 21
+    },
+    {
+      "gauge": "hard",
+      "lost_nonzero_cost": 1,
+      "lost_zero_cost": 6,
+      "maximum_error_among_lost": 0.37,
+      "split": 0,
+      "strict_gained": 4,
+      "strict_lost": 7
+    },
+    {
+      "gauge": "easy",
+      "lost_nonzero_cost": 13,
+      "lost_zero_cost": 0,
+      "maximum_error_among_lost": 0.44,
+      "split": 1,
+      "strict_gained": 23,
+      "strict_lost": 13
+    },
+    {
+      "gauge": "hard",
+      "lost_nonzero_cost": 1,
+      "lost_zero_cost": 5,
+      "maximum_error_among_lost": 0.33,
+      "split": 1,
+      "strict_gained": 6,
+      "strict_lost": 6
+    }
+  ],
+  "training_support": [
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 184.85309091066733,
+      "additional_effective_support_min": 93.3220496694593,
+      "fold": 0,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1368,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 231,
+          "mae": 0.8171127923173576,
+          "maximum": 12.039388229758975,
+          "nonzero_cost_implied_diagonal_gt2": 229
+        },
+        "S": {
+          "implied_diagonal_gt2": 231,
+          "mae": 0.8181415844553396,
+          "maximum": 12.06553835353547,
+          "nonzero_cost_implied_diagonal_gt2": 229
+        }
+      },
+      "training_rows": 1377
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 187.41291198353622,
+      "additional_effective_support_min": 46.88815669383032,
+      "fold": 1,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1345,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 237,
+          "mae": 0.8251848860092502,
+          "maximum": 8.936279344462113,
+          "nonzero_cost_implied_diagonal_gt2": 235
+        },
+        "S": {
+          "implied_diagonal_gt2": 236,
+          "mae": 0.8266946643085682,
+          "maximum": 8.929116579282564,
+          "nonzero_cost_implied_diagonal_gt2": 234
+        }
+      },
+      "training_rows": 1354
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 224.45955540807304,
+      "additional_effective_support_min": 54.43771639317141,
+      "fold": 2,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1321,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 223,
+          "mae": 0.8100663047681249,
+          "maximum": 12.98129259411022,
+          "nonzero_cost_implied_diagonal_gt2": 221
+        },
+        "S": {
+          "implied_diagonal_gt2": 223,
+          "mae": 0.8105522172213473,
+          "maximum": 13.080814976178177,
+          "nonzero_cost_implied_diagonal_gt2": 221
+        }
+      },
+      "training_rows": 1329
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 186.9692590364657,
+      "additional_effective_support_min": 50.20125588388342,
+      "fold": 3,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1353,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 226,
+          "mae": 0.8239026991900825,
+          "maximum": 13.56741826504125,
+          "nonzero_cost_implied_diagonal_gt2": 222
+        },
+        "S": {
+          "implied_diagonal_gt2": 230,
+          "mae": 0.8249950226535027,
+          "maximum": 13.601960793933674,
+          "nonzero_cost_implied_diagonal_gt2": 226
+        }
+      },
+      "training_rows": 1363
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 173.75515078889268,
+      "additional_effective_support_min": 50.04289827876151,
+      "fold": 4,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1379,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 240,
+          "mae": 0.8386358333309397,
+          "maximum": 12.673968347243806,
+          "nonzero_cost_implied_diagonal_gt2": 237
+        },
+        "S": {
+          "implied_diagonal_gt2": 237,
+          "mae": 0.8394988932091244,
+          "maximum": 12.76848511989255,
+          "nonzero_cost_implied_diagonal_gt2": 234
+        }
+      },
+      "training_rows": 1391
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 3.13063066656944,
+      "additional_effective_support_min": 2.497504045650218,
+      "fold": 0,
+      "gauge": "hard",
+      "nonzero_cost_rows": 14,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 18,
+          "mae": 0.5367335300820856,
+          "maximum": 11.283526002279581,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 17,
+          "mae": 0.5382031419190805,
+          "maximum": 11.370739234425432,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1356
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 1.9099417498803344,
+      "additional_effective_support_min": 1.4583278051424264,
+      "fold": 1,
+      "gauge": "hard",
+      "nonzero_cost_rows": 10,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 13,
+          "mae": 0.5371307164482337,
+          "maximum": 4.7143615741034495,
+          "nonzero_cost_implied_diagonal_gt2": 0
+        },
+        "S": {
+          "implied_diagonal_gt2": 13,
+          "mae": 0.5370631927839017,
+          "maximum": 4.716865782492832,
+          "nonzero_cost_implied_diagonal_gt2": 0
+        }
+      },
+      "training_rows": 1337
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 2.6568000322740684,
+      "additional_effective_support_min": 2.0079278437092887,
+      "fold": 2,
+      "gauge": "hard",
+      "nonzero_cost_rows": 13,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 10,
+          "mae": 0.5198417881327394,
+          "maximum": 11.388406220186374,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 10,
+          "mae": 0.5204841203148318,
+          "maximum": 11.820081076503305,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1319
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 2.7836802200801305,
+      "additional_effective_support_min": 2.3412599743945974,
+      "fold": 3,
+      "gauge": "hard",
+      "nonzero_cost_rows": 12,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 13,
+          "mae": 0.5368744956422483,
+          "maximum": 11.250633248205478,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 13,
+          "mae": 0.5378045208443143,
+          "maximum": 11.417705747824158,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1346
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 3.2258586630047037,
+      "additional_effective_support_min": 2.500086316274462,
+      "fold": 4,
+      "gauge": "hard",
+      "nonzero_cost_rows": 15,
+      "split": 0,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 14,
+          "mae": 0.5313836601816513,
+          "maximum": 10.959179523163236,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 13,
+          "mae": 0.53282852950619,
+          "maximum": 11.157296727593458,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1376
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 173.94233086779872,
+      "additional_effective_support_min": 51.50152363185675,
+      "fold": 0,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1312,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 232,
+          "mae": 0.839781768414591,
+          "maximum": 11.42872184718544,
+          "nonzero_cost_implied_diagonal_gt2": 229
+        },
+        "S": {
+          "implied_diagonal_gt2": 235,
+          "mae": 0.8399408692014211,
+          "maximum": 11.494880355439356,
+          "nonzero_cost_implied_diagonal_gt2": 233
+        }
+      },
+      "training_rows": 1321
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 183.13460333648362,
+      "additional_effective_support_min": 50.3911876137556,
+      "fold": 1,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1389,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 233,
+          "mae": 0.8199566584607316,
+          "maximum": 7.85489611760006,
+          "nonzero_cost_implied_diagonal_gt2": 231
+        },
+        "S": {
+          "implied_diagonal_gt2": 238,
+          "mae": 0.8208748512005699,
+          "maximum": 8.826089809961571,
+          "nonzero_cost_implied_diagonal_gt2": 236
+        }
+      },
+      "training_rows": 1400
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 226.19852041367452,
+      "additional_effective_support_min": 142.0076420211351,
+      "fold": 2,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1352,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 222,
+          "mae": 0.8113284846994736,
+          "maximum": 12.509772982462602,
+          "nonzero_cost_implied_diagonal_gt2": 220
+        },
+        "S": {
+          "implied_diagonal_gt2": 223,
+          "mae": 0.8127797727874005,
+          "maximum": 12.608905986114593,
+          "nonzero_cost_implied_diagonal_gt2": 221
+        }
+      },
+      "training_rows": 1360
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 201.81163649332754,
+      "additional_effective_support_min": 49.16369818739028,
+      "fold": 3,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1374,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 221,
+          "mae": 0.8141893868393624,
+          "maximum": 13.593906159730956,
+          "nonzero_cost_implied_diagonal_gt2": 219
+        },
+        "S": {
+          "implied_diagonal_gt2": 221,
+          "mae": 0.8160083224198904,
+          "maximum": 13.603980510774068,
+          "nonzero_cost_implied_diagonal_gt2": 219
+        }
+      },
+      "training_rows": 1385
+    },
+    {
+      "active_additional_columns": 18,
+      "additional_effective_support_max": 177.0187961022916,
+      "additional_effective_support_min": 47.669773167444326,
+      "fold": 4,
+      "gauge": "easy",
+      "nonzero_cost_rows": 1343,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 241,
+          "mae": 0.8350787242416938,
+          "maximum": 12.66871522823742,
+          "nonzero_cost_implied_diagonal_gt2": 239
+        },
+        "S": {
+          "implied_diagonal_gt2": 237,
+          "mae": 0.8353795640481643,
+          "maximum": 12.726009589807331,
+          "nonzero_cost_implied_diagonal_gt2": 235
+        }
+      },
+      "training_rows": 1352
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 3.1241919104069136,
+      "additional_effective_support_min": 2.5089527130194273,
+      "fold": 0,
+      "gauge": "hard",
+      "nonzero_cost_rows": 11,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 15,
+          "mae": 0.5553067670375067,
+          "maximum": 10.117627546471901,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 14,
+          "mae": 0.5564235736089715,
+          "maximum": 10.253243414272026,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1309
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 2.9604213443446947,
+      "additional_effective_support_min": 2.365325271332045,
+      "fold": 1,
+      "gauge": "hard",
+      "nonzero_cost_rows": 14,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 11,
+          "mae": 0.5167929759775103,
+          "maximum": 4.963501465836188,
+          "nonzero_cost_implied_diagonal_gt2": 0
+        },
+        "S": {
+          "implied_diagonal_gt2": 11,
+          "mae": 0.5180010215443526,
+          "maximum": 4.991594373252937,
+          "nonzero_cost_implied_diagonal_gt2": 0
+        }
+      },
+      "training_rows": 1384
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 2.8795768415220375,
+      "additional_effective_support_min": 2.1397531966371894,
+      "fold": 2,
+      "gauge": "hard",
+      "nonzero_cost_rows": 14,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 12,
+          "mae": 0.5229978712559327,
+          "maximum": 10.315948430742152,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 12,
+          "mae": 0.5240692364675196,
+          "maximum": 10.767892037895137,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1337
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 2.1747673680617905,
+      "additional_effective_support_min": 1.617846483748727,
+      "fold": 3,
+      "gauge": "hard",
+      "nonzero_cost_rows": 13,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 16,
+          "mae": 0.5304354714600324,
+          "maximum": 12.148359187326252,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 16,
+          "mae": 0.5304843215857447,
+          "maximum": 12.19825574461066,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1373
+    },
+    {
+      "active_additional_columns": 12,
+      "additional_effective_support_max": 2.6524507552101713,
+      "additional_effective_support_min": 2.1929288365001334,
+      "fold": 4,
+      "gauge": "hard",
+      "nonzero_cost_rows": 12,
+      "split": 1,
+      "training_residuals": {
+        "MOTION_COST": {
+          "implied_diagonal_gt2": 12,
+          "mae": 0.5325753968353463,
+          "maximum": 10.77257484887461,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        },
+        "S": {
+          "implied_diagonal_gt2": 12,
+          "mae": 0.5335484629305726,
+          "maximum": 10.99784878470026,
+          "nonzero_cost_implied_diagonal_gt2": 1
+        }
+      },
+      "training_rows": 1331
+    }
+  ]
+}
