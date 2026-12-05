@@ -1,0 +1,553 @@
+{
+  "schema": "v54-posthoc-outlier-summary-1",
+  "unique_charts": 6,
+  "native_conditions": 216,
+  "paired_conditions": 108,
+  "new_model_fits": 0,
+  "duplicate_priority_replays": 2,
+  "native_condition_executions_including_priority_replays": 218,
+  "new_human_evaluations": 0,
+  "posthoc_selection": true,
+  "catalog_parity_all_eight_axes": true,
+  "native_clock_raw_and_display_all_exact": true,
+  "native_clock_values_compared": 48,
+  "native_clock_detail": [
+    {
+      "version": "S",
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "S",
+      "md5": "3a3fc6d399c85550b4e36c7432e61e94",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "S",
+      "md5": "1619bdb40886cc7726346b6996c9f5a3",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "S",
+      "md5": "709d2c361f5581026eeac9d92ce96da4",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "S",
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "S",
+      "md5": "4ff669349c4d124a774e054c68bed051",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "v54",
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "v54",
+      "md5": "3a3fc6d399c85550b4e36c7432e61e94",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "v54",
+      "md5": "1619bdb40886cc7726346b6996c9f5a3",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "v54",
+      "md5": "709d2c361f5581026eeac9d92ce96da4",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "v54",
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    },
+    {
+      "version": "v54",
+      "md5": "4ff669349c4d124a774e054c68bed051",
+      "notes_raw_delta": 0.0,
+      "notes_display_delta": 0.0,
+      "jack_raw_delta": 0.0,
+      "jack_display_delta": 0.0,
+      "exact": true
+    }
+  ],
+  "original_Flow_and_unchanged_six_axes_and_lamps_all_exact": true,
+  "original_Flow_coordinate_count": 244,
+  "frozen_notes_sha256": "bd4c22222dce63f42a4dcdadbb07d4dd59ee897a9927f99c1e74dcf7c0439234",
+  "production_header_unchanged": true,
+  "speed": {
+    "S": {
+      "adjacent_pairs": 72,
+      "fields": {
+        "jack_effort": {
+          "decreases": 0,
+          "minimum_step": 11.896444796939704,
+          "maximum_step": 37.510085169812214
+        },
+        "jack_raw": {
+          "decreases": 0,
+          "minimum_step": 11.998620672189531,
+          "maximum_step": 37.56159203822358
+        },
+        "jack_display": {
+          "decreases": 0,
+          "minimum_step": 12.0,
+          "maximum_step": 37.56
+        },
+        "notes_raw": {
+          "decreases": 0,
+          "minimum_step": 4.882096942967905,
+          "maximum_step": 29.22263017346927
+        },
+        "notes_display": {
+          "decreases": 0,
+          "minimum_step": 4.8900000000001,
+          "maximum_step": 29.21999999999997
+        }
+      }
+    },
+    "v54": {
+      "adjacent_pairs": 72,
+      "fields": {
+        "jack_effort": {
+          "decreases": 0,
+          "minimum_step": 11.896444796939704,
+          "maximum_step": 37.510085169812214
+        },
+        "jack_raw": {
+          "decreases": 0,
+          "minimum_step": 11.998620672189531,
+          "maximum_step": 37.56159203822358
+        },
+        "jack_display": {
+          "decreases": 0,
+          "minimum_step": 12.0,
+          "maximum_step": 37.56
+        },
+        "notes_raw": {
+          "decreases": 0,
+          "minimum_step": 15.517282760388525,
+          "maximum_step": 27.34035669386941
+        },
+        "notes_display": {
+          "decreases": 0,
+          "minimum_step": 15.519999999999982,
+          "maximum_step": 27.340000000000032
+        }
+      }
+    }
+  },
+  "largest_additional_absolute_speed_step": {
+    "md5": "3a3fc6d399c85550b4e36c7432e61e94",
+    "layout": "1324657",
+    "rate_from": 0.98,
+    "rate_to": 1,
+    "jack_effort": 13.020596805376158,
+    "jack_raw": 13.129536159226632,
+    "jack_display": 13.129999999999995,
+    "notes_raw": 18.463905856618453,
+    "notes_display": 18.470000000000027,
+    "S_notes_raw_step": 4.882096942967905,
+    "additional_step": 13.581808913650548
+  },
+  "originals": [
+    {
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "title": "幽雅に咲かせ、墨染の桜[HYPER]",
+      "subtitle": "",
+      "display_stages": {
+        "original": 3122.24,
+        "assist": 3122.24,
+        "pressure": 1756.88,
+        "unit": 1756.88,
+        "load": 1750.3
+      },
+      "sequential_raw_steps": {
+        "assist": 0.0,
+        "pressure": -1365.3684571747947,
+        "unit": 0.0,
+        "load": -6.575093749850112
+      },
+      "pressure": [
+        3664.3612679051525,
+        1837.7516137126302
+      ],
+      "unit": [
+        1,
+        1
+      ],
+      "motor_unchanged": true,
+      "support": {
+        "raw_rows": 2125,
+        "groups": 2124,
+        "selected_groups": 1162,
+        "weight_sum": 1154.2693210480154,
+        "first": 1,
+        "fixed": 284,
+        "subset_release": 30,
+        "single_to_single": 647,
+        "group_widths": [
+          0,
+          959,
+          715,
+          232,
+          129,
+          41,
+          28,
+          20
+        ],
+        "selected_group_widths": [
+          0,
+          274,
+          651,
+          172,
+          37,
+          22,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "md5": "3a3fc6d399c85550b4e36c7432e61e94",
+      "title": "Stomachache",
+      "subtitle": "$%^@&*(#!!",
+      "display_stages": {
+        "original": 579.99,
+        "assist": 579.99,
+        "pressure": 530.91,
+        "unit": 706.09,
+        "load": 703.4
+      },
+      "sequential_raw_steps": {
+        "assist": 0.0,
+        "pressure": -49.08052579569164,
+        "unit": 175.1775737384496,
+        "load": -2.6875258165006244
+      },
+      "pressure": [
+        709.6246391668963,
+        506.4017954443207
+      ],
+      "unit": [
+        0.9957865210916045,
+        1.3227293656212329
+      ],
+      "motor_unchanged": true,
+      "support": {
+        "raw_rows": 2295,
+        "groups": 2283,
+        "selected_groups": 814,
+        "weight_sum": 807.1412727276946,
+        "first": 1,
+        "fixed": 21,
+        "subset_release": 21,
+        "single_to_single": 1426,
+        "group_widths": [
+          0,
+          1844,
+          324,
+          115,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selected_group_widths": [
+          0,
+          378,
+          321,
+          115,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "md5": "1619bdb40886cc7726346b6996c9f5a3",
+      "title": "恐鳥",
+      "subtitle": "",
+      "display_stages": {
+        "original": 484,
+        "assist": 484,
+        "pressure": 407.42,
+        "unit": 351.92,
+        "load": 351.47
+      },
+      "sequential_raw_steps": {
+        "assist": 0.0,
+        "pressure": -76.57420398600652,
+        "unit": -55.503227401583615,
+        "load": -0.448922733375241
+      },
+      "pressure": [
+        598.1762790426042,
+        371.4220702169767
+      ],
+      "unit": [
+        1.0691680716636212,
+        0.9237334182442605
+      ],
+      "motor_unchanged": true,
+      "support": {
+        "raw_rows": 1226,
+        "groups": 1226,
+        "selected_groups": 732,
+        "weight_sum": 726.1753134554997,
+        "first": 1,
+        "fixed": 28,
+        "subset_release": 22,
+        "single_to_single": 443,
+        "group_widths": [
+          0,
+          703,
+          260,
+          137,
+          81,
+          29,
+          15,
+          1
+        ],
+        "selected_group_widths": [
+          0,
+          242,
+          255,
+          127,
+          64,
+          29,
+          14,
+          1
+        ]
+      }
+    },
+    {
+      "md5": "709d2c361f5581026eeac9d92ce96da4",
+      "title": "ATHAZA",
+      "subtitle": "[7Key/Phantasm]",
+      "display_stages": {
+        "original": 1089.6,
+        "assist": 1089.25,
+        "pressure": 1052.11,
+        "unit": 1021.23,
+        "load": 1020.48
+      },
+      "sequential_raw_steps": {
+        "assist": -0.3446621708733346,
+        "pressure": -37.14247863405785,
+        "unit": -30.884269053831417,
+        "load": -0.7437503815992841
+      },
+      "pressure": [
+        1226.5877000965954,
+        1121.4408278306937
+      ],
+      "unit": [
+        0.9879738756358892,
+        0.9591702824837294
+      ],
+      "motor_unchanged": true,
+      "support": {
+        "raw_rows": 2440,
+        "groups": 2331,
+        "selected_groups": 1616,
+        "weight_sum": 1611.4671501944667,
+        "first": 1,
+        "fixed": 3,
+        "subset_release": 36,
+        "single_to_single": 675,
+        "group_widths": [
+          0,
+          1078,
+          521,
+          257,
+          244,
+          172,
+          44,
+          15
+        ],
+        "selected_group_widths": [
+          0,
+          386,
+          515,
+          250,
+          237,
+          171,
+          43,
+          14
+        ]
+      }
+    },
+    {
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "title": "compressed eyes  -XaaaCi-",
+      "subtitle": "",
+      "display_stages": {
+        "original": 1221.2,
+        "assist": 1221.2,
+        "pressure": 1166.9,
+        "unit": 1166.67,
+        "load": 1166.23
+      },
+      "sequential_raw_steps": {
+        "assist": 0.0,
+        "pressure": -54.30269106418518,
+        "unit": -0.23362953922742236,
+        "load": -0.4314359470117779
+      },
+      "pressure": [
+        1565.5075911746528,
+        1482.1160358215855
+      ],
+      "unit": [
+        1,
+        0.9998000844694444
+      ],
+      "motor_unchanged": true,
+      "support": {
+        "raw_rows": 1320,
+        "groups": 1320,
+        "selected_groups": 568,
+        "weight_sum": 556.908416200057,
+        "first": 1,
+        "fixed": 21,
+        "subset_release": 42,
+        "single_to_single": 688,
+        "group_widths": [
+          0,
+          762,
+          466,
+          44,
+          27,
+          19,
+          1,
+          1
+        ],
+        "selected_group_widths": [
+          0,
+          39,
+          450,
+          44,
+          18,
+          15,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "md5": "4ff669349c4d124a774e054c68bed051",
+      "title": "BEAT MASTER SLAYER[MASTER]",
+      "subtitle": "",
+      "display_stages": {
+        "original": 1015.2,
+        "assist": 1014.82,
+        "pressure": 976.93,
+        "unit": 962.41,
+        "load": 961.77
+      },
+      "sequential_raw_steps": {
+        "assist": -0.3848299336608534,
+        "pressure": -37.88463405153129,
+        "unit": -14.522343319993865,
+        "load": -0.6399584977707491
+      },
+      "pressure": [
+        1167.5566241752651,
+        1068.4775498617903
+      ],
+      "unit": [
+        0.8945946071607737,
+        0.8813821740192817
+      ],
+      "motor_unchanged": true,
+      "support": {
+        "raw_rows": 1569,
+        "groups": 1569,
+        "selected_groups": 1408,
+        "weight_sum": 1404.4010585469832,
+        "first": 1,
+        "fixed": 11,
+        "subset_release": 20,
+        "single_to_single": 129,
+        "group_widths": [
+          0,
+          475,
+          397,
+          325,
+          303,
+          69,
+          0,
+          0
+        ],
+        "selected_group_widths": [
+          0,
+          316,
+          397,
+          323,
+          303,
+          69,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "Selection was made after seeing score changes; these are regression fixtures.",
+    "Finite rate samples do not prove mathematical continuity or all-chart monotonicity.",
+    "Sequential feature substitutions are order dependent.",
+    "The unchanged Unit coefficients receive a new attributed profile; the increased Stomachache score has no new human validation."
+  ]
+}

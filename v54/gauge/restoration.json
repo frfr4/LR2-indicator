@@ -1,0 +1,87 @@
+{
+  "auxiliary_training_labels": {
+    "-1": {
+      "easy": 719,
+      "hard": 707
+    },
+    "0": {
+      "easy": 574,
+      "hard": 557
+    },
+    "1": {
+      "easy": 591,
+      "hard": 582
+    },
+    "2": {
+      "easy": 547,
+      "hard": 541
+    },
+    "3": {
+      "easy": 563,
+      "hard": 552
+    },
+    "4": {
+      "easy": 600,
+      "hard": 594
+    }
+  },
+  "cohort": {
+    "development": {
+      "catalog_timed": 1889,
+      "charts": 2027,
+      "families": 1396,
+      "paired_reference_targets": 981,
+      "reference_targets": [
+        991,
+        981
+      ]
+    },
+    "sealed-outside": {
+      "catalog_timed": 751,
+      "charts": 808,
+      "families": 531,
+      "paired_reference_targets": 255,
+      "reference_targets": [
+        258,
+        255
+      ]
+    }
+  },
+  "compiled_S_versus_archived_S": {
+    "display_matches": [
+      2835,
+      2835
+    ],
+    "max_absolute_difference": [
+      0.004998240176952606,
+      0.004999908504691675
+    ]
+  },
+  "current_scope": "Exact input restoration in v54 session; no new candidate or outside accuracy evaluation",
+  "outside_policy": "Historical outside families; sealed during this selection, not a new untouched test.",
+  "prepared_sha256": {
+    "clocks": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+    "rich.tsv": "bbd4794e8ea6e8bb160eca8171ac73ff6f7ffac2bc52ee7fff842c106d0576a3",
+    "rtrace.tsv": "e78ae53847f2e9ef93080596bcc9ef3d930d34e03118297e930662206ba9b5f5",
+    "s_hands.tsv": "e58a623ded63c144ac53aa5cd76d5ffcec2f504fb00f092f390b016dea0e5015",
+    "s_inputs.npz": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716",
+    "sequence_s.tsv": "3bcda514d91d3e14db67a6b6e4df7b72089b566e5bf1ce886032d8385b79a8ab"
+  },
+  "products_sha256": {
+    "aux_-1.npz": "be59c92ace313a477ce831f83f28aa7f030f91ce716b64e87646445f2ca96ecb",
+    "aux_0.npz": "952b8f3ec2dd5149218ba7cef82a832de8334056281e7c4a6e5276d1aad03d11",
+    "aux_1.npz": "093604d57631ddfe0325f9f3b618f91904b683e4f400322cfa9ad622d042db74",
+    "aux_2.npz": "9f43a0ebb4119e0c7c527e19406d97f51b9efb7792a5d4f35df5cdf9210dc854",
+    "aux_3.npz": "8371cdd06119a69b06168537e64275f1fcdd47f940ef45a01974e63e32c0cd98",
+    "aux_4.npz": "c76cf004741d02ee705abe238a863cef1457179a0a5b83967ac5fbec3bd31488",
+    "development.npz": "1c57dacf4ad2d9741cbdba4b7f2c9035b27cd0893abb1aaca0d5f795f7fa3c54",
+    "sealed-outside.npz": "c16eeaab15c74037e058371941c6e269a2ca41013177d05e135c1acee47cd0f7"
+  },
+  "raw_input_sha256": {
+    "entries.json": "d351121265bb0f726811b85f6c0054cc9199f15de625436648a61a95f943fbb7",
+    "mapping.json": "9c7fb867cf4b4403a082b1124cbab6b95a0929155e3b7175569747c5725fa737",
+    "observations.zip": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+    "universe.tsv": "58bdf42ad93cc6d6693f59725837d4ce33d728a52d5643ed30998681f4e0b313"
+  },
+  "split_policy": "Original family split and SHA256(family) modulo 5; repeated hands/layouts are features of one chart."
+}

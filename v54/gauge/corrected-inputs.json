@@ -1,0 +1,30 @@
+{
+  "code_sha256": "7b16e7e62136d86fb290bcc38aad3d30bd5cc7b3307e535ccd4b69b2139102ec",
+  "confirmed_crosswalk_sha256": "f0d802e5d5e5c9a51acf5ba9f21a2e5aa5a95b4f71d1c5fe3eec864651539317",
+  "development_charts": 2023,
+  "development_families": 1394,
+  "development_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "family_rule": "Merge only source-confirmed historical components; any protected historical family stays excluded from fitting",
+  "fold_rule": "SHA256(family) and SHA256(T1/family), first eight hexadecimal digits modulo five",
+  "historical_data_sha256": "1c57dacf4ad2d9741cbdba4b7f2c9035b27cd0893abb1aaca0d5f795f7fa3c54",
+  "historical_development_charts": 2027,
+  "historical_outside_charts": 808,
+  "new_fits": 0,
+  "outside_denominator_expanded": false,
+  "outside_targets_opened": false,
+  "prepared_sha256": "e96d3db1d0e7b229f35316360c32d52a6330f93d1ac417cf31e283a89508055f",
+  "quarantined_development_charts": 4,
+  "reference_targets": [
+    987,
+    977
+  ],
+  "schema": "v54-gauge-corrected-development-1",
+  "source_specifications_unchanged": [
+    "physical input coordinates",
+    "target values retained in development",
+    "S/R loss",
+    "gauge costs",
+    "model hyperparameters",
+    "selection gates"
+  ]
+}

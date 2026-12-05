@@ -1,0 +1,144 @@
+{
+  "schema": "openlr2-v54-notes-recovery-mechanism-1",
+  "new_fits": 0,
+  "rest_definition": "Actual seconds; separate from the earlier 16-beat controls.",
+  "passage": {
+    "conditions": 144,
+    "by_rest": [
+      {
+        "rest_seconds": 0.5,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 862.9364691066423,
+          "scope_difference": 862.9480956160426,
+          "scope_cents_difference": 862.9499999999998,
+          "motor_difference": 33.10023710268172,
+          "pressure_difference": 1407.6601044678102,
+          "unit_difference": 0,
+          "peak_difference": 50.096520033662046,
+          "work_difference": 421.90000000000396,
+          "diagnostic_without_concurrent_difference": 806.9697688401436
+        }
+      },
+      {
+        "rest_seconds": 1.5,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 849.8193712468233,
+          "scope_difference": 849.8208207769201,
+          "scope_cents_difference": 849.8199999999999,
+          "motor_difference": 25.365173355954994,
+          "pressure_difference": 1407.6530802647692,
+          "unit_difference": 0,
+          "peak_difference": 50.096520033662046,
+          "work_difference": 421.90000000000396,
+          "diagnostic_without_concurrent_difference": 806.9389079008054
+        }
+      },
+      {
+        "rest_seconds": 4.0,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 826.9448341807699,
+          "scope_difference": 12.475685819072623,
+          "scope_cents_difference": 12.470000000000027,
+          "motor_difference": 11.897448832972373,
+          "pressure_difference": 0,
+          "unit_difference": 0,
+          "peak_difference": 0,
+          "work_difference": 0,
+          "diagnostic_without_concurrent_difference": 0.030530880308333508
+        }
+      },
+      {
+        "rest_seconds": 16.0,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 806.9884257221249,
+          "scope_difference": 0.1932779249007126,
+          "scope_cents_difference": 0.20000000000004547,
+          "motor_difference": 0.18111386128646245,
+          "pressure_difference": 0,
+          "unit_difference": 0,
+          "peak_difference": 0,
+          "work_difference": 0,
+          "diagnostic_without_concurrent_difference": 0.04070783281144941
+        }
+      }
+    ],
+    "raw_sha256": "4b4af45f4b8e0ced384d8b8fdc43ed988fd72362170d64b89739b40f4ab23057"
+  },
+  "event": {
+    "conditions": 144,
+    "by_rest": [
+      {
+        "rest_seconds": 0.5,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 862.9364691066423,
+          "scope_difference": 34.7273911009936,
+          "scope_cents_difference": 34.72000000000003,
+          "motor_difference": 33.10023710268172,
+          "pressure_difference": 0.16864091704997008,
+          "unit_difference": 0,
+          "peak_difference": 0.2095963417933291,
+          "work_difference": 1.3000000000000682,
+          "diagnostic_without_concurrent_difference": 0.1017252430026474
+        }
+      },
+      {
+        "rest_seconds": 1.5,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 849.8193712468233,
+          "scope_difference": 26.58058524778835,
+          "scope_cents_difference": 26.579999999999927,
+          "motor_difference": 25.365173355954994,
+          "pressure_difference": 0.056533836508037894,
+          "unit_difference": 0,
+          "peak_difference": 0.2095963417933291,
+          "work_difference": 1.3000000000000682,
+          "diagnostic_without_concurrent_difference": 0.06257243043592098
+        }
+      },
+      {
+        "rest_seconds": 4.0,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 826.9448341807699,
+          "scope_difference": 12.485854261083205,
+          "scope_cents_difference": 12.480000000000018,
+          "motor_difference": 11.897448832972373,
+          "pressure_difference": 0.01926996605379827,
+          "unit_difference": 0,
+          "peak_difference": 0.2095963417933291,
+          "work_difference": 1.3000000000000682,
+          "diagnostic_without_concurrent_difference": 0.06257203434870462
+        }
+      },
+      {
+        "rest_seconds": 16.0,
+        "conditions": 36,
+        "maximum_absolute": {
+          "s_difference": 806.9884257221249,
+          "scope_difference": 0.1932779249007126,
+          "scope_cents_difference": 0.20000000000004547,
+          "motor_difference": 0.18111386128646245,
+          "pressure_difference": 0.004032232770811106,
+          "unit_difference": 0,
+          "peak_difference": 0.2095963417933291,
+          "work_difference": 1.3000000000000682,
+          "diagnostic_without_concurrent_difference": 0.0727487303900034
+        }
+      }
+    ],
+    "raw_sha256": "dae1800718ebb2ce369501f690457c7f93dea7426385f76dd51e0c2a49a2cd13"
+  },
+  "mechanism": {
+    "file": "effort.hpp",
+    "function": "independent::Effort::add",
+    "equation": "load = hands + .4*pace; hands and pace repay with exp(-dt/2.8). Peak slot 5*k+4 records load*sqrt(sustained/2.8) only at actual action impulses.",
+    "supported_claim": "A preceding burden can increase NOTES while the hand has not recovered; a following unrelated passage cannot change previously observed action-time peaks.",
+    "no_claim": "The 1.5s Groups reset is not a validated NOTES recovery boundary; offset singles remain a semantic diagnostic, not negative ground truth."
+  }
+}

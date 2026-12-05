@@ -1,0 +1,78 @@
+{
+  "schema": "openlr2-v54-notes-lossless-results-1",
+  "compression": "gzip level 9, mtime=0",
+  "files": [
+    {
+      "raw_path": "conditions.jsonl",
+      "path": "conditions.jsonl.gz",
+      "rows": 450,
+      "raw_bytes": 638014,
+      "gzip_bytes": 60905,
+      "raw_sha256": "22ca19f1ab66f39cab7b9342669805f2c5f0efc96882eefc34af5d47c858173f",
+      "gzip_sha256": "505a1fe79fcfe7049e93611681429c893534ddc10a899763346a54ebe4b03795"
+    },
+    {
+      "raw_path": "event/boundary.jsonl",
+      "path": "event/boundary.jsonl.gz",
+      "rows": 576,
+      "raw_bytes": 187722,
+      "gzip_bytes": 6447,
+      "raw_sha256": "e58b88b1e9ed3ab9cfab22585790656517cd34bd2d44318257b2999bf50cc5da",
+      "gzip_sha256": "8faca675830d7427475b3839cabd95214162b0e7a74ebb23f255584ac2bf15cb"
+    },
+    {
+      "raw_path": "event/conditions.jsonl",
+      "path": "event/conditions.jsonl.gz",
+      "rows": 450,
+      "raw_bytes": 637409,
+      "gzip_bytes": 61436,
+      "raw_sha256": "6fbf0e592e4fa7b9c5485251ed0f231d66d25a873a98bc3d740552900be525fe",
+      "gzip_sha256": "d38eae063eb49a7efac3b833138473027b71a15ec47817bb2697a5cea7c0d87d"
+    },
+    {
+      "raw_path": "event/rest-isolation.jsonl",
+      "path": "event/rest-isolation.jsonl.gz",
+      "rows": 144,
+      "raw_bytes": 73292,
+      "gzip_bytes": 6071,
+      "raw_sha256": "cf5f03e3e17cc9aba551ec79c13f01c013768ea0f6b92adf1978e3741a053b37",
+      "gzip_sha256": "b9ef0ab40ab1d6703e104f1df2189f83421bd6e763fe27e90ca116435fb2bd84"
+    },
+    {
+      "raw_path": "event-rest-isolation.jsonl",
+      "path": "event-rest-isolation.jsonl.gz",
+      "rows": 144,
+      "raw_bytes": 73312,
+      "gzip_bytes": 6091,
+      "raw_sha256": "dae1800718ebb2ce369501f690457c7f93dea7426385f76dd51e0c2a49a2cd13",
+      "gzip_sha256": "7508a3afaa511d81220af2f4c27ad977708d119e967575089c63a435b7138ec1"
+    },
+    {
+      "raw_path": "event_binary_gate/conditions.jsonl",
+      "path": "event_binary_gate/conditions.jsonl.gz",
+      "rows": 450,
+      "raw_bytes": 637400,
+      "gzip_bytes": 61327,
+      "raw_sha256": "dc63f48a2062c35ec8189f8ca90557db075f4a27b42636d6680e8b61d62bcd4e",
+      "gzip_sha256": "36650bb110ffc603cb4072029eebb569b0dcff8c680269f472bfad890980cf58"
+    },
+    {
+      "raw_path": "event_binary_gate/rest-isolation.jsonl",
+      "path": "event_binary_gate/rest-isolation.jsonl.gz",
+      "rows": 144,
+      "raw_bytes": 73312,
+      "gzip_bytes": 6091,
+      "raw_sha256": "dae1800718ebb2ce369501f690457c7f93dea7426385f76dd51e0c2a49a2cd13",
+      "gzip_sha256": "7508a3afaa511d81220af2f4c27ad977708d119e967575089c63a435b7138ec1"
+    },
+    {
+      "raw_path": "rest-isolation.jsonl",
+      "path": "rest-isolation.jsonl.gz",
+      "rows": 144,
+      "raw_bytes": 70102,
+      "gzip_bytes": 5788,
+      "raw_sha256": "4b4af45f4b8e0ced384d8b8fdc43ed988fd72362170d64b89739b40f4ab23057",
+      "gzip_sha256": "0582cc8e943d1d2ebe1cc601f062d29654d30d8a5b7549241ef60b41320a5759"
+    }
+  ]
+}

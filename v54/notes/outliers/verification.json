@@ -1,0 +1,56 @@
+{
+  "schema": "v54-posthoc-outlier-native-regression-1",
+  "unique_charts": 6,
+  "selection": "post-hoc completed catalog extremes",
+  "new_human_validation": false,
+  "actual_fits": 0,
+  "layouts": 6,
+  "rates": [
+    0.98,
+    1.0,
+    1.02
+  ],
+  "conditions_per_native_version": 108,
+  "frozen_notes_sha256": "bd4c22222dce63f42a4dcdadbb07d4dd59ee897a9927f99c1e74dcf7c0439234",
+  "artifacts": {
+    "S": {
+      "rows": 108,
+      "raw_sha256": "7ad097f93cb477f568f6e7f483ea748340d6b990f2629d6626a4acf5eaa1465f",
+      "gzip_sha256": "fec64d06b87109f18a624de8bb13e61791fb7e43d899ed107422fe826c8aad34",
+      "raw_bytes": 479469,
+      "gzip_bytes": 69152
+    },
+    "v54": {
+      "rows": 108,
+      "raw_sha256": "97b34bd0e30905b6b757fcddf350ed4d42320ad997252d7cd309e8201c0fe33b",
+      "gzip_sha256": "23ec629da8f7d99c80d1b73b1c8d8ec5df57d23f1cc13477b90dfc9bfd3b6716",
+      "raw_bytes": 1125619,
+      "gzip_bytes": 97069
+    }
+  },
+  "clock_input_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+  "selected_clock_sha256": "3abedbdef0b9becf134a0239af8e7357ec07703fc16a2ff170631b9f75d376f6",
+  "native_catalog_and_clock_original_conditions": 12,
+  "mismatches": [],
+  "speed": {
+    "S": {
+      "adjacent_pairs": 72,
+      "jack_effort_decreases": 0,
+      "jack_unrounded_decreases": 0,
+      "notes_unrounded_decreases": 0,
+      "notes_maximum_relative_step": 0.0657357972992728,
+      "notes_minimum_relative_step": 0.007818564257546488
+    },
+    "v54": {
+      "adjacent_pairs": 72,
+      "jack_effort_decreases": 0,
+      "jack_unrounded_decreases": 0,
+      "notes_unrounded_decreases": 0,
+      "notes_maximum_relative_step": 0.08423539889997161,
+      "notes_minimum_relative_step": 0.01009543799196517
+    }
+  },
+  "source_sha256": "b34114de06cebd95101e85beb24c5792ae09530a0a50790d0d7aa2b975574b61",
+  "probe_sha256": "0ec9b884bac012c67e17657e79e2ae4d504b19750f001871afc99ab94f2cb68a",
+  "runner_sha256": "1e05cb9ac41b10b0399329eaeed8b571ac2159f24b8411013bd37864709185e5"
+}

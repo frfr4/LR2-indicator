@@ -1,0 +1,12 @@
+{
+  "schema": "v54-timed-catalog-1",
+  "version": "v54",
+  "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+  "catalog_file": "charts-v54.tsv",
+  "rows": 2640,
+  "source_counts": {
+    "timed": 2640
+  },
+  "gzip_sha256": "3ba57f59da954858023ba4f152d6c4c40d6b23dfc51578751881a43bc54a136e",
+  "tsv_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e"
+}

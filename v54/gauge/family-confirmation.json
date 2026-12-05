@@ -1,0 +1,29 @@
+{
+  "candidate_originals": 27,
+  "code_sha256": "4e446bb1dd8ac6b21dcb97bb12e05c14670e0fe539151d0e5cec8956c63643c5",
+  "confirmed_cross_family_pairs": 17,
+  "confirmed_crosswalk_sha256": "f0d802e5d5e5c9a51acf5ba9f21a2e5aa5a95b4f71d1c5fe3eec864651539317",
+  "confirmed_evidence": {
+    "raw_title_artist": 1,
+    "raw_wav_artist_title": 16
+  },
+  "confirmed_merge_components": 6,
+  "corrected_timed_development_charts": 2023,
+  "corrected_timed_development_families": 1394,
+  "development_outside_family_overlap_after_correction": 0,
+  "historical_timed_development_charts": 2027,
+  "limitations": [
+    "This is a scoped audit of metadata-detected candidates, not a fresh all-original family audit.",
+    "Existing historical over-grouping remains conservative; unrelated charts are not split after seeing outcomes.",
+    "The historical outside cohort has been repeatedly examined before; correcting family overlap does not make it a new untouched test."
+  ],
+  "merged_catalog_charts": 22,
+  "missing_originals": 0,
+  "new_fits": 0,
+  "original_manifest_sha256": "0b9fbd3cee68aa47f24b7fd46abb12fe2cba4131943d0af31c3900642aca242e",
+  "originals_verified": 27,
+  "outside_targets_opened": false,
+  "rejected_cross_family_pairs": 8,
+  "schema": "v54-gauge-original-family-confirmation-1",
+  "timed_development_charts_removed_for_protected_family": 4
+}

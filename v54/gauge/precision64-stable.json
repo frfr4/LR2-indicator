@@ -1,0 +1,33 @@
+{
+  "schema": "gaugefit-absorbing-stable-design-1",
+  "kept_coordinates": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "columns_per_lamp": 4,
+  "original_columns_per_lamp": 8,
+  "meaning": [
+    "keyboard_mean",
+    "keyboard_fourth",
+    "controller_mean",
+    "controller_fourth"
+  ],
+  "reason": "16-to-64 quadrature sensitivity in within-path SD and layout-mean SD; decided before v2 accuracy evaluation",
+  "excluded_coordinate_error_basis": "numerical feature convergence only, no reference labels",
+  "original_features_preserved": true,
+  "actual_fits": 0,
+  "selection_script_sha256": "db4d4b255498a9aa0b052a657fc278ec4fdf4b0358060c080b4698db3210e33b",
+  "source_run_fingerprint": "92d6c991e4486ae7c5fccd2a7816af506dafd91485a62e6d7b9f126439c51517",
+  "computed_modes": [
+    "independent"
+  ],
+  "outputs": {
+    "independent": {
+      "charts": 2835,
+      "source_sha256": "649fe7aa9276fa5eb7c0d1ad4d3e3a2e730e61adfd51aeb0f7f1ff0267de83e3",
+      "stable_sha256": "0da2cefc9e78f78d89c879a50f6f14bab3234b8dde26903c2c9cc3505ab73bb0"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "BEST_accuracy_evaluations": 0,
+  "actual_lamp_fits_by_role": {
+    "R_reproduction": 40,
+    "S_reproduction": 40,
+    "candidate": 40
+  },
+  "auxiliary_note": "Player observations were used only to rebuild development-fold auxiliary targets, not as a new BEST evaluation",
+  "by_cohort": {
+    "corrected_development": {
+      "R_reproduction": 20,
+      "S_reproduction": 20,
+      "candidate": 40
+    },
+    "historical_reproduction": {
+      "R_reproduction": 20,
+      "S_reproduction": 20
+    }
+  },
+  "candidate_hypotheses": 1,
+  "completed_configuration_split_executions": 8,
+  "counting": "One completed learn() call per lamp; cached shared R solves counted once; responses, IRLS iterations and uncertainty resamples are not fits",
+  "folds_per_split": 5,
+  "gauges_per_fold": 2,
+  "new_product_gauge_coefficients": 0,
+  "outside_accuracy_evaluations": 0,
+  "prespecified_physical_resolutions": [
+    32,
+    64
+  ],
+  "repeated_development_splits": 2,
+  "schema": "v54-gauge-fit-execution-1",
+  "source_sha256": "48aee4ff5a91aea31a4c284e5476c52c5d107db0aae8ac011a6c93b0b89b23b7",
+  "total_actual_lamp_fits": 120
+}

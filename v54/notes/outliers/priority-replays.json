@@ -1,0 +1,19 @@
+{
+  "description": "Two priority checks executed while the full matrix was running; duplicate conditions, not additional unique cases",
+  "replays": [
+    {
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "layout": "1234567",
+      "rate": 1,
+      "output_sha256": "333a151b99cf117393bef6060e1d240a44ccb2f5bee53a2623d90eb4fc9c377b",
+      "matches_recorded_matrix_condition_exactly": true
+    },
+    {
+      "md5": "3a3fc6d399c85550b4e36c7432e61e94",
+      "layout": "1234567",
+      "rate": 1,
+      "output_sha256": "4abeeb72bc029eab56854893505c6c60b471748bd137d909709029f83cfe99ec",
+      "matches_recorded_matrix_condition_exactly": true
+    }
+  ]
+}

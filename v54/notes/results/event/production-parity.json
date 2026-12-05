@@ -1,0 +1,21 @@
+{
+  "schema": "openlr2-v54-notes-production-parity-1",
+  "conditions": 450,
+  "cohorts": {
+    "original": 15,
+    "prefix": 72,
+    "single_ab": 3,
+    "synthetic": 360
+  },
+  "reading_peak_work_bit_exact": true,
+  "emitted_native_fields_exact": true,
+  "new_fits": 0,
+  "conditions_sha256": "6fbf0e592e4fa7b9c5485251ed0f231d66d25a873a98bc3d740552900be525fe",
+  "binary_sha256": "9b1791b0ac31a2cc9d7a1362e690fb9d765255291ddf18a7eee207f6d51b1a11",
+  "source_sha256": {
+    "notes_display.hpp": "bd4c22222dce63f42a4dcdadbb07d4dd59ee897a9927f99c1e74dcf7c0439234",
+    "event_candidate.hpp": "c204e82c9a762e05e8b9ba805243feb6c3b2d64a75bbc24118cc9571235f9c8a",
+    "event_probe.cpp": "b5cff1de29120b24118bd579bbc799586f2e6586ca36931f0f5e9201511a0223",
+    "verify_production.py": "7f504bdaac5d737d511736ebf19b5bee83f5a037a60495afdb8ce995709c44f9"
+  }
+}

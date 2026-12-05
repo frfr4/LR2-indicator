@@ -1,0 +1,97 @@
+{
+  "schema": "v54-notes-posthoc-outliers-1",
+  "selection": "completed-catalog score differences; regression fixtures only",
+  "new_human_validation": false,
+  "actual_fits": 0,
+  "source_catalog_sha256": "0113e016ca6c3264774e7d9bdb8d0f6fa67d4f7f833ebdeaad1e7ac13a49e18b",
+  "new_catalog_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e",
+  "charts": [
+    {
+      "md5": "3dc2a8614c4ab1dad9ec9db83a9c9576",
+      "S": 3122.24,
+      "v54": 1750.3,
+      "delta": -1371.94,
+      "selection": [
+        "largest_decrease",
+        "top_four_absolute_change_above_1000"
+      ],
+      "title": "幽雅に咲かせ、墨染の桜[HYPER]",
+      "artist": "zun",
+      "sha256": "b546e546d5fa5aa27de790ddc62e10709c442fe61d9b328d2e809a8d5a853d02",
+      "bytes": 98016,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=3dc2a8614c4ab1dad9ec9db83a9c9576"
+    },
+    {
+      "md5": "3a3fc6d399c85550b4e36c7432e61e94",
+      "S": 579.99,
+      "v54": 703.4,
+      "delta": 123.41,
+      "selection": [
+        "largest_increase"
+      ],
+      "title": "Stomachache",
+      "artist": "NceS",
+      "subtitle": "$%^@&*(#!!",
+      "sha256": "39c123e8d7fb7b83eacc390fde419120e3841ffac383e02e1297618496c19743",
+      "bytes": 90704,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=3a3fc6d399c85550b4e36c7432e61e94"
+    },
+    {
+      "md5": "1619bdb40886cc7726346b6996c9f5a3",
+      "S": 484.0,
+      "v54": 351.47,
+      "delta": -132.53,
+      "selection": [
+        "second_largest_decrease"
+      ],
+      "title": "恐鳥",
+      "artist": "主人公",
+      "sha256": "a582da4e58d6a08c77a1c1cb77cd84e02a5708fe862fd345f25d63ed8adeb782",
+      "bytes": 54329,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=1619bdb40886cc7726346b6996c9f5a3"
+    },
+    {
+      "md5": "709d2c361f5581026eeac9d92ce96da4",
+      "S": 1089.6,
+      "v54": 1020.48,
+      "delta": -69.12,
+      "selection": [
+        "top_four_absolute_change_above_1000"
+      ],
+      "title": "ATHAZA",
+      "subtitle": "[7Key/Phantasm]",
+      "artist": "LeaF",
+      "sha256": "00ae3cccc2081c5849c1528bdd4448552e3a5507f962c47e1a1cc33b5e68e2ba",
+      "bytes": 127987,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=709d2c361f5581026eeac9d92ce96da4"
+    },
+    {
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "S": 1221.2,
+      "v54": 1166.23,
+      "delta": -54.97,
+      "selection": [
+        "top_four_absolute_change_above_1000"
+      ],
+      "title": "compressed eyes  -XaaaCi-",
+      "artist": "A.I.TOYS / vese",
+      "sha256": "58ed7c653cabaf155296ed4a0b9fa0c913a87a0916b686d1fe66dfa544bdc8cc",
+      "bytes": 47800,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=8bd56cf7937a7d812d1f8428e40eed13"
+    },
+    {
+      "md5": "4ff669349c4d124a774e054c68bed051",
+      "S": 1015.2,
+      "v54": 961.77,
+      "delta": -53.43,
+      "selection": [
+        "top_four_absolute_change_above_1000"
+      ],
+      "title": "BEAT MASTER SLAYER[MASTER]",
+      "artist": "------",
+      "sha256": "6b2b545f02342f707d6b89ab6cfc730b7914aefcd05af265d572a4553baa6ab0",
+      "bytes": 102349,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=4ff669349c4d124a774e054c68bed051"
+    }
+  ]
+}

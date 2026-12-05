@@ -5,7 +5,8 @@
  #include "load_r.hpp"
  #include "sequence_s.hpp"
 +#include "notes_display.hpp"
- 
+-
++
  namespace chart_radar::v44 {
  struct Sections {
 @@ -27,6 +28,7 @@

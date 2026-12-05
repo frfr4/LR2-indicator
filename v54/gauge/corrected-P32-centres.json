@@ -1,0 +1,52 @@
+{
+  "best_data_opened": false,
+  "checks": [
+    {
+      "centres_checked_by_lamp": [
+        6814,
+        6734
+      ],
+      "lamp_models_checked": 10,
+      "model": "BI050P32",
+      "recovery_advantage_supervised_only_by_training_paired_anchors": true,
+      "result_sha256": "1bed106f105024dc0fece4cd16e1f0ad5ecc190557cca2017a6ee0ea5d631517",
+      "saved_fold_sha256": {
+        "0": "4fdd45a6f81e4a25399304f8bfefb8ec479188d2fe0618dcfef2e9f3090aa36c",
+        "1": "aebe55148e6b754ecd7549c9e77a2ddfb92113ea3cd0f5c56f4a3e0f95a2b4cc",
+        "2": "57ff38ed91bfdef97bb92bba161f1d879ee10ed11a160b43068a8ebae2882a5c",
+        "3": "cacefa29c269540d6dfeab6aa56a7a2f2975e087c8aa65f300b2f111f97a7fc9",
+        "4": "ff380bc1b069b5cf308e82612280abd324d78525a21a3458a9981e43ac895989"
+      },
+      "split": 0,
+      "training_means_scales_centres_exact": true
+    },
+    {
+      "centres_checked_by_lamp": [
+        6818,
+        6734
+      ],
+      "lamp_models_checked": 10,
+      "model": "BI050P32",
+      "recovery_advantage_supervised_only_by_training_paired_anchors": true,
+      "result_sha256": "5c141e164c17961ae291b6ab41807e71d1465fed47f78d537737603283983c56",
+      "saved_fold_sha256": {
+        "0": "b8b8fa961acc09980c73b35d08ca7d3619b600e703d1ffebae4d3539b0a2dbbc",
+        "1": "2721528376c8497326999581241c88c5ef82f01abec23727532fe31d059bf71b",
+        "2": "31c486d8d5c5a040d3770f31ac6d15333471aab9340fd4536f8c6686ebbccf7b",
+        "3": "93bfc509ca3c36fedb025bd85e2724489b84a8c781eb712264dd3cae499cb648",
+        "4": "d4701871c7b6de5c37e71192ad84354e3a3d56d1165f805bb54e535842231e12"
+      },
+      "split": 1,
+      "training_means_scales_centres_exact": true
+    }
+  ],
+  "corrected_cohort_adapter_sha256": "87f1e534afbd458f29e2001c433c857b86a7b3bf856290b13aba21d424e1cf03",
+  "corrected_manifest_sha256": "71d96c1162149c0c711982d6807fa71b092488e0063ca4dafc17bba6bf15fb09",
+  "development_charts": 2023,
+  "development_families": 1394,
+  "development_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "new_model_fits": 0,
+  "outside_data_opened": false,
+  "schema": "gaugefit-training-centres-review-1",
+  "source_sha256": "cd9afcc5888862e28e575849c11e7e01d3930310a6d45a4b97e3281698d65dd6"
+}

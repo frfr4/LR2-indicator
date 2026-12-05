@@ -1,0 +1,63 @@
+{
+  "schema": "gaugefit-absorbing-3",
+  "paths": 64,
+  "ratio": 1.025,
+  "mode_mask": 1,
+  "clock_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+  "rank_sha256": "a7070c843800ccc8d3e1d6dc840837102b41c7861741964557c232b0eb2bf88d",
+  "extractor_sha256": "403a36b296bb8ca9c41f02d65c0b15b8c7e9eca8465610ae4196bc4b0b30320d",
+  "header_sha256": "9e43a9d90018c491e67bf0c8ffb81ab7fbf21aec05aafcbf6a4523ed7389085a",
+  "transform_sha256": "c42b652f5eecb8b9b651f3b02a0ecd409d0f8b104db44c9824eee75b78aef8c1",
+  "binary_sha256": "97e8dfbdbd50fbb047103c7c897d3d9d9c4ec0115d6339f329a333a51cf0f5d9",
+  "hand_header_sha256": "e5e628cf4ab739d849c308b9b5b8dd7427223bbee00f9b0394199278a0272c9b",
+  "ending_header_sha256": "c17d06fc98f8c1074f85bc3bc0c73929d94c32732fd6f8a09ee2bea2376c3da8",
+  "gauge_header_sha256": "d78f2e88838c195eaf15a09fd14637d254905e6f59967ed0881f6aa6e7cc7335",
+  "charts": 2835,
+  "heads": 7479431,
+  "worker_count": 4,
+  "actual_total_used": false,
+  "targets_loaded": false,
+  "actual_fits": 0,
+  "columns_per_lamp": 8,
+  "raw_columns": 144,
+  "context_rotation": true,
+  "computed_modes": [
+    "independent"
+  ],
+  "uncomputed_raw_fields": "NaN; no feature NPZ is produced",
+  "run_fingerprint": "92d6c991e4486ae7c5fccd2a7816af506dafd91485a62e6d7b9f126439c51517",
+  "elapsed_seconds": 850.5659691910005,
+  "shards": [
+    {
+      "charts": 709,
+      "heads": 1868684,
+      "seconds": 832.3774546,
+      "path_evaluations": 121940169,
+      "coarse_hard_reentries": 990
+    },
+    {
+      "charts": 709,
+      "heads": 1841541,
+      "seconds": 832.506459,
+      "path_evaluations": 122052249,
+      "coarse_hard_reentries": 952
+    },
+    {
+      "charts": 709,
+      "heads": 1892506,
+      "seconds": 848.8477412,
+      "path_evaluations": 122633526,
+      "coarse_hard_reentries": 984
+    },
+    {
+      "charts": 708,
+      "heads": 1876700,
+      "seconds": 850.2758595,
+      "path_evaluations": 121713442,
+      "coarse_hard_reentries": 987
+    }
+  ],
+  "joined_md_sha256": "994bcbf839d4e5b9b25fb71b8ee7b93a02f104722b273d1629f719d3b1ea010c",
+  "raw_sha256": "cb62ec32bd64953ee689917881d8aaedc364db172f1f0d46ef0cc6da7fd2076c",
+  "independent_npz_sha256": "649fe7aa9276fa5eb7c0d1ad4d3e3a2e730e61adfd51aeb0f7f1ff0267de83e3"
+}

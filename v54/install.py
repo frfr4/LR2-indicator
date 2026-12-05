@@ -159,11 +159,14 @@ def install(root):
                   "baseline_sha256": BASELINE,
                   "installed_sha256": {key: digest(raw) for key, raw in sorted(files.items())}}
         # Validation above completes before changing any target file.
-        for relative, raw in files.items():
+        for relative in files:
             target = root / relative
             temporary = target.with_name(target.name + ".v54-installing")
             if temporary.exists():
                 raise FileExistsError("Existing interrupted write: " + str(temporary))
+        for relative, raw in files.items():
+            target = root / relative
+            temporary = target.with_name(target.name + ".v54-installing")
             temporary.write_bytes(raw)
             temporary.replace(target)
         manifest.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

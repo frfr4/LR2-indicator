@@ -1,0 +1,39 @@
+{
+  "adoption_gate_unchanged": "Require outside EASY/HARD/gap MAE reductions with no decrease in total strict hits, no material BEST regression, finite native equality, no speed-only JACK drop and no newly induced lamp speed reversal in controls, correct TOTAL recovery and POOR direction. Record uncertainty and sparse extremes; no cap, clipping, output sorting, title exception or score-target rescaling.",
+  "corrected_input_manifest_sha256": "71d96c1162149c0c711982d6807fa71b092488e0063ca4dafc17bba6bf15fb09",
+  "development_charts": 2023,
+  "development_families": 1394,
+  "fits_to_run": [
+    "S/R both corrected family splits",
+    "BI050 at32 and64 on both corrected family splits"
+  ],
+  "historical_outside_policy": "808 unchanged, closed until corrected development gates pass; old comparison, never claimed untouched",
+  "locked_utc": "2026-12-05T11:36:36.828613+00:00",
+  "new_candidate_fits_at_lock": 0,
+  "physical_resolution": {
+    "columns": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "final_required_paths": 64,
+    "mode_mask": 1,
+    "paths": [
+      32,
+      64
+    ],
+    "ratio": 1.025,
+    "strength": 0.5
+  },
+  "prohibited": "No reselecting path count, model strength, loss or acceptance thresholds from corrected accuracy",
+  "quarantined_development_charts": 4,
+  "reason": "Original metadata confirmed cross-development/outside and cross-fold family links before new precision accuracy evaluation",
+  "schema": "v54-gauge-corrected-precision-protocol-1",
+  "selection_gate_unchanged": {
+    "mean_across_two_splits": "EASY MAE, HARD MAE, and HARD-minus-EASY MAE must each be lower than S; sum of EASY and HARD strict hits must not decrease.",
+    "per_split": "EASY MAE + HARD MAE + 0.5 * gap MAE must fall in both splits. Either lamp p90 may increase by at most 0.02 relative to S.",
+    "strict": "Compare rounded cents: abs error < 0.30 below 25; < 0.20 from 25 through 28. Values above 28 stay in MAE but lack a strict threshold.",
+    "tie_break": "Minimum two-split mean of EASY MAE + HARD MAE + 0.5 * gap MAE."
+  }
+}

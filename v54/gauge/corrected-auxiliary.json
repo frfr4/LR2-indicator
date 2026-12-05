@@ -1,0 +1,120 @@
+{
+  "auxiliary_fold_sets": 10,
+  "checks": "All borrowed targets are missing in validation or protected families and on public reference rows",
+  "cohort_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "folds": [
+    {
+      "auxiliary_targets": {
+        "easy": 573,
+        "hard": 557
+      },
+      "fold": 0,
+      "sha256": "bd5ddc68549c7724b5080fc971ff21bb00580da7c14eb99257e6d60e4af8a216",
+      "split": 0,
+      "training_charts": 1628,
+      "training_families": 1123
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 591,
+        "hard": 582
+      },
+      "fold": 1,
+      "sha256": "2b37b48906ee95508e5865fb91567f3f827168b4fd9b035f5983108fc4a456c4",
+      "split": 0,
+      "training_charts": 1611,
+      "training_families": 1123
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 543,
+        "hard": 541
+      },
+      "fold": 2,
+      "sha256": "861caa39b1efd964f436a3f4f648560b5ac2f09cc7ab8dcf4f5be1455bc3f589",
+      "split": 0,
+      "training_charts": 1592,
+      "training_families": 1090
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 560,
+        "hard": 552
+      },
+      "fold": 3,
+      "sha256": "48df93e6b8876ab16e084d74703525d491b14926514c7ca7c86f9d12e155aba7",
+      "split": 0,
+      "training_charts": 1624,
+      "training_families": 1113
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 599,
+        "hard": 594
+      },
+      "fold": 4,
+      "sha256": "2bb521401f6acb484a9d6aa669afa781a1b77698ee20696741a9d05e58eb2221",
+      "split": 0,
+      "training_charts": 1637,
+      "training_families": 1127
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 558,
+        "hard": 553
+      },
+      "fold": 0,
+      "sha256": "8a03e373688beb1188ed1a1292592fe80b234e051361d06a77d22fc8a2b69359",
+      "split": 1,
+      "training_charts": 1585,
+      "training_families": 1102
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 585,
+        "hard": 577
+      },
+      "fold": 1,
+      "sha256": "7512144ca0e1a71c5092d12e18627a662ec3259e6d9cbf4d6983d80967e18f28",
+      "split": 1,
+      "training_charts": 1644,
+      "training_families": 1121
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 581,
+        "hard": 567
+      },
+      "fold": 2,
+      "sha256": "909a2b04f5fb54c35b745923a3f2d10ba3428b55c66f2b941e9952b3af6535b7",
+      "split": 1,
+      "training_charts": 1614,
+      "training_families": 1123
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 576,
+        "hard": 571
+      },
+      "fold": 3,
+      "sha256": "ac32d390f41aa68f2fd393930c41c09a449f4bdd39c47ee948aa1ede7109dc20",
+      "split": 1,
+      "training_charts": 1648,
+      "training_families": 1127
+    },
+    {
+      "auxiliary_targets": {
+        "easy": 570,
+        "hard": 558
+      },
+      "fold": 4,
+      "sha256": "a26167c651d820b73f77d4e8c3ab709d49fd08c307302999c8b98163953ddf1d",
+      "split": 1,
+      "training_charts": 1601,
+      "training_families": 1103
+    }
+  ],
+  "gauge_candidate_fits": 0,
+  "outside_targets_opened": false,
+  "schema": "v54-gauge-corrected-auxiliary-check-1"
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "v54-build-preparation-check-1",
+  "prepared_runtime_matches_frozen_final": true,
+  "installed_source_files_verified": 112,
+  "native_schema": {
+    "version": "v54",
+    "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+    "catalog_file": "charts-v54.tsv",
+    "catalog_rows": 2640,
+    "native_schema_verified": true
+  },
+  "native_catalog": {
+    "version": "v54",
+    "rows": 2640,
+    "timed": 2640,
+    "provisional": 0,
+    "require_local_density": 2
+  },
+  "stage": {
+    "schema": "v54-stage-verification-1",
+    "complete_windows_stage": false,
+    "fixed_files_unchanged": 150,
+    "stage_files": 152,
+    "catalog_rows": 2640,
+    "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+    "binaries": {},
+    "game_was_executed": false
+  },
+  "existing_destinations_preserved": true,
+  "source_commit": "d3d83b879dce8465bf2623f16bc86d883ff58c4a",
+  "source_worktree_dirty": true,
+  "catalog_tsv_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e",
+  "handoff_sha256": "1a432a49751738b39cd9bffcd1f5b88033049ded86bbef808700a1e8185b8311",
+  "prepare_script_sha256": "eb27d71c68ef10792ed9a7e88e688b8108119041dccb80dbcad4d3d54ad7d902",
+  "native_checker_sha256": "8f1327adfc14cad141b2979a01802d2a915d8a97c8754ed35f44621f6b7136ab",
+  "native_checker_source_sha256": "bcbbd65dd628b0ed16890ec2b59a1a7eb3f95ecb9717bbf5870687651a409e2c",
+  "workflow_template_sha256": "d9dec96baf96d4ed262a76ddc0952df524492c8e5dc52105d44946b0f98792f7",
+  "windows_or_game_build": false,
+  "workflow_executed": false,
+  "zip_created": false
+}

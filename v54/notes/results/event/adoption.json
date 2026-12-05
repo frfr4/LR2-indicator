@@ -1,0 +1,240 @@
+{
+  "schema": "openlr2-v54-notes-adoption-evidence-1",
+  "new_fits": 0,
+  "clear_negative_suffix": {
+    "suffix_singles": {
+      "comparisons": 18,
+      "changed_displayed": 0,
+      "max_absolute": 0.0
+    },
+    "suffix_jack": {
+      "comparisons": 18,
+      "changed_displayed": 0,
+      "max_absolute": 0.0
+    },
+    "prefix_singles": {
+      "comparisons": 18,
+      "changed_displayed": 12,
+      "max_absolute": 18.90000000000009
+    },
+    "prefix_jack": {
+      "comparisons": 18,
+      "changed_displayed": 14,
+      "max_absolute": 18.75
+    }
+  },
+  "ambiguous_offset_suffix": {
+    "suffix_delay": {
+      "comparisons": 18,
+      "changed_displayed": 18,
+      "max_absolute": 833.2099999999998
+    },
+    "prefix_delay": {
+      "comparisons": 18,
+      "changed_displayed": 18,
+      "max_absolute": 803.3599999999999
+    }
+  },
+  "boundary": {
+    "conditions": 576,
+    "by_rest": [
+      {
+        "rest_seconds": 0.5,
+        "comparisons": 144,
+        "maximum_absolute_candidate": 0.010079271861286543
+      },
+      {
+        "rest_seconds": 1.5,
+        "comparisons": 144,
+        "maximum_absolute_candidate": 1.6556414266233332e-06
+      },
+      {
+        "rest_seconds": 4.0,
+        "comparisons": 144,
+        "maximum_absolute_candidate": 3.277227733633481e-08
+      },
+      {
+        "rest_seconds": 16.0,
+        "comparisons": 144,
+        "maximum_absolute_candidate": 1.2801137927453965e-10
+      }
+    ]
+  },
+  "fixed_rest_prefix": {
+    "conditions": 144,
+    "by_rest": [
+      {
+        "rest_seconds": 0.5,
+        "comparisons": 36,
+        "maximum_absolute_candidate": 34.72738488082473
+      },
+      {
+        "rest_seconds": 1.5,
+        "comparisons": 36,
+        "maximum_absolute_candidate": 26.58058047653094
+      },
+      {
+        "rest_seconds": 4.0,
+        "comparisons": 36,
+        "maximum_absolute_candidate": 12.475685189630667
+      },
+      {
+        "rest_seconds": 16.0,
+        "comparisons": 36,
+        "maximum_absolute_candidate": 0.19336244906889988
+      }
+    ]
+  },
+  "original_changes": [
+    {
+      "md5": "0077fe17f69a9db8922c16ac00df960f",
+      "s_notes": 271.69,
+      "assist_only": 271.69,
+      "final_notes": 249.5,
+      "difference": -22.189999999999998,
+      "rows": 1016,
+      "selected_rows": 748
+    },
+    {
+      "md5": "00f1ab5a4e5af6ea457bb2435eb5a01f",
+      "s_notes": 306.15,
+      "assist_only": 306.15,
+      "final_notes": 282.86,
+      "difference": -23.289999999999964,
+      "rows": 844,
+      "selected_rows": 732
+    },
+    {
+      "md5": "0183b55c5829e698fdaff5ba2f2b97f0",
+      "s_notes": 704.79,
+      "assist_only": 704.57,
+      "final_notes": 702.59,
+      "difference": -2.199999999999932,
+      "rows": 1041,
+      "selected_rows": 961
+    },
+    {
+      "md5": "0647b0a1bd06d1a075254fa637bf5720",
+      "s_notes": 237.68,
+      "assist_only": 237.68,
+      "final_notes": 240.99,
+      "difference": 3.3100000000000023,
+      "rows": 805,
+      "selected_rows": 622
+    },
+    {
+      "md5": "0676d42c5eb08932d96a941b0a0a341e",
+      "s_notes": 259.43,
+      "assist_only": 259.43,
+      "final_notes": 262.04,
+      "difference": 2.6100000000000136,
+      "rows": 949,
+      "selected_rows": 830
+    },
+    {
+      "md5": "084a1c763265e85e66a9b782cc6464e5",
+      "s_notes": 135.97,
+      "assist_only": 135.97,
+      "final_notes": 164,
+      "difference": 28.03,
+      "rows": 895,
+      "selected_rows": 377
+    },
+    {
+      "md5": "090b2cb30e402750c8f8a895ed3108e4",
+      "s_notes": 766.05,
+      "assist_only": 766.05,
+      "final_notes": 790.58,
+      "difference": 24.530000000000086,
+      "rows": 1239,
+      "selected_rows": 829
+    },
+    {
+      "md5": "0bcc907d2af998f13d304f8a50ce2e52",
+      "s_notes": 692.3,
+      "assist_only": 691.59,
+      "final_notes": 676.34,
+      "difference": -15.959999999999923,
+      "rows": 1376,
+      "selected_rows": 1080
+    },
+    {
+      "md5": "0ff509c4af2533d1e7e458c8d5985c0b",
+      "s_notes": 473.76,
+      "assist_only": 473.76,
+      "final_notes": 402.02,
+      "difference": -71.74000000000001,
+      "rows": 1371,
+      "selected_rows": 884
+    },
+    {
+      "md5": "3544024ea5deff997deb4ce2ce5dbfc2",
+      "s_notes": 694.55,
+      "assist_only": 694.37,
+      "final_notes": 698.02,
+      "difference": 3.4700000000000273,
+      "rows": 1596,
+      "selected_rows": 1264
+    },
+    {
+      "md5": "39d0732ef7fee9ad0c8b044ccbe8a396",
+      "s_notes": 793.7,
+      "assist_only": 793.55,
+      "final_notes": 792.38,
+      "difference": -1.32000000000005,
+      "rows": 1166,
+      "selected_rows": 1041
+    },
+    {
+      "md5": "7dadc443b149a5f33d8e595dd94b66ec",
+      "s_notes": 594.38,
+      "assist_only": 593.36,
+      "final_notes": 581.63,
+      "difference": -12.75,
+      "rows": 1382,
+      "selected_rows": 1044
+    },
+    {
+      "md5": "8269c811d5fe331566baaa93c1f43baf",
+      "s_notes": 2373.77,
+      "assist_only": 2373.77,
+      "final_notes": 2372.15,
+      "difference": -1.6199999999998909,
+      "rows": 3756,
+      "selected_rows": 3570
+    },
+    {
+      "md5": "c46a81cb184f5a804c119930d6eba748",
+      "s_notes": 919.73,
+      "assist_only": 919.2,
+      "final_notes": 913.7,
+      "difference": -6.029999999999973,
+      "rows": 1659,
+      "selected_rows": 1526
+    },
+    {
+      "md5": "e5b14c4dcd1df58a047ba33caa88663a",
+      "s_notes": 655.04,
+      "assist_only": 655.01,
+      "final_notes": 629.84,
+      "difference": -25.199999999999932,
+      "rows": 1323,
+      "selected_rows": 1141
+    }
+  ],
+  "native_flow_support": {
+    "all_nonempty_key_mask_pairs": 16129,
+    "support_mismatch": 0,
+    "first_row_admitted": false,
+    "shared_subset_admitted": false,
+    "source": "boundary.cpp"
+  },
+  "interpretation": [
+    "Early synthetic rest is 16 beats, not always 16 seconds: 60/133/360 BPM correspond to 16/7.218/2.667 seconds.",
+    "Fixed-rest experiment separately holds actual rest at 0.5,1.5,4,16 seconds.",
+    "Prefix effects still decay via the unchanged native action-time hands/pace at tau 2.8s; unrelated suffix pressure cannot change those past action peaks.",
+    "Offset single notes can still be prepared as coordinated grips; their positive NOTES is not a confirmed negative classification.",
+    "All previous display coefficients are retained. The scoped Unit input can raise or lower a real score; Qualia is not forced downward.",
+    "These checks establish a bounded attribution correction, not human absolute-difficulty accuracy or a complete NOTES/DELAY semantic classifier."
+  ]
+}

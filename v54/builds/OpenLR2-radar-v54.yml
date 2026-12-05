@@ -1,0 +1,142 @@
+# Preparation-only template. It is intentionally stored outside .github/workflows.
+# A later explicit build request may install this file and manually dispatch it.
+# The selected workflow revision is also the exact calculator source revision.
+name: OpenLR2 v54 Windows x64
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Select this exact v54 source revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: indicator
+          sparse-checkout: |
+            v53
+            v54
+          persist-credentials: false
+
+      - name: Pinned OpenLR2 upstream
+        uses: actions/checkout@v4
+        with:
+          repository: GOMazk/OpenLR2
+          ref: 09b666a9595d81a1f13126bcf1c1850afa83381b
+          path: upstream
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore S, install v54, and verify the new timed catalog
+        shell: bash
+        env:
+          V54_SOURCE_COMMIT: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git -C indicator fetch --no-tags --depth=1 origin ffbb09c0773a6a8c4cd2bdf2dc37091a458d31a2
+          python -BS indicator/v54/prepare.py upstream game --stage stage --source-commit "$V54_SOURCE_COMMIT"
+          python -BS game/v54_verify_stage.py stage game/v54-prepare.json
+          tar --exclude=game/.git -czf build-inputs.tar.gz game stage
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v54-build-inputs
+          path: build-inputs.tar.gz
+          compression-level: 0
+          retention-days: 1
+
+  windows:
+    needs: prepare
+    runs-on: windows-2022
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: v54-build-inputs
+
+      - name: Extract verified source and assets
+        run: tar -xzf build-inputs.tar.gz
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: lukka/get-cmake@v3.31.6
+
+      - name: Project-pinned vcpkg
+        uses: actions/checkout@v4
+        with:
+          repository: microsoft/vcpkg
+          ref: cd61e1e26a038e82d6550a3ebbe0fbbfe7da78e3
+          path: vcpkg
+          persist-credentials: false
+
+      - uses: actions/cache@v4
+        with:
+          path: vcpkg-cache
+          key: v54-windows-2022-x64-cd61e1e-${{ hashFiles('game/vcpkg*.json', 'game/CMakePresets.json') }}
+
+      - name: Initialize vcpkg
+        run: |
+          New-Item -ItemType Directory -Force vcpkg-cache | Out-Null
+          .\vcpkg\bootstrap-vcpkg.bat -disableMetrics
+
+      - name: Build the game and v54 native verification tools
+        working-directory: game
+        env:
+          VCPKG_ROOT: ${{ github.workspace }}/vcpkg
+          VCPKG_DEFAULT_BINARY_CACHE: ${{ github.workspace }}\vcpkg-cache
+        run: |
+          cmake --preset windows-vs-x64
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          cmake --build --preset windows-vs-x64-relwithdebinfo --parallel --target OpenLR2 OpenLR2HandRisk OpenLR2V54Catalog OpenLR2V54CacheCheck
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Verify the compiled schema, catalog, and cache migration
+        shell: pwsh
+        run: |
+          $bin = 'game/out/windows-vs-x64/RelWithDebInfo'
+          $radar = 'stage/LR2files/Theme/KCOOL_WMIX_FHD/WMIX/select/radar'
+          $manifest = Get-Content -LiteralPath 'game/v54-prepare.json' -Encoding UTF8 -Raw | ConvertFrom-Json
+          $schema = & "./$bin/OpenLR2V54Catalog.exe" --describe 'v54-schema-fixture'
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $native = $schema | ConvertFrom-Json
+          if ($native.cache_table -ne $manifest.cache_table -or $native.catalog_rows -ne $manifest.catalog_rows) {
+            throw 'Compiled v54 schema does not match the prepared source manifest'
+          }
+          & "./$bin/OpenLR2V54Catalog.exe" $radar
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $fixture = "game/v54-build-fixtures/$($manifest.cache_fixture_md5).bms"
+          & "./$bin/OpenLR2V54CacheCheck.exe" setup 'v54-cache-fixture' $fixture $manifest.cache_fixture_md5 $manifest.cache_table $manifest.catalog_file both
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & "./$bin/OpenLR2V54CacheCheck.exe" reopen 'v54-cache-fixture' 'unused-no-chart-path' $manifest.cache_fixture_md5 $manifest.cache_table $manifest.catalog_file both
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Complete the stage and verify unchanged assets and v54 markers
+        shell: pwsh
+        run: |
+          $bin = 'game/out/windows-vs-x64/RelWithDebInfo'
+          Copy-Item "$bin/OpenLR2_x64.exe" 'stage/OpenLR2_indicator Patched.exe' -ErrorAction Stop
+          Copy-Item "$bin/OpenLR2HandRisk.exe" stage/ -ErrorAction Stop
+          # Restore the Korean filename on Windows after Linux tar transport.
+          Move-Item -LiteralPath 'stage/handoff-v54.txt' -Destination 'stage/인수인계.TXT' -ErrorAction Stop
+          python -BS game/v54_verify_stage.py stage game/v54-prepare.json --complete
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Playable Windows package after all native checks pass
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenLR2_v54_Windows_x64
+          path: stage/
+          if-no-files-found: error
+          retention-days: 14

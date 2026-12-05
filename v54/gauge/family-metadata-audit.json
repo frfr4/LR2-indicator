@@ -1,0 +1,55 @@
+{
+  "affected_catalog_charts": 27,
+  "affected_historical_families": 14,
+  "affected_timed_charts": 18,
+  "best_opened": false,
+  "changed_sources": {
+    "code_stream": {
+      "actual_rows": 3449,
+      "actual_sha256": "f7eba8f757147ab80af7442ccfcdfc8e21bc7778e6b875ccbabf6700b5ee770b",
+      "expected_rows": 3447,
+      "expected_sha256": "ddaf1030cafd7b897bd4664f56d6d05bcf46d16fe61bb5ae71ecdea9c4cf7b88"
+    },
+    "delay_joy": {
+      "actual_rows": 1321,
+      "actual_sha256": "de3a874763e29e99e3fcb17dd7973bb26ee9341bf30f485ab65c08bb1d6549b1",
+      "expected_rows": 1321,
+      "expected_sha256": "1c59390b906f5e00aa416a338c361e601c98bfc4cac8c5b253b9246416773fbc"
+    }
+  },
+  "code_sha256": "fb0df76831b62debee4c6ba8e2958ae994833d6d8b38ad3dad880ff37affe855",
+  "components_with_uncertainty": 3,
+  "cross_development_fold_components": [
+    1,
+    1
+  ],
+  "cross_development_outside_components": 1,
+  "historical_catalog": 6238,
+  "historical_families": 3426,
+  "limitations": [
+    "Later private raw-family audit is unavailable in this workspace.",
+    "Any changed source is a fresh metadata audit, not a reproduction of the previous family graph.",
+    "Normalized title evidence can be uncertain; the audit does not call every merge a confirmed source identity.",
+    "Historical published errors remain historical; this audit neither recalculates them nor validates a new candidate."
+  ],
+  "link_types": {
+    "canonical_normalized_title": 12,
+    "specific_original_url_and_title": 6
+  },
+  "merged_components": 7,
+  "metadata_sha256": {
+    "code_stream": "f7eba8f757147ab80af7442ccfcdfc8e21bc7778e6b875ccbabf6700b5ee770b",
+    "delay_joy": "de3a874763e29e99e3fcb17dd7973bb26ee9341bf30f485ab65c08bb1d6549b1",
+    "delay_wrench": "678f1fe72e974577e7ca32c2bf0418e2092c9c88c5ac31294994cba7936efb6b",
+    "insane": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "satellite": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "stella": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6"
+  },
+  "new_fits": 0,
+  "outside_targets_opened": false,
+  "private_crosswalk_sha256": "5071be57a1077d401e242d8d7ceedf433954267e74630ed90d98ee1a4dc9aca5",
+  "schema": "v54-gauge-family-metadata-audit-1",
+  "source": "Historical family equivalences plus source-verified notesroles metadata; changed snapshots are identified separately",
+  "status": "Metadata candidates; inspect original source confirmation before changing partitions",
+  "timed_charts_available": 2835
+}
