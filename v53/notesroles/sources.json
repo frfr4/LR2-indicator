@@ -1,0 +1,91 @@
+{
+  "schema": "openlr2.notesroles.sources.v1",
+  "snapshot_date_kst": "2026-12-05",
+  "purpose": "Public specialist-table registration contrast for NOTES candidate passages and DELAY passages; not player judgments or exhaustive primary-axis truth.",
+  "label_semantics": {
+    "NOTES": "Exact MD5 registration in the 16th-note heavy-stream practice table. The site's own description is 16分重発狂; registration does not establish a JS/HS-only movement class.",
+    "DELAY": "Exact MD5 registration in either public DELAY practice table; positive presence evidence only.",
+    "single_source": "N-only/D-only describe observed source membership, never the absence of the other movement or a full-song primary axis.",
+    "mixed": "Registered in both source categories; retain both positive labels and use as a diagnostic panel.",
+    "pending": "保留/査定中 registration remains visible but is excluded from the principal contrast.",
+    "unused": "No current S score, model feature, title-based role guess, difficulty value as role label, or 乱打 text regex is used. Specialist equivalent BPM annotations are provenance only."
+  },
+  "selection": {
+    "seed": "OpenLR2/notesroles/source-only/20261205/v1/",
+    "principal_per_role": 390,
+    "initial_per_table": 130,
+    "initial_per_band": {"low": 43, "middle": 43, "high": 44},
+    "bands": {
+      "insane": {"low": [1, 8], "middle": [9, 16], "high": [17, 25]},
+      "satellite": {"low": [0, 4], "middle": [5, 8], "high": [9, 12]},
+      "stella": {"low": [0, 4], "middle": [5, 8], "high": [9, 12]}
+    },
+    "rule": "Exact MD5 candidates; all levels represented where available, then fewer already-selected variants per metadata family, then per-level coverage, then seeded MD5 hash. Cycle the 18 table/band/role cells; redistribute unfilled quotas within the same role by cell coverage. Deduplicate MD5 globally. Freeze selection before download, decoding, or feature calculation; no replacements for fetch or format failures.",
+    "diagnostics": {"mixed_max": 60, "multi_table_max": 20, "pending_max": 10},
+    "qualia_md5": "3544024ea5deff997deb4ce2ce5dbfc2",
+    "qualia_policy": "Known Qualia source family is excluded from principal sampling; the named example is appended for diagnosis and every later-linked Qualia family member remains diagnostic-only.",
+    "partitions": "Not assigned by this collector. Freeze final raw-audited family IDs before the root pipeline creates current-training family partitions."
+  },
+  "limitations": [
+    "Public sources overlap those used by earlier project work. This is a current-run corpus, not a claim of historically untouched external validation.",
+    "Prior private training catalogs and original train/test partitions are unavailable. Explicitly reviewed public example families are flagged separately; other historical overlap remains unknown.",
+    "Difficulty levels stratify collection only; artist/title/URL/WAV metadata establish family links only. None are permitted as role-prediction features.",
+    "Wave filename identity without compatible title and composer is unresolved evidence, not an automatic family merge.",
+    "Raw BMS, per-chart auxiliary labels, selection, and family manifests must remain outside the Git repository."
+  ],
+  "chart_endpoint": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=",
+  "sources": [
+    {
+      "id": "insane", "kind": "difficulty", "name": "発狂BMS難易度表",
+      "page_url": "https://nekokan.dyndns.info/~lobsak/genocide/insane.html",
+      "data_url": "https://raw.githubusercontent.com/darksabun/darksabun.github.io/8e7f5e49207ee49326c0d3dc75a246506bffb48e/docs/table/archive/insane1/data.json",
+      "sha256": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856", "rows": 1035,
+      "provenance_note": "Pinned MD5 archive. The prior v53/tabletransfer source audit matched all 1035 official (level, lr2_bmsid) pairs; that prior check is not represented as a fresh check."
+    },
+    {
+      "id": "satellite", "kind": "difficulty", "name": "Satellite",
+      "page_url": "https://stellabms.xyz/sl/table.html", "header_url": "https://stellabms.xyz/sl/header.json",
+      "data_url": "https://stellabms.xyz/sl/score.json",
+      "sha256": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61", "rows": 2584
+    },
+    {
+      "id": "stella", "kind": "difficulty", "name": "Stella",
+      "page_url": "https://stellabms.xyz/st/table.html", "header_url": "https://stellabms.xyz/st/header.json",
+      "data_url": "https://stellabms.xyz/st/score.json",
+      "sha256": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6", "rows": 2447
+    },
+    {
+      "id": "code_stream", "kind": "specialist", "label": "NOTES", "name": "16分乱打難易度表(仮)",
+      "page_url": "https://lets-go-time-hell.github.io/code-stream-table/",
+      "header_url": "https://lets-go-time-hell.github.io/code-stream-table/header.json",
+      "data_url": "https://script.google.com/macros/s/AKfycbwYBR9WRlqcXkp4nYVzcAT-dx98a9BTTRJNUQIkzGPPNWku2_H1ktBGDtkUOsZfl4Sk/exec",
+      "sha256": "ddaf1030cafd7b897bd4664f56d6d05bcf46d16fe61bb5ae71ecdea9c4cf7b88", "rows": 3447,
+      "page_sha256": "a7624da181c135f41ffa868924c5ab21793319dcf15ea9f055be980c8dce95d2",
+      "header_sha256": "a24a1cd7975269cd6a66b6edd6ed9054dc3d546babcbacda7819afd02bec9da1",
+      "description": "The maintainer describes practice for 16th-note heavy streams. Rows include 乱打, 重発狂, sub, and pending sections. This scope is broader than a verified JS/HS-only annotation.",
+      "observed_utc": "2026-12-05T03:19:44.223125+00:00"
+    },
+    {
+      "id": "delay_joy", "kind": "specialist", "label": "DELAY", "name": "ディレイjoy",
+      "page_url": "https://lets-go-time-hell.github.io/Delay-joy-table/",
+      "header_url": "https://lets-go-time-hell.github.io/Delay-joy-table/header.json",
+      "data_url": "https://script.google.com/macros/s/AKfycbwjanIXIz1bRQsILA7XNVcdj50OEyOAm9iMzLkKGc2bjzEIUwlAqWMXT71MGRURQINs/exec",
+      "sha256": "1c59390b906f5e00aa416a338c361e601c98bfc4cac8c5b253b9246416773fbc", "rows": 1321,
+      "page_sha256": "4337a33b31f1faddea2cbe16b59d1957e69a2ceb2e2ccc49866ff28873d9b82f",
+      "header_sha256": "c6b69cc09ab13c9fea4df19fda067a48f1f8087e7a9131e6c340e78dd2cd3fa1",
+      "description": "DELAY/jari-jari practice registration. Equivalent 16th-note BPM and approximate table grade are not prediction inputs.",
+      "observed_utc": "2026-12-05T03:20:03.953231+00:00"
+    },
+    {
+      "id": "delay_wrench", "kind": "specialist", "label": "DELAY", "name": "Delay小学校難易度表",
+      "page_url": "https://wrench616.github.io/Delay/",
+      "header_url": "https://wrench616.github.io/Delay/header.json",
+      "data_url": "https://script.google.com/macros/s/AKfycbzAVdYos_QLrwZA-8dolXkzL6vF05R8ORo3ulXJdKSZex026vlNx19gGEn11No2YrCRew/exec",
+      "sha256": "678f1fe72e974577e7ca32c2bf0418e2092c9c88c5ac31294994cba7936efb6b", "rows": 666,
+      "page_sha256": "58952a5a6a24e294c777f304ef61c888347f31e92beb9251ce630e101e2b4956",
+      "header_sha256": "1d2d86073b0302c822fcf617dcab441789c0f9e1f06ffd3b6803043cd277a93c",
+      "description": "Satellite-range DELAY practice. The ?? section denotes potentially unusual HARD-gauge behavior, not absence of DELAY evidence.",
+      "observed_utc": "2026-12-05T03:20:22.829842+00:00"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema": "notesroles-split-v1",
+  "seed": 20261205,
+  "manifest_sha256": "ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51",
+  "split_sha256": "7f2cff2c14f8c48c40a41e8fda78b9d812d709f2b9f0c5752ef9caa6ec2b731e",
+  "split_code_sha256": "5c9f2585d74d97f2808bcd1194049522b5bef2a0b178865d0d318809935ee299",
+  "family_overlap": 0,
+  "roles": {
+    "train": {
+      "charts": 316,
+      "families": 295,
+      "targets": {
+        "NOTES_source": 156,
+        "DELAY_source": 160
+      },
+      "tables": {
+        "stella": {
+          "low:NOTES_source": 22,
+          "middle:NOTES_source": 19,
+          "high:DELAY_source": 27,
+          "low:DELAY_source": 37,
+          "middle:DELAY_source": 30,
+          "high:NOTES_source": 9
+        },
+        "insane": {
+          "high:NOTES_source": 14,
+          "middle:NOTES_source": 15,
+          "low:NOTES_source": 20,
+          "middle:DELAY_source": 9,
+          "high:DELAY_source": 7,
+          "low:DELAY_source": 3
+        },
+        "satellite": {
+          "middle:DELAY_source": 18,
+          "high:DELAY_source": 21,
+          "middle:NOTES_source": 21,
+          "high:NOTES_source": 19,
+          "low:NOTES_source": 22,
+          "low:DELAY_source": 9
+        }
+      }
+    },
+    "select": {
+      "charts": 105,
+      "families": 98,
+      "targets": {
+        "NOTES_source": 53,
+        "DELAY_source": 52
+      },
+      "tables": {
+        "stella": {
+          "middle:NOTES_source": 12,
+          "middle:DELAY_source": 14,
+          "low:DELAY_source": 8,
+          "high:DELAY_source": 9,
+          "low:NOTES_source": 5
+        },
+        "satellite": {
+          "low:DELAY_source": 4,
+          "middle:DELAY_source": 3,
+          "high:DELAY_source": 8,
+          "low:NOTES_source": 6,
+          "middle:NOTES_source": 8,
+          "high:NOTES_source": 7
+        },
+        "insane": {
+          "middle:DELAY_source": 3,
+          "high:DELAY_source": 2,
+          "high:NOTES_source": 6,
+          "middle:NOTES_source": 5,
+          "low:NOTES_source": 6,
+          "low:DELAY_source": 1
+        }
+      }
+    },
+    "confirm": {
+      "charts": 106,
+      "families": 99,
+      "targets": {
+        "DELAY_source": 53,
+        "NOTES_source": 53
+      },
+      "tables": {
+        "stella": {
+          "middle:DELAY_source": 9,
+          "high:DELAY_source": 12,
+          "low:DELAY_source": 11,
+          "high:NOTES_source": 5,
+          "low:NOTES_source": 7,
+          "middle:NOTES_source": 6
+        },
+        "satellite": {
+          "high:DELAY_source": 6,
+          "high:NOTES_source": 4,
+          "low:DELAY_source": 5,
+          "middle:NOTES_source": 9,
+          "low:NOTES_source": 8,
+          "middle:DELAY_source": 4
+        },
+        "insane": {
+          "low:NOTES_source": 5,
+          "middle:DELAY_source": 3,
+          "middle:NOTES_source": 6,
+          "high:NOTES_source": 5,
+          "high:DELAY_source": 4
+        }
+      }
+    },
+    "diagnostic": {
+      "charts": 336,
+      "families": 258,
+      "targets": {
+        "NOTES_source": 149,
+        "mixed/unobserved": 60,
+        "DELAY_source": 127
+      },
+      "tables": {
+        "satellite": {
+          "high:NOTES_source": 24,
+          "high:mixed/unobserved": 7,
+          "middle:DELAY_source": 13,
+          "middle:NOTES_source": 11,
+          "high:DELAY_source": 16,
+          "low:NOTES_source": 20,
+          "low:DELAY_source": 13,
+          "low:mixed/unobserved": 2,
+          "middle:mixed/unobserved": 4
+        },
+        "insane": {
+          "middle:NOTES_source": 27,
+          "low:DELAY_source": 5,
+          "high:NOTES_source": 30,
+          "high:DELAY_source": 13,
+          "low:NOTES_source": 27,
+          "middle:DELAY_source": 5,
+          "high:mixed/unobserved": 2,
+          "middle:mixed/unobserved": 1
+        },
+        "stella": {
+          "low:DELAY_source": 22,
+          "high:DELAY_source": 17,
+          "middle:mixed/unobserved": 17,
+          "high:mixed/unobserved": 15,
+          "middle:DELAY_source": 22,
+          "low:mixed/unobserved": 12,
+          "high:NOTES_source": 8,
+          "low:NOTES_source": 17,
+          "middle:NOTES_source": 12
+        }
+      }
+    }
+  },
+  "confirm_evaluations": 0,
+  "independent_samples": "original-song families; layouts and phrases are repeated observations",
+  "level_or_table_used_as_model_input": false,
+  "per_phrase_label_replication": false,
+  "historical_novelty": "not established; previous explicitly reviewed families quarantined"
+}

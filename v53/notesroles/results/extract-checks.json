@@ -1,0 +1,134 @@
+{
+  "schema": "notesroles-extract-checks-v1",
+  "fit_count": 0,
+  "speed": {
+    ".5": {
+      "role_values_compared": 36417,
+      "max_absolute_difference": [
+        0.0,
+        null
+      ]
+    },
+    "1.5": {
+      "role_values_compared": 36417,
+      "max_absolute_difference": [
+        1.3700152123874432e-13,
+        [
+          59,
+          "role.successive_gap_ratio_mean",
+          0.8499999999931959,
+          0.8499999999930589
+        ]
+      ]
+    }
+  },
+  "qualia": {
+    "phrases_rows32": 60,
+    "phrases_beats4": 74,
+    "role_leaves_per_record": 597,
+    "native": {
+      "axes": [
+        "NOTES",
+        "TECH",
+        "DELAY",
+        "JACK",
+        "CHORD",
+        "STAMINA",
+        "SCRATCH",
+        "SOFLAN"
+      ],
+      "s": [
+        694.55,
+        226.14,
+        736.53,
+        383.76,
+        129.84,
+        567.49,
+        184.5,
+        0
+      ],
+      "rawNoteScore": 694.33,
+      "jack_unrounded": 383.7611700978539
+    },
+    "seconds_parallel": {
+      "qualia05": 0.4340035339992028,
+      "qualia1": 0.6792112949988223,
+      "qualia15": 0.7842224320011155,
+      "qualia_beats": 0.6895837539996137
+    },
+    "row_jsonl_bytes": 2737675
+  },
+  "notation": {
+    "role_values_compared": 2950,
+    "max_absolute_difference": [
+      0.0,
+      null
+    ],
+    "native_source_clock_exact_equal": true
+  },
+  "same_density_shapes": {
+    "parallel2": {
+      "heads": 256,
+      "key_rows": 128,
+      "key_nps": 32,
+      "role": {
+        "js21_pair_fraction": 0,
+        "hs31_pair_fraction": 0,
+        "double_disjoint_pair_fraction": 1,
+        "width_entropy_bits": 0,
+        "row_gap_cv": 0,
+        "regular_rehit4_head_fraction": 0.91796875
+      }
+    },
+    "js2132": {
+      "heads": 256,
+      "key_rows": 128,
+      "key_nps": 32,
+      "role": {
+        "js21_pair_fraction": 0.25196850393700787,
+        "hs31_pair_fraction": 0.25196850393700787,
+        "double_disjoint_pair_fraction": 0,
+        "width_entropy_bits": 1.5,
+        "row_gap_cv": 0,
+        "regular_rehit4_head_fraction": 0.6796875
+      }
+    },
+    "hs31": {
+      "heads": 256,
+      "key_rows": 128,
+      "key_nps": 32,
+      "role": {
+        "js21_pair_fraction": 0,
+        "hs31_pair_fraction": 1,
+        "double_disjoint_pair_fraction": 0,
+        "width_entropy_bits": 1,
+        "row_gap_cv": 0,
+        "regular_rehit4_head_fraction": 0.953125
+      }
+    }
+  },
+  "rest": {
+    "row_counts": [
+      20,
+      20
+    ],
+    "scratch_only_assigned_to_preceding_time_interval": true
+  },
+  "chord4_after_gap": {
+    "four_repeated_chords_after_a_different_lead_interval": true,
+    "qualifying_terminal_onsets": 1,
+    "qualifying_key_heads": 2
+  },
+  "ln_stop": {
+    "native_heads": 15,
+    "ln_heads": 2,
+    "scratch_ln_heads": 1,
+    "four_native_clock_windows": true,
+    "held_role_present": true
+  },
+  "all_counts_additive": true,
+  "row_limit": true,
+  "status": "PASS",
+  "runner_sha256": "098a38f8ea935193ff2f9d47c52791729a915ff0f4cdc818bb84e1e758189a93",
+  "extractor_sha256": "da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4"
+}

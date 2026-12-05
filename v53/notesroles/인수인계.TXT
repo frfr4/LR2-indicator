@@ -1,0 +1,15 @@
+2026-12-05 12:37 KST — 발광·Satellite·Stella의 JS/HS/폭타 대 DELAY 학습 입력 동결
+
+사용자는 기존 Qualia 감사만으로 끝내지 말고 다른 세 난도표의 실제 곡을 비교 분석하며 동작 기준을 학습하도록 요청했다. 이전 notesseparation은 원인 감사이며 이번 notesroles는 별도 실제 역할 학습이다. 작업 브랜치는 research-v53-notes-delay-learning-20261205, 부모는 4bbd6e44e9460eddef1e6e949d0d5c3102d4bea2다.
+
+공식 세 난도표와 코드스트림/두 DELAY 전문표에서 S·후보 출력과 무관하게 864차분을 선정하고 863개 원본을 검산했다. 404 1개는 대체하지 않았다. 공개 원천의 등록은 약한 양성 근거이며 16분 난타표를 4키 JS/HS의 엄격한 정답이라고 해석하지 않는다. 라벨·원본·원곡 링크는 openlr2-private/notesroles-20261205에 있다. manifest SHA256은 ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51다.
+
+split.json을 동결했다. train316차분/295family(N156,D160), select105/98(N53,D52), confirm106/99(N53,D53), diagnostic336/258이다. 미해결 원곡 연결·legacy 개별 검토·Qualia·mixed/pending은 diagnostic으로 격리했다. 같은 family가 학습/CV/선발/확인 양쪽에 걸치지 않는다. 과거 프로젝트 전체에서 처음 본 원곡이라는 주장은 하지 않는다.
+
+native tools/extract SHA256은 da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4. '--phrases --phrase-rows 32'를 학습에 쓴다. 4beat 모드는 설명용으로 남아 있다. 역할 입력은 실제 시각의 상대 간격, 동시 폭과 앞뒤 문맥·그립·손 분배다. 속도/NPS/ms는 별도이며 beat_gap_*·scratch_*·S 점수·표 레벨·제목을 역할 predictor에 넣지 않는다. 7키 전체 mask에서 4finger 교체량을 쓰는 잘못된 해석도 제외하고 실제 손/장비 투영한 값만 손 모형에 남긴다.
+
+속도와 가변 BPM 표기, LN/STOP·긴 쉼·스크래치 전용 입력·4연타 경계 검산을 완료했다. 실제 실행 바이너리와 재컴파일본 해시도 일치했다. 전체 native feature 캐시를 작성 중이고 현재 신규 모델 적합은 0회다.
+
+다음 실행 순서는 features.py 완료 → train.py의 density/shape/local/hands 단계 → evaluate.py freeze → evaluate다. train/select로만 후보를 고른 뒤 확인 집합을 한 번 평가한다. 원곡 NPS 대응쌍, 표별·층별 결과, 새 실제 구절의 analyst blind 검토, 합성 기전 회귀를 구분한다. 평가로 모델을 다시 고르지 않는다. 무작위 4k 투영이나 현재 S를 7키 정답으로 삼지 않는다.
+
+fit ledger의 완료 적합/서로 다른 설정·부분집합/중단·실패를 구분해 기록한다. 기준값 재평가나 bootstrap은 fit이 아니다. 역할 확률은 레이더 점수의 상한·압축식이 아니며 0~1000으로 환산하거나 제품에 적용하지 않았다. Windows 빌드 및 ZIP 게시는 요청받지 않아 0회다. 완료 시 README와 이 인수인계, WORKLOG에 실측 결과를 갱신한다.

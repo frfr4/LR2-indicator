@@ -1,0 +1,600 @@
+{
+  "chart_sha256sums_sha256": "8be14c23fbf7477ba660e2972ae1c304e6668c71f99f4d62b27775b18348f32e",
+  "collection": {
+    "by_table_level": {
+      "insane": {
+        "1": {
+          "charts": 12,
+          "principal_eligible": 6,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 10
+          }
+        },
+        "10": {
+          "charts": 10,
+          "principal_eligible": 9,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 8
+          }
+        },
+        "11": {
+          "charts": 12,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 3,
+            "DELAY+NOTES": 1,
+            "NOTES": 8
+          }
+        },
+        "12": {
+          "charts": 12,
+          "principal_eligible": 9,
+          "role_sets": {
+            "DELAY": 5,
+            "NOTES": 7
+          }
+        },
+        "13": {
+          "charts": 8,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 6
+          }
+        },
+        "14": {
+          "charts": 10,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 5,
+            "NOTES": 5
+          }
+        },
+        "15": {
+          "charts": 8,
+          "principal_eligible": 3,
+          "role_sets": {
+            "NOTES": 8
+          }
+        },
+        "16": {
+          "charts": 7,
+          "principal_eligible": 5,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 5
+          }
+        },
+        "17": {
+          "charts": 9,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 3,
+            "NOTES": 6
+          }
+        },
+        "18": {
+          "charts": 11,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 2,
+            "DELAY+NOTES": 1,
+            "NOTES": 8
+          }
+        },
+        "19": {
+          "charts": 14,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 4,
+            "DELAY+NOTES": 1,
+            "NOTES": 9
+          }
+        },
+        "2": {
+          "charts": 8,
+          "principal_eligible": 4,
+          "role_sets": {
+            "NOTES": 8
+          }
+        },
+        "20": {
+          "charts": 13,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 5,
+            "NOTES": 8
+          }
+        },
+        "21": {
+          "charts": 15,
+          "principal_eligible": 10,
+          "role_sets": {
+            "DELAY": 5,
+            "NOTES": 10
+          }
+        },
+        "22": {
+          "charts": 5,
+          "principal_eligible": 3,
+          "role_sets": {
+            "DELAY": 1,
+            "NOTES": 4
+          }
+        },
+        "23": {
+          "charts": 11,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 4,
+            "NOTES": 7
+          }
+        },
+        "24": {
+          "charts": 4,
+          "principal_eligible": 1,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 2
+          }
+        },
+        "25": {
+          "charts": 1,
+          "principal_eligible": 0,
+          "role_sets": {
+            "NOTES": 1
+          }
+        },
+        "3": {
+          "charts": 7,
+          "principal_eligible": 5,
+          "role_sets": {
+            "NOTES": 7
+          }
+        },
+        "4": {
+          "charts": 8,
+          "principal_eligible": 5,
+          "role_sets": {
+            "NOTES": 8
+          }
+        },
+        "5": {
+          "charts": 8,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 6
+          }
+        },
+        "6": {
+          "charts": 9,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 7
+          }
+        },
+        "7": {
+          "charts": 7,
+          "principal_eligible": 7,
+          "role_sets": {
+            "DELAY": 1,
+            "NOTES": 6
+          }
+        },
+        "8": {
+          "charts": 8,
+          "principal_eligible": 6,
+          "role_sets": {
+            "DELAY": 2,
+            "NOTES": 6
+          }
+        },
+        "9": {
+          "charts": 7,
+          "principal_eligible": 7,
+          "role_sets": {
+            "DELAY": 1,
+            "NOTES": 6
+          }
+        },
+        "???": {
+          "charts": 0,
+          "principal_eligible": 0,
+          "role_sets": {}
+        }
+      },
+      "satellite": {
+        "0": {
+          "charts": 13,
+          "principal_eligible": 12,
+          "role_sets": {
+            "DELAY": 2,
+            "DELAY+NOTES": 1,
+            "NOTES": 10
+          }
+        },
+        "1": {
+          "charts": 21,
+          "principal_eligible": 13,
+          "role_sets": {
+            "DELAY": 8,
+            "NOTES": 13
+          }
+        },
+        "10": {
+          "charts": 23,
+          "principal_eligible": 17,
+          "role_sets": {
+            "DELAY": 6,
+            "DELAY+NOTES": 3,
+            "NOTES": 14
+          }
+        },
+        "11": {
+          "charts": 22,
+          "principal_eligible": 18,
+          "role_sets": {
+            "DELAY": 9,
+            "DELAY+NOTES": 1,
+            "NOTES": 12
+          }
+        },
+        "12": {
+          "charts": 43,
+          "principal_eligible": 37,
+          "role_sets": {
+            "DELAY": 26,
+            "DELAY+NOTES": 2,
+            "NOTES": 15
+          }
+        },
+        "2": {
+          "charts": 17,
+          "principal_eligible": 13,
+          "role_sets": {
+            "DELAY": 6,
+            "NOTES": 11
+          }
+        },
+        "3": {
+          "charts": 19,
+          "principal_eligible": 15,
+          "role_sets": {
+            "DELAY": 7,
+            "NOTES": 12
+          }
+        },
+        "4": {
+          "charts": 19,
+          "principal_eligible": 15,
+          "role_sets": {
+            "DELAY": 8,
+            "DELAY+NOTES": 1,
+            "NOTES": 10
+          }
+        },
+        "5": {
+          "charts": 26,
+          "principal_eligible": 24,
+          "role_sets": {
+            "DELAY": 13,
+            "DELAY+NOTES": 1,
+            "NOTES": 12
+          }
+        },
+        "6": {
+          "charts": 21,
+          "principal_eligible": 18,
+          "role_sets": {
+            "DELAY": 7,
+            "DELAY+NOTES": 1,
+            "NOTES": 13
+          }
+        },
+        "7": {
+          "charts": 25,
+          "principal_eligible": 21,
+          "role_sets": {
+            "DELAY": 11,
+            "DELAY+NOTES": 2,
+            "NOTES": 12
+          }
+        },
+        "8": {
+          "charts": 19,
+          "principal_eligible": 18,
+          "role_sets": {
+            "DELAY": 7,
+            "NOTES": 12
+          }
+        },
+        "9": {
+          "charts": 24,
+          "principal_eligible": 21,
+          "role_sets": {
+            "DELAY": 10,
+            "DELAY+NOTES": 1,
+            "NOTES": 13
+          }
+        }
+      },
+      "stella": {
+        "0": {
+          "charts": 29,
+          "principal_eligible": 23,
+          "role_sets": {
+            "DELAY": 16,
+            "DELAY+NOTES": 2,
+            "NOTES": 11
+          }
+        },
+        "1": {
+          "charts": 28,
+          "principal_eligible": 23,
+          "role_sets": {
+            "DELAY": 15,
+            "DELAY+NOTES": 1,
+            "NOTES": 12
+          }
+        },
+        "10": {
+          "charts": 29,
+          "principal_eligible": 24,
+          "role_sets": {
+            "DELAY": 17,
+            "DELAY+NOTES": 4,
+            "NOTES": 8
+          }
+        },
+        "11": {
+          "charts": 19,
+          "principal_eligible": 13,
+          "role_sets": {
+            "DELAY": 11,
+            "DELAY+NOTES": 4,
+            "NOTES": 4
+          }
+        },
+        "12": {
+          "charts": 11,
+          "principal_eligible": 8,
+          "role_sets": {
+            "DELAY": 9,
+            "DELAY+NOTES": 2
+          }
+        },
+        "2": {
+          "charts": 24,
+          "principal_eligible": 21,
+          "role_sets": {
+            "DELAY": 12,
+            "DELAY+NOTES": 2,
+            "NOTES": 10
+          }
+        },
+        "3": {
+          "charts": 30,
+          "principal_eligible": 25,
+          "role_sets": {
+            "DELAY": 18,
+            "DELAY+NOTES": 3,
+            "NOTES": 9
+          }
+        },
+        "4": {
+          "charts": 30,
+          "principal_eligible": 26,
+          "role_sets": {
+            "DELAY": 17,
+            "DELAY+NOTES": 4,
+            "NOTES": 9
+          }
+        },
+        "5": {
+          "charts": 38,
+          "principal_eligible": 32,
+          "role_sets": {
+            "DELAY": 21,
+            "DELAY+NOTES": 4,
+            "NOTES": 13
+          }
+        },
+        "6": {
+          "charts": 33,
+          "principal_eligible": 30,
+          "role_sets": {
+            "DELAY": 18,
+            "DELAY+NOTES": 3,
+            "NOTES": 12
+          }
+        },
+        "7": {
+          "charts": 38,
+          "principal_eligible": 32,
+          "role_sets": {
+            "DELAY": 21,
+            "DELAY+NOTES": 5,
+            "NOTES": 12
+          }
+        },
+        "8": {
+          "charts": 32,
+          "principal_eligible": 25,
+          "role_sets": {
+            "DELAY": 15,
+            "DELAY+NOTES": 5,
+            "NOTES": 12
+          }
+        },
+        "9": {
+          "charts": 43,
+          "principal_eligible": 36,
+          "role_sets": {
+            "DELAY": 28,
+            "DELAY+NOTES": 5,
+            "NOTES": 10
+          }
+        }
+      }
+    },
+    "families": 750,
+    "family_links": {
+      "canonical_normalized_title": 1780,
+      "raw_distinctive_wav_artist_title": 5,
+      "raw_title_and_artist": 1,
+      "specific_original_url_and_title": 2717,
+      "title_and_artist": 46
+    },
+    "labels": {
+      "DELAY": 392,
+      "DELAY+NOTES": 60,
+      "NOTES": 411
+    },
+    "legacy_reviewed_charts": 89,
+    "panels": {
+      "mixed": 60,
+      "multi_table": 16,
+      "pending": 7,
+      "principal": 779,
+      "qualia": 1
+    },
+    "principal_eligible": {
+      "DELAY": 349,
+      "NOTES": 354
+    },
+    "qualia_charts": 1,
+    "retrieval_status": {
+      "http_404": 1,
+      "ok": 863
+    },
+    "selected": 864,
+    "unique_md5": 863,
+    "unresolved_family_charts": 216,
+    "verified": 863
+  },
+  "collector_sha256": "35b7d8582722cdfca099610dd5af15ac192b7461be32f5833619295b8d25dee1",
+  "eligibility": {
+    "current_training_holdout": "Not assigned by collector. Root assigns final frozen family hashes.",
+    "historical_general_training_overlap": "unknown; no-known-reviewed-family is not a claim of historically unseen data",
+    "known_reviewed_families": 63,
+    "principal_downloaded": {
+      "DELAY": 389,
+      "NOTES": 390
+    },
+    "principal_nonlegacy_and_resolved": {
+      "DELAY": 273,
+      "NOTES": 268
+    },
+    "principal_nonlegacy_and_resolved_families_by_role": {
+      "DELAY": 250,
+      "NOTES": 264
+    },
+    "principal_nonlegacy_and_resolved_unique_families": 503,
+    "principal_not_previously_reviewed": {
+      "DELAY": 349,
+      "NOTES": 354
+    },
+    "uncertainty_reasons_chart_counts": {
+      "canonical_title_composer_disagreement": 163,
+      "near_title_unresolved": 31,
+      "shared_distribution_url_different_title": 38,
+      "shared_wav_without_title_artist_confirmation": 14
+    },
+    "unresolved_families": 174
+  },
+  "family_audit_sha256": "f2d24aac1f2ddf22fb4b1857d1652f9b667eafa261d1803f9e15c8bc6ae167eb",
+  "label_semantics": {
+    "DELAY": "Exact MD5 registration in either public DELAY practice table; positive presence evidence only.",
+    "NOTES": "Exact MD5 registration in the 16th-note heavy-stream practice table. The site's own description is 16分重発狂; registration does not establish a JS/HS-only movement class.",
+    "mixed": "Registered in both source categories; retain both positive labels and use as a diagnostic panel.",
+    "pending": "保留/査定中 registration remains visible but is excluded from the principal contrast.",
+    "single_source": "N-only/D-only describe observed source membership, never the absence of the other movement or a full-song primary axis.",
+    "unused": "No current S score, model feature, title-based role guess, difficulty value as role label, or 乱打 text regex is used. Specialist equivalent BPM annotations are provenance only."
+  },
+  "limitations": [
+    "Public sources overlap those used by earlier project work. This is a current-run corpus, not a claim of historically untouched external validation.",
+    "Prior private training catalogs and original train/test partitions are unavailable. Explicitly reviewed public example families are flagged separately; other historical overlap remains unknown.",
+    "Difficulty levels stratify collection only; artist/title/URL/WAV metadata establish family links only. None are permitted as role-prediction features.",
+    "Wave filename identity without compatible title and composer is unresolved evidence, not an automatic family merge.",
+    "Raw BMS, per-chart auxiliary labels, selection, and family manifests must remain outside the Git repository."
+  ],
+  "private_manifest_sha256": "ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51",
+  "schema": "openlr2.notesroles.collection-summary.v1",
+  "selection_sha256": "b0d09658443a7c8ecc65cf89a06951066549f09978bdb0164554eb1d8bda05b3",
+  "snapshot_date_kst": "2026-12-05",
+  "source_configuration_sha256": "51813ea3ed1285f46a3606a85af9515f1ee83f68fff3d7be9419107c00074eb4",
+  "source_counts": {
+    "code_stream": {
+      "invalid_md5_rows": 3,
+      "rows": 3447,
+      "unique_md5": 3444,
+      "valid_md5_rows": 3444
+    },
+    "delay_joy": {
+      "invalid_md5_rows": 1,
+      "rows": 1321,
+      "unique_md5": 1320,
+      "valid_md5_rows": 1320
+    },
+    "delay_wrench": {
+      "invalid_md5_rows": 0,
+      "rows": 666,
+      "unique_md5": 665,
+      "valid_md5_rows": 666
+    },
+    "insane": {
+      "invalid_md5_rows": 0,
+      "rows": 1035,
+      "unique_md5": 1035,
+      "valid_md5_rows": 1035
+    },
+    "satellite": {
+      "invalid_md5_rows": 0,
+      "rows": 2584,
+      "unique_md5": 2584,
+      "valid_md5_rows": 2584
+    },
+    "stella": {
+      "invalid_md5_rows": 0,
+      "rows": 2447,
+      "unique_md5": 2447,
+      "valid_md5_rows": 2447
+    }
+  },
+  "source_format_audit": {
+    "flag_semantics": "Syntactic source inventory only, not a decoder-support verdict or a selection feature.",
+    "lnobj_header_presence": 149,
+    "native_support_validation": "Performed by root feature extraction, reported separately; collector never invokes the score engine.",
+    "player_header_counts": {
+      "1": 860,
+      "2": 2,
+      "3": 1
+    },
+    "player_header_note": "Three sources declare PLAYER 2/3. No active player-2 channel was found by the collector. Header values and physical channel support are separate; native decoding determines final support. The collector non_sp_player_header flag accepts 1/3, so direct player_header_counts must be used for header auditing.",
+    "raw_channel_or_directive_flags": {
+      "bpm_or_stop_channels": 152,
+      "conditional_source": 3,
+      "long_note_channels": 148,
+      "mine_channels": 1,
+      "non_sp_player_header": 2
+    },
+    "verified_original_bytes": 72362848
+  },
+  "source_manifest_sha256": "997b475eb0ef541f4014a097c50b271f42d60a6e0876efaa9dcd171ad2407766",
+  "validation": {
+    "all_qualia_family_rows_diagnostic": true,
+    "all_selected_attempts_accounted_for": true,
+    "all_verified_md5_and_sha256_rechecked": true,
+    "failed_chart_replacements": 0,
+    "family_uncertainty_and_legacy_flags_propagated_consistently": true,
+    "partial_480_raw_family_graph_hashseed_repeatability": "PYTHONHASHSEED 1 and 2 yielded identical family and evidence digests",
+    "principal_780_selection_unchanged_when_qualia_diagnostic_was_restored": true,
+    "selection_uses_s_or_candidate_features": false,
+    "training_runs_performed_by_collector": 0,
+    "unique_md5_training_unit": true
+  }
+}
