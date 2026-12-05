@@ -1,0 +1,177 @@
+{
+  "definition_sources": [
+    "../features.hpp",
+    "../extract.cpp",
+    "confirm.json"
+  ],
+  "definitions": {
+    "clock": "Native original-rate rows32 whole-chart observation. Duration is time_end_s - time_start_s: first decoded onset through last decoded onset plus the median recent positive key-row interval, extended to the latest LN release if later. Rests and STOP time inside that span remain included; leading silence before the first decoded onset and BGM tail are not included.",
+    "double_disjoint_pair_fraction": "Among all consecutive keyboard-row pairs, fraction that are two-key to two-key with no shared key.",
+    "double_uniform_triple_fraction": "Among all consecutive keyboard-row triples, fraction with width 2 in every row and equal positive successive intervals under native relative tolerance 1e-7. Disjointness is not required.",
+    "hs31_pair_fraction": "Among all consecutive keyboard-row pairs, fraction whose head widths alternate 1 and at least 3; shared keys are permitted. A structural count, not a chart-role judgment.",
+    "js21_pair_fraction": "Among all consecutive keyboard-row pairs, fraction whose head widths alternate 1 and 2; shared keys are permitted. A structural count, not a chart-role judgment.",
+    "key_nps": "Decoded keyboard heads / that native whole-clock duration. LN heads count once; releases and scratch heads do not count as keyboard heads. This is not active-section or peak NPS.",
+    "row_basis": "Exact native onset equality only, in original 1234567. Fractions describe keyboard-head rows; scratch-only rows are not width observations, and held lanes do not increase head width. Distinct nearby timestamps remain distinct.",
+    "row_gap_ms_p50": "Linearly interpolated median positive time difference between consecutive keyboard-head rows, in milliseconds; includes source rests.",
+    "same_key_gap_ms_p50": "Linearly interpolated median positive interval between successive heads on the same original key, pooled over keys. This is a same-key interval, not measured anatomical finger-return time.",
+    "width1_fraction": "Fraction of keyboard-head rows containing exactly one key.",
+    "width2_fraction": "Fraction of keyboard-head rows containing exactly two keys.",
+    "width3plus_fraction": "Fraction of keyboard-head rows containing three or more keys."
+  },
+  "hashes": {
+    "features_provenance_sha256": "82333256932713759f5afb83aef78955753206df65771cc821789fabe45cf2a7",
+    "features_sha256": "0c4ce16ed6e21f91d21eeaef571f8b57d488e273035c5eed327a45a60966742b",
+    "frozen_id": "07bbdec406ab7b855934e862c27e2bf08b49d2f8ad88a6d6b9d2ae8d347b816a",
+    "frozen_matching_audit_sha256": "98ce0afcf350c5658c61c50202115ae3bd1a2879efd7aa304b7ff89030c20a46",
+    "generator_sha256": "06f9d3212a7353a7ac380bf35562f2f5307bf9d433b01056aad7a078cee14679",
+    "manifest_sha256": "ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51",
+    "matching_protocol_sha256": "d1d3886ee8255e596dce65db99ad98731f25a38c46fa3c07aadb78b5fe234c4f",
+    "native_cache_ledger_sha256": "661f48fea325fc73cdbe14967cee8aef96e66e060791465c2daef8e38ccc5a75",
+    "native_cache_sha256_by_md5": {
+      "1feb50f44a553fb7bec345e2667ecd86": "7de821e04e679830bbcf541892b46f60f62f41811eb4be604489ce931fd9570e",
+      "58814f1e2da1612b57376c8493b7116b": "be642bb119b869dda5c31e7ad7ff00d503afc0d6f27ca9030c87859cc0a50730",
+      "5cd695e773e6760949cb4588a2e6b408": "834a78fabc04721946a3d7bf09e085fb8c1f2b91fc0b935db10e749dc4aa264d",
+      "5ed23b440a64ad64c606faf2b0a7047d": "1bee4bed230f8f970544a51dc48f0bdf0b9f4c8bf65db60053f94e9bc76373b9",
+      "845a17536dee577f7a0afa067fa53621": "1abd50b711362e1ef2053fe557cbee90e613e3e07a9c8f43b7e9fe6290f8510b",
+      "88d0011ca533b42d785ff3b305340206": "ec6831a9ef7879e88878f85dfa457bd63291191a413f4fca98f61896a9e89faf"
+    },
+    "native_extractor_sha256": "da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4",
+    "sample_sha256": "422c154cc1eebef450dedbb0f4beff32939cebf73cd39203c033ad06060d7c2a",
+    "tsv_sha256": "7eb6d5de98c596cd911f4e3f19a0234030d3d798e4dee635023da80e4d0c53ea"
+  },
+  "public_title_sources": [
+    {
+      "data_sha256": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+      "data_url": "https://raw.githubusercontent.com/darksabun/darksabun.github.io/8e7f5e49207ee49326c0d3dc75a246506bffb48e/docs/table/archive/insane1/data.json",
+      "page_url": "https://nekokan.dyndns.info/~lobsak/genocide/insane.html",
+      "table": "insane"
+    },
+    {
+      "data_sha256": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+      "data_url": "https://stellabms.xyz/sl/score.json",
+      "page_url": "https://stellabms.xyz/sl/table.html",
+      "table": "satellite"
+    },
+    {
+      "data_sha256": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6",
+      "data_url": "https://stellabms.xyz/st/score.json",
+      "page_url": "https://stellabms.xyz/st/table.html",
+      "table": "stella"
+    }
+  ],
+  "rows": [
+    {
+      "band": "high",
+      "double_disjoint_pair_fraction": 0.023558082859463852,
+      "double_uniform_triple_fraction": 0.01056910569105691,
+      "hs31_pair_fraction": 0.3891145410235581,
+      "js21_pair_fraction": 0.05848903330625508,
+      "key_nps": 25.47086053412463,
+      "md5": "1feb50f44a553fb7bec345e2667ecd86",
+      "row_gap_ms_p50": 78.125,
+      "same_key_gap_ms_p50": 234.375,
+      "table": "insane",
+      "title": "おにコア [如月]",
+      "width1_fraction": 0.26461038961038963,
+      "width2_fraction": 0.17045454545454544,
+      "width3plus_fraction": 0.564935064935065
+    },
+    {
+      "band": "high",
+      "double_disjoint_pair_fraction": 0.07478890229191798,
+      "double_uniform_triple_fraction": 0.051297525648762825,
+      "hs31_pair_fraction": 0.24607961399276237,
+      "js21_pair_fraction": 0.13872135102533173,
+      "key_nps": 25.57191235059738,
+      "md5": "845a17536dee577f7a0afa067fa53621",
+      "row_gap_ms_p50": 60.97560975599947,
+      "same_key_gap_ms_p50": 182.92682926900738,
+      "table": "insane",
+      "title": "Auston (7hakkyooi)",
+      "width1_fraction": 0.4936708860759494,
+      "width2_fraction": 0.2055455093429777,
+      "width3plus_fraction": 0.30078360458107295
+    },
+    {
+      "band": "low",
+      "double_disjoint_pair_fraction": 0.04367816091954023,
+      "double_uniform_triple_fraction": 0.01611047180667434,
+      "hs31_pair_fraction": 0.07586206896551724,
+      "js21_pair_fraction": 0.2045977011494253,
+      "key_nps": 11.394459862805487,
+      "md5": "58814f1e2da1612b57376c8493b7116b",
+      "row_gap_ms_p50": 75.00000000000284,
+      "same_key_gap_ms_p50": 450.00000000000284,
+      "table": "satellite",
+      "title": "DAE [SP ANOTHER]",
+      "width1_fraction": 0.6452353616532721,
+      "width2_fraction": 0.18714121699196326,
+      "width3plus_fraction": 0.16762342135476463
+    },
+    {
+      "band": "low",
+      "double_disjoint_pair_fraction": 0.06496519721577726,
+      "double_uniform_triple_fraction": 0.026713124274099883,
+      "hs31_pair_fraction": 0.2482598607888631,
+      "js21_pair_fraction": 0.3665893271461717,
+      "key_nps": 11.37520661157032,
+      "md5": "5cd695e773e6760949cb4588a2e6b408",
+      "row_gap_ms_p50": 90.09009009000124,
+      "same_key_gap_ms_p50": 360.36036036000496,
+      "table": "satellite",
+      "title": "わたしはうたう -Hope-",
+      "width1_fraction": 0.5133256083429896,
+      "width2_fraction": 0.2966396292004635,
+      "width3plus_fraction": 0.19003476245654694
+    },
+    {
+      "band": "low",
+      "double_disjoint_pair_fraction": 0.03925845147219193,
+      "double_uniform_triple_fraction": 0.012008733624454149,
+      "hs31_pair_fraction": 0.17011995637949837,
+      "js21_pair_fraction": 0.09269356597600872,
+      "key_nps": 23.013573479508604,
+      "md5": "5ed23b440a64ad64c606faf2b0a7047d",
+      "row_gap_ms_p50": 85.7142857149995,
+      "same_key_gap_ms_p50": 171.42857142900425,
+      "table": "stella",
+      "title": "Romancecar (Kukan Junkyu Edit) [Ain't too proud to rely on!]",
+      "width1_fraction": 0.16339869281045752,
+      "width2_fraction": 0.2298474945533769,
+      "width3plus_fraction": 0.6067538126361656
+    },
+    {
+      "band": "low",
+      "double_disjoint_pair_fraction": 0.006715165081141578,
+      "double_uniform_triple_fraction": 0.004479283314669653,
+      "hs31_pair_fraction": 0.08561835478455512,
+      "js21_pair_fraction": 0.23894795747062114,
+      "key_nps": 23.097163120568045,
+      "md5": "88d0011ca533b42d785ff3b305340206",
+      "row_gap_ms_p50": 51.7241379309894,
+      "same_key_gap_ms_p50": 241.37931034499616,
+      "table": "stella",
+      "title": "Full of Tears -Endless Tears-",
+      "width1_fraction": 0.8120805369127517,
+      "width2_fraction": 0.1331096196868009,
+      "width3plus_fraction": 0.05480984340044743
+    }
+  ],
+  "schema": "notesroles-public-real-chart-measurements-v1",
+  "selection": {
+    "fit_count": 0,
+    "implementation": "../evaluate.py::nps_pairs",
+    "model_or_S_used_for_selection": false,
+    "reference": "confirm.json#/density_matched_pairs",
+    "rule": "Within each table's frozen matching audit, choose the smallest relative_difference; ties use the lexicographically sorted MD5 pair. Publish each pair's charts in MD5 order, without pair-side identities."
+  },
+  "validation": {
+    "cache_hashes_verified": 6,
+    "charts": 6,
+    "export_contains_private_paths_or_event_traces": false,
+    "export_contains_targets_or_analyst_judgments": false,
+    "matched_pair_ratios_verified": 3,
+    "native_values_matched_to_frozen_features": 60,
+    "whole_clock_nps_denominators_verified": 6
+  }
+}

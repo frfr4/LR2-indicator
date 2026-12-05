@@ -1,0 +1,51 @@
+{
+  "schema": "notesroles-locked-review-source-scope-v1",
+  "frozen_id": "07bbdec406ab7b855934e862c27e2bf08b49d2f8ad88a6d6b9d2ae8d347b816a",
+  "cases": 18,
+  "independent_original_song_families": 18,
+  "reviewer_kind": "analyst",
+  "source_scope": "whole chart",
+  "reviewed_scope": "one original 32-onset passage plus fixed context",
+  "source_to_passage_primary": {
+    "NOTES_source": {
+      "NOTES": 9
+    },
+    "DELAY_source": {
+      "joint": 5,
+      "NOTES": 3,
+      "DELAY": 1
+    }
+  },
+  "source_to_passage_presence": {
+    "NOTES_source": {
+      "cases": 9,
+      "notes_motion": 9,
+      "delay_motion": 1,
+      "both": 1
+    },
+    "DELAY_source": {
+      "cases": 9,
+      "notes_motion": 8,
+      "delay_motion": 7,
+      "both": 6
+    }
+  },
+  "primary_roles": {
+    "NOTES": 12,
+    "joint": 5,
+    "DELAY": 1
+  },
+  "source_key_sha256": "43380f2cfb9fc80d526705d87f91b016d1bdcdf81570aaba09e85fc3836db98d",
+  "review_sha256": "7e17c7ed23e3cbaaf82a05bf3b5b3c6afce6c01e85ffb2f1df65da0833773b7f",
+  "panel_index_sha256": "0110b97704a3a0636358679f82f10daecf8915d1ae608a5a8f545b47773bb7de",
+  "selection_report_sha256": "4fce91f4fff0d6c9449831d1b5620a6a81f67dd8d0bf7b6a954ffd6c356b4fd4",
+  "review_locked_before_source_join": true,
+  "selection_uses_model_outputs": false,
+  "model_changed": false,
+  "actual_fits": 0,
+  "new_model_predictions": 0,
+  "accuracy_calculated": false,
+  "interpretation": "Scope mismatch audit, not errors in the source table or human ground-truth accuracy. A DELAY-registered chart may contain a NOTES-like dense passage; this does not establish its whole-song dominant axis.",
+  "limitation": "A single analyst and one passage per chart, selected near the 75th percentile of local key NPS; density-biased passage sampling and no actual play records.",
+  "code_sha256": "ee567a8fc59c9977eea673b823fdde6812b3c68fcaa664704dfa48b020f64ccf"
+}

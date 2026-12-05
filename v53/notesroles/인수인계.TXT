@@ -1,15 +1,113 @@
-2026-12-05 12:37 KST — 발광·Satellite·Stella의 JS/HS/폭타 대 DELAY 학습 입력 동결
+2026-12-05 KST — 발광·Satellite·Stella JS/HS/폭타 대 DELAY의 네 회차 학습 완료
 
-사용자는 기존 Qualia 감사만으로 끝내지 말고 다른 세 난도표의 실제 곡을 비교 분석하며 동작 기준을 학습하도록 요청했다. 이전 notesseparation은 원인 감사이며 이번 notesroles는 별도 실제 역할 학습이다. 작업 브랜치는 research-v53-notes-delay-learning-20261205, 부모는 4bbd6e44e9460eddef1e6e949d0d5c3102d4bea2다.
+작업 브랜치: research-v53-notes-delay-learning-20261205
+입력 동결 체크포인트: f209c07b4e284fc63dc44c8f3c06fae963f52488
+앞선 Qualia 원인 감사: 4bbd6e44e9460eddef1e6e949d0d5c3102d4bea2
+제품·Windows 플레이판은 S다. 신규 역할 모형의 제품 채택, Windows 빌드, 패키징, ZIP 게시, workflow dispatch는 0회다.
 
-공식 세 난도표와 코드스트림/두 DELAY 전문표에서 S·후보 출력과 무관하게 864차분을 선정하고 863개 원본을 검산했다. 404 1개는 대체하지 않았다. 공개 원천의 등록은 약한 양성 근거이며 16분 난타표를 4키 JS/HS의 엄격한 정답이라고 해석하지 않는다. 라벨·원본·원곡 링크는 openlr2-private/notesroles-20261205에 있다. manifest SHA256은 ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51다.
+1. 현재 요청과 완료 판단
 
-split.json을 동결했다. train316차분/295family(N156,D160), select105/98(N53,D52), confirm106/99(N53,D53), diagnostic336/258이다. 미해결 원곡 연결·legacy 개별 검토·Qualia·mixed/pending은 diagnostic으로 격리했다. 같은 family가 학습/CV/선발/확인 양쪽에 걸치지 않는다. 과거 프로젝트 전체에서 처음 본 원곡이라는 주장은 하지 않는다.
+사용자는 Qualia의 NOTES가 DELAY만큼 높게 나오는 원인을 다른 발광·Satellite·Stella 곡과 비교하며 JS/HS/폭타와 DELAY의 동작 기준을 실제로 학습하라고 요청했다. 직전 notesseparation은 S 원인 감사이며 이번 notesroles는 원곡 분할을 둔 별도 학습이다.
 
-native tools/extract SHA256은 da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4. '--phrases --phrase-rows 32'를 학습에 쓴다. 4beat 모드는 설명용으로 남아 있다. 역할 입력은 실제 시각의 상대 간격, 동시 폭과 앞뒤 문맥·그립·손 분배다. 속도/NPS/ms는 별도이며 beat_gap_*·scratch_*·S 점수·표 레벨·제목을 역할 predictor에 넣지 않는다. 7키 전체 mask에서 4finger 교체량을 쓰는 잘못된 해석도 제외하고 실제 손/장비 투영한 값만 손 모형에 남긴다.
+네 회차 696회의 실제 적합과 동결 확인을 완료했다. 밀도와 구별되는 동작 구조는 학습했다. 그러나 전문표 등록 대조의 좋은 성능이 NOTES의 물리 정의를 보장하지 않았다. 선택된 hands가 전형적인 JS를 보존하지 못했고 순수 재타도 N 쪽으로 보내 제품에 채택하지 않는다. 상세 근거와 유지할 동작 구분은 RESULTS.md가 최신이다.
 
-속도와 가변 BPM 표기, LN/STOP·긴 쉼·스크래치 전용 입력·4연타 경계 검산을 완료했다. 실제 실행 바이너리와 재컴파일본 해시도 일치했다. 전체 native feature 캐시를 작성 중이고 현재 신규 모델 적합은 0회다.
+2. 비공개 입력과 지문
 
-다음 실행 순서는 features.py 완료 → train.py의 density/shape/local/hands 단계 → evaluate.py freeze → evaluate다. train/select로만 후보를 고른 뒤 확인 집합을 한 번 평가한다. 원곡 NPS 대응쌍, 표별·층별 결과, 새 실제 구절의 analyst blind 검토, 합성 기전 회귀를 구분한다. 평가로 모델을 다시 고르지 않는다. 무작위 4k 투영이나 현재 S를 7키 정답으로 삼지 않는다.
+실험 루트는 NOTESROLES_PRIVATE 환경변수에 설정한다.
+예: NOTESROLES_PRIVATE=/path/to/notesroles-20261205
 
-fit ledger의 완료 적합/서로 다른 설정·부분집합/중단·실패를 구분해 기록한다. 기준값 재평가나 bootstrap은 fit이 아니다. 역할 확률은 레이더 점수의 상한·압축식이 아니며 0~1000으로 환산하거나 제품에 적용하지 않았다. Windows 빌드 및 ZIP 게시는 요청받지 않아 0회다. 완료 시 README와 이 인수인계, WORKLOG에 실측 결과를 갱신한다.
+원본 BMS, 출처 사본, 원곡 연결, 개별 보조 목표·예측·구절 판정은 Git 밖에 있다. 공개에는 코드·집계·등록 대조 모형·지문만 남긴다. 현재 표를 다시 받으면 당시 사본과 달라질 수 있으므로 지문 확인 없이 동일 재현이라고 부르지 않는다.
+
+864차분을 점수·원본 특징을 보기 전에 선정했다. 863개 원본 검산 성공, HTTP 404 하나는 대체하지 않았다. 전체 750개의 원곡 family다. NOTES 쪽 출처는 16分乱打難易度表(仮)이며 JS/HS만의 확정 정답표가 아니다. DELAY 두 전문표와의 단독 등록 대조를 약한 감독으로 썼다. 미등록을 다른 동작의 부재로 만들지 않았다.
+
+manifest.json SHA256:
+ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51
+split.json SHA256:
+7f2cff2c14f8c48c40a41e8fda78b9d812d709f2b9f0c5752ef9caa6ec2b731e
+features/features.npz SHA256:
+0c4ce16ed6e21f91d21eeaef571f8b57d488e273035c5eed327a45a60966742b
+
+train 316차분/295family(N156,D160), select 105/98(N53,D52), confirm 106/99(N53,D53), diagnostic 336/258이다. 원곡 연결 미해결·이미 개별 검토한 원곡·Qualia·mixed/pending은 family 전체를 diagnostic으로 격리했다. 동일 원곡의 6배치·구절을 독립 표본으로 세지 않는다. 과거 모든 연구에서 미사용 원곡이라는 근거는 없다.
+
+3. 계측
+
+복원 S 소스: <복원된 S 소스 폴더>/OpenLR2-S
+upstream 09b666a9595d81a1f13126bcf1c1850afa83381b
+S checkpoint 82eae2638a42c0db131bcdb0096f54e34d65618b
+실행기 tools/extract SHA256:
+da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4
+
+별도로 컴파일한 tools/rebuilt-extract와 동일하다. 이는 Linux 진단 도구 컴파일이며 Windows/game 빌드가 아니다. build-provenance.json에 실제 컴파일 입력 103개 지문이 있다.
+
+학습 native 호출은 --phrases --phrase-rows 32, decode_seed=0이다. 원본 시각·동시 입력·LN·scratch를 보존한다. 조건 분기 3개 채보는 이 seed의 분기만 측정했고 모든 랜덤 분기를 검증한 것은 아니다. 전체 41,567개 native 행, 1,985 feature다. cache 키는 binary SHA와 phrase 인수 지문을 함께 써서 4beat 설명 모드와 혼용하지 않는다.
+
+역할 predictor에서 절대 밀도, beat_gap_*, scratch_*, ln_head_fraction, 전역 7키 mask의 잘못된 4finger inside/neighbour 통계, S/제목/표/레벨을 제외했다. 실제 손·장비로 투영한 통계는 hands에 남긴다. 1234567,7654321,1357246,6427531,1324657,7564231은 같은 한 채보의 반복 관측이다. 속도, 같은 실제 입력의 BPM 재표기, LN/STOP, 긴 쉼, scratch-only, 4재타 경계 검산을 완료했다.
+
+4. 실제 완료 학습
+
+density/shape/local/hands 각 29설정 × (5fold + all_train) = 각 174회, 총 696회다. 교차검증 580회, 전체 train 116회, 모수 명세 29개, 단계별 설정 116개다. 실패·중단은 0회. 내부 tree, bootstrap 1,000회, 배치·배속, 고정 예측 반복은 fit에 넣지 않는다.
+
+선정 모수:
+density: logistic C=0.1, 입력 3.
+shape: logistic C=10, 허용 59 / 상수 제거 후 58.
+local: hist leaves=7, L2=0.1, lr=0.07, iter=120, minleaf=15, 허용 472 / 456.
+hands: hist leaves=3, L2=0.1, lr=0.07, iter=120, minleaf=15, 허용 1,880 / 1,864.
+
+OOF / select / confirm 균형 정확도:
+density 67.17 / 67.60 / 64.38%
+shape   84.71 / 84.73 / 86.64%
+local   84.33 / 84.36 / 80.65%
+hands   87.59 / 86.48 / 83.73%
+
+이는 전문표 등록 대조이지 인간의 구절 역할 정답률이 아니다. Local 추가는 개선에 실패했다. 개발 선발 규칙으로 hands를 동결한 후 confirm을 평가했다. 확인에서 더 좋게 나온 shape로 다시 고르지 않았다.
+
+fits/{stage}-current.json이 실제 완료 버전 디렉터리를 가리킨다. fits.sqlite는 실제 시도 대장, predictions-{id}.npz는 개별 예측, model-{id}.joblib 및 model.json은 모형이다. 공개 results/fit-ledger.tsv와 .json은 개인 자료를 제외한 전체 실행 대장이다.
+
+5. 동결과 확인군 사용 상태
+
+frozen_id:
+07bbdec406ab7b855934e862c27e2bf08b49d2f8ad88a6d6b9d2ae8d347b816a
+선택 hands model SHA256:
+a5c6855d131316d6b0fdbe541d0c4589f284e534128633a97f8a654291a988b2
+
+fits/frozen.json과 evaluation/state.json/report.json 및 네 예측 NPZ에 실행 기록이 있다. 확인 106차분/99family를 각 모형 한 번, 총 네 고정 모형으로 평가했다. 완료 뒤 evaluate.py 재실행은 해시와 저장 결과를 확인하며 새 추론·적합을 하지 않는다. 이 확인군은 이미 사용했으므로 다음 후보에서 처음 본 확인군이라고 쓰면 안 된다. Portable 모델이 저장된 선발 예측을 2e-12 이내로 재현하는지 동결 전에 확인했다.
+
+Hands 확인: 발광 78.57%, Satellite 72.62%, Stella 92.19%. 표별 소속 중복 때문에 차분 수 합이 106을 넘는다. 발광 low 확인에는 D 등록이 없어 그 층의 균형 정확도가 없다. 원곡 bootstrap 95% 구간은 전체 76.58–90.77%다.
+
+개발에서 정한 confidence margin=0.15(p 0.35–0.65 보류)는 확인에서 양쪽 정밀도 90%를 유지하지 못했다. D 87.18%, N 85.86%다. 보류 밖이라는 이유로 확실한 동작 판정이라고 부르지 않는다.
+
+동일 표/구간에서 NPS 비 1.15 이하인 28쌍·56원곡: density 15/28, shape 27/28, local 26/28, hands 27/28. 기존 S 비율은 28/28이며 전체 AUC도 S 0.9669 > hands 0.9102다. 새 후보가 S를 전반적으로 개선했다고 할 수 없다. S에서 NOTES>=DELAY를 쓰는 균형 정확도는 81.66%이고 별도 임계값 적합은 하지 않았다.
+
+6. 의미 실패와 유지할 기준
+
+Train의 2↔1 전이 비중 중앙값은 D 등록 21.92%, N 등록 12.46%다. 넓은 16분 난타표/DELAY표의 등록 상관은 JS/HS의 물리 정의와 같지 않다. 실제 DELAY 채보에도 JS/HS 문맥이 섞일 수 있다. 전곡 라벨 하나를 동작의 독점 정답으로 쓰면 전형적 JS를 반대로 배울 수 있다.
+
+기전 20종 × 3배속을 검사했다. Hands JS 2↔1의 N 예측 0.1540은 단타로 편 대조 0.1673보다 낮았다. HS 3+↔1은 0.7293, 순수 한 키 연타 0.5561, 고정 pair chordjack 0.5747이다. Local은 JS/HS 둘 다 낮았고 shape는 JS/HS를 보존하지만 pure jack까지 거의 1이다. 세 후보 모두 제품의 NOTES 판정기로 채택하지 않는다. 입력 불변성 PASS가 JS 보존 FAIL을 상쇄하지 않는다.
+
+JS/HS/변하는 다중 그립, 단음·병렬·시차 흐름, 긴 동일 레인 재타/고정 그립/짧은 재타 인계를 각자 관측하고 혼합을 허용한다. 2→2를 모두 DELAY로 정하거나 같은 손 화음만 NOTES로 제한하지 않는다. 원생 4키 참조를 7키 절대 주축 정답으로 환산하지 않는다. 다른 축 감점, 곡명 예외, 축 정렬, 점수 상한·소프트캡은 없다.
+
+Qualia는 적합/선발/확인에서 제외한 known diagnostic이다. 동결 후 N 등록 예측은 density 0.4648, shape 0.000314, local 0.0511, hands 0.2004다. 동작 모형 세 개 모두 D 쪽이지만, 제품 S의 NOTES 694.55/DELAY 736.53을 고쳤다는 뜻은 아니다. 이 확률을 레이더 점수로 환산하지 않았다.
+
+7. 실제 구절의 익명 검토
+
+blind-panel/reviewer에는 confirm에서 고른 서로 다른 원곡 18개의 원본 32onset 구절과 앞뒤 문맥이 있다. 표/층/등록대조 및 고정 MD5 규칙으로 원곡을 선정했고, 구절은 key NPS 75백분위에 가까운 위치다. 선정에 모형 출력이나 S를 보지 않았다. 조건 분기 1개를 제외했다. 직접 선정 17개와 발광 low/D 부재에 따른 같은 표/역할 middle 대체 1개다. Source decoder와 native의 실제 시계·타수는 18/18 일치했다.
+
+검토자는 곡명·MD5·표·레벨·등록·S·모형을 가리고 actual lane/time만 본다. 개별 판정은 blind-review에 비공개로 두며, analyst 판정이지 실제 인간 플레이 자료가 아니다. 이 검토는 동결 후 의미 감사로서 현재 모형의 재선발·재적합에 쓰지 않는다. 공개 집계는 results의 blind 관련 파일, 원본·그림·대응표는 Git 밖에 둔다.
+
+18개 판정 잠금을 완료했다. 주역할은 NOTES 12, joint 5, DELAY 1이고 NOTES 동작 존재 17, DELAY 존재 8, 공존 7이다. 지속적/짧은 JS는 6/2, HS는 9/1이다. 단일 AI 분석자이며 비교적 밀도가 높은 구절 하나씩의 표본이라 전곡 주축·인간 정확도로 확대하지 않는다. 검토자가 프로젝트 코드를 전혀 몰랐다는 주장은 하지 않으며, 해당 패널의 대응표·개별 출처/S/예측을 가린 범위다.
+review-v1.json SHA256: 7e17c7ed23e3cbaaf82a05bf3b5b3c6afce6c01e85ffb2f1df65da0833773b7f
+잠금 뒤 source key와 합친 집계: N 등록 9구절은 N 9; D 등록 9구절은 N 3/joint 5/D 1. D 등록의 선택 구절 8개에 N 동작이 있었다. 이는 출처 오류율이 아니라 전곡·구절의 범위 차이다. summarize_review.py가 지문을 검산하고 공개 blind-source-scope.json에는 집계만 남긴다.
+
+examples.py는 동결된 28 NPS 대응쌍에서 표별 최소 밀도 차이 한 쌍씩을 골라 실곡 6개의 공개 물리 관측만 저장했다. 결과는 real-chart-measurements.json/tsv다. 개인 판정·보조 목표·원본 이벤트는 없으며 모델 성능을 보고 예시를 고르지 않았다.
+
+8. 재개 경계
+
+현재 네 회차 계산은 끝났다. 입력 동결 시점의 0fit/학습 예정 메모를 현재 진행 상태로 오인하지 않는다. 새로운 역할 모형을 만들 때 전곡 전문표 양성과 구절별 다중 역할/주체 정답을 구별하고, 현재 확인 자료의 사용 이력을 이어 기록한다. 신규 확인 자료나 재사용 진단임을 명시한 평가 없이 제품 개선으로 승격하지 않는다.
+
+완료 대장 및 S 진단 재생:
+python3 -B v53/notesroles/report_run.py $NOTESROLES_PRIVATE v53/notesroles/results
+
+고정 확인 결과 재검산(완료 뒤 새 추론/fit 없음):
+python3 -B v53/notesroles/evaluate.py evaluate $NOTESROLES_PRIVATE/manifest.json $NOTESROLES_PRIVATE/split.json $NOTESROLES_PRIVATE/features/features.npz $NOTESROLES_PRIVATE/fits v53/notesroles/results
+
+새 학습 시 train.py는 코드/입력/분할 지문으로 새 버전을 만든다. 같은 설정의 재시작도 실제 fit은 append-only 대장에 남기며 과거 실행을 덮어쓰지 않는다. 이번에 실제 선수 기록이나 과거 개인 피드백/BEST를 복원하지 않았다. Windows/game 빌드는 새로운 명시 요청이 있을 때만 진행한다.

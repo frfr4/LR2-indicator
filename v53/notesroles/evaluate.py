@@ -102,6 +102,17 @@ def align_prediction(saved_ids, prediction, expected):
     return np.array([p[lookup[md]] for md in expected])
 
 
+def verify_portable_select(model, select, saved_prediction, stage):
+    predicted = verify_probability(predict_export(model,
+        [dict(zip(select["names"], row)) for row in select["x"]]), len(select["y"]))
+    saved = verify_probability(saved_prediction, len(select["y"]))
+    error = float(np.max(np.abs(predicted - saved)))
+    if error > 2.e-12:
+        raise ValueError("Portable model differs from its saved select predictions: " + stage
+                         + " (maximum error=" + repr(error) + ")")
+    return error
+
+
 def counts(data):
     return dict(charts=len(data["y"]), families=len(set(data["family"])),
                 source_charts={"DELAY_source": int(np.sum(data["y"] == 0)),
@@ -163,7 +174,8 @@ def frozen_public(frozen):
                 sources=frozen["sources"], code_hashes_at_freeze=frozen["code_hashes"],
                 stages={s: {k: frozen["models"][s][k] for k in
                             ("version", "selected_id", "model_sha256", "selected_report_sha256",
-                             "development_predictions_sha256", "development", "development_rank")}
+                             "development_predictions_sha256", "portable_select_max_error",
+                             "development", "development_rank")}
                         for s in STAGES},
                 confidence=frozen["confidence"], evaluation_protocol=frozen["evaluation_protocol"],
                 development_counts=frozen["development_counts"],
@@ -233,6 +245,10 @@ def freeze(a):
         with np.load(pred_path, allow_pickle=False) as saved:
             oof = align_prediction(saved["train_ids"], saved["oof"], train["ids"])
             selected = align_prediction(saved["select_ids"], saved["select"], select["ids"])
+        # Match the artifact being frozen to the development predictions used
+        # for selection. Matching report metrics alone would not detect a stale
+        # or accidentally replaced model.json with the same feature schema.
+        portable_select_error = verify_portable_select(model, select, selected, stage)
         for part, data, p in (("oof", train, oof), ("select", select, selected)):
             reproduced = metrics(data["y"], data["family"], p)
             for key in ("balanced_accuracy", "log_loss", "auc"):
@@ -245,6 +261,7 @@ def freeze(a):
                              model_sha256=hashes["model"], selected_report_sha256=hashes["report"],
                              development_predictions_sha256=hashes["predictions"],
                              development=report["selected"], development_rank=list(rank(report["selected"])),
+                             portable_select_max_error=portable_select_error,
                              artifact_paths=paths, artifact_hashes=hashes, model=model)
         development_predictions[stage] = (oof, selected)
     chosen = max(SEMANTIC, key=lambda s: (tuple(models[s]["development_rank"]), -SEMANTIC.index(s)))

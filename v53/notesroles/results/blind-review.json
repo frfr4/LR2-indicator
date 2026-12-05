@@ -1,0 +1,96 @@
+{
+  "schema": "notesroles-public-blind-review-v1",
+  "cases": 18,
+  "reviewer_kind": "single AI analyst",
+  "human_gameplay_judgments": 0,
+  "scope": "익명으로 제시된 원본 7키 구절의 동작 관찰. 전곡의 독점 주축이나 인간 실플 정답을 확정하는 평가가 아니다.",
+  "primary_roles": {
+    "NOTES": 12,
+    "joint": 5,
+    "DELAY": 1
+  },
+  "primary_confidence": {
+    "high": 12,
+    "moderate": 6
+  },
+  "notes_motion_present": 17,
+  "delay_motion_present": 8,
+  "both_notes_and_delay_motion_present": 7,
+  "canonical_js_evidence": {
+    "not_observed": 10,
+    "brief": 2,
+    "sustained": 6
+  },
+  "canonical_hs_evidence": {
+    "not_observed": 8,
+    "sustained": 9,
+    "brief": 1
+  },
+  "presence_counts": {
+    "HS": 10,
+    "JS": 8,
+    "LN_constraint": 1,
+    "consecutive_lane_rehit": 2,
+    "moving_chord_burst": 12,
+    "offset_sequential_flow": 6,
+    "parallel_regular_flow": 1,
+    "repeated_grip": 2,
+    "scratch_interaction": 6,
+    "single_stream": 7
+  },
+  "count_semantics": {
+    "primary_role": "제시된 구절의 주된 동작에 대한 분석자 판단이다. 전곡 표 등록 정답과 동일하지 않다.",
+    "joint": "서로 다른 동작의 명확한 공존이며, 근거 부족을 뜻하는 uncertain과 구별한다.",
+    "presence": "한 구절에 여러 동작이 있을 수 있으므로 존재 개수는 합산해 배타적인 분류 비율로 만들지 않는다.",
+    "confidence": "분석자의 구절 해석 신뢰도이다. 인간 정답률이나 보정된 확률이 아니다."
+  },
+  "selection_scope": {
+    "passages_per_selected_chart": 1,
+    "focused_key_rows_per_passage": 32,
+    "selection_key_nps_percentile": 75,
+    "description": "각 선택 채보에서 key NPS의 75백분위 기준으로 고른 32키행 구절 하나를 판독했다.",
+    "limitations": [
+      "한 채보의 한 구절만 보므로 다른 구절에 존재하는 동작이나 전곡의 주역할을 판정할 수 없다.",
+      "75백분위 NPS 기준은 속도와 밀도 쪽으로 선택 범위를 제한한다. 전체 채보 구간의 무작위 대표 표본이 아니다.",
+      "18개 구절을 단일 AI 분석자가 판독했으며, 독립적인 인간 실플 검증이 아니다.",
+      "관찰상 DELAY 단독 주역할은 1개이므로 두 주역할의 균형 있는 정확도 시험으로 사용할 수 없다."
+    ]
+  },
+  "blind_scope": {
+    "hidden_panel_information_before_review_lock": [
+      "원곡/익명번호 대응표",
+      "제목 및 출처 표 등록 역할",
+      "해당 패널의 S 점수",
+      "해당 패널의 후보 모형 예측"
+    ],
+    "observations_locked_before_panel_unblinding": true,
+    "project_code_reviewed": true,
+    "clarification": "익명성은 해당 패널의 대응·출처·점수·예측 정보에 적용했다. 분석자는 프로젝트 코드, 특성 정의 및 select 재현 검사를 검토한 상태였다. 프로젝트 전체를 보지 않았다는 주장이 아니다."
+  },
+  "substantive_findings": [
+    "동시와 단음이 실제로 교대하는 JS/HS는 빠르기와 별개로 확인할 수 있었다. 매우 빠른 구절에도 JS가 명확한 경우가 있어 빠르기만으로 DELAY로 옮길 수 없다.",
+    "단음 없이 2~5키 묶음이 계속 바뀌는 구절은 전형적 JS/HS와 구분한 다중그립 폭타로 기록했다. 한 손의 실제 복수 키 동작이 있어 단순 병렬 단음 두 줄과 같지 않았다.",
+    "거의 전부 단음인 순차 하강·상승 흐름은 고립된 이중 입력 하나가 있어도 JS/HS 증거로 보지 않았다.",
+    "짧은 빠른 단음 묶음, JS/HS, 고정 그립 재타, 스크래치/LN이 같은 구절에 공존할 수 있어 여러 사례를 joint로 유지했다."
+  ],
+  "evaluation_limits": {
+    "human_role_accuracy_established": false,
+    "whole_chart_source_accuracy_from_phrase_review_calculated": false,
+    "whole_chart_model_accuracy_from_phrase_review_calculated": false,
+    "interpretation": "전곡 source 등록이나 전곡 모형 출력과 구절 판정을 비교한 일치율을 실제 역할 정답률로 해석하지 않는다. 잠금 후의 교차 집계는 관찰 단위가 다른 자료의 대조이다."
+  },
+  "model_changes_from_this_review": {
+    "actual_fits": 0,
+    "model_reselections": 0,
+    "threshold_updates": 0,
+    "locked_case_judgments_rewritten": false
+  },
+  "actual_fits": 0,
+  "provenance": {
+    "review_sha256": "7e17c7ed23e3cbaaf82a05bf3b5b3c6afce6c01e85ffb2f1df65da0833773b7f",
+    "aggregate_sha256": "4a8cc67b0882ae6e94201ac3a04d68ea5f97134e0621df3271214eb9b693f653",
+    "panel_index_sha256": "0110b97704a3a0636358679f82f10daecf8915d1ae608a5a8f545b47773bb7de",
+    "rubric_sha256": "b8a617d8573a0d6062f236d68332773a9b29319a0dfc1ef15e8a7688ffbd0dc9"
+  },
+  "publication_scope": "집계와 비식별 동작 요약만 포함한다. 개별 구절 판정·대응표·원본 노트 및 시각열은 포함하지 않는다."
+}

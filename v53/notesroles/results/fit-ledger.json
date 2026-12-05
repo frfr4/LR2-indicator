@@ -1,0 +1,105 @@
+{
+  "schema": "notesroles-completed-fit-ledger-v1",
+  "frozen_id": "07bbdec406ab7b855934e862c27e2bf08b49d2f8ad88a6d6b9d2ae8d347b816a",
+  "stages": {
+    "density": {
+      "settings": 29,
+      "input_features": 3,
+      "selected_portable_features": 3,
+      "actual_fits": 174,
+      "attempts_by_status": {
+        "completed": 174
+      },
+      "distinct_setting_subset_fits": 174,
+      "full_training_fits": 29,
+      "selected_id": 3,
+      "selected_config": {
+        "kind": "logistic",
+        "C": 0.1
+      },
+      "ledger_sha256": "b218d755e53033417f7b8bb56c5513b621d87bd1b95951242e51204a9a2b2859",
+      "model_sha256": "4407d9001f4eeb56a8536c58610df848cdebbf3707ad0ef406cc2f7045a7a67d"
+    },
+    "shape": {
+      "settings": 29,
+      "input_features": 59,
+      "selected_portable_features": 58,
+      "actual_fits": 174,
+      "attempts_by_status": {
+        "completed": 174
+      },
+      "distinct_setting_subset_fits": 174,
+      "full_training_fits": 29,
+      "selected_id": 7,
+      "selected_config": {
+        "kind": "logistic",
+        "C": 10.0
+      },
+      "ledger_sha256": "9e9aec08b2456831da24f28f734b8eaa0f97aab1979937b5a1ef5a36da7f8fe2",
+      "model_sha256": "9ae8bf3cb10f6432ba10333a50f5151f78bfe4f23ff51ac14ac2e784678ad170"
+    },
+    "local": {
+      "settings": 29,
+      "input_features": 472,
+      "selected_portable_features": 456,
+      "actual_fits": 174,
+      "attempts_by_status": {
+        "completed": 174
+      },
+      "distinct_setting_subset_fits": 174,
+      "full_training_fits": 29,
+      "selected_id": 23,
+      "selected_config": {
+        "kind": "hist",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 0.1,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "ledger_sha256": "a3c261a4d082cd6e4eb74aaa494953aa2f40ca3727a0d83d32b3a995ced9f6d6",
+      "model_sha256": "d893d9cb19820c2259376ef32d00539023d74ce951a6840d227e3920815df13e"
+    },
+    "hands": {
+      "settings": 29,
+      "input_features": 1880,
+      "selected_portable_features": 1864,
+      "actual_fits": 174,
+      "attempts_by_status": {
+        "completed": 174
+      },
+      "distinct_setting_subset_fits": 174,
+      "full_training_fits": 29,
+      "selected_id": 20,
+      "selected_config": {
+        "kind": "hist",
+        "max_leaf_nodes": 3,
+        "l2_regularization": 0.1,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "ledger_sha256": "35e35bc01612198f3c4bef057ea312401c59c82fb17c718533002311657e5cd0",
+      "model_sha256": "a5c6855d131316d6b0fdbe541d0c4589f284e534128633a97f8a654291a988b2"
+    }
+  },
+  "stages_count": 4,
+  "hyperparameter_specifications": 29,
+  "stage_setting_specifications": 116,
+  "actual_completed_fits": 696,
+  "attempts_by_status": {
+    "completed": 696
+  },
+  "actual_full_training_fits": 116,
+  "actual_cross_validation_fits": 580,
+  "axes_fitted": 0,
+  "outputs_fitted": [
+    "binary specialist-registration contrast"
+  ],
+  "bootstrap_fits": 0,
+  "model_control_fits": 0,
+  "reporting_fits": 0,
+  "settings_table_sha256": "b183ba11d79a99216b13b800dd0d6e72ecefb2569d76143fcb50a557581944ec",
+  "reporting_code_sha256": "b23f8f74dc5e0e9d78cdbfa3d0625178ce91e27630d86fb71508eb1fb7476345",
+  "note": "Each estimator.fit is one actual fit; internal boosting trees, reused predictions, bootstrap draws and layouts are not additional fits."
+}

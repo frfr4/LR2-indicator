@@ -1,0 +1,254 @@
+{
+  "S_or_model_predictions_read": false,
+  "actual_strata": [
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "insane"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "insane"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "insane"
+    },
+    {
+      "band": "middle",
+      "cases": 2,
+      "source_registration": "DELAY",
+      "table": "insane"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "insane"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "satellite"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "satellite"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "satellite"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "satellite"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "satellite"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "satellite"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "stella"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "stella"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "stella"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "stella"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "stella"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "stella"
+    }
+  ],
+  "alternative_hand_split": "1234|567",
+  "clock_validation_failures": 0,
+  "context_onset_rows_per_side": 8,
+  "current_model_reselection_allowed": false,
+  "delivered_cases": 18,
+  "fallbacks": [
+    {
+      "actual_band": "middle",
+      "reason": "No nonconditional eligible confirm chart in the requested source stratum; same-table/same-role nearest-band fallback without family reuse.",
+      "requested_band": "low",
+      "source_registration": "DELAY",
+      "table": "insane"
+    }
+  ],
+  "fit_count": 0,
+  "generator_sha256": "c35e2462c74f8718b3c1c7d7485453d7c4ff5e8258587fba93b351ebcdeb67b3",
+  "hash_encoding_note": "The public summary and private key use exact split.json bytes. selection-plan.json separately fingerprints split contents as sorted, indented JSON under its split_sha256 field; that canonical digest is not the original-file byte digest.",
+  "independent_confirm_families": 18,
+  "manifest_sha256": "ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51",
+  "native_clock_consistency_passed": 18,
+  "native_extractor_cache_id": "da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4-a75a10da6121",
+  "original_layout": "1234567",
+  "original_onset_rows_not_merged": true,
+  "preselection_exclusion_counts": {
+    "conditional_source": 1
+  },
+  "primary_hand_split": "123|4567",
+  "private_key_sha256": "43380f2cfb9fc80d526705d87f91b016d1bdcdf81570aaba09e85fc3836db98d",
+  "requested_strata": [
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "insane"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "insane"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "insane"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "insane"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "insane"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "insane"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "satellite"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "satellite"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "satellite"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "satellite"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "satellite"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "satellite"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "stella"
+    },
+    {
+      "band": "high",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "stella"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "stella"
+    },
+    {
+      "band": "low",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "stella"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "DELAY",
+      "table": "stella"
+    },
+    {
+      "band": "middle",
+      "cases": 1,
+      "source_registration": "NOTES",
+      "table": "stella"
+    }
+  ],
+  "reviewer_bundle_sha256": "e84e3570d63eb469f968a452926df84565855b2569ab291a713955de50848c32",
+  "reviewer_index_sha256": "0110b97704a3a0636358679f82f10daecf8915d1ae608a5a8f545b47773bb7de",
+  "reviewer_metadata_blinding_checks_passed": 18,
+  "schema": "notesroles-blind-panel-selection-v1",
+  "scratch_side": "left",
+  "selected_cases": 18,
+  "selection_plan_sha256": "9c99a478adc1945c6261c042a9101ecf1a936974250d41a97ad2f2d157b4d748",
+  "source_reader_sha256": "095e321c8a26406c7702abcee6b042a1880da19709296d63bf6c06c6a170fd56",
+  "split_sha256": "7f2cff2c14f8c48c40a41e8fda78b9d812d709f2b9f0c5752ef9caa6ec2b731e"
+}

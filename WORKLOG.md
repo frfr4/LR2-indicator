@@ -1310,3 +1310,25 @@ A/B 한정과 엄격 원본 시계의 두 후보 모두 Qualia NOTES는 694.37�
 실제 시각의 상대 간격·동시 폭 문맥·그립 변화·같은 키 복귀와 6배치/두 장비를 읽는 native extractor를 구현했다. 학습 bag은 32개 건반 onset과 큰 상대 휴식 경계로 나누며 손 상태는 이어 간다. 순수 가속·같은 실제 입력의 가변 BPM 재표기·LN/STOP·스크래치 단독·4연타 경계를 검산했다. 실행본과 재컴파일본은 SHA256 da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4로 일치한다. 의미 모형에서 절대 밀도·beat 격자·scratch·기존 S 점수를 제외한다. [계측 검산](v53/notesroles/results/extract-checks.json)
 
 이 체크포인트의 실제 모형 적합은0회, 전체 원본 특성 캐시 작성 중이다. 이후 밀도 기준선→전곡 형태→국소 구절 분포→손 배치의 각 모형을 새로 적합하고 원곡별 교차 검증·선발 후 동결 확인한다. fit 실행 대장은 재시작한 실제 적합도 덮어쓰지 않으며 bootstrap·고정 예측 재평가를 학습 횟수로 세지 않는다. 새 브랜치에 매칭하는 push workflow는44개중0개다. 제품 S·Windows 빌드·ZIP 게시 변경은0회다. [현재 인수인계](v53/notesroles/인수인계.TXT)
+
+### 2026-12-05 12:50 KST · NOTES/DELAY 네 회차 실제 적합과 원곡 확인 평가 완료
+
+입력 동결 뒤 863차분의 native 41,567행·1,985열 추출을 마쳤다. 밀도 기준선, 전곡 동작 형태, 국소 구절 분포, 손 배치 관측을 각각 29설정×(원곡 교차분할 5개+전체 train)로 적합했다. 실제 완료 696회는 CV 580회+전체 train 116회이며 실패·중단은 0회다. 내부 boosting tree, bootstrap, 고정 예측 재평가, 6배치·배속 반복은 fit에 넣지 않았다. [완료 실행대장](v53/notesroles/results/fit-ledger.tsv) · [설정·부분집합별 집계](v53/notesroles/results/fit-ledger.json)
+
+OOF/select의 고정 선발 규칙으로 hands를 선택하고 모형·입력·문턱을 동결했다. frozen_id는 `07bbdec406ab7b855934e862c27e2bf08b49d2f8ad88a6d6b9d2ae8d347b816a`다. Portable 모델이 저장된 select 예측을 2e-12 이내로 재현하는지 동결 전에 검사했다. Confirm 106차분/99원곡을 각 고정 모형 한 번 평가한 균형 정확도는 density 64.38%, shape 86.64%, local 80.65%, hands 83.73%다. 이는 전문표 등록 대조의 성능이다. 확인에서 더 높은 shape로 재선발하지 않았다. Local 회차는 개선에 실패했고 hands 확인은 발광 78.57%·Satellite 72.62%·Stella 92.19%로 차이가 컸다. [동결](v53/notesroles/results/freeze.json) · [확인](v53/notesroles/results/confirm.json)
+
+같은 표·구간에서 평균 건반 NPS 비 1.15 이하인 28쌍/56원곡을 비교했다. 등록군의 상대 순위는 density 15/28, hands 27/28, 기존 S 비율 28/28이었다. 전체 AUC도 S 0.9669 > hands 0.9102여서 새 후보가 S를 전반적으로 개선했다고 주장하지 않는다. 개발에서 양쪽 정밀도 90%를 요구해 정한 p=0.35~0.65 보류 기준도 확인에서는 D 87.18%/N 85.86%로 하락했다. 발광 low 확인에는 D 등록이 없어 그 층의 균형 정확도를 계산하지 않았다. 원곡 bootstrap 1,000회는 fit 0이며 전체 BA 95% 구간은 76.58~90.77%다. [S·혼합 진단](v53/notesroles/results/postfreeze-diagnostics.json)
+
+20종×3배속의 기전 대조에서 hands는 JS 2↔1의 N 등록 예측이 0.1540으로 단타로 편 대조 0.1673보다 낮았다. 순수 한 키 연타 0.5561과 고정 2키 chordjack 0.5747도 N 쪽이었다. Shape는 JS/HS를 보존했지만 pure jack까지 거의 1이어서 대체 승격하지 않는다. 세 후보 모두 제품의 NOTES 판정기로 채택하지 않는다. 배속·scratch·독립된 뒤 구절에 대한 local 관측 불변과 원래 S JACK의 가속 비감소는 통과했으나 의미 실패와 구별했다. [기전 비교·실제 tree 경로](v53/notesroles/results/model-controls-comparison.md)
+
+### 2026-12-05 13:07 KST · 실제 익명 구절 검토, 출처 범위 차이 확인과 학습 결과 보존
+
+확인 원곡 18개에서 모형/S와 무관한 표·구간·MD5 규칙으로 원곡을 골랐다. 구절은 local key NPS 75백분위에 가까운 32onset과 앞뒤 문맥이다. 직접 17개, 발광 low/D 후보 부재에 따른 같은 표·역할의 middle 대체 1개이며 원본 시계/타수 일치는 18/18이다. 곡명·MD5·표·레벨·등록·개별 S·예측을 가리고 단일 AI 분석자가 검토한 뒤 해시로 잠갔다. 프로젝트 코드 자체를 전혀 모르는 검토자나 실제 플레이어라고 부르지 않는다. [패널 선정](v53/notesroles/results/blind-panel-selection.json) · [검토 집계](v53/notesroles/results/blind-review.md)
+
+분석자의 주역할은 NOTES 12/joint 5/DELAY 1, 동작 존재는 N 17/D 8/공존 7이었다. 지속적/짧은 JS는 6/2, HS는 9/1이다. 잠금 뒤 대응표와 합친 집계에서 N 등록 9개의 선택 구절은 N 9, D 등록 9개의 선택 구절은 N 3/joint 5/D 1이었다. D 등록의 선택 구절 8개에 N 동작이 있었다. 이는 전곡 등록과 특정 구절의 범위 차이이며 표 오류율이나 인간 주축 정답률이 아니다. 비교적 밀도가 높은 한 구절씩을 고른 표본이라는 한계를 남겼고 현재 모형의 재적합·재선발에는 사용하지 않았다. [출처·구절 범위](v53/notesroles/results/blind-source-scope.json)
+
+Train의 2↔1 전이 비율 중앙값은 D 등록 21.92%/N 등록 12.46%였고 선발에서도 같은 방향이었다. 넓은 16분 난타표 등록을 엄격한 JS/HS 정답으로 바꾸면 이런 상관을 반대로 학습할 수 있다는 구체적인 실패 경로다. 모든 과거 학습 부진의 원인 비율을 확정한 것은 아니다. 역할 증거·주체·강도·전곡 집계를 분리하고 혼합을 보존하는 기준을 기록했다. [구조 분포](v53/notesroles/results/source-structure.json) · [결과와 동작 구분](v53/notesroles/RESULTS.md)
+
+각 표에서 NPS가 가장 가까운 실곡 한 쌍씩, 총 6개의 공개 물리 관측도 보존했다. Stella의 Romancecar/Full of Tears 차분은 NPS 23.014/23.097이지만 3키 이상 행은 60.68%/5.48%였다. 후보 성능을 보고 예시를 고르지 않고 개별 보조 정답은 붙이지 않았다. Qualia는 known diagnostic으로만 적용했으며 N 등록 예측 shape 0.000314/local 0.0511/hands 0.2004로 D 쪽이지만 제품 S NOTES 694.55/DELAY 736.53을 수정한 것은 아니다. [실곡 측정](v53/notesroles/results/real-chart-measurements.tsv)
+
+원본 BMS·원시 타건·개별 보조 정답·판정·대응표는 Git 밖에 두고 코드·모형·집계·해시와 인수인계를 보존한다. 완료 대장·원곡 순서·확인 예측·NPS 쌍·native 지문을 독립 검토했고 공개 자료의 분리도 확인했다. 이번 확인군은 이미 사용했으므로 다음 후보의 새 확인군으로 부를 수 없다. 작업 브랜치에 매칭하는 push workflow는 44개 중 0개이고 workflow 파일 변경은 없다. 제품은 S이며 Windows 빌드·패키징·ZIP 게시·dispatch는 0회다. [최신 인수인계](v53/notesroles/인수인계.TXT)

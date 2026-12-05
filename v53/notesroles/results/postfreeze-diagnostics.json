@@ -1,0 +1,421 @@
+{
+  "schema": "notesroles-postfreeze-diagnostics-v1",
+  "frozen_id": "07bbdec406ab7b855934e862c27e2bf08b49d2f8ad88a6d6b9d2ae8d347b816a",
+  "selected_stage": "hands",
+  "s_baseline": {
+    "overall": {
+      "charts": 106,
+      "families": 99,
+      "balanced_accuracy": 0.8166070516096066,
+      "auc": 0.9668880940214614,
+      "by_source": {
+        "DELAY_source": {
+          "charts": 53,
+          "correct": 35,
+          "family_weighted_recall": 0.6526315789473683
+        },
+        "NOTES_source": {
+          "charts": 53,
+          "correct": 52,
+          "family_weighted_recall": 0.9805825242718447
+        }
+      },
+      "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+      "both_source_classes": true
+    },
+    "tables": {
+      "insane": {
+        "all": {
+          "charts": 23,
+          "families": 23,
+          "balanced_accuracy": 0.7142857142857143,
+          "auc": 0.9910714285714286,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 7,
+              "correct": 3,
+              "family_weighted_recall": 0.4285714285714286
+            },
+            "NOTES_source": {
+              "charts": 16,
+              "correct": 16,
+              "family_weighted_recall": 1.0
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+          "both_source_classes": true
+        },
+        "bands": {
+          "low": {
+            "charts": 5,
+            "families": 5,
+            "source_charts": {
+              "DELAY_source": 0,
+              "NOTES_source": 5
+            },
+            "balanced_accuracy": null,
+            "auc": null,
+            "both_source_classes": false,
+            "by_source": {
+              "NOTES_source": {
+                "charts": 5,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "No balanced discrimination estimate without both registered source classes"
+          },
+          "middle": {
+            "charts": 9,
+            "families": 9,
+            "balanced_accuracy": 0.8333333333333333,
+            "auc": 1.0,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 3,
+                "correct": 2,
+                "family_weighted_recall": 0.6666666666666666
+              },
+              "NOTES_source": {
+                "charts": 6,
+                "correct": 6,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          },
+          "high": {
+            "charts": 9,
+            "families": 9,
+            "balanced_accuracy": 0.625,
+            "auc": 0.95,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 4,
+                "correct": 1,
+                "family_weighted_recall": 0.25
+              },
+              "NOTES_source": {
+                "charts": 5,
+                "correct": 5,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          }
+        }
+      },
+      "satellite": {
+        "all": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "auc": 0.9625850340136054,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 9,
+              "family_weighted_recall": 0.5714285714285716
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 20,
+              "family_weighted_recall": 0.9523809523809526
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+          "both_source_classes": true
+        },
+        "bands": {
+          "low": {
+            "charts": 13,
+            "families": 13,
+            "balanced_accuracy": 0.9,
+            "auc": 1.0,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 5,
+                "correct": 4,
+                "family_weighted_recall": 0.8
+              },
+              "NOTES_source": {
+                "charts": 8,
+                "correct": 8,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          },
+          "middle": {
+            "charts": 13,
+            "families": 13,
+            "balanced_accuracy": 0.8194444444444444,
+            "auc": 0.9444444444444444,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 4,
+                "correct": 3,
+                "family_weighted_recall": 0.75
+              },
+              "NOTES_source": {
+                "charts": 9,
+                "correct": 8,
+                "family_weighted_recall": 0.8888888888888888
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          },
+          "high": {
+            "charts": 10,
+            "families": 10,
+            "balanced_accuracy": 0.6666666666666666,
+            "auc": 1.0,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 6,
+                "correct": 2,
+                "family_weighted_recall": 0.33333333333333337
+              },
+              "NOTES_source": {
+                "charts": 4,
+                "correct": 4,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          }
+        }
+      },
+      "stella": {
+        "all": {
+          "charts": 50,
+          "families": 50,
+          "balanced_accuracy": 0.859375,
+          "auc": 0.9322916666666666,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 32,
+              "correct": 23,
+              "family_weighted_recall": 0.71875
+            },
+            "NOTES_source": {
+              "charts": 18,
+              "correct": 18,
+              "family_weighted_recall": 1.0
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+          "both_source_classes": true
+        },
+        "bands": {
+          "low": {
+            "charts": 18,
+            "families": 18,
+            "balanced_accuracy": 0.8181818181818181,
+            "auc": 0.987012987012987,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 11,
+                "correct": 7,
+                "family_weighted_recall": 0.6363636363636364
+              },
+              "NOTES_source": {
+                "charts": 7,
+                "correct": 7,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          },
+          "middle": {
+            "charts": 15,
+            "families": 15,
+            "balanced_accuracy": 0.8333333333333333,
+            "auc": 0.9444444444444444,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 9,
+                "correct": 6,
+                "family_weighted_recall": 0.6666666666666666
+              },
+              "NOTES_source": {
+                "charts": 6,
+                "correct": 6,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          },
+          "high": {
+            "charts": 17,
+            "families": 17,
+            "balanced_accuracy": 0.9166666666666667,
+            "auc": 0.8333333333333334,
+            "by_source": {
+              "DELAY_source": {
+                "charts": 12,
+                "correct": 10,
+                "family_weighted_recall": 0.8333333333333331
+              },
+              "NOTES_source": {
+                "charts": 5,
+                "correct": 5,
+                "family_weighted_recall": 1.0
+              }
+            },
+            "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+            "both_source_classes": true
+          }
+        }
+      }
+    },
+    "ties": 0,
+    "zero_sum": 0,
+    "decision": "NOTES >= DELAY; ties assigned to the NOTES side",
+    "ranking": "NOTES / (NOTES + DELAY); original displayed S scores, no fitted threshold",
+    "probability_calibration": false,
+    "actual_fits": 0,
+    "interpretation": "Radar-axis ranking against weak registration contrasts; not a human main-axis correctness score.",
+    "density_matched": {
+      "pairs": 28,
+      "rank_wins": 28,
+      "rank_ties": 0,
+      "rank_rate": 1.0,
+      "metrics": {
+        "charts": 56,
+        "families": 56,
+        "balanced_accuracy": 0.875,
+        "auc": 0.9821428571428571,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 28,
+            "correct": 22,
+            "family_weighted_recall": 0.7857142857142858
+          },
+          "NOTES_source": {
+            "charts": 28,
+            "correct": 27,
+            "family_weighted_recall": 0.9642857142857143
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy",
+        "both_source_classes": true
+      }
+    }
+  },
+  "mixed_sources": {
+    "charts": 60,
+    "families": 49,
+    "classification_accuracy": null,
+    "models": {
+      "density": {
+        "quantiles": {
+          "0.0": 0.013429602275028875,
+          "0.25": 0.40150561061252726,
+          "0.5": 0.4847318599073175,
+          "0.75": 0.5750811669253081,
+          "1.0": 0.7134928144070083
+        },
+        "delay_side": 34,
+        "notes_side": 26
+      },
+      "shape": {
+        "quantiles": {
+          "0.0": 1.6875434183117648e-05,
+          "0.25": 0.1683159528083782,
+          "0.5": 0.8380889520770383,
+          "0.75": 0.974042168889832,
+          "1.0": 0.9999473890151502
+        },
+        "delay_side": 23,
+        "notes_side": 37
+      },
+      "local": {
+        "quantiles": {
+          "0.0": 0.0022784465850751003,
+          "0.25": 0.18173347394680014,
+          "0.5": 0.6892526128315345,
+          "0.75": 0.8981628978304625,
+          "1.0": 0.9985028951358528
+        },
+        "delay_side": 22,
+        "notes_side": 38
+      },
+      "hands": {
+        "quantiles": {
+          "0.0": 0.023989059809936444,
+          "0.25": 0.2582923319228975,
+          "0.5": 0.5344873696066987,
+          "0.75": 0.7922458353825315,
+          "1.0": 0.9942047524174379
+        },
+        "delay_side": 25,
+        "notes_side": 35
+      }
+    },
+    "interpretation": "Both source registrations are positive evidence; binary preference cannot establish that either role is absent or equally difficult."
+  },
+  "qualia": {
+    "md5": "3544024ea5deff997deb4ce2ce5dbfc2",
+    "known_diagnostic": true,
+    "excluded_from_development_and_confirm": true,
+    "source_registration_predictions": {
+      "density": 0.46477968303629763,
+      "shape": 0.0003138397753576628,
+      "local": 0.051079825488502414,
+      "hands": 0.2004047851403436
+    },
+    "s_axes": [
+      "NOTES",
+      "TECH",
+      "DELAY",
+      "JACK",
+      "CHORD",
+      "STAMINA",
+      "SCRATCH",
+      "SOFLAN"
+    ],
+    "s_scores": [
+      694.55,
+      226.14,
+      736.53,
+      383.76,
+      129.84,
+      567.49,
+      184.5,
+      0
+    ],
+    "counts": {
+      "key_heads": 2806,
+      "key_ln_heads": 0,
+      "key_rows": 1596,
+      "ln_heads": 0,
+      "rows": 1619,
+      "scratch_heads": 94,
+      "scratch_ln_heads": 0
+    },
+    "original_motion": {
+      "width1_fraction": 0.2850877192982456,
+      "width2_fraction": 0.6773182957393483,
+      "width3plus_fraction": 0.03759398496240601,
+      "js21_pair_fraction": 0.11598746081504702,
+      "hs31_pair_fraction": 0.05579937304075235,
+      "double_disjoint_pair_fraction": 0.606269592476489,
+      "double_uniform_triple_fraction": 0.5997490589711418,
+      "double_translation_pair_fraction": 0.1341692789968652,
+      "same_width_move_run_max": 513
+    },
+    "interpretation": "Predictions are chart-level source contrasts. They neither replace NOTES/DELAY scores nor establish a per-phrase human role label."
+  },
+  "actual_fits": 0,
+  "confirm_model_predictions_recomputed": 0,
+  "known_diagnostic_prediction_vectors_this_execution": 4,
+  "private_diagnostic_predictions_sha256": "6b468754517a8c5daea796681b65c68f94883a5bf88eaf799a0888f89a7eea77",
+  "code_sha256": "b23f8f74dc5e0e9d78cdbfa3d0625178ce91e27630d86fb71508eb1fb7476345"
+}

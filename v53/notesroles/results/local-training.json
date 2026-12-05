@@ -1,0 +1,5215 @@
+{
+  "stage": "local",
+  "version": "6dee8f56cb88b3c7f0bb9a31507ef123d8f5fd6056dd56849e1d98f6bca1ff3d",
+  "settings": 29,
+  "actual_fits": 174,
+  "new_fits_this_execution": 174,
+  "distinct_config_training_subset_fits": 174,
+  "fit_attempts_by_status": {
+    "completed": 174
+  },
+  "folds": 5,
+  "actual_full_train_fits": 29,
+  "distinct_full_train_settings": 29,
+  "feature_count": 472,
+  "train_charts": 316,
+  "train_families": 295,
+  "select_charts": 105,
+  "select_families": 98,
+  "protected_confirm_evaluations": 0,
+  "selected_id": 23,
+  "selected": {
+    "id": 23,
+    "config": {
+      "kind": "hist",
+      "max_leaf_nodes": 7,
+      "l2_regularization": 0.1,
+      "learning_rate": 0.07,
+      "max_iter": 120,
+      "min_samples_leaf": 15
+    },
+    "oof": {
+      "charts": 316,
+      "families": 295,
+      "balanced_accuracy": 0.8433014354066983,
+      "log_loss": 0.4314397434889868,
+      "auc": 0.9167855171144645,
+      "by_source": {
+        "DELAY_source": {
+          "charts": 160,
+          "correct": 132,
+          "family_weighted_recall": 0.8181818181818182
+        },
+        "NOTES_source": {
+          "charts": 156,
+          "correct": 135,
+          "family_weighted_recall": 0.8684210526315786
+        }
+      },
+      "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+    },
+    "select": {
+      "charts": 105,
+      "families": 98,
+      "balanced_accuracy": 0.8435729595087762,
+      "log_loss": 0.4173810825282989,
+      "auc": 0.9309969298499681,
+      "by_source": {
+        "DELAY_source": {
+          "charts": 52,
+          "correct": 43,
+          "family_weighted_recall": 0.8445229681978799
+        },
+        "NOTES_source": {
+          "charts": 53,
+          "correct": 45,
+          "family_weighted_recall": 0.8426229508196722
+        }
+      },
+      "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+    },
+    "oof_tables": {
+      "insane": {
+        "charts": 68,
+        "families": 68,
+        "balanced_accuracy": 0.8743286788399571,
+        "log_loss": 0.3836862867467111,
+        "auc": 0.9258861439312568,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 19,
+            "correct": 15,
+            "family_weighted_recall": 0.7894736842105262
+          },
+          "NOTES_source": {
+            "charts": 49,
+            "correct": 47,
+            "family_weighted_recall": 0.9591836734693878
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "satellite": {
+        "charts": 110,
+        "families": 105,
+        "balanced_accuracy": 0.7895723930982745,
+        "log_loss": 0.5135425272218087,
+        "auc": 0.8990997749437357,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 48,
+            "correct": 41,
+            "family_weighted_recall": 0.8372093023255813
+          },
+          "NOTES_source": {
+            "charts": 62,
+            "correct": 46,
+            "family_weighted_recall": 0.7419354838709676
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "stella": {
+        "charts": 144,
+        "families": 142,
+        "balanced_accuracy": 0.8779899056396753,
+        "log_loss": 0.3430183671066293,
+        "auc": 0.9534781654597322,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 94,
+            "correct": 77,
+            "family_weighted_recall": 0.8172043010752682
+          },
+          "NOTES_source": {
+            "charts": 50,
+            "correct": 47,
+            "family_weighted_recall": 0.9387755102040818
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      }
+    },
+    "select_tables": {
+      "insane": {
+        "charts": 23,
+        "families": 22,
+        "balanced_accuracy": 0.90625,
+        "log_loss": 0.22919883342149736,
+        "auc": 1.0,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 6,
+            "correct": 6,
+            "family_weighted_recall": 1.0
+          },
+          "NOTES_source": {
+            "charts": 17,
+            "correct": 14,
+            "family_weighted_recall": 0.8125
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "satellite": {
+        "charts": 36,
+        "families": 35,
+        "balanced_accuracy": 0.7857142857142858,
+        "log_loss": 0.5081768007618461,
+        "auc": 0.8979591836734693,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 15,
+            "correct": 11,
+            "family_weighted_recall": 0.7142857142857144
+          },
+          "NOTES_source": {
+            "charts": 21,
+            "correct": 18,
+            "family_weighted_recall": 0.8571428571428572
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "stella": {
+        "charts": 48,
+        "families": 47,
+        "balanced_accuracy": 0.8656234475906608,
+        "log_loss": 0.3955784173885504,
+        "auc": 0.930948832588177,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 31,
+            "correct": 26,
+            "family_weighted_recall": 0.8524590163934427
+          },
+          "NOTES_source": {
+            "charts": 17,
+            "correct": 15,
+            "family_weighted_recall": 0.8787878787878786
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      }
+    }
+  },
+  "source_hashes": {
+    "manifest": "ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51",
+    "split": "7f2cff2c14f8c48c40a41e8fda78b9d812d709f2b9f0c5752ef9caa6ec2b731e",
+    "features": "0c4ce16ed6e21f91d21eeaef571f8b57d488e273035c5eed327a45a60966742b",
+    "train_code": "d50626e4135a752c378410dc7153936c978023ad33a0a3b9d9016b7a9101db80"
+  },
+  "family_overlap": 0,
+  "export_max_error": 0.0,
+  "elapsed_s": 27.195885810000618,
+  "conclusions_limited_to": "public specialist registration contrasts; no main-axis ground truth or difficulty fitting",
+  "candidates": [
+    {
+      "id": 0,
+      "config": {
+        "kind": "logistic",
+        "C": 0.003
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8287058336400439,
+        "log_loss": 0.38399234214154454,
+        "auc": 0.9176136363636365,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 134,
+            "family_weighted_recall": 0.8251748251748253
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 129,
+            "family_weighted_recall": 0.832236842105263
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8276718994381047,
+        "log_loss": 0.3748466305972002,
+        "auc": 0.9161906968661298,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 42,
+            "family_weighted_recall": 0.8127208480565371
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 45,
+            "family_weighted_recall": 0.8426229508196722
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8437164339419978,
+          "log_loss": 0.40560052231769717,
+          "auc": 0.9194414607948442,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105262
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 44,
+              "family_weighted_recall": 0.8979591836734694
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.780570142535634,
+          "log_loss": 0.4210692786983704,
+          "auc": 0.9058514628657163,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 43,
+              "family_weighted_recall": 0.8837209302325582
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 42,
+              "family_weighted_recall": 0.6774193548387096
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8881939872723283,
+          "log_loss": 0.3059094371145934,
+          "auc": 0.9628044766293614,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 77,
+              "family_weighted_recall": 0.8172043010752682
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.875,
+          "log_loss": 0.2638921452326802,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.75
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8571428571428572,
+          "log_loss": 0.3727343140341267,
+          "auc": 0.9353741496598639,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8164431197218083,
+          "log_loss": 0.36077882080878876,
+          "auc": 0.9259811227024344,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 23,
+              "family_weighted_recall": 0.7540983606557377
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878786
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 1,
+      "config": {
+        "kind": "logistic",
+        "C": 0.01
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8316847626058151,
+        "log_loss": 0.3634255846357148,
+        "auc": 0.9190858483621641,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 132,
+            "family_weighted_recall": 0.8146853146853148
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 132,
+            "family_weighted_recall": 0.8486842105263156
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8375079650118751,
+        "log_loss": 0.35145634855360075,
+        "auc": 0.9240456467589642,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 42,
+            "family_weighted_recall": 0.8127208480565371
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 46,
+            "family_weighted_recall": 0.8622950819672132
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.864124597207304,
+          "log_loss": 0.3673713957201974,
+          "auc": 0.9344790547798068,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105262
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 46,
+              "family_weighted_recall": 0.9387755102040816
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7595648912228058,
+          "log_loss": 0.418501538075151,
+          "auc": 0.8968492123030756,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 43,
+              "family_weighted_recall": 0.6935483870967741
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8935703313583498,
+          "log_loss": 0.28031816564804274,
+          "auc": 0.9591836734693876,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 78,
+              "family_weighted_recall": 0.8279569892473112
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.90625,
+          "log_loss": 0.23536107205862028,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8571428571428572,
+          "log_loss": 0.32437015627134946,
+          "auc": 0.9523809523809523,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8467461500248387,
+          "log_loss": 0.3538626722858245,
+          "auc": 0.9220069547938402,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 23,
+              "family_weighted_recall": 0.7540983606557377
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 16,
+              "family_weighted_recall": 0.9393939393939394
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "config": {
+        "kind": "logistic",
+        "C": 0.03
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8384707397865291,
+        "log_loss": 0.3741306680875583,
+        "auc": 0.9152672984909828,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 133,
+            "family_weighted_recall": 0.8216783216783217
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 133,
+            "family_weighted_recall": 0.8552631578947366
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8587093784394371,
+        "log_loss": 0.34601571409550597,
+        "auc": 0.9269651856571858,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 46,
+            "family_weighted_recall": 0.8622950819672132
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.864124597207304,
+          "log_loss": 0.34200618207358396,
+          "auc": 0.9377013963480129,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105262
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 46,
+              "family_weighted_recall": 0.9387755102040816
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.767629407351838,
+          "log_loss": 0.44512048671069926,
+          "auc": 0.8876594148537131,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 44,
+              "family_weighted_recall": 0.7096774193548387
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8989466754443713,
+          "log_loss": 0.290256785818369,
+          "auc": 0.9535878867676102,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 79,
+              "family_weighted_recall": 0.8387096774193542
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.90625,
+          "log_loss": 0.23689885355181775,
+          "auc": 0.9791666666666666,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8214285714285714,
+          "log_loss": 0.2975435228965135,
+          "auc": 0.9625850340136053,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 12,
+              "family_weighted_recall": 0.7857142857142858
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8959264778936911,
+          "log_loss": 0.355738457517427,
+          "auc": 0.9269746646795829,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 26,
+              "family_weighted_recall": 0.8524590163934427
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 16,
+              "family_weighted_recall": 0.9393939393939394
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "config": {
+        "kind": "logistic",
+        "C": 0.1
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8268540669856457,
+        "log_loss": 0.42291414855273224,
+        "auc": 0.9088378726536621,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 132,
+            "family_weighted_recall": 0.8181818181818182
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 130,
+            "family_weighted_recall": 0.8355263157894735
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8579447372994267,
+        "log_loss": 0.3771990192042322,
+        "auc": 0.9286334935990267,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 43,
+            "family_weighted_recall": 0.8339222614840989
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 47,
+            "family_weighted_recall": 0.881967213114754
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8802363050483352,
+          "log_loss": 0.3478143171909864,
+          "auc": 0.937701396348013,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 16,
+              "family_weighted_recall": 0.8421052631578947
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 45,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7618154538634659,
+          "log_loss": 0.5078474712401335,
+          "auc": 0.8779069767441858,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.813953488372093
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 44,
+              "family_weighted_recall": 0.7096774193548387
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8731621680930437,
+          "log_loss": 0.341775411705157,
+          "auc": 0.945139346061005,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 78,
+              "family_weighted_recall": 0.8279569892473112
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 46,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.8541666666666667,
+          "log_loss": 0.33203712879996977,
+          "auc": 0.9270833333333334,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 5,
+              "family_weighted_recall": 0.8333333333333334
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.875
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8214285714285714,
+          "log_loss": 0.31090922515858543,
+          "auc": 0.9523809523809523,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 12,
+              "family_weighted_recall": 0.7857142857142858
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8959264778936911,
+          "log_loss": 0.37349603797180597,
+          "auc": 0.930948832588177,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 26,
+              "family_weighted_recall": 0.8524590163934427
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 16,
+              "family_weighted_recall": 0.9393939393939394
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "config": {
+        "kind": "logistic",
+        "C": 0.3
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8132821126242176,
+        "log_loss": 0.5110282314023114,
+        "auc": 0.8991419764446081,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 130,
+            "family_weighted_recall": 0.8041958041958043
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 128,
+            "family_weighted_recall": 0.8223684210526314
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8465793894456353,
+        "log_loss": 0.4626842331023701,
+        "auc": 0.9225627063662167,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 41,
+            "family_weighted_recall": 0.7915194346289752
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 48,
+            "family_weighted_recall": 0.9016393442622951
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.864124597207304,
+          "log_loss": 0.4079156958106287,
+          "auc": 0.9258861439312568,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105263
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 46,
+              "family_weighted_recall": 0.9387755102040816
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7376219054763691,
+          "log_loss": 0.6025569790488907,
+          "auc": 0.8687171792948235,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.813953488372093
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 41,
+              "family_weighted_recall": 0.661290322580645
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8677858240070222,
+          "log_loss": 0.43547877613157865,
+          "auc": 0.9312047399605002,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 77,
+              "family_weighted_recall": 0.8172043010752682
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 46,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.8854166666666667,
+          "log_loss": 0.5114264845949631,
+          "auc": 0.90625,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 5,
+              "family_weighted_recall": 0.8333333333333334
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 16,
+              "family_weighted_recall": 0.9375
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7857142857142858,
+          "log_loss": 0.3906772893732045,
+          "auc": 0.9489795918367346,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 11,
+              "family_weighted_recall": 0.7142857142857144
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8795330352707402,
+          "log_loss": 0.4274017824411333,
+          "auc": 0.9334326875310484,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 16,
+              "family_weighted_recall": 0.9393939393939394
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "config": {
+        "kind": "logistic",
+        "C": 1.0
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.821091737210158,
+        "log_loss": 0.65817748578881,
+        "auc": 0.8902281928597718,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 128,
+            "family_weighted_recall": 0.7902097902097902
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 133,
+            "family_weighted_recall": 0.851973684210526
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.857180096159416,
+        "log_loss": 0.6174289758082089,
+        "auc": 0.9094942941551294,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 42,
+            "family_weighted_recall": 0.8127208480565371
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 48,
+            "family_weighted_recall": 0.9016393442622951
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.864124597207304,
+          "log_loss": 0.5340961632191807,
+          "auc": 0.9172932330827068,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105263
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 46,
+              "family_weighted_recall": 0.9387755102040816
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7779444861215304,
+          "log_loss": 0.7561484637875728,
+          "auc": 0.8614028507126779,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.813953488372093
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709677
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8570331358349792,
+          "log_loss": 0.5821453006999059,
+          "auc": 0.9177090190915075,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 75,
+              "family_weighted_recall": 0.7956989247311822
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 46,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.8854166666666667,
+          "log_loss": 0.7629578078126243,
+          "auc": 0.8854166666666667,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 5,
+              "family_weighted_recall": 0.8333333333333334
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 16,
+              "family_weighted_recall": 0.9375
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8095238095238095,
+          "log_loss": 0.5591772930702572,
+          "auc": 0.9047619047619047,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 11,
+              "family_weighted_recall": 0.7142857142857144
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 19,
+              "family_weighted_recall": 0.9047619047619049
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8656234475906608,
+          "log_loss": 0.528758594126513,
+          "auc": 0.9413810233482366,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 26,
+              "family_weighted_recall": 0.8524590163934427
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878789
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "config": {
+        "kind": "logistic",
+        "C": 3.0
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8042303091645194,
+        "log_loss": 0.8279030485281061,
+        "auc": 0.8854435038645565,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 126,
+            "family_weighted_recall": 0.7762237762237763
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 130,
+            "family_weighted_recall": 0.8322368421052629
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8375079650118751,
+        "log_loss": 0.7923965107655805,
+        "auc": 0.9024734982332154,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 42,
+            "family_weighted_recall": 0.8127208480565371
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 46,
+            "family_weighted_recall": 0.8622950819672129
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.853920515574651,
+          "log_loss": 0.6766507433612932,
+          "auc": 0.9151450053705694,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105263
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 45,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7698799699924981,
+          "log_loss": 0.9407240894788161,
+          "auc": 0.8563390847711925,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.813953488372093
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 45,
+              "family_weighted_recall": 0.7258064516129031
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.836076366030283,
+          "log_loss": 0.740032632417577,
+          "auc": 0.9101382488479262,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 73,
+              "family_weighted_recall": 0.7741935483870963
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 45,
+              "family_weighted_recall": 0.8979591836734693
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.8541666666666667,
+          "log_loss": 1.0111944738180865,
+          "auc": 0.8541666666666667,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 5,
+              "family_weighted_recall": 0.8333333333333334
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.875
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7857142857142858,
+          "log_loss": 0.7400977182176552,
+          "auc": 0.901360544217687,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 11,
+              "family_weighted_recall": 0.7142857142857144
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8656234475906608,
+          "log_loss": 0.6542805277018412,
+          "auc": 0.9354197714853454,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 26,
+              "family_weighted_recall": 0.8524590163934427
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878789
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "config": {
+        "kind": "logistic",
+        "C": 10.0
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7939478284873019,
+        "log_loss": 1.0372633610148483,
+        "auc": 0.8813374125874126,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 124,
+            "family_weighted_recall": 0.7622377622377622
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 129,
+            "family_weighted_recall": 0.8256578947368417
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8375079650118751,
+        "log_loss": 1.00424981568426,
+        "auc": 0.9010137287841047,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 42,
+            "family_weighted_recall": 0.8127208480565371
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 46,
+            "family_weighted_recall": 0.8622950819672129
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8437164339419978,
+          "log_loss": 0.8478309711120631,
+          "auc": 0.9108485499462944,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105263
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 44,
+              "family_weighted_recall": 0.8979591836734694
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7698799699924981,
+          "log_loss": 1.1745327428005998,
+          "auc": 0.8509002250562637,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.813953488372093
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 45,
+              "family_weighted_recall": 0.7258064516129031
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.82532367785824,
+          "log_loss": 0.9281040250668597,
+          "auc": 0.9070660522273424,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 71,
+              "family_weighted_recall": 0.7526881720430103
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 45,
+              "family_weighted_recall": 0.8979591836734693
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.8541666666666667,
+          "log_loss": 1.301015053019925,
+          "auc": 0.8541666666666667,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 5,
+              "family_weighted_recall": 0.8333333333333334
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.875
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7857142857142858,
+          "log_loss": 0.9477519492884221,
+          "auc": 0.8979591836734693,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 11,
+              "family_weighted_recall": 0.7142857142857144
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8656234475906608,
+          "log_loss": 0.8138577362144241,
+          "auc": 0.9334326875310484,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 26,
+              "family_weighted_recall": 0.8524590163934427
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878789
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "config": {
+        "kind": "tree",
+        "max_depth": 2,
+        "min_samples_leaf": 5
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7664013617960983,
+        "log_loss": 0.5519631768330105,
+        "auc": 0.8157837228560912,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 126,
+            "family_weighted_recall": 0.7762237762237763
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 117,
+            "family_weighted_recall": 0.7565789473684209
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.7947749522099288,
+        "log_loss": 0.4521601930538111,
+        "auc": 0.8590048079708046,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.6627282491944146,
+          "log_loss": 0.7280996069826361,
+          "auc": 0.6911922663802365,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 12,
+              "family_weighted_recall": 0.6315789473684211
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 34,
+              "family_weighted_recall": 0.693877551020408
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7376219054763691,
+          "log_loss": 0.5826017453484086,
+          "auc": 0.8098274568642158,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.813953488372093
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 41,
+              "family_weighted_recall": 0.6612903225806452
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8672372174676323,
+          "log_loss": 0.387222161245369,
+          "auc": 0.9108514373491331,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 75,
+              "family_weighted_recall": 0.7956989247311822
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 47,
+              "family_weighted_recall": 0.9387755102040818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.2651574658988064,
+          "auc": 0.96875,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "log_loss": 0.5173512497584437,
+          "auc": 0.8418367346938774,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666666
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.3960356138314253,
+          "auc": 0.8606557377049182,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "config": {
+        "kind": "tree",
+        "max_depth": 2,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.775142620537357,
+        "log_loss": 0.5208600217901441,
+        "auc": 0.8265722764078027,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 129,
+            "family_weighted_recall": 0.7937062937062939
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 117,
+            "family_weighted_recall": 0.7565789473684209
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.7947749522099288,
+        "log_loss": 0.4521601930538111,
+        "auc": 0.8590048079708046,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.6627282491944146,
+          "log_loss": 0.6668761792260078,
+          "auc": 0.7046186895810956,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 12,
+              "family_weighted_recall": 0.6315789473684211
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 34,
+              "family_weighted_recall": 0.693877551020408
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7492498124531133,
+          "log_loss": 0.559328130118006,
+          "auc": 0.8229557389347335,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 41,
+              "family_weighted_recall": 0.8372093023255813
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 41,
+              "family_weighted_recall": 0.6612903225806452
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8779899056396753,
+          "log_loss": 0.39375932051237267,
+          "auc": 0.9088764538073293,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 77,
+              "family_weighted_recall": 0.8172043010752682
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 47,
+              "family_weighted_recall": 0.9387755102040818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.2651574658988064,
+          "auc": 0.96875,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "log_loss": 0.5173512497584437,
+          "auc": 0.8418367346938774,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666666
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.3960356138314253,
+          "auc": 0.8606557377049182,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "config": {
+        "kind": "tree",
+        "max_depth": 2,
+        "min_samples_leaf": 30
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7403846153846151,
+        "log_loss": 0.6332107341760241,
+        "auc": 0.8257096521899152,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 120,
+            "family_weighted_recall": 0.7307692307692308
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 116,
+            "family_weighted_recall": 0.7499999999999999
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.7947749522099288,
+        "log_loss": 0.4731556873360111,
+        "auc": 0.8468053061460927,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.7094522019334049,
+          "log_loss": 0.5945658316185629,
+          "auc": 0.7712137486573577,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157896
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 36,
+              "family_weighted_recall": 0.7346938775510203
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.699549887471868,
+          "log_loss": 0.8290521743057445,
+          "auc": 0.815641410352588,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.8023255813953489
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 37,
+              "family_weighted_recall": 0.5967741935483868
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8451832345841563,
+          "log_loss": 0.40612642453370185,
+          "auc": 0.9036646916831248,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 69,
+              "family_weighted_recall": 0.7311827956989242
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.19296271438552995,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "log_loss": 0.6016047239501178,
+          "auc": 0.8197278911564626,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666666
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.4057609001748214,
+          "auc": 0.8427719821162445,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "config": {
+        "kind": "tree",
+        "max_depth": 3,
+        "min_samples_leaf": 5
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7620767390504231,
+        "log_loss": 1.0960119346739423,
+        "auc": 0.8281882591093117,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 121,
+            "family_weighted_recall": 0.7412587412587414
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 121,
+            "family_weighted_recall": 0.7828947368421052
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8087644094305741,
+        "log_loss": 0.5097756839758509,
+        "auc": 0.876139720790129,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 42,
+            "family_weighted_recall": 0.8339222614840989
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 42,
+            "family_weighted_recall": 0.7836065573770492
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.6992481203007518,
+          "log_loss": 1.0746494337770969,
+          "auc": 0.7577873254564985,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157896
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 35,
+              "family_weighted_recall": 0.7142857142857142
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7582520630157539,
+          "log_loss": 1.5398127711695404,
+          "auc": 0.8233308327081768,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.7906976744186046
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 45,
+              "family_weighted_recall": 0.7258064516129034
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8328395874478823,
+          "log_loss": 0.6001577382579594,
+          "auc": 0.8995501426377001,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 70,
+              "family_weighted_recall": 0.7473118279569886
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 46,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.90625,
+          "log_loss": 0.4180921663986159,
+          "auc": 0.9166666666666666,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7738095238095238,
+          "log_loss": 0.6064971978702988,
+          "auc": 0.8333333333333333,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 12,
+              "family_weighted_recall": 0.7857142857142858
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 16,
+              "family_weighted_recall": 0.761904761904762
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8025335320417288,
+          "log_loss": 0.4433894914714882,
+          "auc": 0.8889716840536515,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 24,
+              "family_weighted_recall": 0.7868852459016393
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "config": {
+        "kind": "tree",
+        "max_depth": 3,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7871618513065879,
+        "log_loss": 0.9074737719061836,
+        "auc": 0.8600363452337136,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 122,
+            "family_weighted_recall": 0.7552447552447553
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 127,
+            "family_weighted_recall": 0.8190789473684209
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8136824422174593,
+        "log_loss": 0.7528044718455653,
+        "auc": 0.892127671899438,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 43,
+            "family_weighted_recall": 0.8339222614840989
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 42,
+            "family_weighted_recall": 0.7934426229508197
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.6874328678839956,
+          "log_loss": 0.9071280778073995,
+          "auc": 0.8082706766917294,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 11,
+              "family_weighted_recall": 0.5789473684210527
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 39,
+              "family_weighted_recall": 0.7959183673469388
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7837584396099025,
+          "log_loss": 1.2987261282100793,
+          "auc": 0.8482745686421603,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709677
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8511081852095678,
+          "log_loss": 0.7081771430702274,
+          "auc": 0.9205069124423961,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 72,
+              "family_weighted_recall": 0.7634408602150532
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 47,
+              "family_weighted_recall": 0.9387755102040818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.921875,
+          "log_loss": 0.23148223880623298,
+          "auc": 0.984375,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.84375
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7857142857142858,
+          "log_loss": 1.296308485493899,
+          "auc": 0.8639455782312924,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 15,
+              "family_weighted_recall": 0.7142857142857143
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8328365623447591,
+          "log_loss": 0.43263567762202776,
+          "auc": 0.9058618976651764,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 24,
+              "family_weighted_recall": 0.7868852459016393
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878786
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "config": {
+        "kind": "tree",
+        "max_depth": 3,
+        "min_samples_leaf": 30
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7403846153846151,
+        "log_loss": 1.0728936208316626,
+        "auc": 0.8377173813029075,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 120,
+            "family_weighted_recall": 0.7307692307692308
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 116,
+            "family_weighted_recall": 0.7499999999999999
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8053756589237098,
+        "log_loss": 1.0666118478688265,
+        "auc": 0.8765220413601343,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 45,
+            "family_weighted_recall": 0.8763250883392226
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.7094522019334049,
+          "log_loss": 1.797555132119937,
+          "auc": 0.8002148227712139,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157896
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 36,
+              "family_weighted_recall": 0.7346938775510203
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.699549887471868,
+          "log_loss": 1.4453541897531248,
+          "auc": 0.8298012003000748,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.8023255813953489
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 37,
+              "family_weighted_recall": 0.5967741935483868
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8451832345841563,
+          "log_loss": 0.5827754159699021,
+          "auc": 0.9068466096115866,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 69,
+              "family_weighted_recall": 0.7311827956989242
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.1973365464478327,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7976190476190477,
+          "log_loss": 2.103196290486151,
+          "auc": 0.8571428571428571,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 14,
+              "family_weighted_recall": 0.9285714285714286
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666666
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.35991802073535406,
+          "auc": 0.8840039741679087,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "config": {
+        "kind": "tree",
+        "max_depth": 4,
+        "min_samples_leaf": 5
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7576601030548396,
+        "log_loss": 2.378617361966958,
+        "auc": 0.8016884431358116,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 123,
+            "family_weighted_recall": 0.7587412587412589
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 117,
+            "family_weighted_recall": 0.756578947368421
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.7820251404738459,
+        "log_loss": 4.1747034441282915,
+        "auc": 0.8130452412674503,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 43,
+            "family_weighted_recall": 0.8197879858657244
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 40,
+            "family_weighted_recall": 0.7442622950819673
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.715359828141783,
+          "log_loss": 3.6583705245915774,
+          "auc": 0.701933404940924,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 14,
+              "family_weighted_recall": 0.736842105263158
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 34,
+              "family_weighted_recall": 0.693877551020408
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7560015003750938,
+          "log_loss": 2.3665679613556705,
+          "auc": 0.8118904726181542,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.8023255813953489
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 44,
+              "family_weighted_recall": 0.7096774193548386
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8178077682685976,
+          "log_loss": 1.3429100648372492,
+          "auc": 0.8828725038402456,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 71,
+              "family_weighted_recall": 0.7580645161290317
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 44,
+              "family_weighted_recall": 0.8775510204081631
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.7916666666666667,
+          "log_loss": 2.4481903050150238,
+          "auc": 0.8958333333333333,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 5,
+              "family_weighted_recall": 0.8333333333333334
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.75
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7142857142857143,
+          "log_loss": 5.857890921695295,
+          "auc": 0.7482993197278911,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 11,
+              "family_weighted_recall": 0.7142857142857144
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 15,
+              "family_weighted_recall": 0.7142857142857143
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8435171385991058,
+          "log_loss": 3.52688767900872,
+          "auc": 0.8380526577247889,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 27,
+              "family_weighted_recall": 0.8688524590163936
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "config": {
+        "kind": "tree",
+        "max_depth": 4,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7836653478100843,
+        "log_loss": 1.4945060462553799,
+        "auc": 0.8595877806404122,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 122,
+            "family_weighted_recall": 0.7482517482517483
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 127,
+            "family_weighted_recall": 0.8190789473684209
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8195099345420842,
+        "log_loss": 0.7461730966901021,
+        "auc": 0.895817644673579,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 47,
+            "family_weighted_recall": 0.9045936395759716
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.7137486573576799,
+          "log_loss": 0.8573676281613977,
+          "auc": 0.8480128893662728,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 12,
+              "family_weighted_recall": 0.6315789473684211
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 39,
+              "family_weighted_recall": 0.7959183673469388
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7837584396099025,
+          "log_loss": 1.8923913737703235,
+          "auc": 0.8433983495873967,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709677
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8457318411235463,
+          "log_loss": 1.2601090123606196,
+          "auc": 0.9133750274303268,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 71,
+              "family_weighted_recall": 0.7526881720430102
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 47,
+              "family_weighted_recall": 0.9387755102040818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.2291934229774285,
+          "auc": 0.984375,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "log_loss": 1.2273696061988915,
+          "auc": 0.8775510204081631,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666667
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8599105812220567,
+          "log_loss": 0.4342428521703912,
+          "auc": 0.9046199701937407,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 28,
+              "family_weighted_recall": 0.9016393442622951
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "config": {
+        "kind": "tree",
+        "max_depth": 4,
+        "min_samples_leaf": 30
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7403846153846151,
+        "log_loss": 1.6765575152919927,
+        "auc": 0.8410586124401914,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 120,
+            "family_weighted_recall": 0.7307692307692308
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 116,
+            "family_weighted_recall": 0.7499999999999999
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.7947749522099288,
+        "log_loss": 1.5990846350476646,
+        "auc": 0.8683195273127498,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.7094522019334049,
+          "log_loss": 2.0845351406399617,
+          "auc": 0.8216970998925888,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157896
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 36,
+              "family_weighted_recall": 0.7346938775510203
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.699549887471868,
+          "log_loss": 1.8109080462682792,
+          "auc": 0.8337396849212301,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.8023255813953489
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 37,
+              "family_weighted_recall": 0.5967741935483868
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8451832345841563,
+          "log_loss": 1.2657062989534762,
+          "auc": 0.9092604783849023,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 69,
+              "family_weighted_recall": 0.7311827956989242
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.19574501094248842,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "log_loss": 3.3035079794498645,
+          "auc": 0.8333333333333333,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666666
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.9072740326280754,
+          "auc": 0.8800298062593146,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "config": {
+        "kind": "tree",
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7644460802355536,
+        "log_loss": 4.100593465864085,
+        "auc": 0.7976226076555025,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 124,
+            "family_weighted_recall": 0.7657342657342658
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 118,
+            "family_weighted_recall": 0.7631578947368421
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.7918612060476165,
+        "log_loss": 3.6638225460069784,
+        "auc": 0.8415976365637488,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 43,
+            "family_weighted_recall": 0.8197879858657244
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 41,
+            "family_weighted_recall": 0.7639344262295084
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.725563909774436,
+          "log_loss": 5.773507302291703,
+          "auc": 0.7196562835660583,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 14,
+              "family_weighted_recall": 0.736842105263158
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 35,
+              "family_weighted_recall": 0.7142857142857142
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7408102025506377,
+          "log_loss": 4.062458621554673,
+          "auc": 0.7828207051762938,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 37,
+              "family_weighted_recall": 0.7558139534883721
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 45,
+              "family_weighted_recall": 0.7258064516129031
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8237327188940091,
+          "log_loss": 2.568393336084258,
+          "auc": 0.8711871845512398,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 74,
+              "family_weighted_recall": 0.7903225806451607
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 43,
+              "family_weighted_recall": 0.8571428571428571
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.8229166666666667,
+          "log_loss": 1.3099744899167052,
+          "auc": 0.9322916666666666,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 5,
+              "family_weighted_recall": 0.8333333333333334
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.75,
+          "log_loss": 5.811898739787122,
+          "auc": 0.7772108843537414,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 12,
+              "family_weighted_recall": 0.7857142857142858
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 15,
+              "family_weighted_recall": 0.7142857142857143
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.827123695976155,
+          "log_loss": 3.0344986779394585,
+          "auc": 0.8638847491306509,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 26,
+              "family_weighted_recall": 0.836065573770492
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "config": {
+        "kind": "tree",
+        "max_depth": 5,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7836653478100843,
+        "log_loss": 1.9670826132736285,
+        "auc": 0.863228054839897,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 122,
+            "family_weighted_recall": 0.7482517482517483
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 127,
+            "family_weighted_recall": 0.8190789473684209
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8195099345420842,
+        "log_loss": 0.7262489783622075,
+        "auc": 0.8999884145281815,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 47,
+            "family_weighted_recall": 0.9045936395759716
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.7137486573576799,
+          "log_loss": 0.8129437686844552,
+          "auc": 0.8576799140708916,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 12,
+              "family_weighted_recall": 0.6315789473684211
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 39,
+              "family_weighted_recall": 0.7959183673469388
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7837584396099025,
+          "log_loss": 2.6093873575661166,
+          "auc": 0.8458364591147784,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709677
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8457318411235463,
+          "log_loss": 1.7513245499701233,
+          "auc": 0.912058371735791,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 71,
+              "family_weighted_recall": 0.7526881720430102
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 47,
+              "family_weighted_recall": 0.9387755102040818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.22859642852839332,
+          "auc": 0.984375,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "log_loss": 1.2260793381360229,
+          "auc": 0.8775510204081631,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666667
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8599105812220567,
+          "log_loss": 0.40526837178464953,
+          "auc": 0.9115747640337805,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 28,
+              "family_weighted_recall": 0.9016393442622951
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "config": {
+        "kind": "tree",
+        "max_depth": 5,
+        "min_samples_leaf": 30
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.7403846153846151,
+        "log_loss": 1.6765575152919927,
+        "auc": 0.8410586124401914,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 120,
+            "family_weighted_recall": 0.7307692307692308
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 116,
+            "family_weighted_recall": 0.7499999999999999
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.7947749522099288,
+        "log_loss": 1.5990846350476646,
+        "auc": 0.8683195273127498,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 39,
+            "family_weighted_recall": 0.7344262295081968
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.7094522019334049,
+          "log_loss": 2.0845351406399617,
+          "auc": 0.8216970998925888,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157896
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 36,
+              "family_weighted_recall": 0.7346938775510203
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.699549887471868,
+          "log_loss": 1.8109080462682792,
+          "auc": 0.8337396849212301,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 39,
+              "family_weighted_recall": 0.8023255813953489
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 37,
+              "family_weighted_recall": 0.5967741935483868
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8451832345841563,
+          "log_loss": 1.2657062989534762,
+          "auc": 0.9092604783849023,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 69,
+              "family_weighted_recall": 0.7311827956989242
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.890625,
+          "log_loss": 0.19574501094248842,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.78125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7619047619047619,
+          "log_loss": 3.3035079794498645,
+          "auc": 0.8333333333333333,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 14,
+              "family_weighted_recall": 0.6666666666666666
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.9072740326280754,
+          "auc": 0.8800298062593146,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 3,
+        "l2_regularization": 0.1,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8255083732057416,
+        "log_loss": 0.38222890635990897,
+        "auc": 0.9145311924917188,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 125,
+            "family_weighted_recall": 0.7727272727272727
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 136,
+            "family_weighted_recall": 0.8782894736842104
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8231361872212246,
+        "log_loss": 0.3459104165621328,
+        "auc": 0.9374384521809649,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 42,
+            "family_weighted_recall": 0.823321554770318
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 44,
+            "family_weighted_recall": 0.8229508196721311
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8174006444683136,
+          "log_loss": 0.4048335558148165,
+          "auc": 0.9022556390977443,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 14,
+              "family_weighted_recall": 0.7368421052631579
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 44,
+              "family_weighted_recall": 0.8979591836734694
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.8079519879969993,
+          "log_loss": 0.4368513188206017,
+          "auc": 0.8959114778694671,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 49,
+              "family_weighted_recall": 0.7903225806451614
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8613122668422208,
+          "log_loss": 0.29387614953711483,
+          "auc": 0.9642308536317753,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 72,
+              "family_weighted_recall": 0.7634408602150532
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.90625,
+          "log_loss": 0.2460010438562756,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.761904761904762,
+          "log_loss": 0.4012887964222297,
+          "auc": 0.9081632653061225,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 11,
+              "family_weighted_recall": 0.7142857142857144
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 17,
+              "family_weighted_recall": 0.8095238095238096
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.84923000496771,
+          "log_loss": 0.29678497058793724,
+          "auc": 0.9523099850968705,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878786
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 3,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8169741442767756,
+        "log_loss": 0.3778232481858079,
+        "auc": 0.913289013617961,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 123,
+            "family_weighted_recall": 0.7622377622377624
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 135,
+            "family_weighted_recall": 0.8717105263157892
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8337368939350056,
+        "log_loss": 0.34653733326499475,
+        "auc": 0.9376701616173317,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 43,
+            "family_weighted_recall": 0.8445229681978799
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 44,
+            "family_weighted_recall": 0.8229508196721311
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8174006444683136,
+          "log_loss": 0.4092028562196088,
+          "auc": 0.8968850698174008,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 14,
+              "family_weighted_recall": 0.7368421052631579
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 44,
+              "family_weighted_recall": 0.8979591836734694
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.799887471867967,
+          "log_loss": 0.4299086008806638,
+          "auc": 0.8968492123030755,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 48,
+              "family_weighted_recall": 0.7741935483870968
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8505595786701777,
+          "log_loss": 0.2882706332203007,
+          "auc": 0.965766951942067,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 70,
+              "family_weighted_recall": 0.7419354838709672
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.90625,
+          "log_loss": 0.2225878071486643,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7976190476190477,
+          "log_loss": 0.4083768817729988,
+          "auc": 0.91156462585034,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 12,
+              "family_weighted_recall": 0.7857142857142858
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 17,
+              "family_weighted_recall": 0.8095238095238096
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.84923000496771,
+          "log_loss": 0.3189964098931932,
+          "auc": 0.9369100844510683,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878786
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 3,
+        "l2_regularization": 10.0,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.797133787265366,
+        "log_loss": 0.39488365480454013,
+        "auc": 0.9046052631578947,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 123,
+            "family_weighted_recall": 0.7587412587412589
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 129,
+            "family_weighted_recall": 0.8355263157894735
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8390372472918961,
+        "log_loss": 0.34049447713658093,
+        "auc": 0.9351676997045704,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 44,
+            "family_weighted_recall": 0.8229508196721311
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8071965628356605,
+          "log_loss": 0.4271527993373512,
+          "auc": 0.8850698174006446,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 14,
+              "family_weighted_recall": 0.7368421052631579
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 43,
+              "family_weighted_recall": 0.8775510204081632
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7595648912228058,
+          "log_loss": 0.45251822696083127,
+          "auc": 0.8822205551387844,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 40,
+              "family_weighted_recall": 0.8255813953488371
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 43,
+              "family_weighted_recall": 0.6935483870967741
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8505595786701777,
+          "log_loss": 0.3002526768841819,
+          "auc": 0.9628044766293614,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 70,
+              "family_weighted_recall": 0.7419354838709672
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.90625,
+          "log_loss": 0.20461447540754366,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8333333333333335,
+          "log_loss": 0.39766623228606607,
+          "auc": 0.9183673469387754,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 17,
+              "family_weighted_recall": 0.8095238095238096
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.84923000496771,
+          "log_loss": 0.30740425913038955,
+          "auc": 0.9408842523596623,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878786
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 0.1,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8433014354066983,
+        "log_loss": 0.4314397434889868,
+        "auc": 0.9167855171144645,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 132,
+            "family_weighted_recall": 0.8181818181818182
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 135,
+            "family_weighted_recall": 0.8684210526315786
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8435729595087762,
+        "log_loss": 0.4173810825282989,
+        "auc": 0.9309969298499681,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 43,
+            "family_weighted_recall": 0.8445229681978799
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 45,
+            "family_weighted_recall": 0.8426229508196722
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8743286788399571,
+          "log_loss": 0.3836862867467111,
+          "auc": 0.9258861439312568,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105262
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 47,
+              "family_weighted_recall": 0.9591836734693878
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7895723930982745,
+          "log_loss": 0.5135425272218087,
+          "auc": 0.8990997749437357,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 41,
+              "family_weighted_recall": 0.8372093023255813
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709676
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8779899056396753,
+          "log_loss": 0.3430183671066293,
+          "auc": 0.9534781654597322,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 77,
+              "family_weighted_recall": 0.8172043010752682
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 47,
+              "family_weighted_recall": 0.9387755102040818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.90625,
+          "log_loss": 0.22919883342149736,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.8125
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.7857142857142858,
+          "log_loss": 0.5081768007618461,
+          "auc": 0.8979591836734693,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 11,
+              "family_weighted_recall": 0.7142857142857144
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8656234475906608,
+          "log_loss": 0.3955784173885504,
+          "auc": 0.930948832588177,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 26,
+              "family_weighted_recall": 0.8524590163934427
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 15,
+              "family_weighted_recall": 0.8787878787878786
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8326048951048949,
+        "log_loss": 0.40261309922797417,
+        "auc": 0.9156583548030917,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 128,
+            "family_weighted_recall": 0.7902097902097903
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 136,
+            "family_weighted_recall": 0.8749999999999997
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8292011817181255,
+        "log_loss": 0.391442222102035,
+        "auc": 0.932804263453629,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 43,
+            "family_weighted_recall": 0.8032786885245902
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8216970998925887,
+          "log_loss": 0.3729956098720671,
+          "auc": 0.9301825993555318,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157895
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 47,
+              "family_weighted_recall": 0.9591836734693878
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.8012003000750187,
+          "log_loss": 0.5092245851991841,
+          "auc": 0.8855963990997747,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 42,
+              "family_weighted_recall": 0.8604651162790697
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709676
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8720649550142638,
+          "log_loss": 0.29564611280759867,
+          "auc": 0.9577572964669738,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 74,
+              "family_weighted_recall": 0.7849462365591392
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.875,
+          "log_loss": 0.23893321246274485,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.75
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8333333333333335,
+          "log_loss": 0.4375090930998042,
+          "auc": 0.9081632653061223,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 17,
+              "family_weighted_recall": 0.8095238095238096
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.3922476977840487,
+          "auc": 0.9249875807252858,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 10.0,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8400119617224879,
+        "log_loss": 0.37046452064690294,
+        "auc": 0.9159343945528156,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 133,
+            "family_weighted_recall": 0.8181818181818182
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 134,
+            "family_weighted_recall": 0.8618421052631576
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8292011817181255,
+        "log_loss": 0.34911991542863835,
+        "auc": 0.9342408619591033,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 43,
+            "family_weighted_recall": 0.8032786885245902
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8276047261009667,
+          "log_loss": 0.38396434932623036,
+          "auc": 0.9140708915145005,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 14,
+              "family_weighted_recall": 0.736842105263158
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 45,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.8244561140285072,
+          "log_loss": 0.4458252521868668,
+          "auc": 0.8942235558889721,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 44,
+              "family_weighted_recall": 0.9069767441860465
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709677
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8828176431863068,
+          "log_loss": 0.2736996634926224,
+          "auc": 0.9615975422427036,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 76,
+              "family_weighted_recall": 0.8064516129032252
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.875,
+          "log_loss": 0.19692030911003072,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.75
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8333333333333335,
+          "log_loss": 0.43871932665870045,
+          "auc": 0.891156462585034,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 17,
+              "family_weighted_recall": 0.8095238095238096
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.3294471915178924,
+          "auc": 0.9374068554396424,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.1,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.846176849466323,
+        "log_loss": 0.44008071424270706,
+        "auc": 0.9188788185498713,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 130,
+            "family_weighted_recall": 0.8041958041958043
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 138,
+            "family_weighted_recall": 0.8881578947368419
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8390372472918961,
+        "log_loss": 0.41866625606630486,
+        "auc": 0.9434860684701384,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 44,
+            "family_weighted_recall": 0.8229508196721311
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.864124597207304,
+          "log_loss": 0.3793796673998576,
+          "auc": 0.9334049409237379,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 15,
+              "family_weighted_recall": 0.7894736842105262
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 46,
+              "family_weighted_recall": 0.9387755102040816
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.8137659414853713,
+          "log_loss": 0.5519492183361264,
+          "auc": 0.8932858214553637,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 41,
+              "family_weighted_recall": 0.8372093023255813
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 49,
+              "family_weighted_recall": 0.7903225806451614
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8774412991002853,
+          "log_loss": 0.34074279294097704,
+          "auc": 0.9588545095457537,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 75,
+              "family_weighted_recall": 0.7956989247311822
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.875,
+          "log_loss": 0.2462851680567551,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.75
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8571428571428572,
+          "log_loss": 0.4844386469163826,
+          "auc": 0.9285714285714285,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 18,
+              "family_weighted_recall": 0.8571428571428572
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.4167560807054291,
+          "auc": 0.9433681073025337,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8260259477364739,
+        "log_loss": 0.41641860744992804,
+        "auc": 0.9109886823702613,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 128,
+            "family_weighted_recall": 0.7902097902097903
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 134,
+            "family_weighted_recall": 0.8618421052631576
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8193651161443551,
+        "log_loss": 0.4119693164581851,
+        "auc": 0.9362567340554943,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 42,
+            "family_weighted_recall": 0.7836065573770492
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8012889366272825,
+          "log_loss": 0.3814168242520262,
+          "auc": 0.9258861439312567,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157896
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 45,
+              "family_weighted_recall": 0.9183673469387755
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.7895723930982745,
+          "log_loss": 0.5271757377583827,
+          "auc": 0.8794073518379593,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 41,
+              "family_weighted_recall": 0.8372093023255813
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 46,
+              "family_weighted_recall": 0.7419354838709676
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8774412991002853,
+          "log_loss": 0.3091886277155975,
+          "auc": 0.956111476848804,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 75,
+              "family_weighted_recall": 0.7956989247311822
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.875,
+          "log_loss": 0.2544997993162028,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.75
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8095238095238095,
+          "log_loss": 0.4682446506232224,
+          "auc": 0.9047619047619047,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 16,
+              "family_weighted_recall": 0.761904761904762
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.40706663960018313,
+          "auc": 0.936413313462494,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "config": {
+        "kind": "hist",
+        "max_leaf_nodes": 15,
+        "l2_regularization": 10.0,
+        "learning_rate": 0.07,
+        "max_iter": 120,
+        "min_samples_leaf": 15
+      },
+      "oof": {
+        "charts": 316,
+        "families": 295,
+        "balanced_accuracy": 0.8312707029812291,
+        "log_loss": 0.3711808495241173,
+        "auc": 0.9152327935222673,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 160,
+            "correct": 130,
+            "family_weighted_recall": 0.8006993006993007
+          },
+          "NOTES_source": {
+            "charts": 156,
+            "correct": 134,
+            "family_weighted_recall": 0.8618421052631576
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "select": {
+        "charts": 105,
+        "families": 98,
+        "balanced_accuracy": 0.8292011817181255,
+        "log_loss": 0.3425332773165484,
+        "auc": 0.9359091699009441,
+        "by_source": {
+          "DELAY_source": {
+            "charts": 52,
+            "correct": 44,
+            "family_weighted_recall": 0.8551236749116607
+          },
+          "NOTES_source": {
+            "charts": 53,
+            "correct": 43,
+            "family_weighted_recall": 0.8032786885245902
+          }
+        },
+        "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+      },
+      "oof_tables": {
+        "insane": {
+          "charts": 68,
+          "families": 68,
+          "balanced_accuracy": 0.8114930182599356,
+          "log_loss": 0.3807348312568092,
+          "auc": 0.9151450053705694,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 19,
+              "correct": 13,
+              "family_weighted_recall": 0.6842105263157896
+            },
+            "NOTES_source": {
+              "charts": 49,
+              "correct": 46,
+              "family_weighted_recall": 0.9387755102040816
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 110,
+          "families": 105,
+          "balanced_accuracy": 0.8047636909227307,
+          "log_loss": 0.43992014277002583,
+          "auc": 0.8929107276819203,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 48,
+              "correct": 43,
+              "family_weighted_recall": 0.8837209302325582
+            },
+            "NOTES_source": {
+              "charts": 62,
+              "correct": 45,
+              "family_weighted_recall": 0.7258064516129034
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 144,
+          "families": 142,
+          "balanced_accuracy": 0.8774412991002853,
+          "log_loss": 0.2822186733082531,
+          "auc": 0.9587447882378757,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 94,
+              "correct": 75,
+              "family_weighted_recall": 0.7956989247311822
+            },
+            "NOTES_source": {
+              "charts": 50,
+              "correct": 48,
+              "family_weighted_recall": 0.9591836734693879
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      },
+      "select_tables": {
+        "insane": {
+          "charts": 23,
+          "families": 22,
+          "balanced_accuracy": 0.875,
+          "log_loss": 0.18661006615742118,
+          "auc": 1.0,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 6,
+              "correct": 6,
+              "family_weighted_recall": 1.0
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 13,
+              "family_weighted_recall": 0.75
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "satellite": {
+          "charts": 36,
+          "families": 35,
+          "balanced_accuracy": 0.8333333333333335,
+          "log_loss": 0.43891647403534106,
+          "auc": 0.8945578231292517,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 15,
+              "correct": 13,
+              "family_weighted_recall": 0.8571428571428572
+            },
+            "NOTES_source": {
+              "charts": 21,
+              "correct": 17,
+              "family_weighted_recall": 0.8095238095238096
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        },
+        "stella": {
+          "charts": 48,
+          "families": 47,
+          "balanced_accuracy": 0.8189269746646797,
+          "log_loss": 0.3281357402918011,
+          "auc": 0.9314456035767512,
+          "by_source": {
+            "DELAY_source": {
+              "charts": 31,
+              "correct": 25,
+              "family_weighted_recall": 0.819672131147541
+            },
+            "NOTES_source": {
+              "charts": 17,
+              "correct": 14,
+              "family_weighted_recall": 0.818181818181818
+            }
+          },
+          "semantics": "registration-contrast discrimination, not exclusive human main-axis accuracy"
+        }
+      }
+    }
+  ]
+}

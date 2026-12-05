@@ -1,0 +1,37 @@
+{
+  "schema": "notesroles-classifier-v1",
+  "config": {
+    "kind": "logistic",
+    "C": 0.1
+  },
+  "semantics": "P(NOTES-source-only | NOTES-source-only or DELAY-source-only), under balanced partial-label sampling; not a radar score",
+  "features": [
+    "density.key_nps",
+    "density.local_key_nps_max",
+    "density.local_key_nps_q90"
+  ],
+  "mean": [
+    20.597089938958362,
+    34.283403215664826,
+    30.87836862732199
+  ],
+  "scale": [
+    5.617234292483892,
+    9.162720395887797,
+    7.732008659701998
+  ],
+  "protected_inputs": [
+    "title",
+    "difficulty",
+    "S_scores",
+    "Qualia identity",
+    "global_pressure"
+  ],
+  "kind": "logistic",
+  "coefficient": [
+    0.676304476162644,
+    -0.8558674899789708,
+    -0.12786013660940937
+  ],
+  "intercept": -0.01233899088434723
+}

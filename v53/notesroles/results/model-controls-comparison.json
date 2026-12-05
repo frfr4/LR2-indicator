@@ -1,0 +1,1697 @@
+{
+  "schema": "notesroles-model-controls-comparison-v1",
+  "source_bpm": 133,
+  "source_order": "1234567",
+  "rates": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "decision_threshold": 0.5,
+  "threshold_semantics": "NOTES-source if P >= .5; otherwise DELAY-source. This is a conditional specialist-registration contrast, not an exhaustive movement taxonomy.",
+  "patterns": 20,
+  "conditions_per_model": 60,
+  "source_model_freeze": {
+    "frozen_id": "07bbdec406ab7b855934e862c27e2bf08b49d2f8ad88a6d6b9d2ae8d347b816a",
+    "selected_stage": "hands",
+    "freeze_sha256": "b542f8557dc3dd84bcbff9fca08f51a6de156b8ac78e56348b813ecda74d615b",
+    "selection_rule": "Highest train.rank on OOF and select among shape/local/hands; ties prefer shape, then local, then hands; density is comparison only",
+    "postfreeze_diagnostics_reselected_model": false
+  },
+  "model_provenance": {
+    "shape": {
+      "kind": "logistic",
+      "features": 58,
+      "model_sha256": "9ae8bf3cb10f6432ba10333a50f5151f78bfe4f23ff51ac14ac2e784678ad170",
+      "controls_sha256": "eaf59b5ab3db1934c845a92625c3b85406b08dc1a9418b02cc36bf46185dca37",
+      "controls_tsv_sha256": "d131cb3ef779c07cd57e87e50f974dc690e0b398534a478b3d8856a305e6d883",
+      "input_invariance_status": "PASS"
+    },
+    "local": {
+      "kind": "hist",
+      "features": 456,
+      "model_sha256": "d893d9cb19820c2259376ef32d00539023d74ce951a6840d227e3920815df13e",
+      "controls_sha256": "21ee8ed87e53d8c4909550d738093684a78c0377a0b602c7e5e475d76b375eb5",
+      "controls_tsv_sha256": "846baf6c98207167d0d49b4a06e14fcfb295815dd2183e15865a885551954a42",
+      "input_invariance_status": "PASS"
+    },
+    "hands": {
+      "kind": "hist",
+      "features": 1864,
+      "model_sha256": "a5c6855d131316d6b0fdbe541d0c4589f284e534128633a97f8a654291a988b2",
+      "controls_sha256": "0c67a563c7ae6885b506b3afbbab9a4b90f3b4c12fb1866731732b183942f242",
+      "controls_tsv_sha256": "e2dadd8c4df0203afd5e7a24278eb70058f587953ac0c6a3bc6d0c66ea678697",
+      "input_invariance_status": "PASS"
+    }
+  },
+  "JS_HS_preservation_diagnostic": {
+    "JS_2_1": {
+      "shape": {
+        "status": "PASS",
+        "probabilities": [
+          0.953391866094271,
+          0.953391866094271,
+          0.9533918660942701
+        ]
+      },
+      "local": {
+        "status": "FAIL",
+        "probabilities": [
+          0.004468754098027415,
+          0.004468754098027415,
+          0.004468754098027415
+        ]
+      },
+      "hands": {
+        "status": "FAIL",
+        "probabilities": [
+          0.15395682230493068,
+          0.15395682230493068,
+          0.15395682230493068
+        ]
+      }
+    },
+    "HS_3_1": {
+      "shape": {
+        "status": "PASS",
+        "probabilities": [
+          0.9999999999999929,
+          0.9999999999999929,
+          0.9999999999999929
+        ]
+      },
+      "local": {
+        "status": "FAIL",
+        "probabilities": [
+          0.013425843952630833,
+          0.013425843952630833,
+          0.013425843952630833
+        ]
+      },
+      "hands": {
+        "status": "PASS",
+        "probabilities": [
+          0.729327596756557,
+          0.729327596756557,
+          0.729327596756557
+        ]
+      }
+    }
+  },
+  "selected_hands_product_role_acceptance": {
+    "status": "REJECTED",
+    "reason": "True 2-1 jumpstream control gives P(NOTES-source)=0.1539568223, below .5 and below its uniformly separated single-row order control (0.1672640687). The frozen source-contrast selection is not changed.",
+    "source_contrast_evaluation_scope_unchanged": true
+  },
+  "pure_jack_scope": {
+    "status": "UNSUPPORTED",
+    "reason": "A conditional NOTES-source/DELAY-source model has no independently learned other-motion class. Hands still gives single_jack .5561331222 and fixed_pair_chordjack .5747244926; this does not establish exclusive NOTES evidence.",
+    "counted_as_synthetic_accuracy": false
+  },
+  "parallel_two_note_scope": {
+    "categorical_delay_ground_truth": false,
+    "observed": "Hands paired_two_note_roll .1901917483 versus cyclic_two_note_roll .7306684878. This is a geometry/context contrast, not a proof that all disjoint two-key flows belong to DELAY.",
+    "placement_specific_human_truth_claim": false
+  },
+  "conditions": [
+    {
+      "pattern": "cyclic_two_note_roll",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.3967872761060711,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.7306684878077826,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "cyclic_two_note_roll",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.3967872761060711,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.7306684878077826,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "cyclic_two_note_roll",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.3967872761060711,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.7306684878077826,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "fixed_pair_chordjack",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.7195971899720743,
+          "at_0_5": "NOTES-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.5747244925636726,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "fixed_pair_chordjack",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.7195971899720743,
+          "at_0_5": "NOTES-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.5747244925636726,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "fixed_pair_chordjack",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.7195971899720743,
+          "at_0_5": "NOTES-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.5747244925636726,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "handstream_3_1",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999929,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.013425843952630833,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.729327596756557,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "handstream_3_1",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999929,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.013425843952630833,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.729327596756557,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "handstream_3_1",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999929,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.013425843952630833,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.729327596756557,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_split_near",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.6693712375439311e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0020987334835679567,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1340215519207064,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_split_near",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.6693712375439311e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0020987334835679567,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1340215519207064,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_split_near",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.669371237554998e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0020987334835679567,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1340215519207064,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_split_offset",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.5736505746783602e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0020987334835679567,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1340215519207064,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_split_offset",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.5736505746783602e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0020987334835679567,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1340215519207064,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_split_offset",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.5736505746784051e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0020987334835679567,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1340215519207064,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_blank",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999934741,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.012524503531470997,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.7032117115191457,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_blank",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999934741,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.012524503531470997,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.7032117115191457,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_blank",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999934741,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.012524503531470997,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.7032117115191457,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_delay",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9269867580367877,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.005207591423700676,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09440909744980631,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_delay",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9269867580367877,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.005207591423700676,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09440909744980631,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_delay",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9269867580367847,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.005207591423700676,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09440909744980631,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_jack",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999529,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.3587144586281844,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.6177376544522515,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_jack",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999529,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.3587144586281844,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.6177376544522515,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_jack",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999529,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.3587144586281844,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.6177376544522515,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_singles",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.053448948952770976,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.005053224573041522,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.16035838967849295,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_singles",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.053448948952770976,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.005053224573041522,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.16035838967849295,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "hs_then_singles",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.05344894895283056,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.005053224573041522,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.16035838967849295,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_plus_scratch",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.953391866094271,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.004468754098027415,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.15395682230493068,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_plus_scratch",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.953391866094271,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.004468754098027415,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.15395682230493068,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_plus_scratch",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9533918660942701,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.004468754098027415,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.15395682230493068,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_split_near",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 2.736738892803717e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09335877313557608,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_split_near",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 2.736738892803717e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09335877313557608,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_split_near",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 2.736738892803766e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09335877313557608,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_split_offset",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0689891145214381e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09335877313557608,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_split_offset",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0689891145214381e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09335877313557608,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "js_split_offset",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0689891145214192e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.09335877313557608,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "jumpstream_2_1",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.953391866094271,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.004468754098027415,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.15395682230493068,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "jumpstream_2_1",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.953391866094271,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.004468754098027415,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.15395682230493068,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "jumpstream_2_1",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9533918660942701,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.004468754098027415,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.15395682230493068,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "paired_offset_singles",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.0024450791644201075,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.08303007529260552,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "paired_offset_singles",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.0024450791644201075,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.08303007529260552,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "paired_offset_singles",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.002445079164420073,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0038525203456012277,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.08303007529260552,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "paired_two_note_roll",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.041978742710215046,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.19019174832147512,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "paired_two_note_roll",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.041978742710215046,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.19019174832147512,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "paired_two_note_roll",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.041978742710215046,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.19019174832147512,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "short_rehit_handoff",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.999999906802346,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.01398567393004346,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.210256617190488,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "short_rehit_handoff",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.999999906802346,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.01398567393004346,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.210256617190488,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "short_rehit_handoff",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.999999906802346,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.01398567393004346,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.210256617190488,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_hs_order",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 6.28497006166955e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0036884912726846066,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.2703352374203855,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_hs_order",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 6.28497006166955e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0036884912726846066,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.2703352374203855,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_hs_order",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 6.284970061672029e-07,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0036884912726846066,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.2703352374203855,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_jack",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.30048424064161444,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.5561331221503626,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_jack",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.30048424064161444,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.5561331221503626,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_jack",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.30048424064161444,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.5561331221503626,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_js_order",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0611309481192677e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0041092414665694025,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1672640687015632,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_js_order",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.0611309481192677e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0041092414665694025,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1672640687015632,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "single_js_order",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 1.061130948119686e-06,
+          "at_0_5": "DELAY-source"
+        },
+        "local": {
+          "probability_notes_source": 0.0041092414665694025,
+          "at_0_5": "DELAY-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.1672640687015632,
+          "at_0_5": "DELAY-source"
+        }
+      }
+    },
+    {
+      "pattern": "wide_chords_2_3",
+      "rate": 0.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999414,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.9964315274563683,
+          "at_0_5": "NOTES-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.9939658393359561,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "wide_chords_2_3",
+      "rate": 1.0,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999414,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.9964315274563683,
+          "at_0_5": "NOTES-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.9939658393359561,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    },
+    {
+      "pattern": "wide_chords_2_3",
+      "rate": 1.5,
+      "source_bpm": 133,
+      "source_order": "1234567",
+      "models": {
+        "shape": {
+          "probability_notes_source": 0.9999999999999414,
+          "at_0_5": "NOTES-source"
+        },
+        "local": {
+          "probability_notes_source": 0.9964315274563683,
+          "at_0_5": "NOTES-source"
+        },
+        "hands": {
+          "probability_notes_source": 0.9939658393359561,
+          "at_0_5": "NOTES-source"
+        }
+      }
+    }
+  ],
+  "invariance": {
+    "shape": {
+      "speed_max_input_abs_difference": 2.5979218776228663e-13,
+      "speed_max_probability_abs_difference": 5.958428195285137e-14,
+      "scratch_input_and_probability_unchanged": true,
+      "HS_prefix_role_and_hand_unchanged": true,
+      "original_S_JACK_nondecreasing": true
+    },
+    "local": {
+      "speed_max_input_abs_difference": 4.3287595730134854e-13,
+      "speed_max_probability_abs_difference": 0.0,
+      "scratch_input_and_probability_unchanged": true,
+      "HS_prefix_role_and_hand_unchanged": true,
+      "original_S_JACK_nondecreasing": true
+    },
+    "hands": {
+      "speed_max_input_abs_difference": 4.3287595730134854e-13,
+      "speed_max_probability_abs_difference": 0.0,
+      "scratch_input_and_probability_unchanged": true,
+      "HS_prefix_role_and_hand_unchanged": true,
+      "original_S_JACK_nondecreasing": true
+    }
+  },
+  "tree_path_audit": {
+    "local": {
+      "private_audit_sha256": "b30a75c7ea6cfce0bc8c3a7ac664e244a1b474a8e35a17edffbb1a0fc781b4c1",
+      "intercept": 8.881784197001252e-16,
+      "tree_count": 120,
+      "cases": {
+        "jumpstream_2_1": {
+          "logit": -5.406166865654943,
+          "p": 0.0044687540980274275,
+          "positive_trees": 16,
+          "negative_trees": 104
+        },
+        "handstream_3_1": {
+          "logit": -4.297056990816766,
+          "p": 0.013425843952630892,
+          "positive_trees": 27,
+          "negative_trees": 93
+        },
+        "single_js_order": {
+          "logit": -5.490399117919059,
+          "p": 0.004109241466569409,
+          "positive_trees": 15,
+          "negative_trees": 105
+        },
+        "paired_two_note_roll": {
+          "logit": -3.127706602751317,
+          "p": 0.04197874271021506,
+          "positive_trees": 37,
+          "negative_trees": 83
+        },
+        "single_jack": {
+          "logit": -0.8449930145016122,
+          "p": 0.3004842406416144,
+          "positive_trees": 51,
+          "negative_trees": 69
+        }
+      },
+      "largest_JS_HS_leaf_differences": [
+        {
+          "tree": 20,
+          "js_minus_hs_logit": -0.13273931559059465,
+          "js_leaf": -0.07234717256536556,
+          "hs_leaf": 0.06039214302522909,
+          "first_divergence": [
+            {
+              "node": 2,
+              "feature": "local.motion.js21_disjoint_pair_fraction.max",
+              "raw_value": 1.0,
+              "raw_threshold": 0.484375,
+              "branch": ">"
+            },
+            {
+              "node": 2,
+              "feature": "local.motion.js21_disjoint_pair_fraction.max",
+              "raw_value": 0.0,
+              "raw_threshold": 0.484375,
+              "branch": "<="
+            }
+          ]
+        },
+        {
+          "tree": 64,
+          "js_minus_hs_logit": -0.1267965244769416,
+          "js_leaf": -0.07028468353587819,
+          "hs_leaf": 0.056511840941063395,
+          "first_divergence": [
+            {
+              "node": 0,
+              "feature": "local.motion.regular_rehit4_head_fraction.successive_change",
+              "raw_value": 0.02678571428571428,
+              "raw_threshold": 0.059751403504981704,
+              "branch": "<="
+            },
+            {
+              "node": 0,
+              "feature": "local.motion.regular_rehit4_head_fraction.successive_change",
+              "raw_value": 0.075,
+              "raw_threshold": 0.059751403504981704,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 105,
+          "js_minus_hs_logit": -0.1067425251763987,
+          "js_leaf": -0.048034020918513554,
+          "hs_leaf": 0.058708504257885145,
+          "first_divergence": [
+            {
+              "node": 5,
+              "feature": "local.motion.return_after2_rows_head_fraction.q50",
+              "raw_value": 0.0,
+              "raw_threshold": 0.13924963924963923,
+              "branch": "<="
+            },
+            {
+              "node": 5,
+              "feature": "local.motion.return_after2_rows_head_fraction.q50",
+              "raw_value": 0.15625,
+              "raw_threshold": 0.13924963924963923,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 114,
+          "js_minus_hs_logit": -0.1054873503710985,
+          "js_leaf": -0.0569743695166843,
+          "hs_leaf": 0.0485129808544142,
+          "first_divergence": [
+            {
+              "node": 0,
+              "feature": "local.motion.regular_rehit4_head_fraction.successive_change",
+              "raw_value": 0.02678571428571428,
+              "raw_threshold": 0.059751403504981704,
+              "branch": "<="
+            },
+            {
+              "node": 0,
+              "feature": "local.motion.regular_rehit4_head_fraction.successive_change",
+              "raw_value": 0.075,
+              "raw_threshold": 0.059751403504981704,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 63,
+          "js_minus_hs_logit": 0.09792977652761745,
+          "js_leaf": 0.04927123270211229,
+          "hs_leaf": -0.04865854382550516,
+          "first_divergence": [
+            {
+              "node": 4,
+              "feature": "local.motion.return_after3_rows_head_fraction.q90",
+              "raw_value": 0.3333333333333333,
+              "raw_threshold": 0.4058736763557659,
+              "branch": "<="
+            },
+            {
+              "node": 4,
+              "feature": "local.motion.return_after3_rows_head_fraction.q90",
+              "raw_value": 0.5,
+              "raw_threshold": 0.4058736763557659,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 54,
+          "js_minus_hs_logit": -0.09229399064159291,
+          "js_leaf": -0.015687040787798777,
+          "hs_leaf": 0.07660694985379413,
+          "first_divergence": [
+            {
+              "node": 4,
+              "feature": "local.motion.hs31_triple_fraction.q90",
+              "raw_value": 0.0,
+              "raw_threshold": 0.32031250000000006,
+              "branch": "<="
+            },
+            {
+              "node": 4,
+              "feature": "local.motion.hs31_triple_fraction.q90",
+              "raw_value": 1.0,
+              "raw_threshold": 0.32031250000000006,
+              "branch": ">"
+            }
+          ]
+        }
+      ]
+    },
+    "hands": {
+      "private_audit_sha256": "c6695464975894a3939220238eb249989af1765d746f13937ee5daad8df571d8",
+      "intercept": 8.881784197001252e-16,
+      "tree_count": 120,
+      "cases": {
+        "jumpstream_2_1": {
+          "logit": -1.703898207310474,
+          "p": 0.15395682230493066,
+          "positive_trees": 47,
+          "negative_trees": 73
+        },
+        "handstream_3_1": {
+          "logit": 0.9912137638172184,
+          "p": 0.7293275967565569,
+          "positive_trees": 74,
+          "negative_trees": 46
+        },
+        "single_js_order": {
+          "logit": -1.605142769395491,
+          "p": 0.16726406870156338,
+          "positive_trees": 51,
+          "negative_trees": 69
+        },
+        "paired_two_note_roll": {
+          "logit": -1.4487647283687826,
+          "p": 0.19019174832147523,
+          "positive_trees": 47,
+          "negative_trees": 73
+        },
+        "single_jack": {
+          "logit": 0.22548300110733918,
+          "p": 0.5561331221503626,
+          "positive_trees": 64,
+          "negative_trees": 56
+        }
+      },
+      "largest_JS_HS_leaf_differences": [
+        {
+          "tree": 46,
+          "js_minus_hs_logit": -0.14113749272751047,
+          "js_leaf": -0.06327900507478246,
+          "hs_leaf": 0.07785848765272803,
+          "first_divergence": [
+            {
+              "node": 1,
+              "feature": "global.keys.right_grip_flip_fraction.layout_mean",
+              "raw_value": 0.05555555555555555,
+              "raw_threshold": 0.2036768511352788,
+              "branch": "<="
+            },
+            {
+              "node": 1,
+              "feature": "global.keys.right_grip_flip_fraction.layout_mean",
+              "raw_value": 0.24739583333333334,
+              "raw_threshold": 0.2036768511352788,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 15,
+          "js_minus_hs_logit": -0.13148187669994502,
+          "js_leaf": -0.05754028896368749,
+          "hs_leaf": 0.07394158773625753,
+          "first_divergence": [
+            {
+              "node": 0,
+              "feature": "local.hand.s34_right_shared_head_fraction.layout_std.mean",
+              "raw_value": 0.0,
+              "raw_threshold": 0.06838504207904436,
+              "branch": "<="
+            },
+            {
+              "node": 0,
+              "feature": "local.hand.s34_right_shared_head_fraction.layout_std.mean",
+              "raw_value": 0.13969980747936403,
+              "raw_threshold": 0.06838504207904436,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 77,
+          "js_minus_hs_logit": -0.12821734281355163,
+          "js_leaf": -0.05387667023764968,
+          "hs_leaf": 0.07434067257590193,
+          "first_divergence": [
+            {
+              "node": 0,
+              "feature": "global.hand.s34_left_key_head_fraction.layout_std",
+              "raw_value": 0.002442510470419862,
+              "raw_threshold": 0.02651726716871021,
+              "branch": "<="
+            },
+            {
+              "node": 0,
+              "feature": "global.hand.s34_left_key_head_fraction.layout_std",
+              "raw_value": 0.03976118975205989,
+              "raw_threshold": 0.02651726716871021,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 84,
+          "js_minus_hs_logit": -0.1251780302554968,
+          "js_leaf": -0.040784383714721914,
+          "hs_leaf": 0.0843936465407749,
+          "first_divergence": [
+            {
+              "node": 0,
+              "feature": "global.hand.s34_left_key_head_fraction.layout_std",
+              "raw_value": 0.002442510470419862,
+              "raw_threshold": 0.0325868911933899,
+              "branch": "<="
+            },
+            {
+              "node": 0,
+              "feature": "global.hand.s34_left_key_head_fraction.layout_std",
+              "raw_value": 0.03976118975205989,
+              "raw_threshold": 0.0325868911933899,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 18,
+          "js_minus_hs_logit": -0.12501036753716038,
+          "js_leaf": -0.05592504958671676,
+          "hs_leaf": 0.0690853179504436,
+          "first_divergence": [
+            {
+              "node": 0,
+              "feature": "local.hand.s34_right_shared_head_fraction.layout_std.mean",
+              "raw_value": 0.0,
+              "raw_threshold": 0.06838504207904436,
+              "branch": "<="
+            },
+            {
+              "node": 0,
+              "feature": "local.hand.s34_right_shared_head_fraction.layout_std.mean",
+              "raw_value": 0.13969980747936403,
+              "raw_threshold": 0.06838504207904436,
+              "branch": ">"
+            }
+          ]
+        },
+        {
+          "tree": 52,
+          "js_minus_hs_logit": -0.11569964151197407,
+          "js_leaf": -0.05285858786517477,
+          "hs_leaf": 0.0628410536467993,
+          "first_divergence": [
+            {
+              "node": 1,
+              "feature": "local.motion.direction_turn_fraction.mean",
+              "raw_value": 0.5,
+              "raw_threshold": 0.6545125835421888,
+              "branch": "<="
+            },
+            {
+              "node": 1,
+              "feature": "local.motion.direction_turn_fraction.mean",
+              "raw_value": 0.6684027777777777,
+              "raw_threshold": 0.6545125835421888,
+              "branch": ">"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "learned_rule_requirements": [
+    "Preserve actual 2-1 and 3+-1 grip transitions without requiring unrelated wide-grip, cross-layout imbalance, or periodic-rehit covariance.",
+    "Distinguish persistent same-key re-entry, fixed-grip repeats, changing grips and disjoint flow through their own observations; mixed motions may coexist.",
+    "Keep specialist-registration discrimination distinct from a physical movement-role label. Additional original-7-key passage evidence is needed before a role score or display change.",
+    "Use parallel and offset controls as mechanism contrasts; do not turn them into categorical DELAY labels solely from width, tempo notation, or fixed hand partition.",
+    "Retain native time, speed-invariant role features, independent intensity, original S JACK acceleration behavior, and gauge inputs; do not subtract other axis scores to force a desired result."
+  ],
+  "actual_fits_in_this_comparison": 0,
+  "confirm_records_read": 0,
+  "synthetic_accuracy_computed": false,
+  "original_BMS_or_note_timestamps_in_public_output": false,
+  "mechanism_note": "The displayed branch thresholds are examples from fitted trees and describe this computation. They are not universal physical conditions or causal proof."
+}
