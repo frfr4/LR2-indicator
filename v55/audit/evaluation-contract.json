@@ -1,0 +1,43 @@
+{
+  "schema": "v55-audit-evaluation-contract-1",
+  "checked_at_utc": "2026-12-05T12:51:15+00:00",
+  "entrypoint": "v55/gauge/evaluation.py::measure",
+  "evaluation_sha256": "c00644d5fe6d63e692935689296831df5291d70b10173dcf249cf2143c3fa214",
+  "protocol_sha256": "18b3e0b74669a65d30253a5c089b111d328699feba3c82cf4f82816b3deab22e",
+  "test_source_sha256": "e90368e04cfff31c22dc661f75e00faad2dc8f839ad27bcb4c6c99ee94b6bf54",
+  "synthetic_rows": 6,
+  "private_targets_opened": false,
+  "sealed_outside_opened": false,
+  "candidate_predictions_opened": false,
+  "new_fits": 0,
+  "valid_control_accepted": true,
+  "valid_control_denominators": {
+    "easy": 4,
+    "hard": 5,
+    "gap": 4
+  },
+  "self_comparison_gate_passed": true,
+  "invalid_cases": [
+    {
+      "case": "nan_on_unlabeled_row",
+      "rejected": true,
+      "error": "Every frozen row requires two finite predictions"
+    },
+    {
+      "case": "infinity_on_unlabeled_row",
+      "rejected": true,
+      "error": "Every frozen row requires two finite predictions"
+    },
+    {
+      "case": "missing_row",
+      "rejected": true,
+      "error": "Prediction identities/order differ from the frozen cohort"
+    },
+    {
+      "case": "reordered_rows_and_identities",
+      "rejected": true,
+      "error": "Prediction identities/order differ from the frozen cohort"
+    }
+  ],
+  "passed": true
+}

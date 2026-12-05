@@ -1,0 +1,88 @@
+{
+  "schema": "v55-notes-frozen-evidence-1",
+  "baseline_commit": "adc7813da9da20f7093082669356e5b90628e61f",
+  "baseline_catalog_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e",
+  "baseline_timed_charts": 2640,
+  "source_user_annotation_sha256": "037c1fc7962d1cc9f611abb66a2321dc09fd4c324dcaf708167f8cc38fce7812",
+  "source_annotation_rows": 101,
+  "role_regression_charts": 91,
+  "role_regression_families": 87,
+  "single_primary": 79,
+  "multiple_primary": 12,
+  "omitted": {
+    "not_in_v54_timed_catalog": 6,
+    "no_explicit_primary": 4
+  },
+  "primary_memberships": {
+    "NOTES": 39,
+    "DELAY": 18,
+    "JACK": 18,
+    "SCRATCH": 11,
+    "CHORD": 17,
+    "TECH": 1
+  },
+  "baseline_historical_regression_winner_agreement": 89,
+  "historically_evaluated_charts": 91,
+  "individual_past_fit_membership_unknown": 91,
+  "annotation_condition_unknown_counts": {
+    "device": 91,
+    "layout": 91,
+    "rate": 91,
+    "judge": 91
+  },
+  "family_crosswalk_sha256": "f0d802e5d5e5c9a51acf5ba9f21a2e5aa5a95b4f71d1c5fe3eec864651539317",
+  "fold_rule": "first 8 hex SHA256(v55/notes/family/ + confirmed_family) modulo 5",
+  "fold_family_counts": {
+    "0": 11,
+    "1": 21,
+    "2": 18,
+    "3": 18,
+    "4": 19
+  },
+  "clock_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+  "available_original_clocks": 2835,
+  "new_exact_originals": 8,
+  "source_metadata": {
+    "code_stream.current.json": {
+      "sha256": "f7eba8f757147ab80af7442ccfcdfc8e21bc7778e6b875ccbabf6700b5ee770b",
+      "rows": 3449,
+      "meaning": "source evidence only; not chart/phrase exclusivity or negative labels"
+    },
+    "delay_joy.current.json": {
+      "sha256": "de3a874763e29e99e3fcb17dd7973bb26ee9341bf30f485ab65c08bb1d6549b1",
+      "rows": 1321,
+      "meaning": "source evidence only; not chart/phrase exclusivity or negative labels"
+    },
+    "delay_wrench.json": {
+      "sha256": "678f1fe72e974577e7ca32c2bf0418e2092c9c88c5ac31294994cba7936efb6b",
+      "rows": 666,
+      "meaning": "source evidence only; not chart/phrase exclusivity or negative labels"
+    },
+    "insane.json": {
+      "sha256": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+      "rows": 1035,
+      "meaning": "source evidence only; not chart/phrase exclusivity or negative labels"
+    },
+    "satellite.json": {
+      "sha256": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+      "rows": 2584,
+      "meaning": "source evidence only; not chart/phrase exclusivity or negative labels"
+    },
+    "stella.json": {
+      "sha256": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6",
+      "rows": 2447,
+      "meaning": "source evidence only; not chart/phrase exclusivity or negative labels"
+    }
+  },
+  "unavailable_previous_private_notesroles": {
+    "old_863_original_manifest": true,
+    "old_features_and_split": true,
+    "old_18_AI_review_records_and_key": true
+  },
+  "old_106_confirm_charts_already_evaluated": true,
+  "human_chart_primary_is_not_absolute_score_target": true,
+  "human_chart_primary_is_not_copied_to_phrases_or_devices": true,
+  "new_human_evaluations": 0,
+  "candidate_fits": 0,
+  "candidate_predictions": 0
+}

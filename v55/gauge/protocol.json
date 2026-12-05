@@ -1,0 +1,568 @@
+{
+  "amended_utc": "2026-12-05T12:51:01.499566+00:00",
+  "amendment": "protocol-amendment-1.json",
+  "bands": [
+    {
+      "high": 1,
+      "low": null,
+      "lower_exclusive": false,
+      "name": "below1",
+      "upper_inclusive": false
+    },
+    {
+      "high": 3,
+      "low": 1,
+      "lower_exclusive": false,
+      "name": "1to3",
+      "upper_inclusive": false
+    },
+    {
+      "high": 5,
+      "low": 3,
+      "lower_exclusive": false,
+      "name": "3to5",
+      "upper_inclusive": false
+    },
+    {
+      "high": 15,
+      "low": 5,
+      "lower_exclusive": false,
+      "name": "5to15",
+      "upper_inclusive": false
+    },
+    {
+      "high": 23,
+      "low": 15,
+      "lower_exclusive": false,
+      "name": "15to23",
+      "upper_inclusive": false
+    },
+    {
+      "high": 25,
+      "low": 23,
+      "lower_exclusive": false,
+      "name": "23to25",
+      "upper_inclusive": false
+    },
+    {
+      "high": 26,
+      "low": 25,
+      "lower_exclusive": false,
+      "name": "25to26",
+      "upper_inclusive": false
+    },
+    {
+      "high": 28,
+      "low": 26,
+      "lower_exclusive": false,
+      "name": "26to28",
+      "upper_inclusive": true
+    },
+    {
+      "high": null,
+      "low": 28,
+      "lower_exclusive": true,
+      "name": "above28",
+      "upper_inclusive": false
+    }
+  ],
+  "baseline_cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+  "baseline_product_commit": "adc7813",
+  "baseline_sources": [
+    {
+      "prediction_sha256": "055101a1a06bfec7486f650a8813ff38dc8467decde2e6a341593521db7e5db3",
+      "private_run": "932ca2c6380fe73174de3df4a0b25262b03b8a8c82e5b3142fc186afedc6bef1",
+      "report_sha256": "95bbef83df0962dc23ab11a786ea86a0d71bdc581d39492512c28bb9a6737e12",
+      "split": 0
+    },
+    {
+      "prediction_sha256": "d7b18f9cce2ed7621c79fe84a8e1dd43886f09d701788fc06f4c6fab7aa95131",
+      "private_run": "5bafc1c92db841a62054083b78d3fe0b5746c8edb8bd938adb4180df39eae4d6",
+      "report_sha256": "a3985a0f4a0cb4d48d9fc5b50b335c103831c36061a6d2d277a50f17a6e76d30",
+      "split": 1
+    }
+  ],
+  "baseline_windows_build_commit": "887dbc5",
+  "candidate_fits_before_amendment": 0,
+  "candidate_fits_before_lock": 0,
+  "candidates": [
+    {
+      "change": "Append one signed easy cost: log1p(B_default)-log1p(B_actual), B_T=max(1.2*T-60,0)/(4.8+1.2*T/heads). This is a whole-course perfect-pass miss allowance, not the exact time-ordered gauge. Existing three costs and all163 neutral coordinates are retained; HARD appended cost is zero.",
+      "hypothesis": "Global log-TOTAL/cap costs may underprice the finite miss allowance near the EASY 20-to-80 recovery boundary.",
+      "name": "MARGIN",
+      "reason": "HeartToHeart TOTAL66 and high-TOTAL representatives expose opposite signed recovery costs; prior 32/64 absorbing feature trials did not alter this cost basis.",
+      "round": 1
+    },
+    {
+      "change": "Retain signed original F and append F_k times each nonnegative neutral motion descriptor. Per device average over six layouts: log1p(suffixEffort/(fourthEffort+1)) for EASY or log1p(eighthEffort/(meanEffort+1)) for HARD; log1p(fourthReturn)/(1+log1p(fourthEffort)); log1p(fourthWheel)/(1+log1p(fourthEffort)). Retain nonnegative learned cost coefficients. No positive-part clipping of F; additional cost vanishes at nominal F=0.",
+      "hypothesis": "The same positive gauge price for smooth, bursty, repeated-finger and scratch-heavy charts can misprice actual loss sensitivity.",
+      "name": "MOTION_COST",
+      "reason": "Heart/Liberte contrasting low TOTAL and Gun's scratch-heavy original; prior joint-layout kernel additions were distinct from constrained signed gauge-cost interactions.",
+      "round": 2
+    },
+    {
+      "change": "Only recovery-advantage head target changes from log(gap+0.05) to inverse_softplus(gap+0.05); inference uses stable softplus instead of exp. Same kernels, four IRLS iterations, 0.5 residual scale, paired training anchors and nonnegative cost coefficients. Softplus is positive and unbounded with a linear high tail, not a score cap.",
+      "hypothesis": "Log-gap supervision can discount large absolute EASY/HARD separation errors in sustained versus recoverable charts.",
+      "name": "RECOVERY_LINK",
+      "reason": "Selected representatives show persistent gauge-gap errors; no new simulation path or kernel-strength search.",
+      "round": 3
+    },
+    {
+      "change": "Exact combination of the frozen MARGIN and RECOVERY_LINK definitions, with no post-result coefficient/strength tuning.",
+      "hypothesis": "Near-threshold recovery price and the recovery-link scale may interact.",
+      "name": "MARGIN_LINK",
+      "round": 4,
+      "rule": "Run after rounds1-3 and record earlier failures; any revised configuration would need a new timestamped protocol before fitting."
+    }
+  ],
+  "corrected_manifest_sha256": "71d96c1162149c0c711982d6807fa71b092488e0063ca4dafc17bba6bf15fb09",
+  "deployed_gauge": "unchanged S",
+  "development_charts": 2023,
+  "development_families": 1394,
+  "development_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "direct_product_policy": "S deployed predictions may contain training examples and are only a product/source diagnostic. Candidate selection uses identically refitted family OOF predictions, never deployed scores as targets.",
+  "error_definition": "Existing display cents: signed floor(abs(x)*100+0.5); gap error is HARD error minus EASY error. Unrounded per-row predictions remain private.",
+  "failure_policy": "Require identical MD5 order/shape and finite predictions for all 2023 rows, both gauges. Fixed truth masks determine every denominator. Missing/nonfinite predictions reject the entire candidate; empty bands are explicitly unverified.",
+  "frozen_denominators": {
+    "0": {
+      "easy": {
+        "15to23": {
+          "families": 256,
+          "mask_sha256": "b45f3cfa531ed6554035ae4a6de4f10edcce7aabd663b1f6697c4d4e332cbf3f",
+          "n": 275
+        },
+        "1to3": {
+          "families": 94,
+          "mask_sha256": "9c06857f8adea83407a0b16d638c9f8cff192f9d574aaaa75d385e75a0f40386",
+          "n": 95
+        },
+        "23to25": {
+          "families": 86,
+          "mask_sha256": "410e9dca573b3920b0034956d8b493ff6d611d647b3bc9f9e15d71924f3776dc",
+          "n": 88
+        },
+        "25to26": {
+          "families": 20,
+          "mask_sha256": "d50329bc1d4de4550de0c6233253305f5e1b7e0873f75cfab76033f6dd864dee",
+          "n": 20
+        },
+        "26to28": {
+          "families": 8,
+          "mask_sha256": "90186b13fb2b158677afb0f90ad7d47e1260ab78a3e120338ac64521b4467dce",
+          "n": 8
+        },
+        "3to5": {
+          "families": 91,
+          "mask_sha256": "d22020e10b1deeda59d6c461a0621a2ca9c027a88be9643a3f7bdea6ac6f0b7f",
+          "n": 92
+        },
+        "5to15": {
+          "families": 350,
+          "mask_sha256": "0aa1663d1faccfbc621abcc1ca7bfcfd3a5ad22676eed654adab13e8951f21ce",
+          "n": 377
+        },
+        "above28": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        },
+        "all": {
+          "families": 715,
+          "mask_sha256": "de27fb0efafe97647be181e5ab181f4dda71062018fda37e544582fa161a9e2b",
+          "n": 987
+        },
+        "baseline_exact": {
+          "families": 4,
+          "mask_sha256": "3e2463efe5a5dea22f3119c8d83a00d836645ecc557d71fc581cdaa9c8a96b4b",
+          "n": 4
+        },
+        "baseline_over": {
+          "families": 386,
+          "mask_sha256": "e7a0ae08626bc5a1ab8632685cef05a5c7c254174ffd60788b6a35ef9e3ddeaf",
+          "n": 486
+        },
+        "baseline_under": {
+          "families": 412,
+          "mask_sha256": "a0ef21ce55472cf2a4d13abf807eb931dcf67cd7ac5b894e58ba39bfcf9ee318",
+          "n": 497
+        },
+        "below1": {
+          "families": 32,
+          "mask_sha256": "4e799c4a51db12c3215dfac653e5a1f5652550efc245ec6f2eefb180f815b01a",
+          "n": 32
+        }
+      },
+      "gap": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 2,
+          "mask_sha256": "693b22f264f41aed10a3349f46b8ed6b21d22cb28c65b79fd38183a23cb29222",
+          "n": 2
+        },
+        "baseline_over": {
+          "families": 418,
+          "mask_sha256": "bbfe17be2226808cb24ff2a6d26f6fcb7ea8efc99104cbe4cccb55877ede6299",
+          "n": 520
+        },
+        "baseline_under": {
+          "families": 387,
+          "mask_sha256": "c72dabf22cc200ca67d84e6a45f985614ab2ed87d5b0ebee98d5bc586181652d",
+          "n": 455
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      },
+      "hard": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 5,
+          "mask_sha256": "a8454f10883170614b31ddb69ec14fb1d9f61c9f65881c44328a6b398eb8b32b",
+          "n": 5
+        },
+        "baseline_over": {
+          "families": 405,
+          "mask_sha256": "da07c982fbaea3cc0f7e12b6a9ccc9abd803ed464d88383b58a94cbdb470366b",
+          "n": 521
+        },
+        "baseline_under": {
+          "families": 379,
+          "mask_sha256": "d70f691d6fbfb870addb489670c49c8633cf5f78458ad0b08f1df9fe73040d5f",
+          "n": 451
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      }
+    },
+    "1": {
+      "easy": {
+        "15to23": {
+          "families": 256,
+          "mask_sha256": "b45f3cfa531ed6554035ae4a6de4f10edcce7aabd663b1f6697c4d4e332cbf3f",
+          "n": 275
+        },
+        "1to3": {
+          "families": 94,
+          "mask_sha256": "9c06857f8adea83407a0b16d638c9f8cff192f9d574aaaa75d385e75a0f40386",
+          "n": 95
+        },
+        "23to25": {
+          "families": 86,
+          "mask_sha256": "410e9dca573b3920b0034956d8b493ff6d611d647b3bc9f9e15d71924f3776dc",
+          "n": 88
+        },
+        "25to26": {
+          "families": 20,
+          "mask_sha256": "d50329bc1d4de4550de0c6233253305f5e1b7e0873f75cfab76033f6dd864dee",
+          "n": 20
+        },
+        "26to28": {
+          "families": 8,
+          "mask_sha256": "90186b13fb2b158677afb0f90ad7d47e1260ab78a3e120338ac64521b4467dce",
+          "n": 8
+        },
+        "3to5": {
+          "families": 91,
+          "mask_sha256": "d22020e10b1deeda59d6c461a0621a2ca9c027a88be9643a3f7bdea6ac6f0b7f",
+          "n": 92
+        },
+        "5to15": {
+          "families": 350,
+          "mask_sha256": "0aa1663d1faccfbc621abcc1ca7bfcfd3a5ad22676eed654adab13e8951f21ce",
+          "n": 377
+        },
+        "above28": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        },
+        "all": {
+          "families": 715,
+          "mask_sha256": "de27fb0efafe97647be181e5ab181f4dda71062018fda37e544582fa161a9e2b",
+          "n": 987
+        },
+        "baseline_exact": {
+          "families": 2,
+          "mask_sha256": "189d63fa936ce4c49e8e0f2d4106ee3138fa8da2e78fa4211d44e2a596a2a197",
+          "n": 2
+        },
+        "baseline_over": {
+          "families": 382,
+          "mask_sha256": "9b6eb9d3fa6f567882e8c130364ba1582b7834cb64927515796c688a4002bf20",
+          "n": 482
+        },
+        "baseline_under": {
+          "families": 418,
+          "mask_sha256": "8194537fec7047753f7790c68d63f5d3877488be350bba75749501d9d27ffa0a",
+          "n": 503
+        },
+        "below1": {
+          "families": 32,
+          "mask_sha256": "4e799c4a51db12c3215dfac653e5a1f5652550efc245ec6f2eefb180f815b01a",
+          "n": 32
+        }
+      },
+      "gap": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 2,
+          "mask_sha256": "6bdfd7f7a333cf660f34823739478b70d4e2c544262fb9797663a465ac552318",
+          "n": 2
+        },
+        "baseline_over": {
+          "families": 423,
+          "mask_sha256": "97c9c3cf96b28f1caba96e3eef2a58ca8e95e0cc055087341b637a681f2c317d",
+          "n": 533
+        },
+        "baseline_under": {
+          "families": 379,
+          "mask_sha256": "eb6485ce8d68f9d638b233f6600bd71f221cce6c0bf18ee9c93948db6f9bfaee",
+          "n": 442
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      },
+      "hard": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 5,
+          "mask_sha256": "d19c4545409545dd85333977be83c4819e09b50b7d334226a4fd383b5ba48959",
+          "n": 5
+        },
+        "baseline_over": {
+          "families": 412,
+          "mask_sha256": "5cbc8f247db739d51332d7e39171f28d1fdec1963c2a15028c0107a0f416ec1f",
+          "n": 538
+        },
+        "baseline_under": {
+          "families": 371,
+          "mask_sha256": "8efad4158f0cd6e2a2d40578d9ce19dd11d7796e7c7f1f8500445d1ba6f4aba2",
+          "n": 434
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      }
+    }
+  },
+  "gap_band_assignment": "HARD reference value; both EASY and HARD targets must be finite",
+  "gate": {
+    "absolute_goal": "Report actual attainment of below25 <0.30 and 25..28 <0.20 independently of relative gate passage",
+    "epsilon": 1e-09,
+    "epsilon_scope": "Floating-point comparison only; no tolerance for a decreased integer hit count",
+    "next_stage": "A development pass only permits a frozen outside/native/control evaluation; no product adoption on development alone",
+    "no_average_masking": "Both splits pass separately; a two-split average never masks a failed split or band",
+    "per_split": "Every EASY/HARD/gap all and fixed-band MAE,p90,maximum cannot increase; baseline-under/over membership frozen per split, its MAE cannot increase; each non-exact diagnostic lamp group strict hits and paired strict hits cannot decrease. Baseline-exact group is diagnostic only and remains in all/band denominators.",
+    "strict": "Absolute displayed error <0.30 for reference below25, <0.20 from25 through28; above28 excluded only from strict-hit denominator, retained in error metrics."
+  },
+  "independence": "Representatives and full repeated development are candidate-selection material, not independent validation. Historical outside808 stays closed; no new BEST accuracy evaluation.",
+  "locked_utc": "2026-12-05T12:48:19.434515+00:00",
+  "physical_conditions": "Retain all six fixed orders and both keyboard/controller feature conditions. They are feature axes of one chart, never separate training rows or claimed player options.",
+  "planned_actual_lamp_fits": {
+    "baseline_R": 20,
+    "baseline_S": 20,
+    "candidates": 4,
+    "each_candidate": 20,
+    "total": 120
+  },
+  "reference_targets": [
+    987,
+    977
+  ],
+  "representatives_sha256": "ddbd158e0c25e40a34de3632d0815c82b512e8377168c69fb6eaefa073221455",
+  "sample_policy": "Frozen corrected development only; same rows and same two five-fold family partitions for baseline and every candidate. No exclusion of failures or unfavorable rows.",
+  "schema": "v55-gauge-representative-learning-protocol-1",
+  "source_sha256": {
+    "evaluation.py": "c00644d5fe6d63e692935689296831df5291d70b10173dcf249cf2143c3fa214",
+    "freeze.py": "d10fbb83cd693325ea35927974f70286f126fce4b8dc99bbe0651e202c55f87c",
+    "representatives.py": "2ddb8b171774505754f3501f3e4c98a98143cae3d682be49fc3cd33d5183df5e"
+  },
+  "truth_policy": "Pinned public recommendation anchors; existing matching fold-only BEST auxiliary targets unchanged. BEST best lamps are not attempts; unknown layout/device is not imputed.",
+  "unchanged": "S/R blend, kernel, ridge, neutral163 inputs, original auxiliary targets, player weights, original physical gauge clamps and original product files"
+}

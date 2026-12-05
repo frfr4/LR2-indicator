@@ -1,0 +1,10 @@
+{
+  "amended_protocol_sha256": "18b3e0b74669a65d30253a5c089b111d328699feba3c82cf4f82816b3deab22e",
+  "amended_utc": "2026-12-05T12:51:01.499566+00:00",
+  "baseline_reproduction_fits_started": true,
+  "candidate_fits": 0,
+  "candidate_results_viewed": 0,
+  "original_protocol_sha256": "a7893e0c558df4359123ae6155037953d0a531e038ae1812affa60b3b4b39f72",
+  "reason": "The root common protocol specified fixed baseline-under/over direction gates. The initial subprotocol added an unrequested exact-zero individual-preservation condition. Before any candidate fit/result, exact-group metrics become diagnostic only; those rows remain in all and band denominators. Other gates unchanged.",
+  "schema": "v55-gauge-pre-candidate-protocol-amendment-1"
+}

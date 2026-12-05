@@ -1,0 +1,159 @@
+{
+  "baseline_report_sha256": [
+    "95bbef83df0962dc23ab11a786ea86a0d71bdc581d39492512c28bb9a6737e12",
+    "a3985a0f4a0cb4d48d9fc5b50b335c103831c36061a6d2d277a50f17a6e76d30"
+  ],
+  "best_archive_sha256": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+  "best_condition_limit": "BEST per-player best lamps, not independent attempts; layout/device unknown; reference anchors remain the pinned public recommendation snapshot",
+  "development_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "new_candidate_fits": 0,
+  "outside808_opened": false,
+  "private_selection_sha256": "5b8edd04c8c92a237e950a1828d4cedcd704dce9491f3ebf756e08029983e89e",
+  "schema": "v55-gauge-representative-selection-1",
+  "selected": [
+    {
+      "TOTAL": 300.0,
+      "band": "below5",
+      "direction": "under",
+      "family": "065b4491c016292247d76a9847b72b3e",
+      "gauge": "easy",
+      "md5": "065b4491c016292247d76a9847b72b3e",
+      "original": {
+        "bytes": 48518,
+        "sha256": "432f2a9ba14debf50d402c9eccc5366d4fe9e5d298050678ecbeb4edcf88b95b",
+        "status": "verified"
+      },
+      "title": "cadence [29Another]"
+    },
+    {
+      "TOTAL": 400.0,
+      "band": "below5",
+      "direction": "over",
+      "family": "0ac2ec9da6bad09ef6e3c8c349a7c1d8",
+      "gauge": "hard",
+      "md5": "0ac2ec9da6bad09ef6e3c8c349a7c1d8",
+      "original": {
+        "bytes": 29793,
+        "sha256": "dae89f6b88a74937eb8aa81b19e40470fa599c98c813d546fbcfc1aca05a07f7",
+        "status": "verified"
+      },
+      "title": "ブクレシュティの人形師 -GIL-"
+    },
+    {
+      "TOTAL": 770.0,
+      "band": "5to15",
+      "direction": "under",
+      "family": "87b137ad26eb67ffd0c171d7b2f5a245",
+      "gauge": "easy",
+      "md5": "87b137ad26eb67ffd0c171d7b2f5a245",
+      "original": {
+        "bytes": 71681,
+        "sha256": "7250821df4e2a22ebbc8079812f47000712edbba76dbe140c056b7a84aa3e3d5",
+        "status": "verified"
+      },
+      "title": "★SweeT DiscoverY★ (AFOTHER)"
+    },
+    {
+      "TOTAL": 100.0,
+      "band": "5to15",
+      "direction": "over",
+      "family": "90709c02ee7092b30907df62ed3bed40",
+      "gauge": "hard",
+      "md5": "90709c02ee7092b30907df62ed3bed40",
+      "original": {
+        "bytes": 53652,
+        "sha256": "a1dda0531bc43ed5a0364aa379ba490aa783f79ccaff15dc144b4ed7b4e4ca69",
+        "status": "verified"
+      },
+      "title": "Liberte-SuperSaw Epic mix- -ANOTHER-"
+    },
+    {
+      "TOTAL": 400.0,
+      "band": "15to23",
+      "direction": "under",
+      "family": "3e601bd3f34ac8a247045da0e442f011",
+      "gauge": "easy",
+      "md5": "b3125dad9faddd06386110933be53143",
+      "original": {
+        "bytes": 59098,
+        "sha256": "44049dccca6ff794996b4fbba7ffdda228c9ad264381d788e500fbb31dbc51f1",
+        "status": "verified"
+      },
+      "title": "Gun to Childhead"
+    },
+    {
+      "TOTAL": 340.0,
+      "band": "15to23",
+      "direction": "over",
+      "family": "1b5ac0745528ef12ae03ce66b31fb6a5",
+      "gauge": "easy",
+      "md5": "ddee030a63c0bf3adefe95af3188d279",
+      "original": {
+        "bytes": 86550,
+        "sha256": "fdab812c9ec7adf20ba1488e44bdab63d36bb0dd17e3031783c5c6e8cf2eb941",
+        "status": "verified"
+      },
+      "title": "Milly Barll"
+    },
+    {
+      "TOTAL": 66.0,
+      "band": "23to26",
+      "direction": "under",
+      "family": "adc8062565ea3b203d5953d86c637d1d",
+      "gauge": "easy",
+      "md5": "adc8062565ea3b203d5953d86c637d1d",
+      "original": {
+        "bytes": 53319,
+        "sha256": "2a6b602f6d5a6e91bb80fc4c6d01b685b89c7a565d535147674e817fa86430a4",
+        "status": "verified"
+      },
+      "title": "Heart To Heart -collect sky blue- [S-KF]"
+    },
+    {
+      "TOTAL": 1000.0,
+      "band": "23to26",
+      "direction": "over",
+      "family": "0f3837b9461a613dddf26a31e82f0084",
+      "gauge": "easy",
+      "md5": "5beb02468f70abc4a7ffcd8e0736bbe4",
+      "original": {
+        "bytes": 66189,
+        "sha256": "f9bbaf4a2b70aa273dcf456cf7647d52c19025721a68c9f89a95af32ad0f6dfe",
+        "status": "verified"
+      },
+      "title": "volcanic"
+    },
+    {
+      "TOTAL": 540.0,
+      "band": "26plus",
+      "direction": "under",
+      "family": "5779e87603853ae56eb37452be6668c7",
+      "gauge": "easy",
+      "md5": "ba0777ae0296b84cf35e8016dacdada5",
+      "original": {
+        "bytes": 73321,
+        "sha256": "df7d5540b486e3e38f945f0ab0aead99ccb6de0f976fcc093f3c70ad5787b31f",
+        "status": "verified"
+      },
+      "title": "千年女王[SHD]"
+    },
+    {
+      "TOTAL": 1111.0,
+      "band": "26plus",
+      "direction": "over",
+      "family": "0629bc4e0f848082baa117a2e41bac5c",
+      "gauge": "easy",
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "original": {
+        "bytes": 47800,
+        "sha256": "58ed7c653cabaf155296ed4a0b9fa0c913a87a0916b686d1fe66dfa544bdc8cc",
+        "status": "verified"
+      },
+      "title": "compressed eyes -XaaaCi-"
+    }
+  ],
+  "selected_best_records": 59166,
+  "selected_used_for": "development diagnosis and candidate selection; never independent validation",
+  "selection": "Largest same-sign mean OOF reference error per target band/direction; both OOF splits agree; deployed S error has same sign and magnitude >=0.5; one chart per family",
+  "source_sha256": "2ddb8b171774505754f3501f3e4c98a98143cae3d682be49fc3cd33d5183df5e"
+}

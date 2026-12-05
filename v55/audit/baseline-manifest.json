@@ -1,0 +1,290 @@
+{
+  "schema": "v55-independent-baseline-manifest-1",
+  "audit_code_sha256": {
+    "baseline.py": "d96c95d8643df0116b92f687c97769d0b97060bd4bcf223abd414c663e099981",
+    "workflows.py": "b96a65c4f5158ca95f4efbd90c46fddea6c8371cef5efbd08da4e8d77c78f686"
+  },
+  "frozen_at_utc": "2026-12-05T12:44:28+00:00",
+  "frozen_at_kst": "2026-12-05 21:44:28 KST",
+  "research_branch": "research-v55-representative-errors-20261205",
+  "observed_branch": "research-v55-representative-errors-20261205",
+  "observed_head": "2525bd632194d8efea4338e58458c2b7c68f2db0",
+  "post_release_checkpoint": "adc7813da9da20f7093082669356e5b90628e61f",
+  "release": {
+    "source_commit": "887dbc5cdfb09ecb27e23adefd4224066f28022e",
+    "source_worktree_dirty": false,
+    "release_tag": "v54-20261205",
+    "run_url": "https://github.com/frfr4/LR2-indicator/actions/runs/47518590031",
+    "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+    "catalog_file": "charts-v54.tsv",
+    "catalog_rows": 2640,
+    "catalog_tsv_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e",
+    "catalog_gzip_sha256": "3ba57f59da954858023ba4f152d6c4c40d6b23dfc51578751881a43bc54a136e",
+    "zip_name": "OpenLR2_v54_Windows_x64.zip",
+    "zip_sha256": "2051a5bca283f485e051c820b81454395e920abc0a05671c72ce6fc096c94b6f",
+    "zip_bytes": 13313402,
+    "binaries": {
+      "OpenLR2_indicator Patched.exe": {
+        "bytes": 17821696,
+        "sha256": "bd3a6352fb0c5e7ad011c6a7da11a66bb1aec64144091618f16a2a3610838c39"
+      },
+      "OpenLR2HandRisk.exe": {
+        "bytes": 1680384,
+        "sha256": "e4fd5d48e055d066e51402415031cb911fa806433462472f67528f03c9f1f07d"
+      }
+    },
+    "windows_build_and_native_checks_completed": true,
+    "game_ui_executed": false,
+    "game_played": false
+  },
+  "release_scope": "Release source is 887dbc5; adc7813 is later documentation/trigger cleanup. Product source bytes remain identical.",
+  "archive_verification_scope": "ZIP and executable hashes are taken from the committed Windows release record; this audit does not reopen or rebuild the release ZIP.",
+  "runtime": {
+    "version": "v54",
+    "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+    "catalog_file": "charts-v54.tsv",
+    "catalog_policy": "recomputed timed rows only",
+    "gauge_model": "unchanged S"
+  },
+  "product_files_equal_released_source": true,
+  "product_source_sha256": {
+    "v53/fingering/README.md": "ebc449400225fdcbaceb39f56f90c7b1dbe2deca413e1f2620449f1459824e28",
+    "v53/fingering/archive_check.py": "6f3bf4479211abe136483bab1814c6135292d54876e1b0506842f100a0b90683",
+    "v53/fingering/catalog.py": "86af3dd0630fb22cae93ccba670577711258225cdc558ab34620feae77074a78",
+    "v53/fingering/catalog_check.cpp": "dd5160029d36be2ff985d2b742123356b2e9dbdba1a85d05e92ccc70578a5dc1",
+    "v53/fingering/centers_easy.hpp": "026155a8140eb112aea7c79a57b073cb4352dacd4b22cd3e710e2cc56cf814a8",
+    "v53/fingering/centers_hard.hpp": "f91bd22079663e0358c08c4ea546488d349fef67fe4f24f5a5cc599bea8d406b",
+    "v53/fingering/check_game.py": "d71b8957a023f874b2bea087a975f7f503107691eb3096548452d68c80a9568c",
+    "v53/fingering/fit_s.py": "d952db73344ea309d9693cd30f77e2ac93c8a91dabbd28395ed17c6bda9fbafd",
+    "v53/fingering/gauge_controls.py": "242327bef151fe8f409482962fd58c179c70f5bda36db3dae78387beb09c6653",
+    "v53/fingering/gauge_s.hpp": "69395f127a0c185d59317cb25b91a9606e20d8eee41f8cec4dda1d25be3014c8",
+    "v53/fingering/geometry.cpp": "c551f2bd7495dc0127597cc6b433e5bc8794d529452216e3500c695b28f12a1e",
+    "v53/fingering/hands.cpp": "dd35dd5276a6dbe93e002616c5ee12c599b3c7e92d5b763304d818d493fba25f",
+    "v53/fingering/hands_s.hpp": "e5e628cf4ab739d849c308b9b5b8dd7427223bbee00f9b0394199278a0272c9b",
+    "v53/fingering/install_s.py": "7f5722d4f893fc10acd3c669f75d5ad3416d57db7454d1e81adce96db45084df",
+    "v53/fingering/keyboard.cpp": "360490bd8d8b73c6d07a76c5c5385f5659d4f6f04b91abf3cfd12c1f06420020",
+    "v53/fingering/keyboard_s.hpp": "74652f0ee45509fb1ef942e5f30199d05a99884b90c1111d2b1d1006a6a1f733",
+    "v53/fingering/layout_check.cpp": "3b77bc4ad66fdf97f465da3068a32750c66000b4a24eb426e2cf6ec4d80f7fa9",
+    "v53/fingering/layout_controls.py": "4e8c771d21ae5b8e39dbf54cf283864b8b81f7ea0304f7abb5f67a50e8aea9ef",
+    "v53/fingering/mixture.py": "2cbb4048ec73b6c47b414fa9b5dcf6eb36dd88ef86651b5d14f5c580705ea5b8",
+    "v53/fingering/native.patch": "ccf9c439a05ff3c49526c906581987a5652609c8613faee1814ea0b42c0ce67d",
+    "v53/fingering/pairs_s.py": "911aefdde352683ffaa3decfa0bbf4651ecb1501a82a19ce04ae88ca582c0fa7",
+    "v53/fingering/player_eval.py": "3a8c5652ffb196c86c345c5a5d0b492c9f45519e33df1275a327fb17b776ea9b",
+    "v53/fingering/players_fit.py": "4dc877895ccb15b444932956b9420667b02e5f18f5bd288de298e1e65b2742b5",
+    "v53/fingering/radar_s.py": "7c213dcde0ba29fe75e797ef52284b61ed89ed566b318463e5d56c3052bc0df6",
+    "v53/fingering/refine.py": "6416617888c67c8ecd3d131da8042d05ceacf8bb7bf3cf304d0a2476a116cf6a",
+    "v53/fingering/replay.sh": "fe9d94c7a3d8374961e24d1cbd07bebcf54524a05b37914391328285ba420d57",
+    "v53/fingering/replay_s.cpp": "dffe30fa3a9f191a409922b4e27edd98b444f88c54f06291a5ce04fa923e5271",
+    "v53/fingering/report_s.py": "ae416a0d3c8492f90c3f191649fb55b58126178616b772c2cd7cf813f94b55ea",
+    "v53/fingering/results/ablation.tsv": "cf8004978c725aa1cc52a9521659b4bd1d824931c9faf586552f384d67c3b80c",
+    "v53/fingering/results/auxiliary.tsv": "5d382f7a1c2cac0a18ad666643e321deb053826a459b1aac470b80930465336c",
+    "v53/fingering/results/candidates.tsv": "ff51088e2936adec4209854cdb5e396d037311d02486071ea4909818e657df41",
+    "v53/fingering/results/charts-v53s.tsv.gz": "f1c36369f1117103ab6ef5fc759424a670afb4b4ad3255b5714ab2c2a1d819f7",
+    "v53/fingering/results/controlled.tsv": "395ceb7b4d0f5eb214590b582345a165617da4745550e21b3b54adf8d333fdb0",
+    "v53/fingering/results/controls.tsv": "9dac5592dbcc825035bfd318ad074c4509bdcadf59300933621ee92778590df7",
+    "v53/fingering/results/examples.tsv": "d272bfcf9ce47e8a69a61f7e94cacddb71ab762564c960f140211c0b6219a614",
+    "v53/fingering/results/field-notes.tsv": "b0fb2b0793cad3c3223d93ddc2ba80e6271082ac99e4074c063352f1b8c53d01",
+    "v53/fingering/results/geometry.tsv": "3f910ff1ac7bdb699bb4ff8b31fc982ff88c391cf0cd8f4cd19016ac6c6eb863",
+    "v53/fingering/results/inversions.tsv": "bdf9ca86812b4305ce7a661232ffd1a5ff89bd394a518fcaa50102b71c09ae9a",
+    "v53/fingering/results/lamp_errors.tsv": "3d6048a597885170455c11947f3e46d0e8522239f70a59dc02bda9fba6e530dd",
+    "v53/fingering/results/layout_summary.tsv.gz": "950f9ad386a91f9828cb4468dffca7dab2e65d0ae8c5d44ae5350187be5a64e2",
+    "v53/fingering/results/layouts.tsv.gz": "212642e9fbedacf88651da692a327aa2c7b4d916e9e88d1a9c1ef13489bb4798",
+    "v53/fingering/results/mixture.tsv": "4ce62e23dd10b36c3cf26d56e3dec111dad70ff8f3f83847e6b002c1eaa03e2c",
+    "v53/fingering/results/neighbours.tsv": "83a808aaf9145dac14f6176be0d72500f98c1265eb45653b6f38a42c86517954",
+    "v53/fingering/results/pairs.tsv": "f438d57b0adcb251821624705dba77ed4234db26a8c6eb4776170186a110ccb9",
+    "v53/fingering/results/panel.tsv": "52a9c46896be8b8de0ec4f3ec66d1d0498deac8420325b18d2590324cd30f2a6",
+    "v53/fingering/results/players.tsv": "5706f3d397e63fa27ec50dc91dc0f3f497f5aa8c2f05f0b659b8a239da154ce5",
+    "v53/fingering/results/radar_folds.tsv": "900aae36457f9afa4937e90478dd1b769f5cd6daa1680e27ea412bf02553102d",
+    "v53/fingering/results/refine.tsv": "6379b9ff5966c4b571b1d1782cfb763fccaa013a56e11837d3f91d74640fe83e",
+    "v53/fingering/results/reserve.tsv.gz": "f5d148a0bfa551b9d49c1667a7b6c4c93c96dba796f8d97a01e80a556c8e32a7",
+    "v53/fingering/results/total.tsv": "b2815908579f57413453cfbefe5120da918411c9eb7e7259dad6b1301798b194",
+    "v53/fingering/results/uncertainty.tsv": "e7dd97dd2c0fffa3d123bceb948579c0e267ac267651360f4c828e31f23bd39a",
+    "v53/fingering/results/weights.tsv.gz": "2d3d60e63a00f6eb1add9343b3dda30a69fb94cad72ebe852196f1e6bf4d60a5",
+    "v53/fingering/results/worst.tsv": "d49d91a6e04959e6ac8ae613ff39c4e5be1aee03063c88ee3410cb8511845e3f",
+    "v53/fingering/search.py": "42eef83563551afd3e6ac2b9daab45ad1165780a228d25ed7c513073edb6ffd0",
+    "v53/fingering/select_s.py": "65fff7cbab0a8d936ba770607104f5101db2c7acf7f530ab6ce8e7c4deb7cacc",
+    "v53/fingering/sequence.cpp": "343a71fddd23229c50b8f9ab0466cac99b4735bb573cb2151f006f1d4f1cccaf",
+    "v53/fingering/sequence_s.hpp": "857926d46654b0a6618fc8d3970490e8bfe8750b20012a3bf9b2005eb14d3422",
+    "v53/fingering/shape.py": "f86359b6ee8db48d5c7d037b721bcb8331655df91bd14b6db355308c57a2e2b6",
+    "v53/fingering/sweep_gauge.cpp": "1531a5b83fd0170699b14c21846dccdc08af49f991451f69e4953f9090a8821d",
+    "v53/fingering/training.py": "c6d395412ae8c3041863a1c1c9c38d0280d2f9c97cd908bf87b117e670bb5a27",
+    "v53/fingering/verify_choices.py": "7d1fc2113902ee86434f69379153aa291f2ca0d5687c182401443f97aebe4d42",
+    "v53/fingering/weights_s.hpp": "3de4561b001de61440d921c1754957fd0b1425a042168afcca32e6a6595dd6ec",
+    "v53/fingering/인수인계.TXT": "078f0e839aa923b0b46387e7016ed2c64414aa07e2407245d657d8ad28402429",
+    "v53/jackcalibration/install.py": "bbe4e28c3d36e3b81fa86bf37d5b5d130e1593236dfd430135641045f9425e73",
+    "v53/jackcalibration/native.patch": "3fb6cc8fffabfc2eadd8bf582311e0a9283bd0b5ffb0d09eb864d4b509568a1b",
+    "v53/jackcalibration/recovery_pressure.hpp": "e4dd4ad48ac30ca04eedf8ee8439f9dcb870f0f6739ac1da6c611724282be763",
+    "v54/install.py": "b1529ee13647a692250a29a2c48d120f80668c8df68e45920fe0dcf6d7daaf0f",
+    "v54/notes/native.patch": "3a6fa6eea280d6bcd86f87b6eebb1eb183aff321664ab5cd7b77b2116a7139ea",
+    "v54/notes/notes_display.hpp": "bd4c22222dce63f42a4dcdadbb07d4dd59ee897a9927f99c1e74dcf7c0439234",
+    "v54/results/catalog-manifest.json": "72069132440e118b1686ddb4e941ff2c9786eff46114fb9be9fca657d59ece1f",
+    "v54/results/charts-v54.tsv.gz": "3ba57f59da954858023ba4f152d6c4c40d6b23dfc51578751881a43bc54a136e"
+  },
+  "catalog": {
+    "schema": "v54-timed-catalog-1",
+    "version": "v54",
+    "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+    "catalog_file": "charts-v54.tsv",
+    "rows": 2640,
+    "source_counts": {
+      "timed": 2640
+    },
+    "gzip_sha256": "3ba57f59da954858023ba4f152d6c4c40d6b23dfc51578751881a43bc54a136e",
+    "tsv_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e",
+    "public_gzip_and_tsv_hashes_checked": true,
+    "row_shape_timed_and_unique_count_checked": true,
+    "label_role": "Computed runtime predictions; never human truth or fresh labels"
+  },
+  "populations": {
+    "historical_catalog": {
+      "rows": 6238,
+      "timed": 2640,
+      "summary": 3598
+    },
+    "clock_available": {
+      "charts": 2835,
+      "timed_export": 2640,
+      "existing_summary_with_clocks_excluded_from_export": 195
+    },
+    "corrected_development": {
+      "charts": 2023,
+      "families": 1394,
+      "reference_easy": 987,
+      "reference_hard": 977,
+      "reference_gap": "Only the fixed intersection with both lamp references; protocol must record its count",
+      "development_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+      "prepared_sha256": "e96d3db1d0e7b229f35316360c32d52a6330f93d1ac417cf31e283a89508055f",
+      "confirmed_crosswalk_sha256": "f0d802e5d5e5c9a51acf5ba9f21a2e5aa5a95b4f71d1c5fe3eec864651539317",
+      "fold_rule": "SHA256(family) and SHA256(T1/family), first eight hexadecimal digits modulo five"
+    },
+    "historical_outside": {
+      "charts": 808,
+      "targets_opened_by_auditor": false,
+      "status": "Historically evaluated comparison cohort, not a new untouched test set",
+      "not_for_v55_candidate_selection": true
+    },
+    "quarantined_development": {
+      "charts": 4,
+      "added_to_outside_denominator": false
+    },
+    "validation_level": "Cohort counts and fingerprints are verified against public manifests and loader source; private cohort bytes/targets are not opened by this audit"
+  },
+  "label_and_record_roles": {
+    "public_clear_references": "Observed external EASY/HARD references with missing-value masks, not radar labels or arbitrary table-grade targets",
+    "BEST": "Private observed play records may construct development-training-fold auxiliary targets; not a new BEST accuracy evaluation and not evidence for unknown device/layout",
+    "auxiliary": {
+      "fold_sets": 10,
+      "training_only": true,
+      "held_out_and_protected_family_targets_missing": true,
+      "public_reference_rows_not_overwritten": true,
+      "evidence_manifest": "v54/gauge/corrected-auxiliary.json"
+    },
+    "specialist_registration": "Weak positive/source-contrast evidence. Unregistered and unmentioned roles remain unknown; coexistence is allowed.",
+    "old_18_phrase_review": {
+      "charts": 18,
+      "reviewer_kind": "AI analyst",
+      "scope": "Dense-selected 32-onset diagnostic phrase per family",
+      "human_play_labels": false,
+      "private_original_review_reopened_by_auditor": false
+    },
+    "v54_large_change_fixture": {
+      "charts": 6,
+      "post_selection_by_score_delta": true,
+      "human_error_labels": false,
+      "automatic_v55_representatives": false
+    },
+    "original_timing_and_synthetic_controls": "Physical explanatory observations and regression controls; not independent human absolute difficulty labels"
+  },
+  "comparison_boundaries": {
+    "primary_development_comparison": "Candidate and reconstructed S/R on identical corrected-family OOF folds, truths, masks, inputs and conditions",
+    "deployed_S_direct": "Separate product regression and representative diagnosis; deployed scores may have seen training charts and are not OOF predictions",
+    "selection_exposure": "Representatives and repeatedly consulted development splits are selection-exposed, not independent evaluation",
+    "previous_notes_confirm": {
+      "charts": 106,
+      "families": 99,
+      "already_evaluated": true,
+      "eligible_as_new_untouched_holdout": false
+    },
+    "condition_grouping": "All chart variants, phrases, six layouts, rates and devices from one family stay together; transforms are repeated conditions",
+    "finite_mask_gate": "Fix denominators from truth/identity before predictions; a failed or nonfinite candidate prediction fails rather than disappearing from evaluate()",
+    "direction_and_band_masks": "Freeze baseline-sign direction groups and truth-based band/gap masks before viewing candidate results",
+    "no_harm_gate": "Fix global, required bands, roles, p90/worst and strict-count requirements before candidates. Default substantive worsening allowance is zero.",
+    "legacy_gate_warning": "The old v54 precision protocol allowed p90 +0.02. Do not silently inherit that allowance into v55."
+  },
+  "fit_accounting": {
+    "audit_new_fits": 0,
+    "audit_candidate_results_read": 0,
+    "historical_v54": {
+      "total_actual_lamp_fits": 120,
+      "actual_lamp_fits_by_role": {
+        "R_reproduction": 40,
+        "S_reproduction": 40,
+        "candidate": 40
+      },
+      "completed_configuration_split_executions": 8,
+      "outside_accuracy_evaluations": 0,
+      "BEST_accuracy_evaluations": 0,
+      "counting": "One completed learn() call per lamp; cached shared R solves counted once; responses, IRLS iterations and uncertainty resamples are not fits"
+    },
+    "historical_notes_roles_fits": 696,
+    "v55_required_units": [
+      "candidate specification",
+      "training-family subset",
+      "fold/split",
+      "output or joint solve",
+      "actual completed optimizer call",
+      "failed attempt",
+      "cached reuse",
+      "postfreeze evaluation"
+    ],
+    "not_new_fits": [
+      "replaying coefficients",
+      "prediction mixtures",
+      "inner IRLS iterations",
+      "bootstrap resamples",
+      "layout repeats",
+      "cached shared-R result"
+    ]
+  },
+  "authorization": {
+    "research_only": true,
+    "new_windows_build_authorized": false,
+    "product_source_modified_by_auditor": false,
+    "workflow_dispatch_requested": false,
+    "tag_created": false
+  },
+  "workflow_check": {
+    "branch": "research-v55-representative-errors-20261205",
+    "workflows_checked": 45,
+    "matching_push_workflows": [],
+    "uncertain_push_workflows": [],
+    "branch_filter_check_only": true
+  },
+  "read_scope": {
+    "private_targets_opened": false,
+    "sealed_outside_opened": false,
+    "private_models_or_predictions_opened": false,
+    "public_source_sha256": {
+      "AGENTS.md": "e4b55f01ee28608d22bb75e723396999c047c8b81583fc867b73a1863a313ffe",
+      "v54/후속작업방식.md": "1766f1371a8ecfb5e56ddfa3c6b4855e498c20428c51e14ef21f349ca13a3943",
+      "v54/README.md": "7b4303a69e422a53c7ae3034375ae622764197e60de20aa183e7765639c8d116",
+      "v55/protocol.md": "ec89eba0b2a906b8505de1de765607bc3b165708c56500b688529ac80b04a4ed",
+      "v54/builds/results/windows-release.json": "941f0fced82e7159fef74a2602adb1b8f16cbe3a066c653c5fa29f8008286a09",
+      "v54/results/catalog-manifest.json": "72069132440e118b1686ddb4e941ff2c9786eff46114fb9be9fca657d59ece1f",
+      "v54/results/catalog-verification.json": "6ebf57e976ff47725a9c4b613910bc9e17155b70a0cac88a6cf7f2be456fd58a",
+      "v54/gauge/corrected-inputs.json": "71d96c1162149c0c711982d6807fa71b092488e0063ca4dafc17bba6bf15fb09",
+      "v54/gauge/corrected-auxiliary.json": "4579944557c0cb4076bb0120c5e00cc0e6c81338b72aa400ad6a4384710cbe27",
+      "v54/gauge/corrected-protocol.json": "429acb38546b3012d0c5f06bd013f84fa05554f699bd8268ac8e38b18aa36bd4",
+      "v54/gauge/family-confirmation.json": "e3c1685eae765f5d147d24fec80e2f7ebbde65ea2f1078eb8630c62802c3acf1",
+      "v54/gauge/execution.json": "a5d33ba031204b76c5cf9218dc4c9193d15054a4ba397877fc9d6a1602aba2ff",
+      "v54/gauge/README.md": "c94f104fe6533e9174c333d5772da3c2e89146c1c9e5ae71545f0695962f3dc7",
+      "v54/gauge/train_corrected.py": "b88965d75692cd323821610129b7364e2fe4c2c1ea17e31de30586e49495708a",
+      "v54/gauge/corrected_inputs.py": "7b16e7e62136d86fb290bcc38aad3d30bd5cc7b3307e535ccd4b69b2139102ec",
+      "v54/gauge/export_corrected_auxiliary.py": "738627ff2e113de91dfb5aff19ec1379f0bd27716d63fb62525f7ad52d9430e1",
+      "v53/gaugefit/train.py": "b460f8977db49bae4a56638daf20d35f22d1589563e71f901de2dc3c9f745c15",
+      "v53/notesroles/protocol.md": "3ca5f3a5d52610436e40c122fc90780e8abd42536ebf2be7ef2c1cadebb75cf4",
+      "v53/notesroles/README.md": "d3e723684dc4f5adb0741fa1a955cfcc3add016b13c8b25393f81294bbac205e",
+      "v54/notes/outliers/README.md": "f529120f141715263d8bf7486c3268807de81255c47731e1135a442d36a993c8"
+    }
+  }
+}

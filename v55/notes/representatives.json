@@ -1,0 +1,78 @@
+{
+  "schema": "v55-notes-originals-1",
+  "originals": [
+    {
+      "md5": "3544024ea5deff997deb4ce2ce5dbfc2",
+      "sha256": "461aec21034e4cf0d96bd69fe62b092aeb61af2c0d78fa8aab1c643104ee38d4",
+      "bytes": 53269,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=3544024ea5deff997deb4ce2ce5dbfc2",
+      "title": "Qualia[長距離走]",
+      "artist": "Junk / obj:発汗BMS"
+    },
+    {
+      "md5": "c2ac802983ea02860d72b154b95bb89f",
+      "sha256": "27a66bc5fc5ac4fd9f76055be43bed682cf287a4b415c685c69772cadae13e6d",
+      "bytes": 32673,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=c2ac802983ea02860d72b154b95bb89f",
+      "title": "ブクレシュティの人形師 -Hな人-",
+      "artist": "Project Necro Fantasia / obj:arufis"
+    },
+    {
+      "md5": "f4e281917921e455059a2c17c9d3cfc7",
+      "sha256": "35cdf951adf89d25285db2ff941efedd61e90bd936abaf922523c3f064f7a619",
+      "bytes": 67030,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=f4e281917921e455059a2c17c9d3cfc7",
+      "title": "volcanic　-大噴火-",
+      "artist": "DETRO  obj:Tbrr"
+    },
+    {
+      "md5": "1feb50f44a553fb7bec345e2667ecd86",
+      "sha256": "2abe42917c685d15b34d0bd503bed0424b314acc00f385d7543e5448f37fe775",
+      "bytes": 59582,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=1feb50f44a553fb7bec345e2667ecd86",
+      "title": "おにコア [如月]",
+      "artist": "sampling minor SUICA"
+    },
+    {
+      "md5": "58814f1e2da1612b57376c8493b7116b",
+      "sha256": "f0ef7a6497e48de7d8daf56623718fe17320e6907a45aafcd22024d273a11e23",
+      "bytes": 92231,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=58814f1e2da1612b57376c8493b7116b",
+      "title": "DAE",
+      "artist": "k",
+      "subtitle": "[SP ANOTHER]"
+    },
+    {
+      "md5": "5cd695e773e6760949cb4588a2e6b408",
+      "sha256": "a8e08c2529ec83379445abcf28a5273dca88c29422f6a58f3dc22c427849f86c",
+      "bytes": 26122,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=5cd695e773e6760949cb4588a2e6b408",
+      "title": "わたしはうたう",
+      "artist": "plastic feat.呉舞かなと",
+      "subtitle": "-Hope-"
+    },
+    {
+      "md5": "5ed23b440a64ad64c606faf2b0a7047d",
+      "sha256": "15db9b940ba7539973fe09d4da693ada068a8640846c67339f05162dfe8068d2",
+      "bytes": 54444,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=5ed23b440a64ad64c606faf2b0a7047d",
+      "title": "Romancecar (Kukan Junkyu Edit) [Ain't too proud to rely on!]",
+      "artist": "jet:tones"
+    },
+    {
+      "md5": "88d0011ca533b42d785ff3b305340206",
+      "sha256": "ba859fc868315c801bf826e83466dfa99c1fe7782d338aed291c75dff8c35e9e",
+      "bytes": 67263,
+      "source": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=88d0011ca533b42d785ff3b305340206",
+      "title": "Full of Tears -Endless Tears-",
+      "artist": "Sentire"
+    }
+  ],
+  "selection_count_by_evidence": {
+    "historical_user_primary_underrepresentation": 2,
+    "known_user_Qualia_role_concern": 1,
+    "previous_original_motion_contrasts_not_proven_errors": 5
+  },
+  "individual_user_labels_published": false,
+  "selection_uses_v54_change_outliers": false
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "v55-notes-prefit-protocol-1",
+  "status": "frozen_before_candidate_fit_and_prediction",
+  "baseline_commit": "adc7813da9da20f7093082669356e5b90628e61f",
+  "common_protocol": "v55/protocol.md",
+  "numerical_epsilon": 1e-09,
+  "substantive_regression_allowance": 0,
+  "evidence_sha256": "aee81711b431fcc2357959a18463d5c2093226264c8ff04ed432860bd981c6a0",
+  "representatives_sha256": "83c5b6b6a9644abb5b5f9386a5e7d1b4c42b80e9a0e6b1cabc61b57ce779593b",
+  "representative_counts": {
+    "historical_user_primary_underrepresentation": 2,
+    "known_user_Qualia_role_concern": 1,
+    "previous_original_motion_contrasts_not_proven_errors": 5
+  },
+  "human_annotations": {
+    "source": "historical chart-level primary/secondary user relations; raw copy private",
+    "charts": 91,
+    "families": 87,
+    "single_primary": 79,
+    "multiple_primary": 12,
+    "prior_evaluation_exposure": 91,
+    "individual_prior_fit_membership": "unknown for all 91",
+    "device_layout_rate_judge": "unknown for all 91",
+    "scope": "source-chart primary ordering; not exact numeric radar targets, phrase labels, or device-specific gameplay measurements"
+  },
+  "training_sources": {
+    "human_chart_primary_relations": {
+      "weight": "one total weight per confirmed family",
+      "scope": "chart-level pairwise ranking only"
+    },
+    "public_specialist_registration": {
+      "training_weight": 0,
+      "use": "positive provenance and overlap diagnostics; unregistered means unknown; co-registration allowed"
+    },
+    "synthetic_motions": {
+      "training_weight": 0,
+      "use": "physical gates from explicit user movement definitions, separate from human data"
+    },
+    "old_AI_18_phrase_panel": {
+      "training_weight": 0,
+      "available": false,
+      "use": "aggregate historical failure analysis only"
+    },
+    "native_4key_Etterna": {
+      "training_weight": 0,
+      "use": "motion-reference scope only; no 7-key absolute targets"
+    },
+    "Qualia": {
+      "training_weight": 0,
+      "use": "known concern, no numerical target and no exclusive negative role label"
+    }
+  },
+  "fit_design": {
+    "output": "nonnegative linear NOTES physical-feature price; no intercept, no score cap",
+    "inputs": "original-clock movement impulses and their physical peak/work/sustained load; no chart identity, table level, existing NOTES score, or other-axis score in the predictor",
+    "ranking_loss": "family-weighted squared hinge on NOTES versus the unchanged comparison axes required by the explicit primary relation; comparison-axis scores are fixed reference coordinates in the training loss, not absolute NOTES targets and not runtime inputs",
+    "notes_primary_constraint": "NOTES above the maximum non-primary comparison skill; other co-primary skills remain allowed",
+    "notes_not_primary_constraint": "NOTES below the maximum explicit primary comparison skill; no claim that NOTES is absent",
+    "ranking_margin_fraction": 0.01,
+    "coefficient_constraint": "nonnegative",
+    "ridges": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "normalization": "training-fold feature RMS only",
+    "family_folds": 5,
+    "fold_rule": "first 8 hex SHA256(v55/notes/family/ + confirmed_family) modulo 5",
+    "per_setting_fits": "five family OOF fits plus one all-91 fit",
+    "planned_rounds": 4,
+    "planned_settings": 12,
+    "planned_optimizer_solves": 72,
+    "count_excludes": "optimizer iterations, prediction replay, score mixing, feature extraction, bootstrap and layout/device repeats",
+    "historical_regression_output": "all-91 fitted portable coefficient output, compared directly to deployed v54 on those same 91",
+    "OOF_output": "separate family OOF developmental result; never presented as independent improvement over historically exposed v54",
+    "device_reducer": "mean of independently observed keyboard/controller feature costs for generic source-chart score; does not assign either device to the historical user",
+    "layout_scope": "source layout for historical relation; six layouts separately measured as controls and never copied as 6 human labels"
+  },
+  "rounds": [
+    {
+      "id": "R1",
+      "hypothesis": "separate fresh 2-key, wider-chord and following-single physical movement rather than whole-table exclusivity",
+      "feature_scope": "three movement channels times peak-fast/peak-medium/work"
+    },
+    {
+      "id": "R2",
+      "hypothesis": "explicit local repeated JS/HS, changing-grip and width-change context can retain canonical streams without equating all 2-key motion",
+      "feature_scope": "eight movement channels times peak-fast/peak-medium/work"
+    },
+    {
+      "id": "R3",
+      "hypothesis": "actual keyboard/controller finger replacements, simultaneous hand-grip demand and pivot context distinguish equal-width movement costs",
+      "feature_scope": "twelve movement channels times peak-fast/peak-medium/work"
+    },
+    {
+      "id": "R4",
+      "hypothesis": "separate sustained and short-peak movement load so isolated high bursts do not represent a whole sustained NOTES passage",
+      "feature_scope": "twelve movement channels times five physical peak/work/sustained statistics"
+    }
+  ],
+  "round_selection": "lowest family OOF primary-order failures, then normalized primary-order regret, then lower model size/ridge order; all settings retained; no tuning on Qualia or candidate catalogue extrema",
+  "full_evaluation": {
+    "catalogue": "all fixed v54 timed 2640, unchanged 7 axes and lamps; score changes are diagnostics only",
+    "available_clocks": 2835,
+    "primary_role_regression": 91,
+    "paired_baseline": "same chart, primary evidence and physical source clock",
+    "strata": "public insane/satellite/stella table and their previous low/middle/high level bands; unknown membership retained separately; no new numeric human targets",
+    "groups": "primary role memberships, single/multiple primary, frozen source-table bands and explicit two under-represented examples",
+    "role_metrics": [
+      "primary winner agreement",
+      "no newly failed historical match",
+      "declared-primary within 80% of leading skill (historical regression convention)",
+      "normalized primary-order regret mean/p90/max"
+    ],
+    "speed_rates": [
+      0.98,
+      1.0,
+      1.02
+    ],
+    "layouts": [
+      "1234567",
+      "7654321",
+      "1357246",
+      "6427531",
+      "1324657",
+      "7564231"
+    ],
+    "devices": [
+      "keyboard",
+      "controller"
+    ],
+    "representative_matrix": "8 originals x 6 layouts x 2 devices x 3 rates",
+    "synthetic_matrix": "the existing 20 original-clock controls, 6 layouts, 2 devices, 3 rates; transformations remain same original family"
+  },
+  "adoption_gates": {
+    "every_required_metric": "no worsening beyond 1e-9, each required group and nonempty stratum; newly failing old matches forbidden",
+    "pure_motion": "pure original singles, continuous single-lane JACK and fixed repeated chords retain NOTES zero; no forced all-2-to-2 exclusion",
+    "positive_motion": "canonical JS, HS and changing wide grips retain positive NOTES and each hand/device condition; paired/offset ambiguous patterns not fixed negative",
+    "separation": "scratch-only additions do not change keyboard NOTES; separate pure suffix does not create new NOTE motion; near prior physical recovery kept",
+    "speed": "JACK raw and displayed must not decrease; NOTES raw/display decreases separately counted and gate no newly introduced pure-speed inversion",
+    "unmodified": "other 7 axes and gauge inputs/coefficients unchanged; runtime/cache/catalog untouched until root integration",
+    "source_integrity": "no row deletion/reconnection, no invented timestamps, no missing unfavorable cases",
+    "limited_evidence": "role improvement does not establish absolute radar or clear accuracy; missing mandatory support remains unresolved, not zero error"
+  },
+  "privacy": {
+    "raw_BMS_user_annotations_individual_predictions_fitted_checkpoints": "outside repo under v55-private/notes",
+    "public": "code, fixed aggregate protocol, source checksums, permissible physical measurements and aggregate failures"
+  },
+  "candidate_fits_at_freeze": 0,
+  "candidate_predictions_at_freeze": 0,
+  "old_notesroles_confirmation_reusable_as_unopened": false
+}
