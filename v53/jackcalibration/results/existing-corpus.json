@@ -1,0 +1,1178 @@
+{
+  "definitions": {
+    "adjacent_rehit_head_fraction": "Share of keyboard heads repeating a lane from the preceding keyboard row; includes one re-input in a two-hit pair.",
+    "consecutive_rehit4_head_fraction": "Share of heads at the fourth or later hit of a lane occurring on every consecutive keyboard row. Earlier heads of that run are not included in this fraction.",
+    "regular_rehit4_head_fraction": "Share of heads at the fourth or later same-lane hit with equal successive source-time intervals under the existing native tolerance; other lanes may intervene.",
+    "same_chord_pair_fraction": "Consecutive keyboard rows with an identical mask containing at least two keys, divided by all consecutive keyboard-row pairs.",
+    "same_key_gaps": "Positive successive source-time intervals on each original keyboard lane, pooled over re-inputs, in milliseconds; not measured anatomical recovery.",
+    "source": "../notesroles/features.hpp and ../notesroles/extract.cpp; exact source onset equality, original 1234567, native whole-clock density denominator."
+  },
+  "distributions": [
+    {
+      "band": "all",
+      "families": 750,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 863,
+          "maximum": 44.94184272300429,
+          "median": 20.047979797979217,
+          "minimum": 8.7336205349128,
+          "p10": 13.74102279614266,
+          "p90": 29.515470655880016,
+          "p99": 36.8787250397306,
+          "positive": 863
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 863,
+          "maximum": 326.08695652099584,
+          "median": 158.89830508400138,
+          "minimum": 76.92307692300915,
+          "p10": 117.1875,
+          "p90": 205.36716820060408,
+          "p99": 240.05148005123968,
+          "positive": 863
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 863,
+          "maximum": 603.4482758620072,
+          "median": 250.0,
+          "minimum": 117.21611721600311,
+          "p10": 157.89473684201027,
+          "p90": 352.9411764709991,
+          "p99": 459.35408103293923,
+          "positive": 863
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 863,
+          "maximum": 1621.6216216210028,
+          "median": 511.3636363640026,
+          "minimum": 175.82417582499951,
+          "p10": 313.15789473679985,
+          "p90": 827.5862068970077,
+          "p99": 1237.6064908718515,
+          "positive": 863
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 863,
+          "maximum": 44.89213615023434,
+          "median": 19.972853535352957,
+          "minimum": 8.687129779213645,
+          "p10": 13.670018075730741,
+          "p90": 29.463208157740837,
+          "p99": 36.82373817837075,
+          "positive": 863
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 863,
+          "maximum": 0.43690095846645366,
+          "median": 0.053393213572854294,
+          "minimum": 0.0,
+          "p10": 0.014322091012008115,
+          "p90": 0.14607324939175173,
+          "p99": 0.2752886392219792,
+          "positive": 862
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 863,
+          "maximum": 0.1785143769968051,
+          "median": 0.006734006734006734,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.03206340526855963,
+          "p99": 0.11385146826715788,
+          "positive": 756
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 863,
+          "maximum": 0.4799366420274551,
+          "median": 0.15597667638483964,
+          "minimum": 0.020817843866171002,
+          "p10": 0.06271495202893243,
+          "p90": 0.27849669660392096,
+          "p99": 0.41535211882406753,
+          "positive": 863
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 863,
+          "maximum": 0.0880052151238592,
+          "median": 0.0018529956763434219,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.013446262431825482,
+          "p99": 0.038765726432871656,
+          "positive": 602
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 863,
+          "maximum": 0.49963208241353935,
+          "median": 0.019348268839103868,
+          "minimum": 0.0,
+          "p10": 0.0015391967242614157,
+          "p90": 0.08676491584307629,
+          "p99": 0.21678305450620608,
+          "positive": 821
+        }
+      },
+      "table": "all",
+      "unique_charts": 863
+    },
+    {
+      "band": "high",
+      "families": 79,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 83,
+          "maximum": 32.117905418718195,
+          "median": 20.918866709593715,
+          "minimum": 13.186304462989384,
+          "p10": 16.557838287044238,
+          "p90": 25.953205134564232,
+          "p99": 30.527000753147387,
+          "positive": 83
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 83,
+          "maximum": 209.7902097900004,
+          "median": 158.4507042259986,
+          "minimum": 116.27906976801228,
+          "p10": 135.02810703739954,
+          "p90": 180.8636222424056,
+          "p99": 194.4501358507408,
+          "positive": 83
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 83,
+          "maximum": 338.98305084700553,
+          "median": 239.3617021280008,
+          "minimum": 135.00135001400082,
+          "p10": 179.2207792214043,
+          "p90": 279.78121813319774,
+          "p99": 315.8192090396131,
+          "positive": 83
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 83,
+          "maximum": 921.052631579002,
+          "median": 481.48148148200676,
+          "minimum": 270.0027000269998,
+          "p10": 327.16790775900364,
+          "p90": 666.6666666669983,
+          "p99": 878.8329519448392,
+          "positive": 83
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 83,
+          "maximum": 32.06682036124693,
+          "median": 20.860270444300735,
+          "minimum": 13.135532113571934,
+          "p10": 16.50118114387339,
+          "p90": 25.894605020347857,
+          "p99": 30.470490380129945,
+          "positive": 83
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 83,
+          "maximum": 0.22129436325678498,
+          "median": 0.04847040127135479,
+          "minimum": 0.0003846153846153846,
+          "p10": 0.014810410505461056,
+          "p90": 0.11680992632597478,
+          "p99": 0.1974305829838187,
+          "positive": 83
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 83,
+          "maximum": 0.12317327766179541,
+          "median": 0.00785669390320553,
+          "minimum": 0.0,
+          "p10": 5.408328826392674e-05,
+          "p90": 0.026995293792200878,
+          "p99": 0.06805999758702319,
+          "positive": 74
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 83,
+          "maximum": 0.4799366420274551,
+          "median": 0.20281060364100925,
+          "minimum": 0.08820023837902265,
+          "p10": 0.11135135689314019,
+          "p90": 0.3131837859110586,
+          "p99": 0.44250541546759165,
+          "positive": 83
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 83,
+          "maximum": 0.022604951560818085,
+          "median": 0.0015015015015015015,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.009664351904308248,
+          "p99": 0.016427047309315993,
+          "positive": 58
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 83,
+          "maximum": 0.16815597075548336,
+          "median": 0.017253774263120056,
+          "minimum": 0.0,
+          "p10": 0.002159158752776164,
+          "p90": 0.06975194850325162,
+          "p99": 0.13559566094288328,
+          "positive": 79
+        }
+      },
+      "table": "insane",
+      "unique_charts": 83
+    },
+    {
+      "band": "low",
+      "families": 66,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 67,
+          "maximum": 20.697764070933324,
+          "median": 14.826768642447396,
+          "minimum": 10.508480268681707,
+          "p10": 12.147785568360723,
+          "p90": 17.54063815537665,
+          "p99": 20.500287504535788,
+          "positive": 67
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 67,
+          "maximum": 258.62068965498963,
+          "median": 204.0816326530006,
+          "minimum": 153.84615384699885,
+          "p10": 171.4285714280095,
+          "p90": 227.64603817199713,
+          "p99": 257.64532019707303,
+          "positive": 67
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 67,
+          "maximum": 500.0,
+          "median": 346.15384615300115,
+          "minimum": 284.810126582002,
+          "p10": 308.2191780820068,
+          "p90": 421.428571428595,
+          "p99": 465.5223880591395,
+          "positive": 67
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 67,
+          "maximum": 1297.297297297,
+          "median": 729.1666666669983,
+          "minimum": 410.9589041100037,
+          "p10": 525.2347417839985,
+          "p90": 980.6451612899821,
+          "p99": 1283.6342725704424,
+          "positive": 67
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 67,
+          "maximum": 20.634078643022757,
+          "median": 14.778585086042042,
+          "minimum": 10.455975370836759,
+          "p10": 12.089986309138371,
+          "p90": 17.479123612705393,
+          "p99": 20.440387164385914,
+          "positive": 67
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 67,
+          "maximum": 0.16811414392059554,
+          "median": 0.04250657318141981,
+          "minimum": 0.002029220779220779,
+          "p10": 0.012483817392044972,
+          "p90": 0.09864205087845862,
+          "p99": 0.14955101212260682,
+          "positive": 67
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 67,
+          "maximum": 0.044370493621741544,
+          "median": 0.003910614525139665,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.02657109314688619,
+          "p99": 0.04052570724507293,
+          "positive": 56
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 67,
+          "maximum": 0.39423631123919306,
+          "median": 0.19395203336809178,
+          "minimum": 0.04415011037527594,
+          "p10": 0.09313931943060441,
+          "p90": 0.27660261239052264,
+          "p99": 0.38935173822638897,
+          "positive": 67
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 67,
+          "maximum": 0.036616161616161616,
+          "median": 0.0016051364365971107,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.008660735545598198,
+          "p99": 0.027347914814054818,
+          "positive": 43
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 67,
+          "maximum": 0.1111111111111111,
+          "median": 0.01056338028169014,
+          "minimum": 0.0,
+          "p10": 0.0008378049538132271,
+          "p90": 0.04800120681852466,
+          "p99": 0.08459173126615001,
+          "positive": 62
+        }
+      },
+      "table": "insane",
+      "unique_charts": 67
+    },
+    {
+      "band": "middle",
+      "families": 74,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 74,
+          "maximum": 25.470303339280644,
+          "median": 18.07017121723541,
+          "minimum": 13.27091297442353,
+          "p10": 14.769036643639062,
+          "p90": 21.553706280056392,
+          "p99": 25.012645651606142,
+          "positive": 74
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 74,
+          "maximum": 217.39130434798426,
+          "median": 173.41619887699977,
+          "minimum": 135.13513513500186,
+          "p10": 150.00000000000568,
+          "p90": 194.42815249258842,
+          "p99": 215.12422360200404,
+          "positive": 74
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 74,
+          "maximum": 354.8387096769985,
+          "median": 289.3920595534976,
+          "minimum": 185.18518518600047,
+          "p10": 242.62502203690843,
+          "p90": 344.23645320129594,
+          "p99": 353.45351043588755,
+          "positive": 74
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 74,
+          "maximum": 1058.8235294120025,
+          "median": 605.2325581399992,
+          "minimum": 370.3703703710062,
+          "p10": 435.0000000004091,
+          "p90": 860.4651162793986,
+          "p99": 1043.4695622435504,
+          "positive": 74
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 74,
+          "maximum": 25.39892939077185,
+          "median": 18.006890007585184,
+          "minimum": 13.218160906949954,
+          "p10": 14.714819959530132,
+          "p90": 21.49911387937576,
+          "p99": 24.960798435508767,
+          "positive": 74
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 74,
+          "maximum": 0.30622919638611507,
+          "median": 0.049747711793747595,
+          "minimum": 0.0023249055507120024,
+          "p10": 0.01576333183033756,
+          "p90": 0.1277820572928877,
+          "p99": 0.23526118927980955,
+          "positive": 74
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 74,
+          "maximum": 0.12926178476134007,
+          "median": 0.006480983124143561,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.034005401635987316,
+          "p99": 0.12306996386368826,
+          "positive": 63
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 74,
+          "maximum": 0.39756892973613994,
+          "median": 0.18004374114946375,
+          "minimum": 0.04388560157790927,
+          "p10": 0.09763081753428797,
+          "p90": 0.2549945158367487,
+          "p99": 0.3555530486499599,
+          "positive": 74
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 74,
+          "maximum": 0.0880052151238592,
+          "median": 0.002036292401278482,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.012957583728086416,
+          "p99": 0.05017588176765231,
+          "positive": 53
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 74,
+          "maximum": 0.18135764944275581,
+          "median": 0.014798803803868974,
+          "minimum": 0.0,
+          "p10": 0.001965408805031447,
+          "p90": 0.06109302325581398,
+          "p99": 0.1616815912562797,
+          "positive": 73
+        }
+      },
+      "table": "insane",
+      "unique_charts": 74
+    },
+    {
+      "band": "high",
+      "families": 111,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 112,
+          "maximum": 24.27859124148969,
+          "median": 19.094135000663428,
+          "minimum": 13.425500732779652,
+          "p10": 15.977120501870871,
+          "p90": 21.854277123460324,
+          "p99": 24.209986491424115,
+          "positive": 112
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 112,
+          "maximum": 217.39130434798426,
+          "median": 168.91891891899746,
+          "minimum": 120.00000000000455,
+          "p10": 143.15476190465014,
+          "p90": 195.97413433410128,
+          "p99": 215.306697612571,
+          "positive": 112
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 112,
+          "maximum": 363.6363636359903,
+          "median": 264.70588235300596,
+          "minimum": 179.64071856300734,
+          "p10": 217.8743961355114,
+          "p90": 305.9980089600913,
+          "p99": 341.8095238093598,
+          "positive": 112
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 112,
+          "maximum": 1000.0,
+          "median": 542.9975429974988,
+          "minimum": 292.2077922080035,
+          "p10": 400.3225806451051,
+          "p90": 721.9038461540387,
+          "p99": 927.6127258439232,
+          "positive": 112
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 112,
+          "maximum": 24.22422459443581,
+          "median": 19.034786918938572,
+          "minimum": 13.377625793844624,
+          "p10": 15.92287778399325,
+          "p90": 21.81117702617996,
+          "p99": 24.158930282545107,
+          "positive": 112
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 112,
+          "maximum": 0.2145631067961165,
+          "median": 0.0539354127565764,
+          "minimum": 0.0003846153846153846,
+          "p10": 0.010560461238580588,
+          "p90": 0.14035261057486503,
+          "p99": 0.2074841246866226,
+          "positive": 112
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 112,
+          "maximum": 0.05929721815519766,
+          "median": 0.005160096076074559,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.0277817866319238,
+          "p99": 0.05390274325512001,
+          "positive": 97
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 112,
+          "maximum": 0.3788622581576668,
+          "median": 0.13312083150771625,
+          "minimum": 0.02490726020137785,
+          "p10": 0.06972962387162693,
+          "p90": 0.25930473012673455,
+          "p99": 0.3233343987442919,
+          "positive": 112
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 112,
+          "maximum": 0.04209690230341541,
+          "median": 0.0027154244958999827,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.013979929888952828,
+          "p99": 0.03823077055209346,
+          "positive": 80
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 112,
+          "maximum": 0.15335463258785942,
+          "median": 0.019031641651015715,
+          "minimum": 0.0,
+          "p10": 0.001421377975687203,
+          "p90": 0.06738370817040984,
+          "p99": 0.12992030259035683,
+          "positive": 106
+        }
+      },
+      "table": "satellite",
+      "unique_charts": 112
+    },
+    {
+      "band": "low",
+      "families": 89,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 89,
+          "maximum": 18.874263693917108,
+          "median": 13.25952197378548,
+          "minimum": 8.7336205349128,
+          "p10": 11.085243599337527,
+          "p90": 16.658329706502904,
+          "p99": 18.787515564838262,
+          "positive": 89
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 89,
+          "maximum": 326.08695652099584,
+          "median": 202.70270270300017,
+          "minimum": 139.5348837210122,
+          "p10": 170.8507223118005,
+          "p90": 232.44201030960312,
+          "p99": 282.44840713227427,
+          "positive": 89
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 89,
+          "maximum": 603.4482758620072,
+          "median": 375.0,
+          "minimum": 252.80898876400215,
+          "p10": 318.47704367359313,
+          "p90": 458.7199060475996,
+          "p99": 571.8732525632796,
+          "positive": 89
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 89,
+          "maximum": 1621.6216216210028,
+          "median": 827.5862068969992,
+          "minimum": 538.9221556890078,
+          "p10": 666.3382594418002,
+          "p90": 1107.0895522384797,
+          "p99": 1408.387698043161,
+          "positive": 89
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 89,
+          "maximum": 18.809909165978766,
+          "median": 13.206270881521283,
+          "minimum": 8.687129779213645,
+          "p10": 11.03093266225452,
+          "p90": 16.602943971690923,
+          "p99": 18.720206093381087,
+          "positive": 89
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 89,
+          "maximum": 0.17118553960659225,
+          "median": 0.049782202862476664,
+          "minimum": 0.006678809957498482,
+          "p10": 0.018212961737058123,
+          "p90": 0.10790954228205875,
+          "p99": 0.15533734672000427,
+          "positive": 89
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 89,
+          "maximum": 0.0733652312599681,
+          "median": 0.004641909814323607,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.03229482016937367,
+          "p99": 0.06101939661347169,
+          "positive": 75
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 89,
+          "maximum": 0.3338607594936709,
+          "median": 0.1370250606305578,
+          "minimum": 0.02197802197802198,
+          "p10": 0.051178375064328326,
+          "p90": 0.24659013137393668,
+          "p99": 0.3236025231926629,
+          "positive": 89
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 89,
+          "maximum": 0.04246284501061571,
+          "median": 0.001953125,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.01794202141551319,
+          "p99": 0.039463475625323235,
+          "positive": 56
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 89,
+          "maximum": 0.09712722298221614,
+          "median": 0.012121212121212121,
+          "minimum": 0.0,
+          "p10": 0.000701219341081774,
+          "p90": 0.045168999658586555,
+          "p99": 0.09284574294834215,
+          "positive": 81
+        }
+      },
+      "table": "satellite",
+      "unique_charts": 89
+    },
+    {
+      "band": "middle",
+      "families": 91,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 91,
+          "maximum": 21.01253452305036,
+          "median": 16.852977184196032,
+          "minimum": 10.705759162303755,
+          "p10": 13.958041958041827,
+          "p90": 19.784210526315793,
+          "p99": 20.91101879954379,
+          "positive": 91
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 91,
+          "maximum": 230.00000000000398,
+          "median": 181.8181818179994,
+          "minimum": 122.95081967199906,
+          "p10": 150.00000000000568,
+          "p90": 209.7902097900004,
+          "p99": 226.00751879659666,
+          "positive": 91
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 91,
+          "maximum": 413.79310344800047,
+          "median": 310.34482758600035,
+          "minimum": 192.30769230800604,
+          "p10": 267.85714285799855,
+          "p90": 344.8275862059944,
+          "p99": 391.0414725064909,
+          "positive": 91
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 91,
+          "maximum": 1500.0,
+          "median": 666.6666666670028,
+          "minimum": 352.9411764710062,
+          "p10": 502.79329609000456,
+          "p90": 878.3783783790057,
+          "p99": 1307.142857142594,
+          "positive": 91
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 91,
+          "maximum": 20.96197153176079,
+          "median": 16.771953255425856,
+          "minimum": 10.647120418848257,
+          "p10": 13.892773892773763,
+          "p90": 19.732283464566933,
+          "p99": 20.834286747866834,
+          "positive": 91
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 91,
+          "maximum": 0.34948285247686445,
+          "median": 0.0565342072920934,
+          "minimum": 0.0,
+          "p10": 0.018471337579617834,
+          "p90": 0.13031423290203328,
+          "p99": 0.3288621892556032,
+          "positive": 90
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 91,
+          "maximum": 0.13881328252585737,
+          "median": 0.0050735667174023336,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.029504080351537978,
+          "p99": 0.135009482631606,
+          "positive": 73
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 91,
+          "maximum": 0.37316395394998014,
+          "median": 0.12287518212724624,
+          "minimum": 0.028729281767955802,
+          "p10": 0.055229142185663924,
+          "p90": 0.22808510638297871,
+          "p99": 0.31514957762527873,
+          "positive": 91
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 91,
+          "maximum": 0.03858875413450937,
+          "median": 0.001736111111111111,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.01910299003322259,
+          "p99": 0.03653663638168088,
+          "positive": 63
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 91,
+          "maximum": 0.3452914798206278,
+          "median": 0.02095238095238095,
+          "minimum": 0.0,
+          "p10": 0.0015657620041753654,
+          "p90": 0.06945975744211687,
+          "p99": 0.25918875463864316,
+          "positive": 86
+        }
+      },
+      "table": "satellite",
+      "unique_charts": 91
+    },
+    {
+      "band": "high",
+      "families": 102,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 102,
+          "maximum": 44.94184272300429,
+          "median": 29.615282252466017,
+          "minimum": 18.995000000000577,
+          "p10": 23.641387220496068,
+          "p90": 36.350678481011485,
+          "p99": 44.82505046121342,
+          "positive": 102
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 102,
+          "maximum": 149.99999999999147,
+          "median": 119.52380952349628,
+          "minimum": 76.92307692300915,
+          "p10": 94.05241935490096,
+          "p90": 136.36363636300075,
+          "p99": 142.8571428569967,
+          "positive": 102
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 102,
+          "maximum": 233.3333333340022,
+          "median": 168.8561290864996,
+          "minimum": 117.21611721600311,
+          "p10": 130.43478260900088,
+          "p90": 202.25512982674658,
+          "p99": 220.54256896264815,
+          "positive": 102
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 102,
+          "maximum": 692.8191489360989,
+          "median": 334.3600953894974,
+          "minimum": 175.82417582499951,
+          "p10": 256.6312997354018,
+          "p90": 433.03055326119807,
+          "p99": 624.4396551724096,
+          "positive": 102
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 102,
+          "maximum": 44.89213615023434,
+          "median": 29.55853195016497,
+          "minimum": 18.938611111111687,
+          "p10": 23.583358690214855,
+          "p90": 36.28871158348499,
+          "p99": 44.7609526646478,
+          "positive": 102
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 102,
+          "maximum": 0.26123250675178,
+          "median": 0.04667442774564645,
+          "minimum": 0.004140786749482402,
+          "p10": 0.014242432122781408,
+          "p90": 0.1468046159172405,
+          "p99": 0.25195628968325956,
+          "positive": 102
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 102,
+          "maximum": 0.12439647827321784,
+          "median": 0.004689459040992839,
+          "minimum": 0.0,
+          "p10": 0.0002522662850269707,
+          "p90": 0.028620414529460295,
+          "p99": 0.12144802252102092,
+          "positive": 92
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 102,
+          "maximum": 0.474524248004911,
+          "median": 0.16001682647237603,
+          "minimum": 0.020817843866171002,
+          "p10": 0.05253855996231334,
+          "p90": 0.3498867004626167,
+          "p99": 0.42325378624385407,
+          "positive": 102
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 102,
+          "maximum": 0.05176470588235294,
+          "median": 0.0013258099966248923,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.011182597819549172,
+          "p99": 0.035437261722023064,
+          "positive": 70
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 102,
+          "maximum": 0.29686242960579245,
+          "median": 0.02376813482038402,
+          "minimum": 0.0,
+          "p10": 0.002483869076737107,
+          "p90": 0.10469722870503537,
+          "p99": 0.22699399932386724,
+          "positive": 99
+        }
+      },
+      "table": "stella",
+      "unique_charts": 102
+    },
+    {
+      "band": "low",
+      "families": 139,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 141,
+          "maximum": 34.11346956712731,
+          "median": 21.54243277848874,
+          "minimum": 14.444876783398072,
+          "p10": 17.128238766808746,
+          "p90": 27.236386050284178,
+          "p99": 31.643371289629073,
+          "positive": 141
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 141,
+          "maximum": 196.078431371987,
+          "median": 157.89473684201027,
+          "minimum": 100.00000000000853,
+          "p10": 123.9669421489964,
+          "p90": 176.4705882349915,
+          "p99": 188.20754716979877,
+          "positive": 141
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 141,
+          "maximum": 326.08695652099584,
+          "median": 235.29411764700114,
+          "minimum": 148.51485148599863,
+          "p10": 170.4545454550015,
+          "p90": 271.0843373500005,
+          "p99": 313.18502441639987,
+          "positive": 141
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 141,
+          "maximum": 1012.499999999901,
+          "median": 475.3521126759992,
+          "minimum": 239.3617021280079,
+          "p10": 324.324324325,
+          "p90": 645.1612903229993,
+          "p99": 815.7894736838015,
+          "positive": 141
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 141,
+          "maximum": 34.05563612392802,
+          "median": 21.48937259923138,
+          "minimum": 14.381322957198332,
+          "p10": 17.073138734011106,
+          "p90": 27.17607137064103,
+          "p99": 31.595645568407605,
+          "positive": 141
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 141,
+          "maximum": 0.43690095846645366,
+          "median": 0.05247691015952981,
+          "minimum": 0.0003176620076238882,
+          "p10": 0.012670332297394215,
+          "p90": 0.15602189781021897,
+          "p99": 0.3547902869757168,
+          "positive": 141
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 141,
+          "maximum": 0.1785143769968051,
+          "median": 0.007142857142857143,
+          "minimum": 0.0,
+          "p10": 0.0002525252525252525,
+          "p90": 0.028783658310120707,
+          "p99": 0.12274164473620777,
+          "positive": 128
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 141,
+          "maximum": 0.40393077148723966,
+          "median": 0.14324817518248176,
+          "minimum": 0.024150634465820713,
+          "p10": 0.0557860765329645,
+          "p90": 0.27320587420338044,
+          "p99": 0.38550335239880085,
+          "positive": 141
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 141,
+          "maximum": 0.033364226135310475,
+          "median": 0.0016792611251049538,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.010018214936247723,
+          "p99": 0.028686825614187013,
+          "positive": 93
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 141,
+          "maximum": 0.49963208241353935,
+          "median": 0.02176220806794055,
+          "minimum": 0.0,
+          "p10": 0.0022304832713754648,
+          "p90": 0.09098639455782313,
+          "p99": 0.27374060937878064,
+          "positive": 134
+        }
+      },
+      "table": "stella",
+      "unique_charts": 141
+    },
+    {
+      "band": "middle",
+      "families": 140,
+      "measurements": {
+        "density.key_nps": {
+          "charts": 141,
+          "maximum": 35.594712276921925,
+          "median": 25.431993156544493,
+          "minimum": 16.77411048689175,
+          "p10": 21.335065265839216,
+          "p90": 31.201867413632545,
+          "p99": 34.98624531400131,
+          "positive": 141
+        },
+        "density.same_key_gap_ms_p10": {
+          "charts": 141,
+          "maximum": 162.16216216199086,
+          "median": 133.3333333329847,
+          "minimum": 88.23529411800024,
+          "p10": 103.44827586200012,
+          "p90": 149.99999999999858,
+          "p99": 157.89473684199606,
+          "positive": 141
+        },
+        "density.same_key_gap_ms_p50": {
+          "charts": 141,
+          "maximum": 260.8695652169928,
+          "median": 187.5,
+          "minimum": 130.43478260900088,
+          "p10": 142.8571428570109,
+          "p90": 227.27272727299663,
+          "p99": 239.99999999999915,
+          "positive": 141
+        },
+        "density.same_key_gap_ms_p90": {
+          "charts": 141,
+          "maximum": 782.6086956519944,
+          "median": 371.2564969889982,
+          "minimum": 236.84210526399596,
+          "p10": 285.71428571500235,
+          "p90": 514.2857142850019,
+          "p99": 704.7794117645935,
+          "positive": 141
+        },
+        "density.same_key_rehits_per_s": {
+          "charts": 141,
+          "maximum": 35.52693126877762,
+          "median": 25.372112917023532,
+          "minimum": 16.72659176029999,
+          "p10": 21.271595033429154,
+          "p90": 31.13688750092935,
+          "p99": 34.92041143848624,
+          "positive": 141
+        },
+        "global.motion.adjacent_rehit_head_fraction": {
+          "charts": 141,
+          "maximum": 0.28414274215186475,
+          "median": 0.07677229663508657,
+          "minimum": 0.0009621552277100705,
+          "p10": 0.02316346790205162,
+          "p90": 0.19379310344827586,
+          "p99": 0.28197511232217737,
+          "positive": 141
+        },
+        "global.motion.consecutive_rehit4_head_fraction": {
+          "charts": 141,
+          "maximum": 0.10195867990340757,
+          "median": 0.009236145781328009,
+          "minimum": 0.0,
+          "p10": 0.0006653359946773121,
+          "p90": 0.04455051710421639,
+          "p99": 0.08722848139186401,
+          "positive": 129
+        },
+        "global.motion.regular_rehit4_head_fraction": {
+          "charts": 141,
+          "maximum": 0.41580675422138835,
+          "median": 0.15955601803676725,
+          "minimum": 0.021621621621621623,
+          "p10": 0.06816834617664493,
+          "p90": 0.29134948096885815,
+          "p99": 0.40430024278710763,
+          "positive": 141
+        },
+        "global.motion.same_chord_pair_fraction": {
+          "charts": 141,
+          "maximum": 0.06170052671181339,
+          "median": 0.0021213406873143827,
+          "minimum": 0.0,
+          "p10": 0.0,
+          "p90": 0.01801200800533689,
+          "p99": 0.042261115713891184,
+          "positive": 108
+        },
+        "global.motion.shared_chord_pair_fraction": {
+          "charts": 141,
+          "maximum": 0.24624889673433362,
+          "median": 0.04042412193505633,
+          "minimum": 0.0,
+          "p10": 0.002886002886002886,
+          "p90": 0.13893653516295026,
+          "p99": 0.2431695658601488,
+          "positive": 137
+        }
+      },
+      "table": "stella",
+      "unique_charts": 141
+    }
+  ],
+  "fits_performed": 0,
+  "frozen_features_sha256": "0c4ce16ed6e21f91d21eeaef571f8b57d488e273035c5eed327a45a60966742b",
+  "inventory_code_sha256": "dba4457e260ec3be3f69925b5e16e7bfc919808619c176b511e3e2582f51d2ae",
+  "limitations": [
+    "The existing 863-chart corpus was selected for NOTES/DELAY source coverage, not as a representative JACK population.",
+    "These are descriptive counters, not independent long-axis labels or a classifier. A zero in one counter does not prove absence of every sustained re-input pattern.",
+    "Current JACK score and raw v44 JACK action arrays are not in these distributions. A separate source-array extractor is needed for that diagnostic.",
+    "Table memberships overlap; the overall chart count uses unique MD5, and original-song family remains the independent sampling unit."
+  ],
+  "original_charts": 863,
+  "original_families": 750,
+  "schema": "jackcalibration-existing-corpus-v1",
+  "score_used_for_selection": false,
+  "source_decoder_sha256": "da14ad384fe98c0ba792226e875db916e916df8f19e2e20c7bdc18da9d46dcc4",
+  "source_manifest_sha256": "ff7625f67e3da42b268a7196de1f87b4dff1771552c9cc4f4d2d646b5e5adb51",
+  "strategy": {
+    "additional_unique_md5": 10,
+    "charts": 14,
+    "cohort_sha256": "93e6dba0fb0fc60636218d05d5bd68810e8d72a19add4ce1f5065f1c0642c588",
+    "combined_unique_md5": 873,
+    "overjoy_charts": 3,
+    "overjoy_levels": {
+      "2": 1,
+      "5": 1,
+      "8": 1
+    }
+  },
+  "table_level_membership_counts": {
+    "insane": {
+      "1": 12,
+      "10": 10,
+      "11": 12,
+      "12": 12,
+      "13": 8,
+      "14": 10,
+      "15": 8,
+      "16": 7,
+      "17": 9,
+      "18": 11,
+      "19": 14,
+      "2": 8,
+      "20": 13,
+      "21": 15,
+      "22": 5,
+      "23": 11,
+      "24": 4,
+      "25": 1,
+      "3": 7,
+      "4": 8,
+      "5": 8,
+      "6": 9,
+      "7": 7,
+      "8": 8,
+      "9": 7
+    },
+    "satellite": {
+      "0": 13,
+      "1": 21,
+      "10": 23,
+      "11": 22,
+      "12": 43,
+      "2": 17,
+      "3": 19,
+      "4": 19,
+      "5": 26,
+      "6": 21,
+      "7": 25,
+      "8": 19,
+      "9": 24
+    },
+    "stella": {
+      "0": 29,
+      "1": 28,
+      "10": 29,
+      "11": 19,
+      "12": 11,
+      "2": 24,
+      "3": 30,
+      "4": 30,
+      "5": 38,
+      "6": 33,
+      "7": 38,
+      "8": 32,
+      "9": 43
+    }
+  }
+}

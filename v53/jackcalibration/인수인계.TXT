@@ -1,0 +1,34 @@
+2026-12-05 13:33 KST · JACK 전반 점검 중간 체크포인트
+
+요청: JACK이 전반적으로 조금 높다는 사용자 피드백. S 전체 경로와 여러 표/범위를 확인하고 좁은 수정 후보를 검증한다. 이전 NOTES/DELAY 연구 완료점은 4f77eb4912e72614a25d161c54ea861e556d1e38이다.
+브랜치: research-v53-jack-calibration-20261205
+현재 제품/Windows 플레이판: S 유지. 새 빌드, ZIP, 태그, dispatch 없음.
+이번 새 적합: 0. 기전 진단, 스칼라 비교, 배치/배속 반복은 fit 아님.
+
+완료:
+1. 현재 S JACK은 returns_o::observe → tempo_q::measure → Clock.sample/effortAt → Gesture+2 → balance.scaled(3) 경로다. 마지막 balance는 JACK에 peak/work를 다시 더하지 않는다.
+2. 0.97 최종 단위 후보를 고정한 뒤 공개 카탈로그 6,238개와 이미 사용한 공개 판정 패널을 평가했다. 기존 주축 97/97→96/97, 전문표 JACK1위25/47→21/47 회귀로 기각. 다른 factor를 추가 탐색하지 않는다. 코드 catalog_unit.py, 집계 results/catalog-unit.json, 이력 findings-history.md.
+3. 합성 31종×3속도=93조건에서 기존 S 경로와 분석식 일치, 가속 역전0. 4타 prefix+16초휴식+다른레인의 빠른 화음에서 JACK42.595529→53.126477, motor39.522546 그대로. Pressure24열만 prefix관측으로 바꾸는 개입은42.598265. 이 반사실은 원인 진단이지 제품 알고리즘이 아니다.
+4. 기존 863 원본/750 metadata 원곡과 strategy 추가 고유10개 확보. 공식 연타 전문표로 최대18개 새 원본을 보충하는30원곡 패널은 점수를 보기 전에 고정했다. raw/판정/경로는 private에 보관.
+
+진행:
+- audit_corpus.py로873원본 전체의native_path 실제 호출 완료, 실패0. 원본체크섬과바이너리 지문 검사, 표/구간별 공개 집계 results/native-corpus.json을 보존했다.
+- judge_engine 작업의 native_pressure.hpp 후보는 Clock.sample의 JACK 복사본 Pressure24를 실제재입력 구간 합집합에 속하는 cadence impulse로만 산출하는 방식이다. 전체 원본 row로 상태를 계산하고 구간안반주/동시화음을 남긴다. 기존 .38초 감지조건을 재사용한다. prepared/grouping 블렌딩 보존을 반드시 확인한다.
+- root의 chart_probe.cpp는 m복사본의 Rehit Gesture+2만 후보값으로 대체하고 실제 v44.scores, player_s.estimate, chartLamps를 비교한다. 아직 이 체크포인트에서는 candidate header/전체컴파일 및 검증완료가 아니다.
+- 추가원본다운로드, 고유family감사,30원곡6배치×3배속 검산과기존873범위대조가 남아 있다.
+
+재현 환경:
+native S: /workspace/scratch/6bdf760bd1b0/OpenLR2-S (수정하지 않음)
+upstream:09b666a9595d81a1f13126bcf1c1850afa83381b
+S 기준:82eae2638a42c0db131bcdb0096f54e34d65618b
+private root:/workspace/scratch/6bdf760bd1b0/openlr2-private/jackcalibration-20261205
+이 경로는 현재 실행환경의 위치이며 원본/개별판정은 Git에 들어있지 않다. 다른 환경에서 복원했다고 가정하면 안 된다.
+
+미해결/오해 금지:
+- 전곡pressure누출이 모든 JACK 과대평가를 설명한다는 근거는 없다.
+- 옛 공개97판정은 최신비공개수정판/신규독립검증이 아니다.
+- 0.97은 인간최적계수로학습한값이 아니며 기각했다.
+- 같은키4타와 four-onset stop(주변4행속중앙2타)을 혼동하지 않는다.
+- S 고정2키반복의JACK0은 기존의미한계이며 고정화음의JACK공존을 검증했다고하지 않는다.
+- 글로벌independentReturn gate는 멀리떨어진단타에영향받는 작은 사례가 있다. 이번pressure후보로자동해결됐다고하지 않는다.
+- 제품수정/채택/정확도개선은 아직 완료가 아니다. 실제 결과를 보고판단하고 실패도보존한다.

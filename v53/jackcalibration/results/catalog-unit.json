@@ -1,0 +1,3238 @@
+{
+  "actual_fits": 0,
+  "all_catalog": {
+    "candidate_last_cent_not_resolved": 3314,
+    "catalog_display_only": 3403,
+    "charts": 6238,
+    "eight_axes": {
+      "S_leading_sets": {
+        "CHORD": 889,
+        "DELAY": 808,
+        "JACK": 771,
+        "NOTES": 3099,
+        "SCRATCH": 370,
+        "SOF-LAN": 17,
+        "STAMINA": 179,
+        "TECH": 105
+      },
+      "candidate_leader_set_unresolved_by_rounding": 0,
+      "candidate_leading_sets": {
+        "CHORD": 954,
+        "DELAY": 822,
+        "JACK": 586,
+        "NOTES": 3169,
+        "SCRATCH": 373,
+        "SOF-LAN": 17,
+        "STAMINA": 191,
+        "TECH": 126
+      },
+      "first_argmax_changes": 185,
+      "leader_change_count_rounding_interval": [
+        185,
+        185
+      ],
+      "leader_set_changes": 185,
+      "transitions": {
+        "JACK -> CHORD": 65,
+        "JACK -> DELAY": 14,
+        "JACK -> NOTES": 70,
+        "JACK -> SCRATCH": 3,
+        "JACK -> STAMINA": 12,
+        "JACK -> TECH": 21
+      }
+    },
+    "jack_after": {
+      "max": 2795.28,
+      "mean": 407.7646232766913,
+      "median": 376.61,
+      "min": 0.0,
+      "n": 6238
+    },
+    "jack_before": {
+      "max": 2881.73,
+      "mean": 420.37588169285027,
+      "median": 388.26,
+      "min": 0.0,
+      "n": 6238
+    },
+    "jack_change": {
+      "max": 0.0,
+      "mean": -12.611258416159025,
+      "median": -11.65,
+      "min": -86.45,
+      "n": 6238
+    },
+    "jack_display_decreased": 6237,
+    "jack_display_increased": 0,
+    "known_hard_whole_chart_peak_proxy": {
+      "S": {
+        "max": 409.38,
+        "mean": 43.967242718446606,
+        "mean_signed_error": 2.8683608414239483,
+        "median": 32.352,
+        "min": 0.0,
+        "n": 1236,
+        "over100": 95
+      },
+      "candidate": {
+        "max": 409.38,
+        "mean": 43.68964724919094,
+        "mean_signed_error": 0.4294126213592233,
+        "median": 32.33,
+        "min": 0.016,
+        "n": 1236,
+        "over100": 98
+      },
+      "charts": 1236,
+      "closer": 97,
+      "farther": 94,
+      "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+    },
+    "peak8_change": {
+      "max": 0.0,
+      "mean": -2.2263033023404937,
+      "median": 0.0,
+      "min": -41.7,
+      "n": 6238
+    },
+    "raw_jack_8_decimal_available": 2835,
+    "six_movement_axes": {
+      "S_leading_sets": {
+        "CHORD": 904,
+        "DELAY": 826,
+        "JACK": 795,
+        "NOTES": 3237,
+        "SCRATCH": 370,
+        "TECH": 106
+      },
+      "candidate_leader_set_unresolved_by_rounding": 0,
+      "candidate_leading_sets": {
+        "CHORD": 969,
+        "DELAY": 840,
+        "JACK": 612,
+        "NOTES": 3317,
+        "SCRATCH": 373,
+        "TECH": 127
+      },
+      "first_argmax_changes": 183,
+      "leader_change_count_rounding_interval": [
+        183,
+        183
+      ],
+      "leader_set_changes": 183,
+      "transitions": {
+        "JACK -> CHORD": 65,
+        "JACK -> DELAY": 14,
+        "JACK -> NOTES": 80,
+        "JACK -> SCRATCH": 3,
+        "JACK -> TECH": 21
+      }
+    }
+  },
+  "archived_six_layout_controls": {
+    "adjacent_speed_pairs": 468,
+    "candidate_jack_decreases": 0,
+    "device_evidence": "Archived kb/controller effort columns are unaffected inputs; they are not separately human-rated JACK outputs.",
+    "motif_layout_speed_groups": 78,
+    "not_a_new_native_or_device_replay": true,
+    "orders": [
+      "1234567",
+      "1324657",
+      "1357246",
+      "6427531",
+      "7564231",
+      "7654321"
+    ],
+    "rows": 582
+  },
+  "archived_speed_recalculation": {
+    "meaning": "Arithmetic on the existing 98/100/102 data, not newly replayed charts or independent samples.",
+    "methods": {
+      "integral": {
+        "S_unrounded_decreases": 0,
+        "candidate_positive_to_flat": 0,
+        "candidate_unrounded_decreases": 0,
+        "minimum_candidate_increase": 1.3682771694,
+        "pairs": 5670
+      },
+      "native": {
+        "S_unrounded_decreases": 0,
+        "candidate_positive_to_flat": 0,
+        "candidate_unrounded_decreases": 0,
+        "minimum_candidate_increase": 1.3682771694,
+        "pairs": 5670
+      },
+      "redecoded": {
+        "S_unrounded_decreases": 0,
+        "candidate_positive_to_flat": 0,
+        "candidate_unrounded_decreases": 0,
+        "minimum_candidate_increase": 1.3682029062,
+        "pairs": 5670
+      }
+    }
+  },
+  "basis": "User feedback: slight overall JACK overrating; factor chosen before this audit.",
+  "by_published_hard": {
+    "HARD_15_to_below24": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 459,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 50,
+          "DELAY": 39,
+          "JACK": 70,
+          "NOTES": 254,
+          "SCRATCH": 42,
+          "SOF-LAN": 1,
+          "TECH": 3
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 54,
+          "DELAY": 40,
+          "JACK": 56,
+          "NOTES": 262,
+          "SCRATCH": 43,
+          "SOF-LAN": 1,
+          "TECH": 3
+        },
+        "first_argmax_changes": 14,
+        "leader_change_count_rounding_interval": [
+          14,
+          14
+        ],
+        "leader_set_changes": 14,
+        "transitions": {
+          "JACK -> CHORD": 4,
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 8,
+          "JACK -> SCRATCH": 1
+        }
+      },
+      "jack_after": {
+        "max": 760.32,
+        "mean": 410.76533769063184,
+        "median": 396.42,
+        "min": 83.14,
+        "n": 459
+      },
+      "jack_before": {
+        "max": 783.83,
+        "mean": 423.46945533769065,
+        "median": 408.68,
+        "min": 85.71,
+        "n": 459
+      },
+      "jack_change": {
+        "max": -2.57,
+        "mean": -12.704117647058823,
+        "median": -12.26,
+        "min": -23.51,
+        "n": 459
+      },
+      "jack_display_decreased": 459,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 253.179,
+          "mean": 40.59690631808279,
+          "mean_signed_error": -9.7519825708061,
+          "median": 31.498,
+          "min": 0.148,
+          "n": 459,
+          "over100": 30
+        },
+        "candidate": {
+          "max": 262.799,
+          "mean": 40.87833551198257,
+          "mean_signed_error": -12.14644880174292,
+          "median": 31.238,
+          "min": 0.071,
+          "n": 459,
+          "over100": 32
+        },
+        "charts": 459,
+        "closer": 26,
+        "farther": 44,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -2.394466230936819,
+        "median": 0.0,
+        "min": -23.51,
+        "n": 459
+      },
+      "raw_jack_8_decimal_available": 459,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 50,
+          "DELAY": 39,
+          "JACK": 70,
+          "NOTES": 255,
+          "SCRATCH": 42,
+          "TECH": 3
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 54,
+          "DELAY": 40,
+          "JACK": 56,
+          "NOTES": 263,
+          "SCRATCH": 43,
+          "TECH": 3
+        },
+        "first_argmax_changes": 14,
+        "leader_change_count_rounding_interval": [
+          14,
+          14
+        ],
+        "leader_set_changes": 14,
+        "transitions": {
+          "JACK -> CHORD": 4,
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 8,
+          "JACK -> SCRATCH": 1
+        }
+      }
+    },
+    "HARD_1_to_below4": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 21,
+      "eight_axes": {
+        "S_leading_sets": {
+          "DELAY": 1,
+          "JACK": 1,
+          "NOTES": 19
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "DELAY": 1,
+          "JACK": 1,
+          "NOTES": 19
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 203.65,
+        "mean": 107.51666666666667,
+        "median": 108.85,
+        "min": 54.32,
+        "n": 21
+      },
+      "jack_before": {
+        "max": 209.95,
+        "mean": 110.84190476190476,
+        "median": 112.21,
+        "min": 56.0,
+        "n": 21
+      },
+      "jack_change": {
+        "max": -1.68,
+        "mean": -3.3252380952380953,
+        "median": -3.36,
+        "min": -6.3,
+        "n": 21
+      },
+      "jack_display_decreased": 21,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 52.017,
+          "mean": 19.921666666666667,
+          "mean_signed_error": 18.372333333333334,
+          "median": 18.275,
+          "min": 0.023,
+          "n": 21,
+          "over100": 0
+        },
+        "candidate": {
+          "max": 52.017,
+          "mean": 19.621666666666666,
+          "mean_signed_error": 18.072333333333333,
+          "median": 18.275,
+          "min": 0.023,
+          "n": 21,
+          "over100": 0
+        },
+        "charts": 21,
+        "closer": 1,
+        "farther": 0,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -0.3,
+        "median": 0.0,
+        "min": -6.3,
+        "n": 21
+      },
+      "raw_jack_8_decimal_available": 21,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "DELAY": 1,
+          "JACK": 1,
+          "NOTES": 19
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "DELAY": 1,
+          "JACK": 1,
+          "NOTES": 19
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "HARD_24_to_below26": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 181,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 16,
+          "DELAY": 31,
+          "JACK": 35,
+          "NOTES": 80,
+          "SCRATCH": 18,
+          "SOF-LAN": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 18,
+          "DELAY": 33,
+          "JACK": 28,
+          "NOTES": 82,
+          "SCRATCH": 18,
+          "SOF-LAN": 1,
+          "TECH": 1
+        },
+        "first_argmax_changes": 7,
+        "leader_change_count_rounding_interval": [
+          7,
+          7
+        ],
+        "leader_set_changes": 7,
+        "transitions": {
+          "JACK -> CHORD": 2,
+          "JACK -> DELAY": 2,
+          "JACK -> NOTES": 2,
+          "JACK -> TECH": 1
+        }
+      },
+      "jack_after": {
+        "max": 895.0,
+        "mean": 587.2199447513811,
+        "median": 628.49,
+        "min": 127.14,
+        "n": 181
+      },
+      "jack_before": {
+        "max": 922.68,
+        "mean": 605.3808839779006,
+        "median": 647.93,
+        "min": 131.07,
+        "n": 181
+      },
+      "jack_change": {
+        "max": -3.93,
+        "mean": -18.16093922651934,
+        "median": -19.44,
+        "min": -27.68,
+        "n": 181
+      },
+      "jack_display_decreased": 181,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 409.38,
+          "mean": 38.16738121546962,
+          "mean_signed_error": 3.9594364640883972,
+          "median": 25.871,
+          "min": 0.016,
+          "n": 181,
+          "over100": 11
+        },
+        "candidate": {
+          "max": 409.38,
+          "mean": 37.696883977900555,
+          "mean_signed_error": -0.21078453038674053,
+          "median": 25.596,
+          "min": 0.016,
+          "n": 181,
+          "over100": 10
+        },
+        "charts": 181,
+        "closer": 17,
+        "farther": 18,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -4.170220994475138,
+        "median": 0.0,
+        "min": -27.68,
+        "n": 181
+      },
+      "raw_jack_8_decimal_available": 181,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 16,
+          "DELAY": 31,
+          "JACK": 35,
+          "NOTES": 81,
+          "SCRATCH": 18
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 18,
+          "DELAY": 33,
+          "JACK": 28,
+          "NOTES": 83,
+          "SCRATCH": 18,
+          "TECH": 1
+        },
+        "first_argmax_changes": 7,
+        "leader_change_count_rounding_interval": [
+          7,
+          7
+        ],
+        "leader_set_changes": 7,
+        "transitions": {
+          "JACK -> CHORD": 2,
+          "JACK -> DELAY": 2,
+          "JACK -> NOTES": 2,
+          "JACK -> TECH": 1
+        }
+      }
+    },
+    "HARD_26_to_below27": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 38,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 11,
+          "JACK": 15,
+          "NOTES": 8,
+          "SCRATCH": 2
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 11,
+          "JACK": 15,
+          "NOTES": 8,
+          "SCRATCH": 2
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 1083.92,
+        "mean": 686.7434210526316,
+        "median": 683.6800000000001,
+        "min": 217.73,
+        "n": 38
+      },
+      "jack_before": {
+        "max": 1117.44,
+        "mean": 707.983947368421,
+        "median": 704.825,
+        "min": 224.47,
+        "n": 38
+      },
+      "jack_change": {
+        "max": -6.74,
+        "mean": -21.240526315789474,
+        "median": -21.145,
+        "min": -33.52,
+        "n": 38
+      },
+      "jack_display_decreased": 38,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 396.08,
+          "mean": 65.70157894736842,
+          "mean_signed_error": 20.256315789473685,
+          "median": 49.150000000000006,
+          "min": 2.85,
+          "n": 38,
+          "over100": 6
+        },
+        "candidate": {
+          "max": 396.08,
+          "mean": 64.76447368421053,
+          "mean_signed_error": 9.986578947368422,
+          "median": 47.89,
+          "min": 9.15,
+          "n": 38,
+          "over100": 5
+        },
+        "charts": 38,
+        "closer": 7,
+        "farther": 8,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -10.269736842105264,
+        "median": 0.0,
+        "min": -33.52,
+        "n": 38
+      },
+      "raw_jack_8_decimal_available": 38,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 11,
+          "JACK": 15,
+          "NOTES": 8,
+          "SCRATCH": 2
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 11,
+          "JACK": 15,
+          "NOTES": 8,
+          "SCRATCH": 2
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "HARD_27_plus": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 17,
+      "eight_axes": {
+        "S_leading_sets": {
+          "DELAY": 5,
+          "JACK": 4,
+          "NOTES": 2,
+          "SCRATCH": 3,
+          "STAMINA": 3
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "DELAY": 5,
+          "JACK": 4,
+          "NOTES": 2,
+          "SCRATCH": 3,
+          "STAMINA": 3
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 1132.81,
+        "mean": 697.364705882353,
+        "median": 668.58,
+        "min": 411.88,
+        "n": 17
+      },
+      "jack_before": {
+        "max": 1167.85,
+        "mean": 718.9329411764706,
+        "median": 689.26,
+        "min": 424.61,
+        "n": 17
+      },
+      "jack_change": {
+        "max": -12.73,
+        "mean": -21.56823529411765,
+        "median": -20.68,
+        "min": -35.04,
+        "n": 17
+      },
+      "jack_display_decreased": 17,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 397.47,
+          "mean": 114.60235294117648,
+          "mean_signed_error": 97.20470588235294,
+          "median": 58.15,
+          "min": 5.19,
+          "n": 17,
+          "over100": 5
+        },
+        "candidate": {
+          "max": 397.47,
+          "mean": 107.10117647058824,
+          "mean_signed_error": 89.7035294117647,
+          "median": 58.15,
+          "min": 5.19,
+          "n": 17,
+          "over100": 5
+        },
+        "charts": 17,
+        "closer": 4,
+        "farther": 0,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -7.501176470588235,
+        "median": 0.0,
+        "min": -35.04,
+        "n": 17
+      },
+      "raw_jack_8_decimal_available": 17,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "DELAY": 8,
+          "JACK": 4,
+          "NOTES": 2,
+          "SCRATCH": 3
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "DELAY": 8,
+          "JACK": 4,
+          "NOTES": 2,
+          "SCRATCH": 3
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "HARD_4_to_below6": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 89,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 4,
+          "DELAY": 4,
+          "JACK": 11,
+          "NOTES": 67,
+          "SCRATCH": 1,
+          "TECH": 2
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 4,
+          "DELAY": 4,
+          "JACK": 11,
+          "NOTES": 67,
+          "SCRATCH": 1,
+          "TECH": 2
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 461.92,
+        "mean": 141.08134831460674,
+        "median": 132.43,
+        "min": 64.1,
+        "n": 89
+      },
+      "jack_before": {
+        "max": 476.2,
+        "mean": 145.44494382022472,
+        "median": 136.52,
+        "min": 66.09,
+        "n": 89
+      },
+      "jack_change": {
+        "max": -1.99,
+        "mean": -4.363595505617978,
+        "median": -4.09,
+        "min": -14.28,
+        "n": 89
+      },
+      "jack_display_decreased": 89,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 291.1,
+          "mean": 35.720786516853934,
+          "mean_signed_error": 29.991955056179776,
+          "median": 22.584,
+          "min": 0.0,
+          "n": 89,
+          "over100": 4
+        },
+        "candidate": {
+          "max": 276.82,
+          "mean": 35.00910112359551,
+          "mean_signed_error": 29.028584269662918,
+          "median": 22.269,
+          "min": 0.771,
+          "n": 89,
+          "over100": 4
+        },
+        "charts": 89,
+        "closer": 9,
+        "farther": 2,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -0.9633707865168539,
+        "median": 0.0,
+        "min": -14.28,
+        "n": 89
+      },
+      "raw_jack_8_decimal_available": 89,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 4,
+          "DELAY": 4,
+          "JACK": 11,
+          "NOTES": 67,
+          "SCRATCH": 1,
+          "TECH": 2
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 4,
+          "DELAY": 4,
+          "JACK": 11,
+          "NOTES": 67,
+          "SCRATCH": 1,
+          "TECH": 2
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "HARD_6_to_below15": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 431,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 29,
+          "DELAY": 22,
+          "JACK": 55,
+          "NOTES": 293,
+          "SCRATCH": 19,
+          "SOF-LAN": 7,
+          "TECH": 6
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 29,
+          "DELAY": 22,
+          "JACK": 51,
+          "NOTES": 295,
+          "SCRATCH": 19,
+          "SOF-LAN": 7,
+          "TECH": 8
+        },
+        "first_argmax_changes": 4,
+        "leader_change_count_rounding_interval": [
+          4,
+          4
+        ],
+        "leader_set_changes": 4,
+        "transitions": {
+          "JACK -> NOTES": 2,
+          "JACK -> TECH": 2
+        }
+      },
+      "jack_after": {
+        "max": 529.8,
+        "mean": 215.5922505800464,
+        "median": 193.48,
+        "min": 41.56,
+        "n": 431
+      },
+      "jack_before": {
+        "max": 546.18,
+        "mean": 222.26,
+        "median": 199.47,
+        "min": 42.85,
+        "n": 431
+      },
+      "jack_change": {
+        "max": -1.29,
+        "mean": -6.667749419953597,
+        "median": -5.99,
+        "min": -16.38,
+        "n": 431
+      },
+      "jack_display_decreased": 431,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 224.907,
+          "mean": 48.16434106728538,
+          "mean_signed_error": 4.240076566125291,
+          "median": 39.084,
+          "min": 0.187,
+          "n": 431,
+          "over100": 39
+        },
+        "candidate": {
+          "max": 224.907,
+          "mean": 47.80621113689095,
+          "mean_signed_error": 2.9619791183294666,
+          "median": 39.222,
+          "min": 0.265,
+          "n": 431,
+          "over100": 42
+        },
+        "charts": 431,
+        "closer": 33,
+        "farther": 22,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -1.2780974477958238,
+        "median": 0.0,
+        "min": -16.38,
+        "n": 431
+      },
+      "raw_jack_8_decimal_available": 431,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 29,
+          "DELAY": 23,
+          "JACK": 56,
+          "NOTES": 297,
+          "SCRATCH": 19,
+          "TECH": 7
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 29,
+          "DELAY": 23,
+          "JACK": 52,
+          "NOTES": 299,
+          "SCRATCH": 19,
+          "TECH": 9
+        },
+        "first_argmax_changes": 4,
+        "leader_change_count_rounding_interval": [
+          4,
+          4
+        ],
+        "leader_set_changes": 4,
+        "transitions": {
+          "JACK -> NOTES": 2,
+          "JACK -> TECH": 2
+        }
+      }
+    },
+    "HARD_unknown": {
+      "candidate_last_cent_not_resolved": 3314,
+      "catalog_display_only": 3403,
+      "charts": 5002,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 788,
+          "DELAY": 695,
+          "JACK": 580,
+          "NOTES": 2376,
+          "SCRATCH": 285,
+          "SOF-LAN": 8,
+          "STAMINA": 176,
+          "TECH": 94
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 847,
+          "DELAY": 706,
+          "JACK": 420,
+          "NOTES": 2434,
+          "SCRATCH": 287,
+          "SOF-LAN": 8,
+          "STAMINA": 188,
+          "TECH": 112
+        },
+        "first_argmax_changes": 160,
+        "leader_change_count_rounding_interval": [
+          160,
+          160
+        ],
+        "leader_set_changes": 160,
+        "transitions": {
+          "JACK -> CHORD": 59,
+          "JACK -> DELAY": 11,
+          "JACK -> NOTES": 58,
+          "JACK -> SCRATCH": 2,
+          "JACK -> STAMINA": 12,
+          "JACK -> TECH": 18
+        }
+      },
+      "jack_after": {
+        "max": 2795.28,
+        "mean": 420.456181527389,
+        "median": 406.18,
+        "min": 0.0,
+        "n": 5002
+      },
+      "jack_before": {
+        "max": 2881.73,
+        "mean": 433.4599640143943,
+        "median": 418.74,
+        "min": 0.0,
+        "n": 5002
+      },
+      "jack_change": {
+        "max": 0.0,
+        "mean": -13.003782487005198,
+        "median": -12.56,
+        "min": -86.45,
+        "n": 5002
+      },
+      "jack_display_decreased": 5001,
+      "jack_display_increased": 0,
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -2.1737584966013594,
+        "median": 0.0,
+        "min": -41.7,
+        "n": 5002
+      },
+      "raw_jack_8_decimal_available": 1599,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 803,
+          "DELAY": 709,
+          "JACK": 603,
+          "NOTES": 2508,
+          "SCRATCH": 285,
+          "TECH": 94
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 862,
+          "DELAY": 720,
+          "JACK": 445,
+          "NOTES": 2576,
+          "SCRATCH": 287,
+          "TECH": 112
+        },
+        "first_argmax_changes": 158,
+        "leader_change_count_rounding_interval": [
+          158,
+          158
+        ],
+        "leader_set_changes": 158,
+        "transitions": {
+          "JACK -> CHORD": 59,
+          "JACK -> DELAY": 11,
+          "JACK -> NOTES": 68,
+          "JACK -> SCRATCH": 2,
+          "JACK -> TECH": 18
+        }
+      }
+    }
+  },
+  "by_source": {
+    "summary": {
+      "candidate_last_cent_not_resolved": 3314,
+      "catalog_display_only": 3403,
+      "charts": 3598,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 335,
+          "DELAY": 504,
+          "JACK": 394,
+          "NOTES": 1867,
+          "SCRATCH": 252,
+          "SOF-LAN": 2,
+          "STAMINA": 158,
+          "TECH": 86
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 363,
+          "DELAY": 511,
+          "JACK": 278,
+          "NOTES": 1918,
+          "SCRATCH": 253,
+          "SOF-LAN": 2,
+          "STAMINA": 170,
+          "TECH": 103
+        },
+        "first_argmax_changes": 116,
+        "leader_change_count_rounding_interval": [
+          116,
+          116
+        ],
+        "leader_set_changes": 116,
+        "transitions": {
+          "JACK -> CHORD": 28,
+          "JACK -> DELAY": 7,
+          "JACK -> NOTES": 51,
+          "JACK -> SCRATCH": 1,
+          "JACK -> STAMINA": 12,
+          "JACK -> TECH": 17
+        }
+      },
+      "jack_after": {
+        "max": 1326.06,
+        "mean": 380.810414118955,
+        "median": 337.8,
+        "min": 0.0,
+        "n": 3598
+      },
+      "jack_before": {
+        "max": 1367.07,
+        "mean": 392.588021122846,
+        "median": 348.245,
+        "min": 0.0,
+        "n": 3598
+      },
+      "jack_change": {
+        "max": 0.0,
+        "mean": -11.77760700389105,
+        "median": -10.445,
+        "min": -41.01,
+        "n": 3598
+      },
+      "jack_display_decreased": 3597,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 182.505,
+          "mean": 39.01564444444444,
+          "mean_signed_error": -16.185644444444442,
+          "median": 27.518,
+          "min": 1.567,
+          "n": 45,
+          "over100": 4
+        },
+        "candidate": {
+          "max": 182.505,
+          "mean": 38.99413333333334,
+          "mean_signed_error": -18.764311111111112,
+          "median": 27.518,
+          "min": 0.539,
+          "n": 45,
+          "over100": 4
+        },
+        "charts": 45,
+        "closer": 4,
+        "farther": 4,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -1.9090522512506949,
+        "median": 0.0,
+        "min": -41.01,
+        "n": 3598
+      },
+      "raw_jack_8_decimal_available": 195,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 348,
+          "DELAY": 511,
+          "JACK": 415,
+          "NOTES": 1986,
+          "SCRATCH": 252,
+          "TECH": 86
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 376,
+          "DELAY": 518,
+          "JACK": 301,
+          "NOTES": 2047,
+          "SCRATCH": 253,
+          "TECH": 103
+        },
+        "first_argmax_changes": 114,
+        "leader_change_count_rounding_interval": [
+          114,
+          114
+        ],
+        "leader_set_changes": 114,
+        "transitions": {
+          "JACK -> CHORD": 28,
+          "JACK -> DELAY": 7,
+          "JACK -> NOTES": 61,
+          "JACK -> SCRATCH": 1,
+          "JACK -> TECH": 17
+        }
+      }
+    },
+    "timed": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 2640,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 554,
+          "DELAY": 304,
+          "JACK": 377,
+          "NOTES": 1232,
+          "SCRATCH": 118,
+          "SOF-LAN": 15,
+          "STAMINA": 21,
+          "TECH": 19
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 591,
+          "DELAY": 311,
+          "JACK": 308,
+          "NOTES": 1251,
+          "SCRATCH": 120,
+          "SOF-LAN": 15,
+          "STAMINA": 21,
+          "TECH": 23
+        },
+        "first_argmax_changes": 69,
+        "leader_change_count_rounding_interval": [
+          69,
+          69
+        ],
+        "leader_set_changes": 69,
+        "transitions": {
+          "JACK -> CHORD": 37,
+          "JACK -> DELAY": 7,
+          "JACK -> NOTES": 19,
+          "JACK -> SCRATCH": 2,
+          "JACK -> TECH": 4
+        }
+      },
+      "jack_after": {
+        "max": 2795.28,
+        "mean": 444.4999431818182,
+        "median": 425.68,
+        "min": 35.24,
+        "n": 2640
+      },
+      "jack_before": {
+        "max": 2881.73,
+        "mean": 458.24736742424244,
+        "median": 438.845,
+        "min": 36.33,
+        "n": 2640
+      },
+      "jack_change": {
+        "max": -1.09,
+        "mean": -13.747424242424241,
+        "median": -13.165,
+        "min": -86.45,
+        "n": 2640
+      },
+      "jack_display_decreased": 2640,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 409.38,
+          "mean": 44.15433081444164,
+          "mean_signed_error": 3.588285474391268,
+          "median": 32.65,
+          "min": 0.0,
+          "n": 1191,
+          "over100": 91
+        },
+        "candidate": {
+          "max": 409.38,
+          "mean": 43.86705961376994,
+          "mean_signed_error": 1.1546162888329137,
+          "median": 32.45,
+          "min": 0.016,
+          "n": 1191,
+          "over100": 94
+        },
+        "charts": 1191,
+        "closer": 93,
+        "farther": 90,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -2.6586780303030304,
+        "median": 0.0,
+        "min": -41.7,
+        "n": 2640
+      },
+      "raw_jack_8_decimal_available": 2640,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 556,
+          "DELAY": 315,
+          "JACK": 380,
+          "NOTES": 1251,
+          "SCRATCH": 118,
+          "TECH": 20
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 593,
+          "DELAY": 322,
+          "JACK": 311,
+          "NOTES": 1270,
+          "SCRATCH": 120,
+          "TECH": 24
+        },
+        "first_argmax_changes": 69,
+        "leader_change_count_rounding_interval": [
+          69,
+          69
+        ],
+        "leader_set_changes": 69,
+        "transitions": {
+          "JACK -> CHORD": 37,
+          "JACK -> DELAY": 7,
+          "JACK -> NOTES": 19,
+          "JACK -> SCRATCH": 2,
+          "JACK -> TECH": 4
+        }
+      }
+    }
+  },
+  "candidate": "JACK-only final displayed unit calibration",
+  "catalog_layout": {
+    "columns": [
+      "md5",
+      "NOTES",
+      "TECH",
+      "DELAY",
+      "JACK",
+      "CHORD",
+      "STAMINA",
+      "SCRATCH",
+      "SOF-LAN",
+      "late",
+      "shortfall",
+      "poor_loss",
+      "hard",
+      "easy",
+      "source"
+    ],
+    "display_only_rule": "Use archived S cents as interval center; report conservative candidate-cent/leader bounds.",
+    "header": false,
+    "no_hidden_raw_recovery": true,
+    "raw_precision": "Archived native JACK/CHORD rounded to eight decimal places; all 2835 match S cents.",
+    "raw_rows_marked_summary": 195,
+    "source_counts": {
+      "summary": 3598,
+      "timed": 2640
+    }
+  },
+  "computed_aggregate_sha256": "1eab62d14e9ba777b167d6e0f367f68856681b16ad7d55365f03526fba3e851d",
+  "decision": {
+    "adopted": false,
+    "alternative_factor_retuning_performed": false,
+    "decided_after_single_fixed_factor_evaluation": true,
+    "reasons": [
+      "Known public primary panel falls from 97/97 to 96/97, including single-JACK primary 10/10 to 9/10.",
+      "Previously used JACK specialist top1 falls from 25/47 to 21/47; top2 from 39/47 to 36/47.",
+      "Slight whole-chart peak-proxy mean error improvement does not establish JACK accuracy improvement.",
+      "Uniform unit scaling does not repair independent pressure-attribution leakage."
+    ],
+    "status": "rejected"
+  },
+  "display_only_3403": {
+    "candidate_last_cent_not_resolved": 3314,
+    "catalog_display_only": 3403,
+    "charts": 3403,
+    "eight_axes": {
+      "S_leading_sets": {
+        "CHORD": 298,
+        "DELAY": 475,
+        "JACK": 353,
+        "NOTES": 1798,
+        "SCRATCH": 240,
+        "STAMINA": 156,
+        "TECH": 83
+      },
+      "candidate_leader_set_unresolved_by_rounding": 0,
+      "candidate_leading_sets": {
+        "CHORD": 322,
+        "DELAY": 481,
+        "JACK": 244,
+        "NOTES": 1847,
+        "SCRATCH": 241,
+        "STAMINA": 168,
+        "TECH": 100
+      },
+      "first_argmax_changes": 109,
+      "leader_change_count_rounding_interval": [
+        109,
+        109
+      ],
+      "leader_set_changes": 109,
+      "transitions": {
+        "JACK -> CHORD": 24,
+        "JACK -> DELAY": 6,
+        "JACK -> NOTES": 49,
+        "JACK -> SCRATCH": 1,
+        "JACK -> STAMINA": 12,
+        "JACK -> TECH": 17
+      }
+    },
+    "jack_after": {
+      "max": 918.07,
+      "mean": 371.2881486923303,
+      "median": 324.52,
+      "min": 0.0,
+      "n": 3403
+    },
+    "jack_before": {
+      "max": 946.46,
+      "mean": 382.7712547751984,
+      "median": 334.56,
+      "min": 0.0,
+      "n": 3403
+    },
+    "jack_change": {
+      "max": 0.0,
+      "mean": -11.483106082868058,
+      "median": -10.04,
+      "min": -28.39,
+      "n": 3403
+    },
+    "jack_display_decreased": 3402,
+    "jack_display_increased": 0,
+    "peak8_change": {
+      "max": 0.0,
+      "mean": -1.7523831913017924,
+      "median": 0.0,
+      "min": -28.39,
+      "n": 3403
+    },
+    "raw_jack_8_decimal_available": 0,
+    "six_movement_axes": {
+      "S_leading_sets": {
+        "CHORD": 310,
+        "DELAY": 481,
+        "JACK": 373,
+        "NOTES": 1916,
+        "SCRATCH": 240,
+        "TECH": 83
+      },
+      "candidate_leader_set_unresolved_by_rounding": 0,
+      "candidate_leading_sets": {
+        "CHORD": 334,
+        "DELAY": 487,
+        "JACK": 266,
+        "NOTES": 1975,
+        "SCRATCH": 241,
+        "TECH": 100
+      },
+      "first_argmax_changes": 107,
+      "leader_change_count_rounding_interval": [
+        107,
+        107
+      ],
+      "leader_set_changes": 107,
+      "transitions": {
+        "JACK -> CHORD": 24,
+        "JACK -> DELAY": 6,
+        "JACK -> NOTES": 59,
+        "JACK -> SCRATCH": 1,
+        "JACK -> TECH": 17
+      }
+    }
+  },
+  "factor": "0.97",
+  "factor_is_not_an_estimated_human_optimum": true,
+  "known_jack_specialist47": {
+    "S": {
+      "charts": 47,
+      "jack_tied_top1": 25,
+      "jack_top2": 39,
+      "jack_within80pct": 43
+    },
+    "candidate": {
+      "charts": 47,
+      "jack_tied_top1": 21,
+      "jack_top2": 36,
+      "jack_within80pct": 41
+    },
+    "changes": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 47,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 14,
+          "JACK": 25,
+          "NOTES": 8
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 17,
+          "JACK": 21,
+          "NOTES": 9
+        },
+        "first_argmax_changes": 4,
+        "leader_change_count_rounding_interval": [
+          4,
+          4
+        ],
+        "leader_set_changes": 4,
+        "transitions": {
+          "JACK -> CHORD": 3,
+          "JACK -> NOTES": 1
+        }
+      },
+      "jack_after": {
+        "max": 1043.18,
+        "mean": 708.6263829787234,
+        "median": 743.89,
+        "min": 291.86,
+        "n": 47
+      },
+      "jack_before": {
+        "max": 1075.44,
+        "mean": 730.5423404255318,
+        "median": 766.9,
+        "min": 300.89,
+        "n": 47
+      },
+      "jack_change": {
+        "max": -9.03,
+        "mean": -21.91595744680851,
+        "median": -23.01,
+        "min": -32.26,
+        "n": 47
+      },
+      "jack_display_decreased": 47,
+      "jack_display_increased": 0,
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -12.316382978723404,
+        "median": -8.28,
+        "min": -32.26,
+        "n": 47
+      },
+      "raw_jack_8_decimal_available": 47,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 14,
+          "JACK": 25,
+          "NOTES": 8
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 17,
+          "JACK": 21,
+          "NOTES": 9
+        },
+        "first_argmax_changes": 4,
+        "leader_change_count_rounding_interval": [
+          4,
+          4
+        ],
+        "leader_set_changes": 4,
+        "transitions": {
+          "JACK -> CHORD": 3,
+          "JACK -> NOTES": 1
+        }
+      }
+    },
+    "meaning": "Previously used specialist-table membership; weak role evidence, not JACK absolute-score truth."
+  },
+  "known_player_pair_proxy": {
+    "S": {
+      "predicted_ties": 0,
+      "strict_direction_agreement": 5
+    },
+    "archived_pairs": 5,
+    "candidate": {
+      "predicted_ties": 0,
+      "strict_direction_agreement": 5
+    },
+    "exact_md5_joined_pairs": 5,
+    "meaning": "Existing aggregate same-player HARD differences support whole-chart order only; no individual records recovered."
+  },
+  "limits": [
+    "The factor was fixed before this audit, not selected by these results; actual fits are zero.",
+    "Most rows are only archived display values. Exact source-native replay remains separate.",
+    "Known historical panels were already used by the project and are not independent new validation.",
+    "A final unit factor preserves relative JACK ordering and any existing classification/pressure-attribution defects.",
+    "Six layouts and two device assumptions repeat one chart; they are not independent human observations.",
+    "Overjoy membership is available here only for the archived 2835-row raw cohort; missing membership is not a negative label."
+  ],
+  "other_candidate_factors_evaluated": [],
+  "overjoy_known_membership_in_raw_cohort": {
+    "0": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 1,
+      "eight_axes": {
+        "S_leading_sets": {
+          "JACK": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "JACK": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 740.33,
+        "mean": 740.33,
+        "median": 740.33,
+        "min": 740.33,
+        "n": 1
+      },
+      "jack_before": {
+        "max": 763.23,
+        "mean": 763.23,
+        "median": 763.23,
+        "min": 763.23,
+        "n": 1
+      },
+      "jack_change": {
+        "max": -22.9,
+        "mean": -22.9,
+        "median": -22.9,
+        "min": -22.9,
+        "n": 1
+      },
+      "jack_display_decreased": 1,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 72.85,
+          "mean": 72.85,
+          "mean_signed_error": -72.85,
+          "median": 72.85,
+          "min": 72.85,
+          "n": 1,
+          "over100": 0
+        },
+        "candidate": {
+          "max": 95.75,
+          "mean": 95.75,
+          "mean_signed_error": -95.75,
+          "median": 95.75,
+          "min": 95.75,
+          "n": 1,
+          "over100": 0
+        },
+        "charts": 1,
+        "closer": 0,
+        "farther": 1,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": -22.9,
+        "mean": -22.9,
+        "median": -22.9,
+        "min": -22.9,
+        "n": 1
+      },
+      "raw_jack_8_decimal_available": 1,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "JACK": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "JACK": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "1": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 37,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 5,
+          "JACK": 3,
+          "NOTES": 22,
+          "SCRATCH": 4,
+          "TECH": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 5,
+          "JACK": 3,
+          "NOTES": 22,
+          "SCRATCH": 4,
+          "TECH": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 793.08,
+        "mean": 476.0802702702703,
+        "median": 451.66,
+        "min": 126.28,
+        "n": 37
+      },
+      "jack_before": {
+        "max": 817.61,
+        "mean": 490.8051351351352,
+        "median": 465.63,
+        "min": 130.19,
+        "n": 37
+      },
+      "jack_change": {
+        "max": -3.91,
+        "mean": -14.724864864864866,
+        "median": -13.97,
+        "min": -24.53,
+        "n": 37
+      },
+      "jack_display_decreased": 37,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 152.91,
+          "mean": 36.95518918918919,
+          "mean_signed_error": -13.735621621621622,
+          "median": 28.89,
+          "min": 0.434,
+          "n": 37,
+          "over100": 2
+        },
+        "candidate": {
+          "max": 152.91,
+          "mean": 36.243297297297296,
+          "mean_signed_error": -15.596162162162162,
+          "median": 28.434,
+          "min": 0.434,
+          "n": 37,
+          "over100": 2
+        },
+        "charts": 37,
+        "closer": 2,
+        "farther": 1,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -1.8605405405405406,
+        "median": 0.0,
+        "min": -24.53,
+        "n": 37
+      },
+      "raw_jack_8_decimal_available": 37,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 5,
+          "JACK": 3,
+          "NOTES": 22,
+          "SCRATCH": 4,
+          "TECH": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 2,
+          "DELAY": 5,
+          "JACK": 3,
+          "NOTES": 22,
+          "SCRATCH": 4,
+          "TECH": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "2": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 50,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 9,
+          "DELAY": 5,
+          "JACK": 10,
+          "NOTES": 20,
+          "SCRATCH": 5,
+          "SOF-LAN": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 9,
+          "DELAY": 6,
+          "JACK": 8,
+          "NOTES": 21,
+          "SCRATCH": 5,
+          "SOF-LAN": 1
+        },
+        "first_argmax_changes": 2,
+        "leader_change_count_rounding_interval": [
+          2,
+          2
+        ],
+        "leader_set_changes": 2,
+        "transitions": {
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 1
+        }
+      },
+      "jack_after": {
+        "max": 802.5,
+        "mean": 564.7154,
+        "median": 627.385,
+        "min": 127.14,
+        "n": 50
+      },
+      "jack_before": {
+        "max": 827.32,
+        "mean": 582.18,
+        "median": 646.7850000000001,
+        "min": 131.07,
+        "n": 50
+      },
+      "jack_change": {
+        "max": -3.93,
+        "mean": -17.4646,
+        "median": -19.4,
+        "min": -24.82,
+        "n": 50
+      },
+      "jack_display_decreased": 50,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 104.517,
+          "mean": 34.69728,
+          "mean_signed_error": -15.99184,
+          "median": 32.549499999999995,
+          "min": 1.108,
+          "n": 50,
+          "over100": 1
+        },
+        "candidate": {
+          "max": 124.697,
+          "mean": 36.545880000000004,
+          "mean_signed_error": -20.00084,
+          "median": 32.549499999999995,
+          "min": 1.672,
+          "n": 50,
+          "over100": 1
+        },
+        "charts": 50,
+        "closer": 2,
+        "farther": 8,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -4.0089999999999995,
+        "median": 0.0,
+        "min": -24.82,
+        "n": 50
+      },
+      "raw_jack_8_decimal_available": 50,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 9,
+          "DELAY": 5,
+          "JACK": 10,
+          "NOTES": 21,
+          "SCRATCH": 5
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 9,
+          "DELAY": 6,
+          "JACK": 8,
+          "NOTES": 22,
+          "SCRATCH": 5
+        },
+        "first_argmax_changes": 2,
+        "leader_change_count_rounding_interval": [
+          2,
+          2
+        ],
+        "leader_set_changes": 2,
+        "transitions": {
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 1
+        }
+      }
+    },
+    "3": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 56,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 10,
+          "JACK": 12,
+          "NOTES": 25,
+          "SCRATCH": 8
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 10,
+          "JACK": 9,
+          "NOTES": 27,
+          "SCRATCH": 8,
+          "TECH": 1
+        },
+        "first_argmax_changes": 3,
+        "leader_change_count_rounding_interval": [
+          3,
+          3
+        ],
+        "leader_set_changes": 3,
+        "transitions": {
+          "JACK -> NOTES": 2,
+          "JACK -> TECH": 1
+        }
+      },
+      "jack_after": {
+        "max": 917.83,
+        "mean": 585.0551785714285,
+        "median": 613.165,
+        "min": 181.52,
+        "n": 56
+      },
+      "jack_before": {
+        "max": 946.22,
+        "mean": 603.1491071428571,
+        "median": 632.125,
+        "min": 187.14,
+        "n": 56
+      },
+      "jack_change": {
+        "max": -5.62,
+        "mean": -18.09392857142857,
+        "median": -18.96,
+        "min": -28.39,
+        "n": 56
+      },
+      "jack_display_decreased": 56,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 409.38,
+          "mean": 45.510375,
+          "mean_signed_error": 9.519089285714285,
+          "median": 23.072,
+          "min": 1.185,
+          "n": 56,
+          "over100": 7
+        },
+        "candidate": {
+          "max": 409.38,
+          "mean": 47.09823214285715,
+          "mean_signed_error": 4.797482142857143,
+          "median": 23.822000000000003,
+          "min": 1.185,
+          "n": 56,
+          "over100": 6
+        },
+        "charts": 56,
+        "closer": 3,
+        "farther": 9,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -4.721607142857144,
+        "median": 0.0,
+        "min": -28.39,
+        "n": 56
+      },
+      "raw_jack_8_decimal_available": 56,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 10,
+          "JACK": 12,
+          "NOTES": 25,
+          "SCRATCH": 8
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 10,
+          "JACK": 9,
+          "NOTES": 27,
+          "SCRATCH": 8,
+          "TECH": 1
+        },
+        "first_argmax_changes": 3,
+        "leader_change_count_rounding_interval": [
+          3,
+          3
+        ],
+        "leader_set_changes": 3,
+        "transitions": {
+          "JACK -> NOTES": 2,
+          "JACK -> TECH": 1
+        }
+      }
+    },
+    "4": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 51,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 4,
+          "DELAY": 10,
+          "JACK": 12,
+          "NOTES": 22,
+          "SCRATCH": 3
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 5,
+          "DELAY": 10,
+          "JACK": 11,
+          "NOTES": 22,
+          "SCRATCH": 3
+        },
+        "first_argmax_changes": 1,
+        "leader_change_count_rounding_interval": [
+          1,
+          1
+        ],
+        "leader_set_changes": 1,
+        "transitions": {
+          "JACK -> CHORD": 1
+        }
+      },
+      "jack_after": {
+        "max": 890.19,
+        "mean": 613.8101960784313,
+        "median": 641.07,
+        "min": 171.03,
+        "n": 51
+      },
+      "jack_before": {
+        "max": 917.72,
+        "mean": 632.7925490196078,
+        "median": 660.89,
+        "min": 176.31,
+        "n": 51
+      },
+      "jack_change": {
+        "max": -5.28,
+        "mean": -18.982352941176472,
+        "median": -19.82,
+        "min": -27.53,
+        "n": 51
+      },
+      "jack_display_decreased": 51,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 396.08,
+          "mean": 44.56348,
+          "mean_signed_error": 18.88968,
+          "median": 22.288,
+          "min": 1.163,
+          "n": 50,
+          "over100": 4
+        },
+        "candidate": {
+          "max": 396.08,
+          "mean": 43.48128,
+          "mean_signed_error": 13.64828,
+          "median": 26.3525,
+          "min": 1.163,
+          "n": 50,
+          "over100": 3
+        },
+        "charts": 50,
+        "closer": 6,
+        "farther": 5,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -5.652549019607844,
+        "median": 0.0,
+        "min": -27.53,
+        "n": 51
+      },
+      "raw_jack_8_decimal_available": 51,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 4,
+          "DELAY": 10,
+          "JACK": 12,
+          "NOTES": 22,
+          "SCRATCH": 3
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 5,
+          "DELAY": 10,
+          "JACK": 11,
+          "NOTES": 22,
+          "SCRATCH": 3
+        },
+        "first_argmax_changes": 1,
+        "leader_change_count_rounding_interval": [
+          1,
+          1
+        ],
+        "leader_set_changes": 1,
+        "transitions": {
+          "JACK -> CHORD": 1
+        }
+      }
+    },
+    "5": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 36,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 13,
+          "JACK": 10,
+          "NOTES": 8,
+          "SCRATCH": 4
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 14,
+          "JACK": 9,
+          "NOTES": 8,
+          "SCRATCH": 4
+        },
+        "first_argmax_changes": 1,
+        "leader_change_count_rounding_interval": [
+          1,
+          1
+        ],
+        "leader_set_changes": 1,
+        "transitions": {
+          "JACK -> DELAY": 1
+        }
+      },
+      "jack_after": {
+        "max": 1132.81,
+        "mean": 661.4308333333333,
+        "median": 664.62,
+        "min": 326.84,
+        "n": 36
+      },
+      "jack_before": {
+        "max": 1167.85,
+        "mean": 681.8891666666666,
+        "median": 685.1800000000001,
+        "min": 336.95,
+        "n": 36
+      },
+      "jack_change": {
+        "max": -10.11,
+        "mean": -20.458333333333332,
+        "median": -20.56,
+        "min": -35.04,
+        "n": 36
+      },
+      "jack_display_decreased": 36,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 397.47,
+          "mean": 69.04264705882352,
+          "mean_signed_error": 40.16894117647058,
+          "median": 48.5865,
+          "min": 11.59,
+          "n": 34,
+          "over100": 3
+        },
+        "candidate": {
+          "max": 397.47,
+          "mean": 64.34235294117647,
+          "mean_signed_error": 34.12452941176471,
+          "median": 45.935,
+          "min": 11.59,
+          "n": 34,
+          "over100": 3
+        },
+        "charts": 34,
+        "closer": 6,
+        "farther": 2,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -7.309722222222222,
+        "median": 0.0,
+        "min": -35.04,
+        "n": 36
+      },
+      "raw_jack_8_decimal_available": 36,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 13,
+          "JACK": 10,
+          "NOTES": 8,
+          "SCRATCH": 4
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 14,
+          "JACK": 9,
+          "NOTES": 8,
+          "SCRATCH": 4
+        },
+        "first_argmax_changes": 1,
+        "leader_change_count_rounding_interval": [
+          1,
+          1
+        ],
+        "leader_set_changes": 1,
+        "transitions": {
+          "JACK -> DELAY": 1
+        }
+      }
+    },
+    "6": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 14,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 1,
+          "JACK": 4,
+          "NOTES": 3,
+          "SCRATCH": 2,
+          "STAMINA": 3
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 1,
+          "JACK": 4,
+          "NOTES": 3,
+          "SCRATCH": 2,
+          "STAMINA": 3
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 1193.09,
+        "mean": 839.3857142857142,
+        "median": 842.6800000000001,
+        "min": 449.7,
+        "n": 14
+      },
+      "jack_before": {
+        "max": 1229.99,
+        "mean": 865.3457142857143,
+        "median": 868.735,
+        "min": 463.61,
+        "n": 14
+      },
+      "jack_change": {
+        "max": -13.91,
+        "mean": -25.96,
+        "median": -26.055,
+        "min": -36.9,
+        "n": 14
+      },
+      "jack_display_decreased": 14,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 246.11,
+          "mean": 96.73888888888888,
+          "mean_signed_error": 56.738888888888894,
+          "median": 91.2,
+          "min": 5.19,
+          "n": 9,
+          "over100": 3
+        },
+        "candidate": {
+          "max": 212.28,
+          "mean": 86.46333333333332,
+          "mean_signed_error": 46.46333333333334,
+          "median": 67.6,
+          "min": 5.19,
+          "n": 9,
+          "over100": 3
+        },
+        "charts": 9,
+        "closer": 3,
+        "farther": 0,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -8.68,
+        "median": 0.0,
+        "min": -33.83,
+        "n": 14
+      },
+      "raw_jack_8_decimal_available": 14,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 4,
+          "JACK": 4,
+          "NOTES": 3,
+          "SCRATCH": 2
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "DELAY": 4,
+          "JACK": 4,
+          "NOTES": 3,
+          "SCRATCH": 2
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "7": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 6,
+      "eight_axes": {
+        "S_leading_sets": {
+          "DELAY": 1,
+          "JACK": 4,
+          "NOTES": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "DELAY": 1,
+          "JACK": 4,
+          "NOTES": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 1348.33,
+        "mean": 1113.3683333333333,
+        "median": 1116.125,
+        "min": 768.96,
+        "n": 6
+      },
+      "jack_before": {
+        "max": 1390.03,
+        "mean": 1147.8016666666665,
+        "median": 1150.645,
+        "min": 792.74,
+        "n": 6
+      },
+      "jack_change": {
+        "max": -23.78,
+        "mean": -34.43333333333334,
+        "median": -34.519999999999996,
+        "min": -41.7,
+        "n": 6
+      },
+      "jack_display_decreased": 6,
+      "jack_display_increased": 0,
+      "known_hard_whole_chart_peak_proxy": {
+        "S": {
+          "max": 256.85,
+          "mean": 256.85,
+          "mean_signed_error": 256.85,
+          "median": 256.85,
+          "min": 256.85,
+          "n": 1,
+          "over100": 1
+        },
+        "candidate": {
+          "max": 223.33,
+          "mean": 223.33,
+          "mean_signed_error": 223.33,
+          "median": 223.33,
+          "min": 223.33,
+          "n": 1,
+          "over100": 1
+        },
+        "charts": 1,
+        "closer": 1,
+        "farther": 0,
+        "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+      },
+      "peak8_change": {
+        "max": 0.0,
+        "mean": -24.74,
+        "median": -34.09,
+        "min": -41.7,
+        "n": 6
+      },
+      "raw_jack_8_decimal_available": 6,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "DELAY": 1,
+          "JACK": 4,
+          "NOTES": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "DELAY": 1,
+          "JACK": 4,
+          "NOTES": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    },
+    "8": {
+      "candidate_last_cent_not_resolved": 0,
+      "catalog_display_only": 0,
+      "charts": 3,
+      "eight_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "SCRATCH": 1,
+          "STAMINA": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "SCRATCH": 1,
+          "STAMINA": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      },
+      "jack_after": {
+        "max": 2795.28,
+        "mean": 1630.2966666666669,
+        "median": 1054.9,
+        "min": 1040.71,
+        "n": 3
+      },
+      "jack_before": {
+        "max": 2881.73,
+        "mean": 1680.72,
+        "median": 1087.53,
+        "min": 1072.9,
+        "n": 3
+      },
+      "jack_change": {
+        "max": -32.19,
+        "mean": -50.42333333333334,
+        "median": -32.63,
+        "min": -86.45,
+        "n": 3
+      },
+      "jack_display_decreased": 3,
+      "jack_display_increased": 0,
+      "peak8_change": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 3
+      },
+      "raw_jack_8_decimal_available": 3,
+      "six_movement_axes": {
+        "S_leading_sets": {
+          "CHORD": 1,
+          "NOTES": 1,
+          "SCRATCH": 1
+        },
+        "candidate_leader_set_unresolved_by_rounding": 0,
+        "candidate_leading_sets": {
+          "CHORD": 1,
+          "NOTES": 1,
+          "SCRATCH": 1
+        },
+        "first_argmax_changes": 0,
+        "leader_change_count_rounding_interval": [
+          0,
+          0
+        ],
+        "leader_set_changes": 0,
+        "transitions": {}
+      }
+    }
+  },
+  "preservation": {
+    "changed_product_files": 0,
+    "easy_hard_changed": 0,
+    "note": "Preservation is by this arithmetic candidate definition, not a new native binary comparison.",
+    "other_seven_axes_changed": 0,
+    "source_actions_changed": 0,
+    "tempo_or_contact_changed": 0
+  },
+  "prior_public_round1": {
+    "abstentions_excluded": 4,
+    "groups": {
+      "all_explicit_primary": {
+        "S": {
+          "all_named_primary_in_80pct_strong_set": 94,
+          "any_named_tied_first": 97,
+          "charts": 97,
+          "legacy_first_argmax_named": 97,
+          "primary_above_secondary_pairs": 57,
+          "primary_secondary_pairs": 59,
+          "strong_set_within_primary_or_secondary": 63
+        },
+        "candidate": {
+          "all_named_primary_in_80pct_strong_set": 96,
+          "any_named_tied_first": 96,
+          "charts": 97,
+          "legacy_first_argmax_named": 96,
+          "primary_above_secondary_pairs": 57,
+          "primary_secondary_pairs": 59,
+          "strong_set_within_primary_or_secondary": 64
+        },
+        "changes": {
+          "candidate_last_cent_not_resolved": 0,
+          "catalog_display_only": 0,
+          "charts": 97,
+          "eight_axes": {
+            "S_leading_sets": {
+              "CHORD": 17,
+              "DELAY": 13,
+              "JACK": 16,
+              "NOTES": 38,
+              "SCRATCH": 11,
+              "SOF-LAN": 1,
+              "TECH": 1
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 18,
+              "DELAY": 13,
+              "JACK": 15,
+              "NOTES": 38,
+              "SCRATCH": 11,
+              "SOF-LAN": 1,
+              "TECH": 1
+            },
+            "first_argmax_changes": 1,
+            "leader_change_count_rounding_interval": [
+              1,
+              1
+            ],
+            "leader_set_changes": 1,
+            "transitions": {
+              "JACK -> CHORD": 1
+            }
+          },
+          "jack_after": {
+            "max": 1083.92,
+            "mean": 363.32298969072167,
+            "median": 308.06,
+            "min": 54.32,
+            "n": 97
+          },
+          "jack_before": {
+            "max": 1117.44,
+            "mean": 374.559793814433,
+            "median": 317.59,
+            "min": 56.0,
+            "n": 97
+          },
+          "jack_change": {
+            "max": -1.68,
+            "mean": -11.236804123711341,
+            "median": -9.53,
+            "min": -33.52,
+            "n": 97
+          },
+          "jack_display_decreased": 97,
+          "jack_display_increased": 0,
+          "known_hard_whole_chart_peak_proxy": {
+            "S": {
+              "max": 256.85,
+              "mean": 57.38575294117647,
+              "mean_signed_error": 29.695188235294115,
+              "median": 44.249,
+              "min": 0.531,
+              "n": 85,
+              "over100": 14
+            },
+            "candidate": {
+              "max": 241.577,
+              "mean": 55.59704705882353,
+              "mean_signed_error": 26.642717647058824,
+              "median": 44.14,
+              "min": 0.531,
+              "n": 85,
+              "over100": 13
+            },
+            "charts": 85,
+            "closer": 10,
+            "farther": 4,
+            "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+          },
+          "peak8_change": {
+            "max": 0.0,
+            "mean": -2.7935051546391754,
+            "median": 0.0,
+            "min": -33.52,
+            "n": 97
+          },
+          "raw_jack_8_decimal_available": 97,
+          "six_movement_axes": {
+            "S_leading_sets": {
+              "CHORD": 17,
+              "DELAY": 14,
+              "JACK": 16,
+              "NOTES": 38,
+              "SCRATCH": 11,
+              "TECH": 1
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 18,
+              "DELAY": 14,
+              "JACK": 15,
+              "NOTES": 38,
+              "SCRATCH": 11,
+              "TECH": 1
+            },
+            "first_argmax_changes": 1,
+            "leader_change_count_rounding_interval": [
+              1,
+              1
+            ],
+            "leader_set_changes": 1,
+            "transitions": {
+              "JACK -> CHORD": 1
+            }
+          }
+        }
+      },
+      "any_jack_primary": {
+        "S": {
+          "all_named_primary_in_80pct_strong_set": 16,
+          "any_named_tied_first": 18,
+          "charts": 18,
+          "legacy_first_argmax_named": 18,
+          "primary_above_secondary_pairs": 9,
+          "primary_secondary_pairs": 10,
+          "strong_set_within_primary_or_secondary": 7
+        },
+        "candidate": {
+          "all_named_primary_in_80pct_strong_set": 18,
+          "any_named_tied_first": 17,
+          "charts": 18,
+          "legacy_first_argmax_named": 17,
+          "primary_above_secondary_pairs": 9,
+          "primary_secondary_pairs": 10,
+          "strong_set_within_primary_or_secondary": 7
+        },
+        "changes": {
+          "candidate_last_cent_not_resolved": 0,
+          "catalog_display_only": 0,
+          "charts": 18,
+          "eight_axes": {
+            "S_leading_sets": {
+              "JACK": 16,
+              "NOTES": 1,
+              "SCRATCH": 1
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 1,
+              "JACK": 15,
+              "NOTES": 1,
+              "SCRATCH": 1
+            },
+            "first_argmax_changes": 1,
+            "leader_change_count_rounding_interval": [
+              1,
+              1
+            ],
+            "leader_set_changes": 1,
+            "transitions": {
+              "JACK -> CHORD": 1
+            }
+          },
+          "jack_after": {
+            "max": 1083.92,
+            "mean": 558.6983333333333,
+            "median": 615.085,
+            "min": 179.06,
+            "n": 18
+          },
+          "jack_before": {
+            "max": 1117.44,
+            "mean": 575.9777777777778,
+            "median": 634.105,
+            "min": 184.6,
+            "n": 18
+          },
+          "jack_change": {
+            "max": -5.54,
+            "mean": -17.279444444444447,
+            "median": -19.020000000000003,
+            "min": -33.52,
+            "n": 18
+          },
+          "jack_display_decreased": 18,
+          "jack_display_increased": 0,
+          "known_hard_whole_chart_peak_proxy": {
+            "S": {
+              "max": 256.85,
+              "mean": 92.73325,
+              "mean_signed_error": 61.144,
+              "median": 89.07499999999999,
+              "min": 5.15,
+              "n": 16,
+              "over100": 6
+            },
+            "candidate": {
+              "max": 223.33,
+              "mean": 83.23075,
+              "mean_signed_error": 44.92775,
+              "median": 79.82,
+              "min": 7.01,
+              "n": 16,
+              "over100": 5
+            },
+            "charts": 16,
+            "closer": 10,
+            "farther": 4,
+            "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+          },
+          "peak8_change": {
+            "max": 0.0,
+            "mean": -15.05388888888889,
+            "median": -14.825000000000001,
+            "min": -33.52,
+            "n": 18
+          },
+          "raw_jack_8_decimal_available": 18,
+          "six_movement_axes": {
+            "S_leading_sets": {
+              "JACK": 16,
+              "NOTES": 1,
+              "SCRATCH": 1
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 1,
+              "JACK": 15,
+              "NOTES": 1,
+              "SCRATCH": 1
+            },
+            "first_argmax_changes": 1,
+            "leader_change_count_rounding_interval": [
+              1,
+              1
+            ],
+            "leader_set_changes": 1,
+            "transitions": {
+              "JACK -> CHORD": 1
+            }
+          }
+        }
+      },
+      "joint_primary": {
+        "S": {
+          "all_named_primary_in_80pct_strong_set": 10,
+          "any_named_tied_first": 13,
+          "charts": 13,
+          "legacy_first_argmax_named": 13,
+          "primary_above_secondary_pairs": 8,
+          "primary_secondary_pairs": 10,
+          "strong_set_within_primary_or_secondary": 6
+        },
+        "candidate": {
+          "all_named_primary_in_80pct_strong_set": 12,
+          "any_named_tied_first": 13,
+          "charts": 13,
+          "legacy_first_argmax_named": 13,
+          "primary_above_secondary_pairs": 8,
+          "primary_secondary_pairs": 10,
+          "strong_set_within_primary_or_secondary": 6
+        },
+        "changes": {
+          "candidate_last_cent_not_resolved": 0,
+          "catalog_display_only": 0,
+          "charts": 13,
+          "eight_axes": {
+            "S_leading_sets": {
+              "CHORD": 2,
+              "DELAY": 1,
+              "JACK": 6,
+              "NOTES": 1,
+              "SCRATCH": 3
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 2,
+              "DELAY": 1,
+              "JACK": 6,
+              "NOTES": 1,
+              "SCRATCH": 3
+            },
+            "first_argmax_changes": 0,
+            "leader_change_count_rounding_interval": [
+              0,
+              0
+            ],
+            "leader_set_changes": 0,
+            "transitions": {}
+          },
+          "jack_after": {
+            "max": 917.83,
+            "mean": 361.69615384615383,
+            "median": 289.43,
+            "min": 110.85,
+            "n": 13
+          },
+          "jack_before": {
+            "max": 946.22,
+            "mean": 372.8830769230769,
+            "median": 298.38,
+            "min": 114.28,
+            "n": 13
+          },
+          "jack_change": {
+            "max": -3.43,
+            "mean": -11.186923076923078,
+            "median": -8.95,
+            "min": -28.39,
+            "n": 13
+          },
+          "jack_display_decreased": 13,
+          "jack_display_increased": 0,
+          "known_hard_whole_chart_peak_proxy": {
+            "S": {
+              "max": 135.613,
+              "mean": 57.3429,
+              "mean_signed_error": 41.5167,
+              "median": 55.051500000000004,
+              "min": 5.548,
+              "n": 10,
+              "over100": 2
+            },
+            "candidate": {
+              "max": 135.613,
+              "mean": 51.8439,
+              "mean_signed_error": 34.2277,
+              "median": 42.951,
+              "min": 5.548,
+              "n": 10,
+              "over100": 1
+            },
+            "charts": 10,
+            "closer": 3,
+            "farther": 1,
+            "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+          },
+          "peak8_change": {
+            "max": 0.0,
+            "mean": -6.492307692307692,
+            "median": 0.0,
+            "min": -28.39,
+            "n": 13
+          },
+          "raw_jack_8_decimal_available": 13,
+          "six_movement_axes": {
+            "S_leading_sets": {
+              "CHORD": 2,
+              "DELAY": 1,
+              "JACK": 6,
+              "NOTES": 1,
+              "SCRATCH": 3
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 2,
+              "DELAY": 1,
+              "JACK": 6,
+              "NOTES": 1,
+              "SCRATCH": 3
+            },
+            "first_argmax_changes": 0,
+            "leader_change_count_rounding_interval": [
+              0,
+              0
+            ],
+            "leader_set_changes": 0,
+            "transitions": {}
+          }
+        }
+      },
+      "single_jack_primary": {
+        "S": {
+          "all_named_primary_in_80pct_strong_set": 10,
+          "any_named_tied_first": 10,
+          "charts": 10,
+          "legacy_first_argmax_named": 10,
+          "primary_above_secondary_pairs": 2,
+          "primary_secondary_pairs": 2,
+          "strong_set_within_primary_or_secondary": 4
+        },
+        "candidate": {
+          "all_named_primary_in_80pct_strong_set": 10,
+          "any_named_tied_first": 9,
+          "charts": 10,
+          "legacy_first_argmax_named": 9,
+          "primary_above_secondary_pairs": 2,
+          "primary_secondary_pairs": 2,
+          "strong_set_within_primary_or_secondary": 4
+        },
+        "changes": {
+          "candidate_last_cent_not_resolved": 0,
+          "catalog_display_only": 0,
+          "charts": 10,
+          "eight_axes": {
+            "S_leading_sets": {
+              "JACK": 10
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 1,
+              "JACK": 9
+            },
+            "first_argmax_changes": 1,
+            "leader_change_count_rounding_interval": [
+              1,
+              1
+            ],
+            "leader_set_changes": 1,
+            "transitions": {
+              "JACK -> CHORD": 1
+            }
+          },
+          "jack_after": {
+            "max": 1083.92,
+            "mean": 665.4449999999999,
+            "median": 654.385,
+            "min": 286.55,
+            "n": 10
+          },
+          "jack_before": {
+            "max": 1117.44,
+            "mean": 686.025,
+            "median": 674.625,
+            "min": 295.42,
+            "n": 10
+          },
+          "jack_change": {
+            "max": -8.87,
+            "mean": -20.580000000000002,
+            "median": -20.240000000000002,
+            "min": -33.52,
+            "n": 10
+          },
+          "jack_display_decreased": 10,
+          "jack_display_increased": 0,
+          "known_hard_whole_chart_peak_proxy": {
+            "S": {
+              "max": 256.85,
+              "mean": 104.54670000000002,
+              "mean_signed_error": 69.8301,
+              "median": 98.0135,
+              "min": 5.15,
+              "n": 10,
+              "over100": 4
+            },
+            "candidate": {
+              "max": 223.33,
+              "mean": 94.8417,
+              "mean_signed_error": 51.1731,
+              "median": 88.0985,
+              "min": 29.61,
+              "n": 10,
+              "over100": 4
+            },
+            "charts": 10,
+            "closer": 7,
+            "farther": 3,
+            "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+          },
+          "peak8_change": {
+            "max": -0.12,
+            "mean": -18.657000000000004,
+            "median": -20.240000000000002,
+            "min": -33.52,
+            "n": 10
+          },
+          "raw_jack_8_decimal_available": 10,
+          "six_movement_axes": {
+            "S_leading_sets": {
+              "JACK": 10
+            },
+            "candidate_leader_set_unresolved_by_rounding": 0,
+            "candidate_leading_sets": {
+              "CHORD": 1,
+              "JACK": 9
+            },
+            "first_argmax_changes": 1,
+            "leader_change_count_rounding_interval": [
+              1,
+              1
+            ],
+            "leader_set_changes": 1,
+            "transitions": {
+              "JACK -> CHORD": 1
+            }
+          }
+        }
+      }
+    },
+    "meaning": "Previously seen historical six-axis primary/support labels; not a new accuracy sample or latest private revisions."
+  },
+  "raw_2835": {
+    "candidate_last_cent_not_resolved": 0,
+    "catalog_display_only": 0,
+    "charts": 2835,
+    "eight_axes": {
+      "S_leading_sets": {
+        "CHORD": 591,
+        "DELAY": 333,
+        "JACK": 418,
+        "NOTES": 1301,
+        "SCRATCH": 130,
+        "SOF-LAN": 17,
+        "STAMINA": 23,
+        "TECH": 22
+      },
+      "candidate_leader_set_unresolved_by_rounding": 0,
+      "candidate_leading_sets": {
+        "CHORD": 632,
+        "DELAY": 341,
+        "JACK": 342,
+        "NOTES": 1322,
+        "SCRATCH": 132,
+        "SOF-LAN": 17,
+        "STAMINA": 23,
+        "TECH": 26
+      },
+      "first_argmax_changes": 76,
+      "leader_change_count_rounding_interval": [
+        76,
+        76
+      ],
+      "leader_set_changes": 76,
+      "transitions": {
+        "JACK -> CHORD": 41,
+        "JACK -> DELAY": 8,
+        "JACK -> NOTES": 21,
+        "JACK -> SCRATCH": 2,
+        "JACK -> TECH": 4
+      }
+    },
+    "jack_after": {
+      "max": 2795.28,
+      "mean": 451.5492592592592,
+      "median": 435.23,
+      "min": 35.24,
+      "n": 2835
+    },
+    "jack_before": {
+      "max": 2881.73,
+      "mean": 465.5146984126984,
+      "median": 448.69,
+      "min": 36.33,
+      "n": 2835
+    },
+    "jack_change": {
+      "max": -1.09,
+      "mean": -13.965439153439153,
+      "median": -13.46,
+      "min": -86.45,
+      "n": 2835
+    },
+    "jack_display_decreased": 2835,
+    "jack_display_increased": 0,
+    "known_hard_whole_chart_peak_proxy": {
+      "S": {
+        "max": 409.38,
+        "mean": 43.967242718446606,
+        "mean_signed_error": 2.8683608414239483,
+        "median": 32.352,
+        "min": 0.0,
+        "n": 1236,
+        "over100": 95
+      },
+      "candidate": {
+        "max": 409.38,
+        "mean": 43.68964724919094,
+        "mean_signed_error": 0.4294126213592233,
+        "median": 32.33,
+        "min": 0.016,
+        "n": 1236,
+        "over100": 98
+      },
+      "charts": 1236,
+      "closer": 97,
+      "farther": 94,
+      "meaning": "Archived HARD-derived ruler versus highest of eight axes; not a JACK target."
+    },
+    "peak8_change": {
+      "max": 0.0,
+      "mean": -2.795174603174603,
+      "median": 0.0,
+      "min": -41.7,
+      "n": 2835
+    },
+    "raw_jack_8_decimal_available": 2835,
+    "six_movement_axes": {
+      "S_leading_sets": {
+        "CHORD": 594,
+        "DELAY": 345,
+        "JACK": 422,
+        "NOTES": 1321,
+        "SCRATCH": 130,
+        "TECH": 23
+      },
+      "candidate_leader_set_unresolved_by_rounding": 0,
+      "candidate_leading_sets": {
+        "CHORD": 635,
+        "DELAY": 353,
+        "JACK": 346,
+        "NOTES": 1342,
+        "SCRATCH": 132,
+        "TECH": 27
+      },
+      "first_argmax_changes": 76,
+      "leader_change_count_rounding_interval": [
+        76,
+        76
+      ],
+      "leader_set_changes": 76,
+      "transitions": {
+        "JACK -> CHORD": 41,
+        "JACK -> DELAY": 8,
+        "JACK -> NOTES": 21,
+        "JACK -> SCRATCH": 2,
+        "JACK -> TECH": 4
+      }
+    }
+  },
+  "schema": "jack-unit-public-aggregate-v1",
+  "sources": {
+    "cadence_metadata": {
+      "file": "v53/cadence/results/all.tsv.gz",
+      "sha256": "e6076413ea8cb18673937b37e40a62601c9ad8379bdabf28cff9f5e674545301"
+    },
+    "catalog": {
+      "file": "v53/fingering/results/charts-v53s.tsv.gz",
+      "sha256": "f1c36369f1117103ab6ef5fc759424a670afb4b4ad3255b5714ab2c2a1d819f7"
+    },
+    "jack_specialists": {
+      "file": "v53/returns/results/specialists.tsv",
+      "sha256": "0e3565b2d858165c7aa0ba51579cac02843c47940f3a1843bf128d2d8c2fde00"
+    },
+    "lamps": {
+      "file": "v53/balance/results/lamps.tsv.gz",
+      "sha256": "2a22c204abbbe56679f74e912b7361af0808b9f1be6ba2489ded975253d6fec1"
+    },
+    "layout_controls": {
+      "file": "v53/fingering/results/controls.tsv",
+      "sha256": "9dac5592dbcc825035bfd318ad074c4509bdcadf59300933621ee92778590df7"
+    },
+    "player_pairs": {
+      "file": "v53/returns/results/player-pairs.tsv",
+      "sha256": "52cd23ef334a20927813c38f10e36d0a8281629d720d07454ad954055fc8078a"
+    },
+    "prior_primary": {
+      "file": "v53/review/round1.tsv",
+      "sha256": "135d45c37a411e61a77153d921a3d11c28a1df8a9ce3c74295b8c3b3041fcb0c"
+    },
+    "raw_speed": {
+      "file": "v53/balance/results/speed.tsv.gz",
+      "sha256": "2491a861babdb893df616a326bde2d621bfe5dbac4c1b45fe4f98ab26d68822a"
+    },
+    "ruler_and_axes": {
+      "file": "v53/balance/results/axes.tsv.gz",
+      "sha256": "b42572af8fef7ea508173e7d084cf24ecaa7a43f43e6ff53e04e1819c67acad7"
+    }
+  }
+}
