@@ -1,0 +1,55 @@
+{
+  "schema": "openlr2-v54-publication-1",
+  "release_id": 470299646,
+  "release_tag": "v54-20261205",
+  "release_url": "https://github.com/frfr4/LR2-indicator/releases/tag/v54-20261205",
+  "source_commit": "887dbc5cdfb09ecb27e23adefd4224066f28022e",
+  "calculator_commit": "751f7f93b0a07bce4b56c90eb278aa0967be0f4d",
+  "windows_run_id": 47518590031,
+  "windows_run_url": "https://github.com/frfr4/LR2-indicator/actions/runs/47518590031",
+  "windows_builds": 1,
+  "failed_windows_builds": 0,
+  "artifact_id": 15932058033,
+  "release_draft": false,
+  "assets": [
+    {
+      "id": 836585871,
+      "name": "build-record.json",
+      "bytes": 44782,
+      "digest": "sha256:941f0fced82e7159fef74a2602adb1b8f16cbe3a066c653c5fa29f8008286a09",
+      "url": "https://github.com/frfr4/LR2-indicator/releases/download/v54-20261205/build-record.json"
+    },
+    {
+      "id": 836585869,
+      "name": "handoff-v54.txt",
+      "bytes": 5859,
+      "digest": "sha256:044416b9d5ff57253b0e0eba71c632cc4980120d9a33be24139af5179f4d00cd",
+      "url": "https://github.com/frfr4/LR2-indicator/releases/download/v54-20261205/handoff-v54.txt"
+    },
+    {
+      "id": 836585870,
+      "name": "OpenLR2_v54_Windows_x64.zip",
+      "bytes": 13313402,
+      "digest": "sha256:2051a5bca283f485e051c820b81454395e920abc0a05671c72ce6fc096c94b6f",
+      "url": "https://github.com/frfr4/LR2-indicator/releases/download/v54-20261205/OpenLR2_v54_Windows_x64.zip"
+    },
+    {
+      "id": 836585874,
+      "name": "OpenLR2_v54_Windows_x64.zip.sha256",
+      "bytes": 94,
+      "digest": "sha256:0fc6dc4450e9b023c7f6ee5522b052a6a77be8864b15de67f31a39db7d0e5d9a",
+      "url": "https://github.com/frfr4/LR2-indicator/releases/download/v54-20261205/OpenLR2_v54_Windows_x64.zip.sha256"
+    }
+  ],
+  "public_zip_download_verified": true,
+  "zip_crc_verified": true,
+  "all_154_member_sha256_verified": true,
+  "zip_handoff_matches_sidecar": true,
+  "handoff_rename_run_id": 47519656820,
+  "handoff_rename_commit": "6d321e037773cd974f6afafbd7063fed03653da9",
+  "handoff_rename_changes_bytes": false,
+  "new_model_fits": 0,
+  "new_mathematical_changes": false,
+  "game_ui_executed": false,
+  "game_played": false
+}

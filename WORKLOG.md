@@ -1472,3 +1472,9 @@ Windows 입력 준비 경로는 현재 소스 커밋을 checkout하고 S 복원 
 공개 `OpenLR2_v54_Windows_x64.zip`은 13,313,402 bytes, SHA `2051a5bca283f485e051c820b81454395e920abc0a05671c72ce6fc096c94b6f`다. Release에서 ZIP·checksum·build-record·인수인계를 다시 내려받아 GitHub asset digest와 맞췄고 ZIP CRC·154개 개별 SHA·한글 인수인계 경로 및 별첨과의 바이트 일치도 확인했다. 원래 빌드 전 인수인계 SHA와 최종 패키지 인수인계 SHA는 모두 build-record에 보존했다. ZIP 안에는 사용자가 정한 새 학습 방식과 Qualia/정확도 미해결 항목도 포함한다.
 
 완료한 빌드의 push 트리거를 제거한다. GitHub가 별첨 한글 asset 이름을 `default.TXT`로 정규화한 것은 확인했으며, 해당 asset의 ID·source·size·SHA를 고정해 `handoff-v54.txt`로 이름만 정리하는 별도 metadata 작업을 준비했다. ZIP 내부 `인수인계.TXT` 이름과 내용은 이미 정확하며 ZIP·게임 바이너리는 바꾸지 않는다. 이 metadata 작업도 완료 후 자동 실행 경로를 제거하고 최종 지문을 남긴다.
+
+### 2026-12-05 21:28 KST · v54 게시 지문 확정과 자동 시작 경로 제거
+
+별첨 인수인계 이름 정리는 [47519656820](https://github.com/frfr4/LR2-indicator/actions/runs/47519656820)에서 성공했다. asset ID 836585869와 SHA `044416b9d5ff57253b0e0eba71c632cc4980120d9a33be24139af5179f4d00cd`를 유지한 채 이름만 `handoff-v54.txt`로 바꿨다. ZIP과 바이너리 재빌드·교체는 없었다. Release ID 470299646, Windows artifact ID 15932058033, 빌드 원본 커밋과 공개 URL·digest·다운로드 대조 결과를 [게시 지문](v54/builds/results/publication.json)에 고정했다.
+
+완료된 Windows workflow는 수동 실행 정의만 남기고 전용 push 경로를 제거했다. 임시 metadata workflow도 제거했다. 남은 45 workflow에서 build-v54-windows-20261205와 radar-v54-runtime-20261205 브랜치의 push 자동실행은 각각 0개다. [완료 후 자동실행 확인](v54/builds/results/post-release-workflows.json) 이후 Windows 빌드·게시는 해당 새 명시적 요청 범위에서 한다. 제품 계산은 751f7f9에서 검산한 v54 그대로이고, 실제 빌드 소스는 887dbc5다. 최신 인수인계는 완성 ZIP의 본문과 바이트가 같은 파일로 갱신했으며 새 학습 방식은 AGENTS.md·후속작업방식·패키지 인수인계에 모두 남겼다.
