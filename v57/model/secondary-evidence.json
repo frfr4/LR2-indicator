@@ -1,0 +1,359 @@
+{
+  "actual_fits": 0,
+  "additional_training_charts": 0,
+  "common91_secondary_changes": 0,
+  "folds": [
+    {
+      "fold": 0,
+      "held": {
+        "charts": 12,
+        "charts_with_secondary": 7,
+        "explicit_pair_types": {
+          "CHORD -> NOTES": 1,
+          "DELAY -> SCRATCH": 1,
+          "JACK -> SCRATCH": 1,
+          "NOTES -> CHORD": 3,
+          "SCRATCH -> NOTES": 1,
+          "TECH -> SCRATCH": 1
+        },
+        "explicit_primary_secondary_pairs": 8,
+        "pairs_involving_target_axes": 6,
+        "secondary_memberships": {
+          "CHORD": 3,
+          "NOTES": 2,
+          "SCRATCH": 2
+        }
+      },
+      "training": {
+        "charts": 79,
+        "charts_with_secondary": 36,
+        "explicit_pair_types": {
+          "CHORD -> JACK": 2,
+          "CHORD -> NOTES": 2,
+          "CHORD -> SCRATCH": 2,
+          "DELAY -> JACK": 1,
+          "DELAY -> NOTES": 4,
+          "DELAY -> SCRATCH": 4,
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 2,
+          "JACK -> SCRATCH": 2,
+          "NOTES -> CHORD": 12,
+          "NOTES -> DELAY": 6,
+          "NOTES -> JACK": 3,
+          "NOTES -> SCRATCH": 4,
+          "NOTES -> TECH": 1,
+          "SCRATCH -> NOTES": 3
+        },
+        "explicit_primary_secondary_pairs": 49,
+        "pairs_involving_target_axes": 28,
+        "secondary_memberships": {
+          "CHORD": 12,
+          "DELAY": 6,
+          "JACK": 6,
+          "NOTES": 9,
+          "SCRATCH": 11,
+          "TECH": 1
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "held": {
+        "charts": 21,
+        "charts_with_secondary": 8,
+        "explicit_pair_types": {
+          "CHORD -> JACK": 1,
+          "CHORD -> SCRATCH": 1,
+          "DELAY -> NOTES": 1,
+          "JACK -> SCRATCH": 1,
+          "NOTES -> CHORD": 3,
+          "NOTES -> DELAY": 1,
+          "NOTES -> SCRATCH": 1,
+          "SCRATCH -> NOTES": 2
+        },
+        "explicit_primary_secondary_pairs": 11,
+        "pairs_involving_target_axes": 6,
+        "secondary_memberships": {
+          "CHORD": 3,
+          "DELAY": 1,
+          "JACK": 1,
+          "NOTES": 2,
+          "SCRATCH": 3
+        }
+      },
+      "training": {
+        "charts": 70,
+        "charts_with_secondary": 35,
+        "explicit_pair_types": {
+          "CHORD -> JACK": 1,
+          "CHORD -> NOTES": 3,
+          "CHORD -> SCRATCH": 1,
+          "DELAY -> JACK": 1,
+          "DELAY -> NOTES": 3,
+          "DELAY -> SCRATCH": 5,
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 2,
+          "JACK -> SCRATCH": 2,
+          "NOTES -> CHORD": 12,
+          "NOTES -> DELAY": 5,
+          "NOTES -> JACK": 3,
+          "NOTES -> SCRATCH": 3,
+          "NOTES -> TECH": 1,
+          "SCRATCH -> NOTES": 2,
+          "TECH -> SCRATCH": 1
+        },
+        "explicit_primary_secondary_pairs": 46,
+        "pairs_involving_target_axes": 28,
+        "secondary_memberships": {
+          "CHORD": 12,
+          "DELAY": 5,
+          "JACK": 5,
+          "NOTES": 9,
+          "SCRATCH": 10,
+          "TECH": 1
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "held": {
+        "charts": 18,
+        "charts_with_secondary": 8,
+        "explicit_pair_types": {
+          "CHORD -> SCRATCH": 1,
+          "DELAY -> JACK": 1,
+          "DELAY -> NOTES": 1,
+          "DELAY -> SCRATCH": 1,
+          "JACK -> DELAY": 1,
+          "NOTES -> CHORD": 3,
+          "NOTES -> DELAY": 3,
+          "NOTES -> JACK": 2,
+          "NOTES -> SCRATCH": 1
+        },
+        "explicit_primary_secondary_pairs": 14,
+        "pairs_involving_target_axes": 8,
+        "secondary_memberships": {
+          "CHORD": 3,
+          "DELAY": 3,
+          "JACK": 3,
+          "NOTES": 1,
+          "SCRATCH": 3
+        }
+      },
+      "training": {
+        "charts": 73,
+        "charts_with_secondary": 35,
+        "explicit_pair_types": {
+          "CHORD -> JACK": 2,
+          "CHORD -> NOTES": 3,
+          "CHORD -> SCRATCH": 1,
+          "DELAY -> NOTES": 3,
+          "DELAY -> SCRATCH": 4,
+          "JACK -> NOTES": 2,
+          "JACK -> SCRATCH": 3,
+          "NOTES -> CHORD": 12,
+          "NOTES -> DELAY": 3,
+          "NOTES -> JACK": 1,
+          "NOTES -> SCRATCH": 3,
+          "NOTES -> TECH": 1,
+          "SCRATCH -> NOTES": 4,
+          "TECH -> SCRATCH": 1
+        },
+        "explicit_primary_secondary_pairs": 43,
+        "pairs_involving_target_axes": 26,
+        "secondary_memberships": {
+          "CHORD": 12,
+          "DELAY": 3,
+          "JACK": 3,
+          "NOTES": 10,
+          "SCRATCH": 10,
+          "TECH": 1
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "held": {
+        "charts": 18,
+        "charts_with_secondary": 10,
+        "explicit_pair_types": {
+          "CHORD -> JACK": 1,
+          "CHORD -> NOTES": 2,
+          "DELAY -> SCRATCH": 1,
+          "JACK -> NOTES": 1,
+          "JACK -> SCRATCH": 1,
+          "NOTES -> CHORD": 2,
+          "NOTES -> DELAY": 1,
+          "NOTES -> JACK": 1,
+          "NOTES -> SCRATCH": 1,
+          "NOTES -> TECH": 1,
+          "SCRATCH -> NOTES": 1
+        },
+        "explicit_primary_secondary_pairs": 13,
+        "pairs_involving_target_axes": 9,
+        "secondary_memberships": {
+          "CHORD": 2,
+          "DELAY": 1,
+          "JACK": 2,
+          "NOTES": 3,
+          "SCRATCH": 2,
+          "TECH": 1
+        }
+      },
+      "training": {
+        "charts": 73,
+        "charts_with_secondary": 33,
+        "explicit_pair_types": {
+          "CHORD -> JACK": 1,
+          "CHORD -> NOTES": 1,
+          "CHORD -> SCRATCH": 2,
+          "DELAY -> JACK": 1,
+          "DELAY -> NOTES": 4,
+          "DELAY -> SCRATCH": 4,
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 1,
+          "JACK -> SCRATCH": 2,
+          "NOTES -> CHORD": 13,
+          "NOTES -> DELAY": 5,
+          "NOTES -> JACK": 2,
+          "NOTES -> SCRATCH": 3,
+          "SCRATCH -> NOTES": 3,
+          "TECH -> SCRATCH": 1
+        },
+        "explicit_primary_secondary_pairs": 44,
+        "pairs_involving_target_axes": 25,
+        "secondary_memberships": {
+          "CHORD": 13,
+          "DELAY": 5,
+          "JACK": 4,
+          "NOTES": 8,
+          "SCRATCH": 11
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "held": {
+        "charts": 22,
+        "charts_with_secondary": 10,
+        "explicit_pair_types": {
+          "DELAY -> NOTES": 2,
+          "DELAY -> SCRATCH": 2,
+          "JACK -> NOTES": 1,
+          "NOTES -> CHORD": 4,
+          "NOTES -> DELAY": 1,
+          "NOTES -> SCRATCH": 1
+        },
+        "explicit_primary_secondary_pairs": 11,
+        "pairs_involving_target_axes": 5,
+        "secondary_memberships": {
+          "CHORD": 4,
+          "DELAY": 1,
+          "NOTES": 3,
+          "SCRATCH": 3
+        }
+      },
+      "training": {
+        "charts": 69,
+        "charts_with_secondary": 33,
+        "explicit_pair_types": {
+          "CHORD -> JACK": 2,
+          "CHORD -> NOTES": 3,
+          "CHORD -> SCRATCH": 2,
+          "DELAY -> JACK": 1,
+          "DELAY -> NOTES": 2,
+          "DELAY -> SCRATCH": 3,
+          "JACK -> DELAY": 1,
+          "JACK -> NOTES": 1,
+          "JACK -> SCRATCH": 3,
+          "NOTES -> CHORD": 11,
+          "NOTES -> DELAY": 5,
+          "NOTES -> JACK": 3,
+          "NOTES -> SCRATCH": 3,
+          "NOTES -> TECH": 1,
+          "SCRATCH -> NOTES": 4,
+          "TECH -> SCRATCH": 1
+        },
+        "explicit_primary_secondary_pairs": 46,
+        "pairs_involving_target_axes": 29,
+        "secondary_memberships": {
+          "CHORD": 11,
+          "DELAY": 5,
+          "JACK": 6,
+          "NOTES": 8,
+          "SCRATCH": 10,
+          "TECH": 1
+        }
+      }
+    }
+  ],
+  "historical97": {
+    "charts": 97,
+    "charts_with_secondary": 45,
+    "explicit_pair_types": {
+      "CHORD -> JACK": 2,
+      "CHORD -> NOTES": 3,
+      "CHORD -> SCRATCH": 2,
+      "DELAY -> JACK": 1,
+      "DELAY -> NOTES": 4,
+      "DELAY -> SCRATCH": 5,
+      "JACK -> DELAY": 1,
+      "JACK -> NOTES": 2,
+      "JACK -> SCRATCH": 3,
+      "NOTES -> CHORD": 15,
+      "NOTES -> DELAY": 6,
+      "NOTES -> JACK": 3,
+      "NOTES -> SCRATCH": 6,
+      "NOTES -> TECH": 1,
+      "SCRATCH -> NOTES": 4,
+      "TECH -> SCRATCH": 1
+    },
+    "explicit_primary_secondary_pairs": 59,
+    "pairs_involving_target_axes": 34,
+    "secondary_memberships": {
+      "CHORD": 15,
+      "DELAY": 6,
+      "JACK": 6,
+      "NOTES": 11,
+      "SCRATCH": 15,
+      "TECH": 1
+    }
+  },
+  "input_sha256": "64996abfbf40e0925ddb3a50a566c0996dbb7640f27f412a7686d9ec691c08a8",
+  "interpretation": "Only explicitly named primary > secondary relations; secondary is not an absolute/80% positive target. Unmentioned axes are not absence labels.",
+  "protected_extra6_or_specialists_used_for_training": false,
+  "schema": "v57-explicit-secondary-evidence-1",
+  "source_sha256": "135d45c37a411e61a77153d921a3d11c28a1df8a9ce3c74295b8c3b3041fcb0c",
+  "training91": {
+    "charts": 91,
+    "charts_with_secondary": 43,
+    "explicit_pair_types": {
+      "CHORD -> JACK": 2,
+      "CHORD -> NOTES": 3,
+      "CHORD -> SCRATCH": 2,
+      "DELAY -> JACK": 1,
+      "DELAY -> NOTES": 4,
+      "DELAY -> SCRATCH": 5,
+      "JACK -> DELAY": 1,
+      "JACK -> NOTES": 2,
+      "JACK -> SCRATCH": 3,
+      "NOTES -> CHORD": 15,
+      "NOTES -> DELAY": 6,
+      "NOTES -> JACK": 3,
+      "NOTES -> SCRATCH": 4,
+      "NOTES -> TECH": 1,
+      "SCRATCH -> NOTES": 4,
+      "TECH -> SCRATCH": 1
+    },
+    "explicit_primary_secondary_pairs": 57,
+    "pairs_involving_target_axes": 34,
+    "secondary_memberships": {
+      "CHORD": 15,
+      "DELAY": 6,
+      "JACK": 6,
+      "NOTES": 11,
+      "SCRATCH": 13,
+      "TECH": 1
+    }
+  }
+}

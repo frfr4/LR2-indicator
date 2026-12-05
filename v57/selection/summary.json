@@ -1,0 +1,45 @@
+{
+  "schema": "v57-historical-directional-inspection-1",
+  "frozen_kst": "2026-12-06T02:41:52+09:00",
+  "source_sha256": "2b946f823ba2c25bb6adccab61e61738aa42242873ae0aa82fb82971131da55f",
+  "selector_sha256": "4cd4cefb9e2a9d1c837e46be9d96dee70d7441e04ffd63f9d2ff89e98a9b9074",
+  "private_selection_sha256": "8c85263c0d0939a405297abc2f4d1385e222291a212e56f563b3711c9024163b",
+  "historical_charts": 91,
+  "historical_families": 87,
+  "previous_winner_failures": {
+    "NOTES -> JACK": 1,
+    "NOTES -> CHORD": 1
+  },
+  "axis_relations": {
+    "JACK": {
+      "primary_memberships": 18,
+      "secondary_memberships": 6,
+      "target_nonprimary_above_best_declared_primary": 1,
+      "explicit_primary_to_this_secondary_pairs": 6,
+      "violated_explicit_pairs": 1
+    },
+    "CHORD": {
+      "primary_memberships": 17,
+      "secondary_memberships": 15,
+      "target_nonprimary_above_best_declared_primary": 1,
+      "explicit_primary_to_this_secondary_pairs": 15,
+      "violated_explicit_pairs": 1
+    },
+    "TECH": {
+      "primary_memberships": 1,
+      "secondary_memberships": 1,
+      "target_nonprimary_above_best_declared_primary": 0,
+      "explicit_primary_to_this_secondary_pairs": 1,
+      "violated_explicit_pairs": 0
+    }
+  },
+  "directional_diagnostics": 2,
+  "positive_inspection_guards": 3,
+  "selection_uses_candidate_predictions": false,
+  "new_absolute_targets": 0,
+  "special_training_weights": 0,
+  "candidate_fits": 0,
+  "all_original_rows_and_folds_retained": true,
+  "physical_scope_still_requires_original_LN_TOTAL_motion_check": true,
+  "meaning": "Historical relative-role errors and fragile true positives for motion inspection; not new independent human accuracy."
+}

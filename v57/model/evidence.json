@@ -1,0 +1,370 @@
+{
+  "absolute_numeric_radar_targets": 0,
+  "axes": [
+    "NOTES",
+    "TECH",
+    "DELAY",
+    "JACK",
+    "CHORD",
+    "STAMINA",
+    "SCRATCH",
+    "SOF-LAN"
+  ],
+  "candidate_fits": 0,
+  "common91_primary_changes": 0,
+  "current91_is_subset_of_old97": true,
+  "expanded_panel_is_independent_holdout": false,
+  "extra6_training_family_overlap": 0,
+  "fold_rule": "SHA256(v55/notes/family/ + confirmed_family) first8hex modulo5, unchanged",
+  "folds": [
+    {
+      "explicit_TECH_training_charts": 0,
+      "fold": 0,
+      "held": {
+        "charts": 12,
+        "families": 11,
+        "fold_chart_counts": {
+          "0": 12
+        },
+        "fold_family_counts": {
+          "0": 11
+        },
+        "multiple_primary": 1,
+        "primary_memberships": {
+          "CHORD": 2,
+          "DELAY": 2,
+          "JACK": 1,
+          "NOTES": 6,
+          "SCRATCH": 1,
+          "TECH": 1
+        },
+        "single_primary": 11
+      },
+      "training": {
+        "charts": 79,
+        "families": 76,
+        "fold_chart_counts": {
+          "1": 21,
+          "2": 18,
+          "3": 18,
+          "4": 22
+        },
+        "fold_family_counts": {
+          "1": 21,
+          "2": 18,
+          "3": 18,
+          "4": 19
+        },
+        "multiple_primary": 11,
+        "primary_memberships": {
+          "CHORD": 15,
+          "DELAY": 16,
+          "JACK": 17,
+          "NOTES": 33,
+          "SCRATCH": 10
+        },
+        "single_primary": 68
+      }
+    },
+    {
+      "explicit_TECH_training_charts": 1,
+      "fold": 1,
+      "held": {
+        "charts": 21,
+        "families": 21,
+        "fold_chart_counts": {
+          "1": 21
+        },
+        "fold_family_counts": {
+          "1": 21
+        },
+        "multiple_primary": 1,
+        "primary_memberships": {
+          "CHORD": 4,
+          "DELAY": 5,
+          "JACK": 2,
+          "NOTES": 6,
+          "SCRATCH": 5
+        },
+        "single_primary": 20
+      },
+      "training": {
+        "charts": 70,
+        "families": 66,
+        "fold_chart_counts": {
+          "0": 12,
+          "2": 18,
+          "3": 18,
+          "4": 22
+        },
+        "fold_family_counts": {
+          "0": 11,
+          "2": 18,
+          "3": 18,
+          "4": 19
+        },
+        "multiple_primary": 11,
+        "primary_memberships": {
+          "CHORD": 13,
+          "DELAY": 13,
+          "JACK": 16,
+          "NOTES": 33,
+          "SCRATCH": 6,
+          "TECH": 1
+        },
+        "single_primary": 59
+      }
+    },
+    {
+      "explicit_TECH_training_charts": 1,
+      "fold": 2,
+      "held": {
+        "charts": 18,
+        "families": 18,
+        "fold_chart_counts": {
+          "2": 18
+        },
+        "fold_family_counts": {
+          "2": 18
+        },
+        "multiple_primary": 6,
+        "primary_memberships": {
+          "CHORD": 5,
+          "DELAY": 3,
+          "JACK": 5,
+          "NOTES": 10,
+          "SCRATCH": 2
+        },
+        "single_primary": 12
+      },
+      "training": {
+        "charts": 73,
+        "families": 69,
+        "fold_chart_counts": {
+          "0": 12,
+          "1": 21,
+          "3": 18,
+          "4": 22
+        },
+        "fold_family_counts": {
+          "0": 11,
+          "1": 21,
+          "3": 18,
+          "4": 19
+        },
+        "multiple_primary": 6,
+        "primary_memberships": {
+          "CHORD": 12,
+          "DELAY": 15,
+          "JACK": 13,
+          "NOTES": 29,
+          "SCRATCH": 9,
+          "TECH": 1
+        },
+        "single_primary": 67
+      }
+    },
+    {
+      "explicit_TECH_training_charts": 1,
+      "fold": 3,
+      "held": {
+        "charts": 18,
+        "families": 18,
+        "fold_chart_counts": {
+          "3": 18
+        },
+        "fold_family_counts": {
+          "3": 18
+        },
+        "multiple_primary": 3,
+        "primary_memberships": {
+          "CHORD": 6,
+          "DELAY": 3,
+          "JACK": 4,
+          "NOTES": 7,
+          "SCRATCH": 1
+        },
+        "single_primary": 15
+      },
+      "training": {
+        "charts": 73,
+        "families": 69,
+        "fold_chart_counts": {
+          "0": 12,
+          "1": 21,
+          "2": 18,
+          "4": 22
+        },
+        "fold_family_counts": {
+          "0": 11,
+          "1": 21,
+          "2": 18,
+          "4": 19
+        },
+        "multiple_primary": 9,
+        "primary_memberships": {
+          "CHORD": 11,
+          "DELAY": 15,
+          "JACK": 14,
+          "NOTES": 32,
+          "SCRATCH": 10,
+          "TECH": 1
+        },
+        "single_primary": 64
+      }
+    },
+    {
+      "explicit_TECH_training_charts": 1,
+      "fold": 4,
+      "held": {
+        "charts": 22,
+        "families": 19,
+        "fold_chart_counts": {
+          "4": 22
+        },
+        "fold_family_counts": {
+          "4": 19
+        },
+        "multiple_primary": 1,
+        "primary_memberships": {
+          "DELAY": 5,
+          "JACK": 6,
+          "NOTES": 10,
+          "SCRATCH": 2
+        },
+        "single_primary": 21
+      },
+      "training": {
+        "charts": 69,
+        "families": 68,
+        "fold_chart_counts": {
+          "0": 12,
+          "1": 21,
+          "2": 18,
+          "3": 18
+        },
+        "fold_family_counts": {
+          "0": 11,
+          "1": 21,
+          "2": 18,
+          "3": 18
+        },
+        "multiple_primary": 11,
+        "primary_memberships": {
+          "CHORD": 17,
+          "DELAY": 13,
+          "JACK": 12,
+          "NOTES": 29,
+          "SCRATCH": 9,
+          "TECH": 1
+        },
+        "single_primary": 58
+      }
+    }
+  ],
+  "historical144_clock_coverage": 144,
+  "historical144_unique_families": 137,
+  "historical97": {
+    "charts": 97,
+    "families": 93,
+    "fold_chart_counts": {
+      "0": 13,
+      "1": 22,
+      "2": 20,
+      "3": 18,
+      "4": 24
+    },
+    "fold_family_counts": {
+      "0": 12,
+      "1": 22,
+      "2": 20,
+      "3": 18,
+      "4": 21
+    },
+    "multiple_primary": 13,
+    "primary_memberships": {
+      "CHORD": 18,
+      "DELAY": 18,
+      "JACK": 18,
+      "NOTES": 44,
+      "SCRATCH": 12,
+      "TECH": 1
+    },
+    "single_primary": 84
+  },
+  "historical97_current_catalogue_coverage": 91,
+  "new_human_labels": 0,
+  "old_private_original_BMS_panel_available": false,
+  "outside808_targets_opened": false,
+  "private_input_sha256": "b3d63ef83a73fbf75a26c4e44d22aa417ac598a6b42c1c76af630dbeb42602b4",
+  "reconstruction_scope": "Original microsecond clocks and archived motion; fresh native target axes. Full decoded-BMS controls reported separately.",
+  "schema": "v57-reused-evidence-1",
+  "source_sha256": {
+    "current_roles": "2b946f823ba2c25bb6adccab61e61738aa42242873ae0aa82fb82971131da55f",
+    "family_crosswalk": "f0d802e5d5e5c9a51acf5ba9f21a2e5aa5a95b4f71d1c5fe3eec864651539317",
+    "historical_primary": "135d45c37a411e61a77153d921a3d11c28a1df8a9ce3c74295b8c3b3041fcb0c",
+    "historical_specialists": "0e3565b2d858165c7aa0ba51579cac02843c47940f3a1843bf128d2d8c2fde00",
+    "legacy_catalogue": "f1c36369f1117103ab6ef5fc759424a670afb4b4ad3255b5714ab2c2a1d819f7",
+    "original_clocks": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+    "v54_catalogue": "3ba57f59da954858023ba4f152d6c4c40d6b23dfc51578751881a43bc54a136e"
+  },
+  "specialist_registration_used_as_training_label": false,
+  "specialists47": {
+    "charts": 47,
+    "families": 44,
+    "fold_chart_counts": {
+      "0": 8,
+      "1": 9,
+      "2": 12,
+      "3": 10,
+      "4": 8
+    },
+    "fold_family_counts": {
+      "0": 7,
+      "1": 9,
+      "2": 12,
+      "3": 9,
+      "4": 7
+    },
+    "multiple_primary": 0,
+    "primary_memberships": {},
+    "single_primary": 0
+  },
+  "specialists47_current_catalogue_coverage": 43,
+  "specialists47_training_family_overlap": 0,
+  "training91": {
+    "charts": 91,
+    "families": 87,
+    "fold_chart_counts": {
+      "0": 12,
+      "1": 21,
+      "2": 18,
+      "3": 18,
+      "4": 22
+    },
+    "fold_family_counts": {
+      "0": 11,
+      "1": 21,
+      "2": 18,
+      "3": 18,
+      "4": 19
+    },
+    "multiple_primary": 12,
+    "primary_memberships": {
+      "CHORD": 17,
+      "DELAY": 18,
+      "JACK": 18,
+      "NOTES": 39,
+      "SCRATCH": 11,
+      "TECH": 1
+    },
+    "single_primary": 79
+  },
+  "unchanged_training_population": true,
+  "unknown_annotation_conditions": {
+    "device": 91,
+    "judge": 91,
+    "layout": 91,
+    "rate": 91
+  }
+}

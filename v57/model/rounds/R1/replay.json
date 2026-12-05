@@ -1,0 +1,32 @@
+{
+  "OOF_display_max_abs_error": 0.0,
+  "all_solve_times_after_lock": true,
+  "candidate_fits_during_replay": 0,
+  "coefficient_minimum": 0.0,
+  "coefficient_vectors_saved": 6,
+  "function_gram_max_abs_error": 0.0,
+  "joint_models": 6,
+  "passed": true,
+  "prediction_replay": {
+    "catalogue2640": {
+      "display_max_abs": 0.0,
+      "raw_max_abs": 0.0
+    },
+    "current91": {
+      "display_max_abs": 0.0,
+      "raw_max_abs": 0.0
+    },
+    "historical97": {
+      "display_max_abs": 0.0,
+      "raw_max_abs": 0.0
+    },
+    "specialist47": {
+      "display_max_abs": 0.0,
+      "raw_max_abs": 0.0
+    }
+  },
+  "rms_max_abs_error": 0.0,
+  "round": "R1",
+  "schema": "v57-joint-coefficient-replay-1",
+  "unique_saved_vectors": 6
+}

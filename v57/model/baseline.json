@@ -1,0 +1,4123 @@
+{
+  "all_fit_inputs_sha256": "cdc694886d7bedde87f3c07da9607aff8451017874258f6fe71632567bc58503",
+  "baseline_product": "v54/S",
+  "candidate_fits": 0,
+  "catalogue_denominator": 2640,
+  "current91_native_six_vs_catalogue_mismatch_counts": {
+    "CHORD": 0,
+    "DELAY": 0,
+    "JACK": 0,
+    "NOTES": 0,
+    "SCRATCH": 0,
+    "TECH": 0
+  },
+  "explicitly_unknown_absolute_radar_truth": true,
+  "extended_97_47_are_known_regression_not_independent_holdout": true,
+  "historical97_native_clock": {
+    "all": {
+      "all_declared_primary_within80": 94,
+      "any_named_tied_first": 95,
+      "charts": 97,
+      "declared_axes": {
+        "CHORD": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9781470304550667,
+            "min": 0.6066465481912,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 17
+        },
+        "DELAY": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9629405563375679,
+            "min": 0.7895267984873522,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 17
+        },
+        "JACK": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9923533127787363,
+            "min": 0.8623596300172546,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 18
+        },
+        "NOTES": {
+          "n": 44,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9841123349211653,
+            "min": 0.8359526446967599,
+            "n": 44,
+            "p90": 1.0
+          },
+          "within80": 44
+        },
+        "SCRATCH": {
+          "n": 12,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9803214355507439,
+            "min": 0.7917080594364947,
+            "n": 12,
+            "p90": 1.0
+          },
+          "within80": 11
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.0007939109853872038,
+        "min": 0.0,
+        "n": 97,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.001488556799875084,
+        "min": 0.0,
+        "n": 59,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 21,
+        "n": 22,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.00046211109655538274,
+          "min": 0.0,
+          "n": 22,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 10,
+        "n": 12,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.005237207083778526,
+          "min": 0.0,
+          "n": 12,
+          "p90": 0.013845268787420425
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 59,
+      "families": 93,
+      "legacy_strong_set_within_primary_or_secondary": 62,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.00027473200118538824,
+        "min": 0.0,
+        "n": 97,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 55,
+      "winner_agreement": 95
+    },
+    "insane_high": {
+      "all_declared_primary_within80": 22,
+      "any_named_tied_first": 22,
+      "charts": 22,
+      "declared_axes": {
+        "CHORD": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 5
+        },
+        "DELAY": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9810352228254008,
+            "min": 0.9051761141270042,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 5
+        },
+        "JACK": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "NOTES": {
+          "n": 8,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 8,
+            "p90": 1.0
+          },
+          "within80": 8
+        },
+        "SCRATCH": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 22,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.014811922063069227,
+        "mean": 0.0009874614708712819,
+        "min": 0.0,
+        "n": 15,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 4,
+        "n": 4,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 15,
+      "families": 22,
+      "legacy_strong_set_within_primary_or_secondary": 16,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 22,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 14,
+      "winner_agreement": 22
+    },
+    "insane_low": {
+      "all_declared_primary_within80": 24,
+      "any_named_tied_first": 23,
+      "charts": 24,
+      "declared_axes": {
+        "CHORD": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "DELAY": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9393949549791095,
+            "min": 0.8181848649373282,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "JACK": {
+          "n": 6,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9770599383362092,
+            "min": 0.8623596300172546,
+            "n": 6,
+            "p90": 1.0
+          },
+          "within80": 6
+        },
+        "NOTES": {
+          "n": 11,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9837574506878617,
+            "min": 0.8825483198473553,
+            "n": 11,
+            "p90": 1.0
+          },
+          "within80": 11
+        },
+        "SCRATCH": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 5
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 24,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.0036968520591377824,
+        "min": 0.0,
+        "n": 17,
+        "p90": 0.00615345279440908
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 6,
+        "n": 6,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 6,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 5,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.012569297001068461,
+          "min": 0.0,
+          "n": 5,
+          "p90": 0.034631164606000846
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 17,
+      "families": 24,
+      "legacy_strong_set_within_primary_or_secondary": 17,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.0006409846660842786,
+        "min": 0.0,
+        "n": 24,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 15,
+      "winner_agreement": 23
+    },
+    "insane_middle": {
+      "all_declared_primary_within80": 17,
+      "any_named_tied_first": 18,
+      "charts": 18,
+      "declared_axes": {
+        "CHORD": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9213293096382401,
+            "min": 0.6066465481912,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 4
+        },
+        "DELAY": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "JACK": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "NOTES": {
+          "n": 13,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9709700757464053,
+            "min": 0.8359526446967599,
+            "n": 13,
+            "p90": 1.0
+          },
+          "within80": 13
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.003580619477940741,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 10,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 6,
+        "n": 6,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 6,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 10,
+      "families": 18,
+      "legacy_strong_set_within_primary_or_secondary": 12,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 10,
+      "winner_agreement": 18
+    },
+    "multiple_primary": {
+      "all_declared_primary_within80": 10,
+      "any_named_tied_first": 13,
+      "charts": 13,
+      "declared_axes": {
+        "CHORD": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8688821827304,
+            "min": 0.6066465481912,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "DELAY": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8665860028152444,
+            "min": 0.7895267984873522,
+            "n": 5,
+            "p90": 0.9620704456508017
+          },
+          "within80": 4
+        },
+        "JACK": {
+          "n": 8,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9827949537521568,
+            "min": 0.8623596300172546,
+            "n": 8,
+            "p90": 1.0
+          },
+          "within80": 8
+        },
+        "NOTES": {
+          "n": 7,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9037367750842061,
+            "min": 0.8359526446967599,
+            "n": 7,
+            "p90": 0.9723605194271928
+          },
+          "within80": 7
+        },
+        "SCRATCH": {
+          "n": 4,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9409643066522317,
+            "min": 0.7917080594364947,
+            "n": 4,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.005679517049308458,
+        "min": 0.0,
+        "n": 13,
+        "p90": 0.005018474661409678
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.0062274775082388845,
+        "min": 0.0,
+        "n": 10,
+        "p90": 0.018077015158694254
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 4,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.011865713254829904,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.03322399711352374
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 10,
+      "families": 13,
+      "legacy_strong_set_within_primary_or_secondary": 7,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 13,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 8,
+      "winner_agreement": 13
+    },
+    "primary_CHORD": {
+      "all_declared_primary_within80": 17,
+      "any_named_tied_first": 18,
+      "charts": 18,
+      "declared_axes": {
+        "CHORD": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9781470304550667,
+            "min": 0.6066465481912,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 17
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 0.929387746511481,
+            "mean": 0.8742036615677558,
+            "min": 0.8359526446967599,
+            "n": 3,
+            "p90": 0.91496431590819
+          },
+          "within80": 3
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.003580619477940741,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 7,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 7,
+        "n": 7,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 7,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 7,
+      "families": 18,
+      "legacy_strong_set_within_primary_or_secondary": 11,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 7,
+      "winner_agreement": 18
+    },
+    "primary_DELAY": {
+      "all_declared_primary_within80": 16,
+      "any_named_tied_first": 18,
+      "charts": 18,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.6066465481912,
+            "mean": 0.6066465481912,
+            "min": 0.6066465481912,
+            "n": 1,
+            "p90": 0.6066465481912
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9629405563375679,
+            "min": 0.7895267984873522,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 17
+        },
+        "JACK": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "NOTES": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.8572705934950262,
+            "mean": 0.8572705934950262,
+            "min": 0.8572705934950262,
+            "n": 1,
+            "p90": 0.8572705934950262
+          },
+          "within80": 1
+        },
+        "SCRATCH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.003871541742180959,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.001570980226897182
+      },
+      "explicit_pair_regret": {
+        "max": 0.014811922063069227,
+        "mean": 0.0011393786202360944,
+        "min": 0.0,
+        "n": 13,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 3,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 3,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 13,
+      "families": 18,
+      "legacy_strong_set_within_primary_or_secondary": 9,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 12,
+      "winner_agreement": 18
+    },
+    "primary_JACK": {
+      "all_declared_primary_within80": 16,
+      "any_named_tied_first": 18,
+      "charts": 18,
+      "declared_axes": {
+        "CHORD": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 0.8200422365245374,
+            "mean": 0.8092512999830727,
+            "min": 0.7895267984873522,
+            "n": 3,
+            "p90": 0.8196707622070956
+          },
+          "within80": 2
+        },
+        "JACK": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9923533127787363,
+            "min": 0.8623596300172546,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 18
+        },
+        "NOTES": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9539341990453214,
+            "mean": 0.9011821469620588,
+            "min": 0.8670639219934995,
+            "n": 3,
+            "p90": 0.9396570232057282
+          },
+          "within80": 3
+        },
+        "SCRATCH": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8958540297182473,
+            "min": 0.7917080594364947,
+            "n": 2,
+            "p90": 0.9791708059436495
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.005236600756323928,
+        "mean": 0.0005519159434162708,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0012437910845258056
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.0047462853019319615,
+        "min": 0.0,
+        "n": 10,
+        "p90": 0.004746285301931945
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 5,
+        "n": 6,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.007910475503219936,
+          "min": 0.0,
+          "n": 6,
+          "p90": 0.023731426509659807
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 10,
+      "families": 17,
+      "legacy_strong_set_within_primary_or_secondary": 8,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 9,
+      "winner_agreement": 18
+    },
+    "primary_NOTES": {
+      "all_declared_primary_within80": 43,
+      "any_named_tied_first": 42,
+      "charts": 44,
+      "declared_axes": {
+        "CHORD": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8688821827304,
+            "min": 0.6066465481912,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "NOTES": {
+          "n": 44,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9841123349211653,
+            "min": 0.8359526446967599,
+            "n": 44,
+            "p90": 1.0
+          },
+          "within80": 44
+        },
+        "SCRATCH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9721491671724324,
+            "mean": 0.9721491671724324,
+            "min": 0.9721491671724324,
+            "n": 1,
+            "p90": 0.9721491671724324
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.001534551204831746,
+        "min": 0.0,
+        "n": 44,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.0007984398784450346,
+        "min": 0.0,
+        "n": 32,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 14,
+        "n": 15,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.0006777629416145613,
+          "min": 0.0,
+          "n": 15,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 4,
+        "regret": {
+          "max": 0.015383631986022687,
+          "mean": 0.003845907996505672,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.010768542390215883
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 32,
+      "families": 42,
+      "legacy_strong_set_within_primary_or_secondary": 33,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.0006083351454819311,
+        "min": 0.0,
+        "n": 44,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 30,
+      "winner_agreement": 42
+    },
+    "primary_SCRATCH": {
+      "all_declared_primary_within80": 11,
+      "any_named_tied_first": 12,
+      "charts": 12,
+      "declared_axes": {
+        "CHORD": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9051761141270042,
+            "mean": 0.9051761141270042,
+            "min": 0.9051761141270042,
+            "n": 1,
+            "p90": 0.9051761141270042
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9311798150086272,
+            "min": 0.8623596300172546,
+            "n": 2,
+            "p90": 0.9862359630017254
+          },
+          "within80": 2
+        },
+        "NOTES": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "SCRATCH": {
+          "n": 12,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9803214355507439,
+            "min": 0.7917080594364947,
+            "n": 12,
+            "p90": 1.0
+          },
+          "within80": 11
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.004145970281752676,
+        "mean": 0.0003454975234793896,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.01037912918039814,
+        "min": 0.0,
+        "n": 6,
+        "p90": 0.03113738754119442
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 1,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.047462853019319615,
+          "min": 0.047462853019319615,
+          "n": 1,
+          "p90": 0.047462853019319615
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 6,
+      "families": 12,
+      "legacy_strong_set_within_primary_or_secondary": 8,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 4,
+      "winner_agreement": 12
+    },
+    "primary_TECH": {
+      "all_declared_primary_within80": 1,
+      "any_named_tied_first": 1,
+      "charts": 1,
+      "declared_axes": {
+        "CHORD": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 1,
+      "families": 1,
+      "legacy_strong_set_within_primary_or_secondary": 0,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 1,
+      "winner_agreement": 1
+    },
+    "satellite_high": {
+      "all_declared_primary_within80": 4,
+      "any_named_tied_first": 4,
+      "charts": 4,
+      "declared_axes": {
+        "CHORD": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 4,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 1,
+      "families": 4,
+      "legacy_strong_set_within_primary_or_secondary": 3,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 4,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 1,
+      "winner_agreement": 4
+    },
+    "satellite_low": {
+      "all_declared_primary_within80": 14,
+      "any_named_tied_first": 14,
+      "charts": 14,
+      "declared_axes": {
+        "CHORD": {
+          "n": 4,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 4,
+            "p90": 1.0
+          },
+          "within80": 4
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "NOTES": {
+          "n": 9,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9852293246659443,
+            "min": 0.8670639219934995,
+            "n": 9,
+            "p90": 1.0
+          },
+          "within80": 9
+        },
+        "SCRATCH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9721491671724324,
+            "mean": 0.9721491671724324,
+            "min": 0.9721491671724324,
+            "n": 1,
+            "p90": 0.9721491671724324
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 14,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 7,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 4,
+        "n": 4,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 7,
+      "families": 14,
+      "legacy_strong_set_within_primary_or_secondary": 9,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 14,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 7,
+      "winner_agreement": 14
+    },
+    "satellite_middle": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "single_primary": {
+      "all_declared_primary_within80": 84,
+      "any_named_tied_first": 82,
+      "charts": 84,
+      "declared_axes": {
+        "CHORD": {
+          "n": 15,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 15,
+            "p90": 1.0
+          },
+          "within80": 15
+        },
+        "DELAY": {
+          "n": 13,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 13,
+            "p90": 1.0
+          },
+          "within80": 13
+        },
+        "JACK": {
+          "n": 10,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 10,
+            "p90": 1.0
+          },
+          "within80": 10
+        },
+        "NOTES": {
+          "n": 37,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9993185219173468,
+            "min": 0.9848494386738013,
+            "n": 37,
+            "p90": 1.0
+          },
+          "within80": 37
+        },
+        "SCRATCH": {
+          "n": 8,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 8,
+            "p90": 1.0
+          },
+          "within80": 8
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 84,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.0005214301246987981,
+        "min": 0.0,
+        "n": 49,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 21,
+        "n": 22,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.00046211109655538274,
+          "min": 0.0,
+          "n": 22,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 7,
+        "n": 8,
+        "regret": {
+          "max": 0.015383631986022687,
+          "mean": 0.001922953998252836,
+          "min": 0.0,
+          "n": 8,
+          "p90": 0.004615089595806803
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 49,
+      "families": 80,
+      "legacy_strong_set_within_primary_or_secondary": 55,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.00031937595137801386,
+        "min": 0.0,
+        "n": 84,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 47,
+      "winner_agreement": 82
+    },
+    "source_band_unknown": {
+      "all_declared_primary_within80": 18,
+      "any_named_tied_first": 19,
+      "charts": 20,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 7,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9442241478588415,
+            "min": 0.7895267984873522,
+            "n": 7,
+            "p90": 1.0
+          },
+          "within80": 6
+        },
+        "JACK": {
+          "n": 7,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 7,
+            "p90": 1.0
+          },
+          "within80": 7
+        },
+        "NOTES": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9979871744536055,
+            "min": 0.9899358722680277,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 5
+        },
+        "SCRATCH": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9305693531454983,
+            "min": 0.7917080594364947,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.005236600756323928,
+        "mean": 0.0004691285519038302,
+        "min": 0.0,
+        "n": 20,
+        "p90": 0.0004145970281752734
+      },
+      "explicit_pair_regret": {
+        "max": 0.01016644412421842,
+        "mean": 0.0008472036770182017,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 2,
+        "n": 3,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.003388814708072807,
+          "min": 0.0,
+          "n": 3,
+          "p90": 0.008133155299374736
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 4,
+        "n": 4,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 12,
+      "families": 20,
+      "legacy_strong_set_within_primary_or_secondary": 8,
+      "normalized_order_regret": {
+        "max": 0.01016644412421842,
+        "mean": 0.000508322206210921,
+        "min": 0.0,
+        "n": 20,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 11,
+      "winner_agreement": 19
+    },
+    "stella_high": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "stella_low": {
+      "all_declared_primary_within80": 3,
+      "any_named_tied_first": 3,
+      "charts": 3,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 3,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 2,
+      "families": 3,
+      "legacy_strong_set_within_primary_or_secondary": 2,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 3,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 2,
+      "winner_agreement": 3
+    },
+    "stella_middle": {
+      "all_declared_primary_within80": 2,
+      "any_named_tied_first": 2,
+      "charts": 2,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 1,
+      "families": 2,
+      "legacy_strong_set_within_primary_or_secondary": 2,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 1,
+      "winner_agreement": 2
+    }
+  },
+  "prior_coefficients": [
+    0.9873999999999999,
+    0.015,
+    0.9873999999999999,
+    0.015,
+    0.9765518747060042,
+    0.010758519096271176,
+    0.01588089296064133,
+    0.008360699100949501
+  ],
+  "role_comparison_axes": [
+    "NOTES",
+    "TECH",
+    "DELAY",
+    "JACK",
+    "CHORD",
+    "SCRATCH"
+  ],
+  "role_denominator": 91,
+  "schema": "v57-model-baseline-1",
+  "specialist47_native_clock": {
+    "charts": 47,
+    "tied_top1": 26,
+    "top2": 40,
+    "within80": 43
+  },
+  "training91_catalogue": {
+    "all": {
+      "all_declared_primary_within80": 88,
+      "any_named_tied_first": 89,
+      "charts": 91,
+      "declared_axes": {
+        "CHORD": {
+          "n": 17,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.976861561658306,
+            "min": 0.6066465481912,
+            "n": 17,
+            "p90": 1.0
+          },
+          "within80": 16
+        },
+        "DELAY": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9629405563375679,
+            "min": 0.7895267984873522,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 17
+        },
+        "JACK": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9923533127787363,
+            "min": 0.8623596300172546,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 18
+        },
+        "NOTES": {
+          "n": 39,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.986281797226526,
+            "min": 0.8572705934950262,
+            "n": 39,
+            "p90": 1.0
+          },
+          "within80": 39
+        },
+        "SCRATCH": {
+          "n": 11,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9785324751462661,
+            "min": 0.7917080594364947,
+            "n": 11,
+            "p90": 1.0
+          },
+          "within80": 10
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.0008486634671380453,
+        "min": 0.0,
+        "n": 91,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.0015407868630285956,
+        "min": 0.0,
+        "n": 57,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 21,
+        "n": 22,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.00046211109655538274,
+          "min": 0.0,
+          "n": 22,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 10,
+        "n": 12,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.005237207083778526,
+          "min": 0.0,
+          "n": 12,
+          "p90": 0.013845268787420425
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 57,
+      "families": 87,
+      "legacy_strong_set_within_primary_or_secondary": 56,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.00029367903574989776,
+        "min": 0.0,
+        "n": 91,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 53,
+      "winner_agreement": 89
+    },
+    "insane_high": {
+      "all_declared_primary_within80": 22,
+      "any_named_tied_first": 22,
+      "charts": 22,
+      "declared_axes": {
+        "CHORD": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 5
+        },
+        "DELAY": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9810352228254008,
+            "min": 0.9051761141270042,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 5
+        },
+        "JACK": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "NOTES": {
+          "n": 8,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 8,
+            "p90": 1.0
+          },
+          "within80": 8
+        },
+        "SCRATCH": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 22,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.014811922063069227,
+        "mean": 0.0009874614708712819,
+        "min": 0.0,
+        "n": 15,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 4,
+        "n": 4,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 15,
+      "families": 22,
+      "legacy_strong_set_within_primary_or_secondary": 16,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 22,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 14,
+      "winner_agreement": 22
+    },
+    "insane_low": {
+      "all_declared_primary_within80": 24,
+      "any_named_tied_first": 23,
+      "charts": 24,
+      "declared_axes": {
+        "CHORD": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "DELAY": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9393949549791095,
+            "min": 0.8181848649373282,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "JACK": {
+          "n": 6,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9770599383362092,
+            "min": 0.8623596300172546,
+            "n": 6,
+            "p90": 1.0
+          },
+          "within80": 6
+        },
+        "NOTES": {
+          "n": 11,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9837574506878617,
+            "min": 0.8825483198473553,
+            "n": 11,
+            "p90": 1.0
+          },
+          "within80": 11
+        },
+        "SCRATCH": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 5,
+            "p90": 1.0
+          },
+          "within80": 5
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 24,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.0036968520591377824,
+        "min": 0.0,
+        "n": 17,
+        "p90": 0.00615345279440908
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 6,
+        "n": 6,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 6,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 5,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.012569297001068461,
+          "min": 0.0,
+          "n": 5,
+          "p90": 0.034631164606000846
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 17,
+      "families": 24,
+      "legacy_strong_set_within_primary_or_secondary": 17,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.0006409846660842786,
+        "min": 0.0,
+        "n": 24,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 15,
+      "winner_agreement": 23
+    },
+    "insane_middle": {
+      "all_declared_primary_within80": 15,
+      "any_named_tied_first": 16,
+      "charts": 16,
+      "declared_axes": {
+        "CHORD": {
+          "n": 4,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9016616370478,
+            "min": 0.6066465481912,
+            "n": 4,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "DELAY": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "JACK": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "NOTES": {
+          "n": 11,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9806053036369552,
+            "min": 0.8572705934950262,
+            "n": 11,
+            "p90": 1.0
+          },
+          "within80": 11
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.004028196912683334,
+        "min": 0.0,
+        "n": 16,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 10,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 6,
+        "n": 6,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 6,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 10,
+      "families": 16,
+      "legacy_strong_set_within_primary_or_secondary": 10,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 16,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 10,
+      "winner_agreement": 16
+    },
+    "multiple_primary": {
+      "all_declared_primary_within80": 9,
+      "any_named_tied_first": 12,
+      "charts": 12,
+      "declared_axes": {
+        "CHORD": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8033232740956,
+            "min": 0.6066465481912,
+            "n": 2,
+            "p90": 0.96066465481912
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 5,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8665860028152444,
+            "min": 0.7895267984873522,
+            "n": 5,
+            "p90": 0.9620704456508017
+          },
+          "within80": 4
+        },
+        "JACK": {
+          "n": 8,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9827949537521568,
+            "min": 0.8623596300172546,
+            "n": 8,
+            "p90": 1.0
+          },
+          "within80": 8
+        },
+        "NOTES": {
+          "n": 6,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9150341301487805,
+            "min": 0.8572705934950262,
+            "n": 6,
+            "p90": 0.9769670995226607
+          },
+          "within80": 6
+        },
+        "SCRATCH": {
+          "n": 4,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9409643066522317,
+            "min": 0.7917080594364947,
+            "n": 4,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.006152810136750828,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0051275377088668035
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.0062274775082388845,
+        "min": 0.0,
+        "n": 10,
+        "p90": 0.018077015158694254
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 4,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.011865713254829904,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.03322399711352374
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 10,
+      "families": 12,
+      "legacy_strong_set_within_primary_or_secondary": 6,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 8,
+      "winner_agreement": 12
+    },
+    "primary_CHORD": {
+      "all_declared_primary_within80": 16,
+      "any_named_tied_first": 17,
+      "charts": 17,
+      "declared_axes": {
+        "CHORD": {
+          "n": 17,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.976861561658306,
+            "min": 0.6066465481912,
+            "n": 17,
+            "p90": 1.0
+          },
+          "within80": 16
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 0.929387746511481,
+            "mean": 0.8933291700032536,
+            "min": 0.8572705934950262,
+            "n": 2,
+            "p90": 0.9221760312098356
+          },
+          "within80": 2
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.0037912441531137257,
+        "min": 0.0,
+        "n": 17,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 7,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 7,
+        "n": 7,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 7,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 7,
+      "families": 17,
+      "legacy_strong_set_within_primary_or_secondary": 10,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 17,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 7,
+      "winner_agreement": 17
+    },
+    "primary_DELAY": {
+      "all_declared_primary_within80": 16,
+      "any_named_tied_first": 18,
+      "charts": 18,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.6066465481912,
+            "mean": 0.6066465481912,
+            "min": 0.6066465481912,
+            "n": 1,
+            "p90": 0.6066465481912
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9629405563375679,
+            "min": 0.7895267984873522,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 17
+        },
+        "JACK": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "NOTES": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.8572705934950262,
+            "mean": 0.8572705934950262,
+            "min": 0.8572705934950262,
+            "n": 1,
+            "p90": 0.8572705934950262
+          },
+          "within80": 1
+        },
+        "SCRATCH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.003871541742180959,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.001570980226897182
+      },
+      "explicit_pair_regret": {
+        "max": 0.014811922063069227,
+        "mean": 0.0011393786202360944,
+        "min": 0.0,
+        "n": 13,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 3,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 3,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 13,
+      "families": 18,
+      "legacy_strong_set_within_primary_or_secondary": 9,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 12,
+      "winner_agreement": 18
+    },
+    "primary_JACK": {
+      "all_declared_primary_within80": 16,
+      "any_named_tied_first": 18,
+      "charts": 18,
+      "declared_axes": {
+        "CHORD": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 0.8200422365245374,
+            "mean": 0.8092512999830727,
+            "min": 0.7895267984873522,
+            "n": 3,
+            "p90": 0.8196707622070956
+          },
+          "within80": 2
+        },
+        "JACK": {
+          "n": 18,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9923533127787363,
+            "min": 0.8623596300172546,
+            "n": 18,
+            "p90": 1.0
+          },
+          "within80": 18
+        },
+        "NOTES": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9539341990453214,
+            "mean": 0.9011821469620588,
+            "min": 0.8670639219934995,
+            "n": 3,
+            "p90": 0.9396570232057282
+          },
+          "within80": 3
+        },
+        "SCRATCH": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8958540297182473,
+            "min": 0.7917080594364947,
+            "n": 2,
+            "p90": 0.9791708059436495
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.005236600756323928,
+        "mean": 0.0005519159434162708,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0012437910845258056
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.0047462853019319615,
+        "min": 0.0,
+        "n": 10,
+        "p90": 0.004746285301931945
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 5,
+        "n": 6,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.007910475503219936,
+          "min": 0.0,
+          "n": 6,
+          "p90": 0.023731426509659807
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 10,
+      "families": 17,
+      "legacy_strong_set_within_primary_or_secondary": 8,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 9,
+      "winner_agreement": 18
+    },
+    "primary_NOTES": {
+      "all_declared_primary_within80": 38,
+      "any_named_tied_first": 37,
+      "charts": 39,
+      "declared_axes": {
+        "CHORD": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8033232740956,
+            "min": 0.6066465481912,
+            "n": 2,
+            "p90": 0.96066465481912
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 3,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 3,
+            "p90": 1.0
+          },
+          "within80": 3
+        },
+        "NOTES": {
+          "n": 39,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.986281797226526,
+            "min": 0.8572705934950262,
+            "n": 39,
+            "p90": 1.0
+          },
+          "within80": 39
+        },
+        "SCRATCH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9721491671724324,
+            "mean": 0.9721491671724324,
+            "min": 0.9721491671724324,
+            "n": 1,
+            "p90": 0.9721491671724324
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.06445115060293334,
+        "mean": 0.0017419229892684687,
+        "min": 0.0,
+        "n": 39,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.0008516692036747035,
+        "min": 0.0,
+        "n": 30,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 14,
+        "n": 15,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.0006777629416145613,
+          "min": 0.0,
+          "n": 15,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 3,
+        "n": 4,
+        "regret": {
+          "max": 0.015383631986022687,
+          "mean": 0.003845907996505672,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.010768542390215883
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 30,
+      "families": 37,
+      "legacy_strong_set_within_primary_or_secondary": 28,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.000690542597574084,
+        "min": 0.0,
+        "n": 39,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 28,
+      "winner_agreement": 37
+    },
+    "primary_SCRATCH": {
+      "all_declared_primary_within80": 10,
+      "any_named_tied_first": 11,
+      "charts": 11,
+      "declared_axes": {
+        "CHORD": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9051761141270042,
+            "mean": 0.9051761141270042,
+            "min": 0.9051761141270042,
+            "n": 1,
+            "p90": 0.9051761141270042
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9311798150086272,
+            "min": 0.8623596300172546,
+            "n": 2,
+            "p90": 0.9862359630017254
+          },
+          "within80": 2
+        },
+        "NOTES": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "SCRATCH": {
+          "n": 11,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9785324751462661,
+            "min": 0.7917080594364947,
+            "n": 11,
+            "p90": 1.0
+          },
+          "within80": 10
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.004145970281752676,
+        "mean": 0.00037690638925024324,
+        "min": 0.0,
+        "n": 11,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.01037912918039814,
+        "min": 0.0,
+        "n": 6,
+        "p90": 0.03113738754119442
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 1,
+        "regret": {
+          "max": 0.047462853019319615,
+          "mean": 0.047462853019319615,
+          "min": 0.047462853019319615,
+          "n": 1,
+          "p90": 0.047462853019319615
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 6,
+      "families": 11,
+      "legacy_strong_set_within_primary_or_secondary": 7,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 11,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 4,
+      "winner_agreement": 11
+    },
+    "primary_TECH": {
+      "all_declared_primary_within80": 1,
+      "any_named_tied_first": 1,
+      "charts": 1,
+      "declared_axes": {
+        "CHORD": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 1,
+      "families": 1,
+      "legacy_strong_set_within_primary_or_secondary": 0,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 1,
+      "winner_agreement": 1
+    },
+    "satellite_high": {
+      "all_declared_primary_within80": 4,
+      "any_named_tied_first": 4,
+      "charts": 4,
+      "declared_axes": {
+        "CHORD": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 4,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 1,
+      "families": 4,
+      "legacy_strong_set_within_primary_or_secondary": 3,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 4,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 1,
+      "winner_agreement": 4
+    },
+    "satellite_low": {
+      "all_declared_primary_within80": 12,
+      "any_named_tied_first": 12,
+      "charts": 12,
+      "declared_axes": {
+        "CHORD": {
+          "n": 4,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 4,
+            "p90": 1.0
+          },
+          "within80": 4
+        },
+        "DELAY": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "JACK": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "NOTES": {
+          "n": 7,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.981009131713357,
+            "min": 0.8670639219934995,
+            "n": 7,
+            "p90": 1.0
+          },
+          "within80": 7
+        },
+        "SCRATCH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 0.9721491671724324,
+            "mean": 0.9721491671724324,
+            "min": 0.9721491671724324,
+            "n": 1,
+            "p90": 0.9721491671724324
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 5,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 4,
+        "n": 4,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 5,
+      "families": 12,
+      "legacy_strong_set_within_primary_or_secondary": 7,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 5,
+      "winner_agreement": 12
+    },
+    "satellite_middle": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "single_primary": {
+      "all_declared_primary_within80": 79,
+      "any_named_tied_first": 77,
+      "charts": 79,
+      "declared_axes": {
+        "CHORD": {
+          "n": 15,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 15,
+            "p90": 1.0
+          },
+          "within80": 15
+        },
+        "DELAY": {
+          "n": 13,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 13,
+            "p90": 1.0
+          },
+          "within80": 13
+        },
+        "JACK": {
+          "n": 10,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 10,
+            "p90": 1.0
+          },
+          "within80": 10
+        },
+        "NOTES": {
+          "n": 33,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9992359185133887,
+            "min": 0.9848494386738013,
+            "n": 33,
+            "p90": 1.0
+          },
+          "within80": 33
+        },
+        "SCRATCH": {
+          "n": 7,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 7,
+            "p90": 1.0
+          },
+          "within80": 7
+        },
+        "TECH": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 79,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.0005436186406434278,
+        "min": 0.0,
+        "n": 47,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 21,
+        "n": 22,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.00046211109655538274,
+          "min": 0.0,
+          "n": 22,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 7,
+        "n": 8,
+        "regret": {
+          "max": 0.015383631986022687,
+          "mean": 0.001922953998252836,
+          "min": 0.0,
+          "n": 8,
+          "p90": 0.004615089595806803
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 2,
+        "n": 2,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 2,
+          "p90": 0.0
+        }
+      },
+      "explicit_primary_secondary_pairs": 47,
+      "families": 75,
+      "legacy_strong_set_within_primary_or_secondary": 50,
+      "normalized_order_regret": {
+        "max": 0.015383631986022687,
+        "mean": 0.00034066768146988146,
+        "min": 0.0,
+        "n": 79,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 45,
+      "winner_agreement": 77
+    },
+    "source_band_unknown": {
+      "all_declared_primary_within80": 16,
+      "any_named_tied_first": 17,
+      "charts": 18,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 7,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9442241478588415,
+            "min": 0.7895267984873522,
+            "n": 7,
+            "p90": 1.0
+          },
+          "within80": 6
+        },
+        "JACK": {
+          "n": 7,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 7,
+            "p90": 1.0
+          },
+          "within80": 7
+        },
+        "NOTES": {
+          "n": 4,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.9974839680670069,
+            "min": 0.9899358722680277,
+            "n": 4,
+            "p90": 1.0
+          },
+          "within80": 4
+        },
+        "SCRATCH": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 0.8958540297182473,
+            "min": 0.7917080594364947,
+            "n": 2,
+            "p90": 0.9791708059436495
+          },
+          "within80": 1
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.005236600756323928,
+        "mean": 0.0005212539465598113,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0012437910845258056
+      },
+      "explicit_pair_regret": {
+        "max": 0.01016644412421842,
+        "mean": 0.0008472036770182017,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 2,
+        "n": 3,
+        "regret": {
+          "max": 0.01016644412421842,
+          "mean": 0.003388814708072807,
+          "min": 0.0,
+          "n": 3,
+          "p90": 0.008133155299374736
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 4,
+        "n": 4,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 4,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 12,
+      "families": 18,
+      "legacy_strong_set_within_primary_or_secondary": 6,
+      "normalized_order_regret": {
+        "max": 0.01016644412421842,
+        "mean": 0.0005648024513454677,
+        "min": 0.0,
+        "n": 18,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 11,
+      "winner_agreement": 17
+    },
+    "stella_high": {
+      "charts": 0,
+      "families": 0,
+      "status": "unvalidated_empty_stratum"
+    },
+    "stella_low": {
+      "all_declared_primary_within80": 3,
+      "any_named_tied_first": 3,
+      "charts": 3,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 2,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 2,
+            "p90": 1.0
+          },
+          "within80": 2
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 3,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 2,
+      "families": 3,
+      "legacy_strong_set_within_primary_or_secondary": 2,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 3,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 2,
+      "winner_agreement": 3
+    },
+    "stella_middle": {
+      "all_declared_primary_within80": 2,
+      "any_named_tied_first": 2,
+      "charts": 2,
+      "declared_axes": {
+        "CHORD": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "DELAY": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "JACK": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "NOTES": {
+          "n": 1,
+          "ratio_to_six_axis_peak": {
+            "max": 1.0,
+            "mean": 1.0,
+            "min": 1.0,
+            "n": 1,
+            "p90": 1.0
+          },
+          "within80": 1
+        },
+        "SCRATCH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        },
+        "TECH": {
+          "n": 0,
+          "ratio_to_six_axis_peak": {
+            "n": 0
+          },
+          "within80": 0
+        }
+      },
+      "declared_primary_shortfall": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      },
+      "explicit_pair_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 1,
+        "p90": 0.0
+      },
+      "explicit_pairs_involving_CHORD": {
+        "correct": 1,
+        "n": 1,
+        "regret": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        }
+      },
+      "explicit_pairs_involving_JACK": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_pairs_involving_TECH": {
+        "correct": 0,
+        "n": 0,
+        "regret": {
+          "n": 0
+        }
+      },
+      "explicit_primary_secondary_pairs": 1,
+      "families": 2,
+      "legacy_strong_set_within_primary_or_secondary": 2,
+      "normalized_order_regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      },
+      "primary_above_secondary_pairs": 1,
+      "winner_agreement": 2
+    }
+  },
+  "unchanged_STAMINA_SOFLAN_for_extra10": "archived S columns; no whole-BMS reconstruction claim"
+}

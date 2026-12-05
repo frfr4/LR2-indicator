@@ -1,0 +1,62 @@
+{
+  "TOTAL_scope": {
+    "existing_native_synthetic_neutral_coordinates_have12_nonidentical_cases": true,
+    "original5_and_gauge2_native_neutral_coordinate_differences": 0,
+    "six_new_features_accept_TOTAL": false,
+    "these_inherited_differences_not_claimed_invariant": true
+  },
+  "auditor_actions": {
+    "Windows_builds": 0,
+    "new_fits": 0,
+    "outside808_opened": false,
+    "private_originals_or_labels_opened": false,
+    "product_edits": 0
+  },
+  "evidence_sha256": "86a159c5dcd923a548a0b9c4183df412e455fca31aed19df76f8c4d7991dee10",
+  "frozen_sources_match": true,
+  "known_native_defects_not_waived": {
+    "expanded_synthetic_native_JACK_display_drop_pairs": 6,
+    "expanded_synthetic_native_JACK_raw_drop_pairs": 12,
+    "first_R1_R2_physical_matrix_is_distinct": 828,
+    "largest_JACK_raw_drop": 3.717644172650381,
+    "new_support_timing_candidate_requires_same_expanded_denominator": true
+  },
+  "limits": [
+    "Uniform-speed monotonicity of each new feature does not establish monotonicity of the whole native candidate.",
+    "Positive sample-integral and timing/support implementation need a separate source review before their fit.",
+    "Observed mechanics and historical role regression are not independent player accuracy."
+  ],
+  "motion_lock_sha256": "02bd8fe0070e20c2b33b6e734fd893e499ffe386c1825690c2da598edbf8270e",
+  "reported_condition_counts": {
+    "TOTAL_control_device_rows": 72,
+    "new_feature_scalar_decreases": 0,
+    "original_device_rows": 180,
+    "six_feature_scalar_speed_comparisons": 4896,
+    "synthetic_device_rows": 972,
+    "total_device_rows": 1224,
+    "unique_native_speed_pairs": 408
+  },
+  "reviewed_kst": "2026-12-06T03:03:49.690375+09:00",
+  "reviewed_utc": "2026-12-05T18:03:49.690375+00:00",
+  "schema": "v57-mechanics-v2-independent-source-review-1",
+  "scope": "Review of six additive mechanical feature definitions and public native diagnostics; not clearance of a later candidate fit or product.",
+  "selected_original_scope": {
+    "LN_heads_sum": 0,
+    "count": 5,
+    "role_truth_or_numeric_targets_added": 0,
+    "volcanic_variant_equals_previous_panel_seed": false
+  },
+  "source_review": {
+    "all_original_rows_update_finger_state": true,
+    "canonical_negative_scope": "Fresh-grip fixtures may eventually revisit the same grip. Their nonzero late-return cost is not mislabeled as spurious generic chord density.",
+    "grip_return": "Shared2+ core uses lane predecessor times; otherwise exact same grip recurrence uses its own prior grip time.",
+    "long4plus_recognition": "Every original keyboard row contains the lane; scale-free skipped-pulse grouping. Bridged accompaniment remains outside this added feature.",
+    "new_zero_features_do_not_imply_zero_axis_difficulty": true,
+    "no_TOTAL_ID_label_or_LN_input": true,
+    "nonnegative_throughput_and_debt_features": 6,
+    "recovery_seconds": 0.24,
+    "sample_membership_uniform_scale_invariance_subject_to_floating_point_checks": true,
+    "short_handoff": "Direct original-row adjacency between2/3-head bundles in different lanes; intervening rows not deleted."
+  },
+  "v1_snapshot_files_verified": 4
+}

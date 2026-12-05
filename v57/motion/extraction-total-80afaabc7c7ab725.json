@@ -1,0 +1,18 @@
+{
+  "actual_fits": 0,
+  "build_file": "build-80afaabc7c7ab725.json",
+  "jobs": [
+    {
+      "actual_fits": 0,
+      "build_sha256": "71e010dd91fd1101dedb2f5ed88f9d73e74f8f28540b221497497340de1ca15f",
+      "distinct_original_or_fixture_ids": 2,
+      "kind": "total-controls",
+      "matrix_sha256": "6455b3075d62915bb5be8fd9709d07ff86db1dbe184d03e3c873fd4987881a3d",
+      "rows": 72,
+      "source_key": "80afaabc7c7ab725b460231d16e96a564a6e8091a550e54fcb9b7456deaa3bab"
+    }
+  ],
+  "outside808_opened": false,
+  "schema": "v57-motion-extraction-1",
+  "source_key": "80afaabc7c7ab725b460231d16e96a564a6e8091a550e54fcb9b7456deaa3bab"
+}

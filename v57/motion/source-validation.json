@@ -1,0 +1,142 @@
+{
+  "Windows_builds": 0,
+  "actual_product_entry_connected": true,
+  "adopted_product_headers_unchanged": true,
+  "all2835_clock_source_basis": {
+    "baseline_basis_gzip_sha256": "ddd8f69f0db58888c2526918508dc1e23ed8ead2d69d7fd8e6bb0f875864b6ab",
+    "changed_raw_counts_NOTES_TECH_DELAY_JACK_CHORD_SCRATCH": [
+      0,
+      0,
+      0,
+      250,
+      0,
+      0
+    ],
+    "maximum_raw_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.07046678447170507,
+      0.0,
+      0.0
+    ],
+    "new_six_gzip_sha256": "cd9eb4f12e110e29bfcae5d36eeb4588b3c427eb806bea3aee8708860ca11ffb",
+    "originals": 2835,
+    "same_ids": true,
+    "source_basis_gzip_sha256": "c361318823ddf5833c87e6b8d98f8d693e1fb46d0af8924ae1298012b5e52d1f"
+  },
+  "candidate_fits": 0,
+  "candidate_probe_sha256": "0527a81bf34e8055aee6566fe73fde75ec3eaf8fe04ee99001f0cdccb74d012b",
+  "changed_JCT_display_device_rows": [
+    52,
+    32,
+    0
+  ],
+  "entry": "catalog::resolve -> decodeChart -> v44::measure -> returns_o::observe -> v57::source::measure",
+  "full_original_redecode_status": "7 local source originals complete; broader exact-original restoration was blocked by automatic approval review and not retried",
+  "isolated_install_manifest_sha256": "86cad0cb037270e7e4a40802666af55abf866721edf7dcfb3dae36c355cfdd7b",
+  "matrices": {
+    "source-original-matrix": {
+      "distinct_ids": 7,
+      "profile_rows": 252,
+      "sha256": "b22bddd0878dba469955a49011952e8bbf286d1a44ecf00d1aee755c86c0ad41"
+    },
+    "source-synthetic-matrix": {
+      "distinct_ids": 27,
+      "profile_rows": 972,
+      "sha256": "a5fe28c3dd614f2f3cdddbb78fea34c6df1fd1fd273c361d0583fd2fb989c82b"
+    }
+  },
+  "outside808_truth_opened": false,
+  "pointwise_Euler_reweighting": false,
+  "rounded_EASY_HARD_max_abs": 0.0,
+  "rows_deleted_to_create_adjacency": false,
+  "schema": "v57-actual-product-source-validation-1",
+  "scope": "Actual isolated runtime headers; no deployed product/cache/catalogue modification. Whole archive replays use existing microsecond input precision, which cannot reconstruct absent higher precision original BMS timing.",
+  "score_threshold_zeroing": false,
+  "source_extract_eight_binary_sha256": "bd6c7eacb64a06ad77488ac7122d2784b3e87e5190019f4b498dcc4540c1a964",
+  "source_files": {
+    "display_source.hpp": "9ca5f5fa3201ec54ad256af255553d685ee14ea28d8a9cb11c20467c507c4162",
+    "extract_six.cpp": "0a939a1742a01baa05aad406528e6a52d5d050cd8598691774815440649545e5",
+    "install_source.py": "a161ed294959a1fc774d548e848cf5f5e21dae9f7d31acdef16177ade5e7480f",
+    "probe.cpp": "26eb38a8f77b0b2471c750b783812f3459dcbddef3741b6e256afa7a5a025128",
+    "return_support.hpp": "510010f2f5be2bf7cc57846c4a4e4306036b075721195694fe6b18141a8fc5b1"
+  },
+  "speed": {
+    "source-original-matrix": {
+      "feature_scalar_comparisons": 1008,
+      "native_JCT_display_decreases": [
+        0,
+        0,
+        0
+      ],
+      "native_JCT_minimum_raw_delta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_JCT_raw_decreases": [
+        0,
+        0,
+        0
+      ],
+      "new_six_minimum_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_six_raw_decreases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_device_feature_pairs": 168,
+      "unique_native_product_pairs": 84
+    },
+    "source-synthetic-matrix": {
+      "feature_scalar_comparisons": 3888,
+      "native_JCT_display_decreases": [
+        0,
+        0,
+        0
+      ],
+      "native_JCT_minimum_raw_delta": [
+        0.0,
+        0.0,
+        -0.002131148725164235
+      ],
+      "native_JCT_raw_decreases": [
+        0,
+        0,
+        96
+      ],
+      "new_six_minimum_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_six_raw_decreases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_device_feature_pairs": 648,
+      "unique_native_product_pairs": 324
+    }
+  },
+  "unchanged_TECH_raw_max_abs": 0.0,
+  "unchanged_five_axes_max_abs": 0.0,
+  "unchanged_new_six_max_abs": 0.0
+}

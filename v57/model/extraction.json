@@ -1,0 +1,30 @@
+{
+  "STAMINA_SOFLAN_not_reconstructed_from_clock_only": true,
+  "actual_candidate_fits": 0,
+  "baseline_unchanged_axes_from_native_clock": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "basis_raw_sha256": "33a8095265043316d1f1b251ba17cfce457386e32eb3add89dfd23652d6aae77",
+  "catalogue2640_display_mismatch_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "6": 1
+  },
+  "clock_charts": 2835,
+  "features": 8,
+  "max_native_basis_reconstruction_error": 9.094947017729282e-13,
+  "native_build_sha256": "0037b736996e81dc8b5ef9291f810668fb56caee84eb5545561f6d2a8427a8b5",
+  "old144_fresh_native_clock_charts": 144,
+  "original_product_files_changed": false,
+  "private_inputs_sha256": "b3d63ef83a73fbf75a26c4e44d22aa417ac598a6b42c1c76af630dbeb42602b4",
+  "schema": "v57-native-basis-extraction-1",
+  "target_basis_exact_native": true
+}

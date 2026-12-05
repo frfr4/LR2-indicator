@@ -1,0 +1,14 @@
+{
+  "schema": "v57-monotonicity-design-inputs-1",
+  "runtime": "v54",
+  "source_sha256": {
+    "tempo_q.hpp": "17989f730536b5476a91737be698e953579435a966668b93a837df26f440ceaf",
+    "axis_r.hpp": "f1b4b52f3ebccd1dc0a769f52c5757a1047f9ba51092c327699fdd5195ed262f",
+    "hands_s.hpp": "f2aab702d8e7b8fb549f4644d182900da7486806db7df534f6b09f9d9811d8b8",
+    "span.hpp": "524ad0cdea426734bdb9946e844f0ce1b9b018986decf4321fff54d02c64446a"
+  },
+  "design_sha256": "274f2ccdb8113f5c88cb84426c769a24123f2e7b7013d36a502f208e86c8676d",
+  "new_fits": 0,
+  "candidate_acceptance_claim": false,
+  "independent_read_review": "auditor checked formula; added precise piecewise effective-cost definition before candidate fit"
+}

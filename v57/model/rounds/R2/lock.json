@@ -1,0 +1,80 @@
+{
+  "JACK_absolute_no_drop_gate_waived": false,
+  "actual_candidate_fits_before_lock": 0,
+  "auditor_review_file": "v57/audit/model-R1-R2-source-review.json",
+  "auditor_review_sha256": "7ddf25918cce8ca54fa7c023b652142743081c0506e997a73ea9141b474fa543",
+  "common_baseline_sha256": "e773c1938f786737d3f5c189b3c800ce9efeea7b03d7b84ef5206465d79f226c",
+  "common_protocol_sha256": "87ce37ab68d416ed34e5b782e2c78496c3143f0838928c4bc18a4a3534e277c9",
+  "explicit_secondary_loss": "family-weighted within-chart pair softplus",
+  "features": 8,
+  "folds": 5,
+  "frozen_utc": "2026-12-05T18:01:57.158026+00:00",
+  "initialization": "deployed physical coefficients",
+  "library_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "metadata_sha256": {
+    "insane": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "satellite": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "stella": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6"
+  },
+  "native_baseline_JACK_raw_speed_failure_conditions": 12,
+  "nonnegative_coefficients": 8,
+  "optimizer": {
+    "ftol": 1e-12,
+    "gtol": 1e-08,
+    "maxiter": 4000,
+    "maxls": 50,
+    "method": "L-BFGS-B"
+  },
+  "planned_joint_model_fits": 6,
+  "primary_loss": "partial-label softmax, fixed 100-point unit",
+  "prior": "0.5 times family-weighted mean three-axis physical function change squared / 100^2",
+  "private_inputs_sha256": {
+    "baseline.json": "cdc694886d7bedde87f3c07da9607aff8451017874258f6fe71632567bc58503",
+    "basis.jsonl.gz": "ddd8f69f0db58888c2526918508dc1e23ed8ead2d69d7fd8e6bb0f875864b6ab",
+    "controls.json": "ca2f147285c2d426b4adc5556eb97dd02a6e9b244484a01a288fe2512ae8404b",
+    "inputs.json": "b3d63ef83a73fbf75a26c4e44d22aa417ac598a6b42c1c76af630dbeb42602b4",
+    "secondary-inputs.json": "64996abfbf40e0925ddb3a50a566c0996dbb7640f27f412a7686d9ec691c08a8"
+  },
+  "product_modified": false,
+  "public_baseline_sha256": {
+    "baseline-axis-gates.json": "1bf0fad764f86c7e861193f017321c4e51a6bda194bfeb18fe1aad20f88d0d57",
+    "baseline.json": "8b1cd3659071069a710c31944d6355ad7244b69af111c71b2fa5aa0c119f4650",
+    "control-baseline-scope-amendment.json": "d4c4cb6a1d9233eae23e25cb12c9e35c8734f7b48360b001b961b012c4e988bf",
+    "control-baseline.json": "4dff0713c1d3ff0fadeb2fd1a75d9a2950ce91d27ecc8c283c9283685eab5647",
+    "evidence.json": "51d26b9cb624495504c89028521f271517ab18ad5dc81615e5913926c50ff99f",
+    "extraction.json": "c9b67485f1977b51db5ec0987d36376af97692a9b741a312f1446f484d0209d5",
+    "native-build.json": "9aa020fab8e7823f27eadd6ce14b0dedc59e5291f06eb68e44dc175691ce8462",
+    "secondary-evidence.json": "90e8342612b639329000035c91407108f7b60d734f427f34eaf214ebed18d2a8"
+  },
+  "rms_and_prior_training_only": true,
+  "round": "R2",
+  "schema": "v57-joint-round-lock-1",
+  "source_sha256": {
+    "baseline.py": "cac6eed6ea7d51ea189bfe3cf1e192a456738b55f15e7e14d46883d7843a2e4a",
+    "basis.hpp": "9b917d5741e6c27dcd88005dd134abff63b390a0feb7848640cf72293e3ddb4f",
+    "controls.py": "9bc3ab324c865b1093416e3e2b2f65f6dca5668935d4513c7e25f7d7cf491e4d",
+    "data.py": "e4929ddfd73704ad0ec4c521e837d5a53b0b00aae7c96a7c3a87e304f271887e",
+    "evaluate.py": "fa152e03c66e0aa2220060876e261a81ffc7f5766798b2e50c9309e06561c96e",
+    "extract.cpp": "990325899d8ddbc40442aeb67194b95ff1d4858855e8157f58c668884a100edc",
+    "extract.py": "f236fb2b5e2ee3edb066363cde78a0646cb759b2fa6efa0bae6b342111080006",
+    "freeze.py": "c48b908ef8236fe5479eaccec3f5edee2b3c076aaf77097cff41109d1e6a64db",
+    "gate_baseline.py": "cfb4703a250ee4006d34060fd339e56ba081cf78a9afe4c4a43c78b0284ae5b3",
+    "metrics.py": "a6ed7d3ed2b0fbc5a84a92e8538ec779550b36b03237b63713671a429f494427",
+    "native_candidate.hpp": "170401cda45ad807e0d539af4ccbb53add7dc88af2b5a4d3049df42d61713948",
+    "native_replay.cpp": "8451cf060aac4c48269d0c4f87bebd5d5229112f99786af5e6d9952ac015407b",
+    "native_replay.py": "6f7025c363baf36d423fd31194e0a7bf57b81f316fa665b4713529dc9bf2472f",
+    "prefit-control-amendment.md": "e00775f4b8a9bebb0d1c702fc5b27c1b331e502d2bf19fd16f26217950f957bb",
+    "prefit-positive-scope.md": "650b86e0519e9e3e4044b7851124f6858522c8d79cce40ada489699834f63394",
+    "prepare.py": "cc9cb453e09c62ab9f14ba3efd1d76cfcd0cb1d389b98f39efc0f386ce478f8d",
+    "prepare_controls.py": "46523a026b09c8256eb01232e6b47325ca6bf4592b8b222de9e36a0cc5099cee",
+    "protocol.md": "e99c9981e3f71ee6202573980b9bb112df9519a0afd421bb4e5916521cd6701e",
+    "secondary_evidence.py": "08301978ad2fc3e9e8332f81e973762921ea2c887cb9d13fe25a03383f32ff9c",
+    "train.py": "cc716417fda5c828c0014bab257028dccab86b02699d5408323afd2c041cc36a",
+    "verify.py": "92fedcfea993e47ed9b0d078da5ff54b4bec943a40cb089e40f1d3dbbd65f97a"
+  },
+  "training_charts": 91,
+  "training_families": 87
+}

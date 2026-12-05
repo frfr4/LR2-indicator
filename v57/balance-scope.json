@@ -1,0 +1,16 @@
+{
+  "schema": "v57-user-directed-balance-scope-1",
+  "frozen_kst": "2026-12-06T03:06:50+09:00",
+  "protocol_sha256": "e657d61e703960f89c39207682fe4e56f17bccc71b0f3dc9e435d370a27fb780",
+  "user_steering": "Produce actual JACK/CHORD/TECH learning improvement, or a practical common balance correction; do not end with rejection-only reports.",
+  "prior_rounds_unchanged": [
+    "R1",
+    "R2"
+  ],
+  "prior_round_joint_fits": 12,
+  "new_balance_candidate_fits_at_freeze": 0,
+  "new_balance_candidate_results_viewed": false,
+  "softmax_results_already_known": true,
+  "new_scope_is_not_relabelled_old_acceptance": true,
+  "windows_builds_authorized": false
+}

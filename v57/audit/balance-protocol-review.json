@@ -1,0 +1,37 @@
+{
+  "Windows_build_authorized": false,
+  "auditor_new_fits": 0,
+  "auditor_opened_R1_R2_results_after_new_scope_freeze": true,
+  "decision": "User-directed balance scope accepted for new candidates; prior R1/R2 records and decisions remain unchanged.",
+  "mandatory_vs_diagnostic": {
+    "continuous_regret": "All existing mean/p90/worst reports retained. Zero worsening of every auxiliary continuous number is not reintroduced as a blanket adoption veto.",
+    "core_roles": "Fixed91 direct/OOF, expanded97, previously passing explicit primary/compound/secondary relationships retained.",
+    "directional_examples": "Two source-inspected excess-dominance cases improve through common parameters; no per-song runtime exception or weight.",
+    "physical": "True rehit positives and mechanical negatives, raw/display JACK speed and normal-TOTAL causal controls remain mandatory.",
+    "product": "Only three target axes may change; five axes and S gauge inputs/coefficients/outputs unchanged. Same data native/catalogue integration before adoption.",
+    "specialist_registration": "Individual previous top2 and within80 preserved; tied-top1 is reported but is not a sole-primary truth."
+  },
+  "new_balance_fits_at_freeze": 0,
+  "new_balance_results_viewed_at_freeze": false,
+  "no_retroactive_old_candidate_adoption": true,
+  "outside808_opened": false,
+  "prior_R1_R2_joint_fits_at_scope_freeze": 12,
+  "prior_softmax_results_known_to_root": true,
+  "private_labels_or_models_opened": false,
+  "protocol_sha256": "e657d61e703960f89c39207682fe4e56f17bccc71b0f3dc9e435d370a27fb780",
+  "reviewed_kst": "2026-12-06T03:07:54.216915+09:00",
+  "reviewed_utc": "2026-12-05T18:07:54.216915+00:00",
+  "schema": "v57-balance-steering-independent-review-1",
+  "scope_record_sha256": "fa68c90a19db73ed65e13de9548ca9ef9285f55671c3567e0e6bbf9ebe7e9d95",
+  "training_scope": {
+    "conditional_compound_and_explicit_pair_constraints": true,
+    "exact_candidate_math_and_source_review": "Follow separately locked executable definitions; no new all-metric gate added by this audit.",
+    "expanded_guards_controls_in_fit": false,
+    "margin_meaning": "One displayed score unit for relation ordering, not a human absolute-difficulty target.",
+    "order_margin_points": 0.01,
+    "pivot": "Largest baseline declared primary within each training chart; does not relabel unmentioned axes as absent.",
+    "prior": "Minimum three-axis function change at fixed100-point unit with equal training-family total weight.",
+    "training_family_statistics_only": true,
+    "unchangeable_non_target_pair_errors": "Constant diagnostics remain in the full evaluation denominator."
+  }
+}

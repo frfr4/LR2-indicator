@@ -1,0 +1,1564 @@
+{
+  "TOTAL_native_diagnostics": {
+    "original-matrix": {
+      "maximum_neutral_coordinate_difference": 0,
+      "nonidentical_neutral_coordinate_cases": 0,
+      "unique_native_actual_default_comparisons": 90
+    },
+    "synthetic-matrix": {
+      "maximum_neutral_coordinate_difference": 2.8816261621487542,
+      "nonidentical_neutral_coordinate_cases": 12,
+      "unique_native_actual_default_comparisons": 486
+    },
+    "total-controls": {
+      "maximum_neutral_coordinate_difference": 0,
+      "nonidentical_neutral_coordinate_cases": 0,
+      "unique_native_actual_default_comparisons": 36
+    }
+  },
+  "Windows_builds": 0,
+  "baseline_identity_against_prefit_v1": {
+    "compared_profile_rows": 756,
+    "maximum_native_output_difference": 0.0
+  },
+  "candidate_fits": 0,
+  "limitations": [
+    "No new human absolute radar labels; these are mechanical and current-native observations.",
+    "The native display is shared between the two device observations; device rows are not independent product predictions.",
+    "Actual-clock branch diagnostics are not final L192 integral attributions.",
+    "No event in the six new features is not evidence of no JACK/CHORD/TECH difficulty.",
+    "Native JACK raw/display reversals on added synthetic cases are retained as baseline defects, not waived.",
+    "The selected volcanic chart is a different variant from the formerly accepted gauge-panel volcanic seed."
+  ],
+  "mechanics_sha256": "8df5f2c31b3b7beb97b32a30b1ed74ff208896ed59b17cd278ea5e75662d9174",
+  "new_six_TOTAL_scope": "All six use only original keyboard onset times, lane masks, physical layout/device and finger state. TOTAL is not an input. This does not claim all existing native gauge coordinates are TOTAL-invariant.",
+  "outside808_opened": false,
+  "private_matrix_manifests": {
+    "original-matrix": {
+      "actual_fits": 0,
+      "build_sha256": "71e010dd91fd1101dedb2f5ed88f9d73e74f8f28540b221497497340de1ca15f",
+      "distinct_original_or_fixture_ids": 5,
+      "kind": "original-matrix",
+      "matrix_sha256": "8575172be1c05ecc666826c9585767d64c9c95ed966f3248b0a9cbcf770a1ce0",
+      "rows": 180,
+      "source_key": "80afaabc7c7ab725b460231d16e96a564a6e8091a550e54fcb9b7456deaa3bab"
+    },
+    "synthetic-matrix": {
+      "actual_fits": 0,
+      "build_sha256": "71e010dd91fd1101dedb2f5ed88f9d73e74f8f28540b221497497340de1ca15f",
+      "distinct_original_or_fixture_ids": 27,
+      "kind": "synthetic-matrix",
+      "matrix_sha256": "d2f73c4380e021529f8c50e00793c456491148b046ce410bd6fc8685a1cbdb08",
+      "rows": 972,
+      "source_key": "80afaabc7c7ab725b460231d16e96a564a6e8091a550e54fcb9b7456deaa3bab"
+    },
+    "total-controls": {
+      "actual_fits": 0,
+      "build_sha256": "71e010dd91fd1101dedb2f5ed88f9d73e74f8f28540b221497497340de1ca15f",
+      "distinct_original_or_fixture_ids": 2,
+      "kind": "total-controls",
+      "matrix_sha256": "6455b3075d62915bb5be8fd9709d07ff86db1dbe184d03e3c873fd4987881a3d",
+      "rows": 72,
+      "source_key": "80afaabc7c7ab725b460231d16e96a564a6e8091a550e54fcb9b7456deaa3bab"
+    }
+  },
+  "probe_sha256": "26eb38a8f77b0b2471c750b783812f3459dcbddef3741b6e256afa7a5a025128",
+  "product_changed": false,
+  "schema": "v57-motion-source-diagnostics-2",
+  "source_denominators": {
+    "TOTAL_control_device_feature_rows": 72,
+    "TOTAL_control_measures_including_default_TOTAL": 72,
+    "TOTAL_control_native_conditions": 36,
+    "TOTAL_control_original_decodes": 2,
+    "device_feature_rows": 180,
+    "native_measures_including_default_TOTAL": 180,
+    "original_decodes": 5,
+    "synthetic_device_feature_rows": 972,
+    "synthetic_fixtures": 27,
+    "synthetic_measures_including_default_TOTAL": 972,
+    "synthetic_native_conditions": 486,
+    "unique_transformed_native_conditions": 90
+  },
+  "source_observations": [
+    {
+      "LN_heads": 0,
+      "LN_key_heads": 0,
+      "common_pressure_peak_seconds": [
+        [
+          92.746479,
+          94.542254
+        ],
+        [
+          92.429577,
+          94.542254
+        ],
+        [
+          93.06338,
+          94.542254
+        ],
+        [
+          93.06338,
+          94.542254
+        ],
+        [
+          92.957746,
+          94.542254
+        ],
+        [
+          92.957746,
+          94.542254
+        ],
+        [
+          93.06338,
+          94.542254
+        ],
+        [
+          80.598592,
+          92.53521099999999
+        ]
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        866,
+        131,
+        47,
+        23
+      ],
+      "key_heads": 1390,
+      "long_lane_reinputs": 98,
+      "md5": "3594edfdcfa5202a6bb15c85fa371640",
+      "new_feature_peak_seconds": [
+        [
+          92.64084507042199,
+          94.647887323943
+        ],
+        [
+          93.06338028169,
+          94.647887323943
+        ],
+        [
+          93.06338028169,
+          94.542253521126
+        ],
+        [
+          93.06338028169,
+          94.542253521126
+        ],
+        [
+          90.528169014084,
+          91.373239436619
+        ],
+        [
+          92.852112676056,
+          93.274647887323
+        ]
+      ],
+      "normal_total": 432,
+      "sha256": "e7cb5e21e48952721e1a246231a087aaae1c62eac90ff6dd27059f12db2ca0ea",
+      "shared_core_events": 39,
+      "short_handoff_events": 69,
+      "title": "kyrka [MEISTER]",
+      "total": 230
+    },
+    {
+      "LN_heads": 0,
+      "LN_key_heads": 0,
+      "common_pressure_peak_seconds": [
+        [
+          80.816327,
+          81.53061199999999
+        ],
+        [
+          80.816327,
+          81.53061199999999
+        ],
+        [
+          80.91836699999999,
+          81.53061199999999
+        ],
+        [
+          80.91836699999999,
+          81.53061199999999
+        ],
+        [
+          80.816327,
+          81.53061199999999
+        ],
+        [
+          80.816327,
+          81.53061199999999
+        ],
+        [
+          78.673469,
+          80.408163
+        ],
+        [
+          80.867347,
+          81.581633
+        ]
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        1730,
+        22,
+        6,
+        11
+      ],
+      "key_heads": 1850,
+      "long_lane_reinputs": 47,
+      "md5": "c2ac802983ea02860d72b154b95bb89f",
+      "new_feature_peak_seconds": [
+        [
+          78.673469387756,
+          80.408163265307
+        ],
+        [
+          78.673469387756,
+          80.408163265307
+        ],
+        [
+          80.91836734694,
+          81.53061224489899
+        ],
+        [
+          80.91836734694,
+          81.53061224489899
+        ],
+        [
+          42.857142857143,
+          43.469387755103
+        ],
+        [
+          42.857142857143,
+          43.469387755103
+        ]
+      ],
+      "normal_total": 493,
+      "sha256": "27a66bc5fc5ac4fd9f76055be43bed682cf287a4b415c685c69772cadae13e6d",
+      "shared_core_events": 21,
+      "short_handoff_events": 6,
+      "title": "ブクレシュティの人形師 -Hな人-",
+      "total": 430
+    },
+    {
+      "LN_heads": 0,
+      "LN_key_heads": 0,
+      "common_pressure_peak_seconds": [
+        [
+          97.858333,
+          101.315123
+        ],
+        [
+          97.858333,
+          101.191667
+        ],
+        [
+          97.98178999999999,
+          101.315123
+        ],
+        [
+          97.98178999999999,
+          98.475617
+        ],
+        [
+          97.858333,
+          98.475617
+        ],
+        [
+          97.858333,
+          98.475617
+        ],
+        [
+          97.98178999999999,
+          98.475617
+        ],
+        [
+          98.691667,
+          101.315123
+        ]
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        1003,
+        110,
+        62,
+        31
+      ],
+      "key_heads": 1565,
+      "long_lane_reinputs": 125,
+      "md5": "cfbf1406aed383c0bfbe09b325c5cb46",
+      "new_feature_peak_seconds": [
+        [
+          24.710185185185,
+          25.574382716049
+        ],
+        [
+          24.833641975309,
+          25.574382716049
+        ],
+        [
+          97.981790123456,
+          98.47561728395
+        ],
+        [
+          97.981790123456,
+          98.47561728395
+        ],
+        [
+          85.636111111111,
+          86.747222222222
+        ],
+        [
+          105.018827160493,
+          107.241049382716
+        ]
+      ],
+      "normal_total": 451,
+      "sha256": "eab615e969347ddd2577557ae156522831ad222e563ccd78d2bb766d75954ae2",
+      "shared_core_events": 73,
+      "short_handoff_events": 34,
+      "title": "ERIS [yumether]",
+      "total": 365
+    },
+    {
+      "LN_heads": 0,
+      "LN_key_heads": 0,
+      "common_pressure_peak_seconds": [
+        [
+          105.54973799999999,
+          110.26178
+        ],
+        [
+          108.062827,
+          110.10471199999999
+        ],
+        [
+          105.65445,
+          106.701571
+        ],
+        [
+          105.65445,
+          106.701571
+        ],
+        [
+          105.54973799999999,
+          106.701571
+        ],
+        [
+          105.54973799999999,
+          106.701571
+        ],
+        [
+          105.65445,
+          106.701571
+        ],
+        [
+          108.102094,
+          110.26178
+        ]
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        2705,
+        282,
+        98,
+        60
+      ],
+      "key_heads": 4087,
+      "long_lane_reinputs": 464,
+      "md5": "f4e281917921e455059a2c17c9d3cfc7",
+      "new_feature_peak_seconds": [
+        [
+          105.549738219894,
+          106.806282722512
+        ],
+        [
+          105.654450261779,
+          106.806282722512
+        ],
+        [
+          105.654450261779,
+          106.701570680627
+        ],
+        [
+          105.654450261779,
+          106.701570680627
+        ],
+        [
+          60.314136125654,
+          62.513089005236004
+        ],
+        [
+          130.287958115183,
+          130.44502617801
+        ]
+      ],
+      "normal_total": 875,
+      "sha256": "35cdf951adf89d25285db2ff941efedd61e90bd936abaf922523c3f064f7a619",
+      "shared_core_events": 262,
+      "short_handoff_events": 86,
+      "title": "volcanic　-大噴火-",
+      "total": 900
+    },
+    {
+      "LN_heads": 0,
+      "LN_key_heads": 0,
+      "common_pressure_peak_seconds": [
+        [
+          54.96,
+          55.919999999999995
+        ],
+        [
+          54.96,
+          57.72
+        ],
+        [
+          55.08,
+          55.919999999999995
+        ],
+        [
+          55.08,
+          55.919999999999995
+        ],
+        [
+          54.96,
+          55.8
+        ],
+        [
+          54.96,
+          55.8
+        ],
+        [
+          55.08,
+          55.919999999999995
+        ],
+        [
+          63.48,
+          73.2
+        ]
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        898,
+        110,
+        15,
+        11
+      ],
+      "key_heads": 1232,
+      "long_lane_reinputs": 58,
+      "md5": "ff9f25ad005083c6173b565d054405c0",
+      "new_feature_peak_seconds": [
+        [
+          55.08,
+          55.92
+        ],
+        [
+          55.08,
+          55.92
+        ],
+        [
+          55.08,
+          55.92
+        ],
+        [
+          55.08,
+          55.92
+        ],
+        [
+          93.6,
+          94.08
+        ],
+        [
+          79.08,
+          79.08
+        ]
+      ],
+      "normal_total": 409,
+      "sha256": "87621a4a468035016460846988835c92d7da9e7b596429491663fd4f60c135d3",
+      "shared_core_events": 27,
+      "short_handoff_events": 28,
+      "title": "ハルトマンの妖怪少女～VirusⅤ [ANOTHER]",
+      "total": 512
+    }
+  ],
+  "source_review": "source-review.md",
+  "speed_diagnostics": {
+    "original-matrix": {
+      "feature_scalar_comparisons": 720,
+      "native_JCT_display_decreases": [
+        0,
+        0,
+        0
+      ],
+      "native_JCT_minimum_raw_delta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_JCT_raw_decreases": [
+        0,
+        0,
+        0
+      ],
+      "new_six_minimum_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_six_raw_decreases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_device_feature_pairs": 120,
+      "unique_native_product_pairs": 60
+    },
+    "synthetic-matrix": {
+      "feature_scalar_comparisons": 3888,
+      "native_JCT_display_decreases": [
+        6,
+        0,
+        0
+      ],
+      "native_JCT_minimum_raw_delta": [
+        -3.717644172650381,
+        0.0,
+        -0.002131148725164235
+      ],
+      "native_JCT_raw_decreases": [
+        12,
+        0,
+        96
+      ],
+      "new_six_minimum_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_six_raw_decreases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_device_feature_pairs": 648,
+      "unique_native_product_pairs": 324
+    },
+    "total-controls": {
+      "feature_scalar_comparisons": 288,
+      "native_JCT_display_decreases": [
+        0,
+        0,
+        0
+      ],
+      "native_JCT_minimum_raw_delta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_JCT_raw_decreases": [
+        0,
+        0,
+        0
+      ],
+      "new_six_minimum_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_six_raw_decreases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_device_feature_pairs": 48,
+      "unique_native_product_pairs": 24
+    }
+  },
+  "synthetic_reference_condition": [
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        42.6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "id": "single4",
+      "key_heads": 4,
+      "long_lane_reinputs": 3,
+      "new_features6": [
+        6.612244897959184,
+        6.906320311905575,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        42.59552906257734,
+        0,
+        2.646788632368108e-12
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        166.96,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "id": "single32",
+      "key_heads": 32,
+      "long_lane_reinputs": 31,
+      "new_features6": [
+        19.131428571428565,
+        35.50766510596868,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        166.96234403870588,
+        0,
+        1.0948615514377486e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        172.45,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "id": "single36",
+      "key_heads": 36,
+      "long_lane_reinputs": 35,
+      "new_features6": [
+        19.585492227979266,
+        36.603029999826006,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        172.45173205395636,
+        0,
+        1.167747818291221e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        0,
+        45.59,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "id": "fixed_pair4",
+      "key_heads": 8,
+      "long_lane_reinputs": 6,
+      "new_features6": [
+        6.612244897959184,
+        6.906320311905575,
+        13.224489795918368,
+        13.81264062381115,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        45.585552111261464,
+        4.153256542899813e-12
+      ],
+      "shared_core_events": 3,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        0,
+        309.14,
+        0.02,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "id": "fixed_pair32",
+      "key_heads": 64,
+      "long_lane_reinputs": 62,
+      "new_features6": [
+        19.131428571428565,
+        35.50766510596868,
+        38.26285714285713,
+        71.01533021193735,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        309.1419611008867,
+        1.718021925313246e-10
+      ],
+      "shared_core_events": 31,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        0,
+        319.96,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "id": "fixed_pair36",
+      "key_heads": 72,
+      "long_lane_reinputs": 70,
+      "new_features6": [
+        19.585492227979266,
+        36.603029999826006,
+        39.17098445595853,
+        73.20605999965201,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        319.9621028062393,
+        1.8323927371698327e-10
+      ],
+      "shared_core_events": 35,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        0,
+        143.31,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "id": "fixed_four12_8Hz",
+      "key_heads": 48,
+      "long_lane_reinputs": 44,
+      "new_features6": [
+        9.874285714285717,
+        12.744051183569958,
+        27.92869755177953,
+        36.045620046763055,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        143.3124470872783,
+        0
+      ],
+      "shared_core_events": 11,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        26.77,
+        129.53,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        18,
+        0,
+        0
+      ],
+      "id": "handoff2",
+      "key_heads": 36,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        0,
+        0,
+        9.978260869565215,
+        9.352085486972438
+      ],
+      "raw_JCT": [
+        129.52902940302502,
+        0,
+        1.300132675847469e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 17
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        21.37,
+        148.26,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "id": "handoff3",
+      "key_heads": 36,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        0,
+        0,
+        6.788571428571429,
+        6.394285893222989
+      ],
+      "raw_JCT": [
+        148.25560204957677,
+        0,
+        1.2333748249590904e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 11
+    },
+    {
+      "baseline8": [
+        97.81,
+        0,
+        12.84,
+        0,
+        0,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "id": "disjoint_chords",
+      "key_heads": 72,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        19.48010610079575,
+        14.490275649676294,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        0,
+        1.8323927371698327e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0.55,
+        38.09,
+        0.04,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        35,
+        0,
+        0,
+        0
+      ],
+      "id": "tech_no_adjacent_return",
+      "key_heads": 35,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0.04288499492670749,
+        0,
+        0.5496731542776065
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        53.45,
+        54.42,
+        5.82,
+        124.16,
+        178.92,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        35,
+        2,
+        1,
+        6
+      ],
+      "id": "fresh_pair_grips",
+      "key_heads": 72,
+      "long_lane_reinputs": 24,
+      "new_features6": [
+        13.430051813471504,
+        16.306490294778452,
+        1.1469351719073195,
+        0.7985920601561607,
+        3.818376618407362,
+        3.497585079071395
+      ],
+      "raw_JCT": [
+        124.15916167153694,
+        178.9204903760382,
+        54.41558880285384
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 1
+    },
+    {
+      "baseline8": [
+        61.34,
+        0,
+        0,
+        96.45,
+        372.61,
+        0.32,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        48,
+        15,
+        10,
+        0
+      ],
+      "id": "fresh_triple_grips",
+      "key_heads": 108,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        6.382003612460802,
+        4.393336202640881,
+        13.091576977396647,
+        11.788876672722736
+      ],
+      "raw_JCT": [
+        96.44764345667438,
+        372.6059804832869,
+        2.633829707846435e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 15
+    },
+    {
+      "baseline8": [
+        156.78,
+        0,
+        13.5,
+        0,
+        0,
+        0.32,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        108,
+        0,
+        0,
+        0
+      ],
+      "id": "disjoint_triples",
+      "key_heads": 108,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        29.220159151193634,
+        21.73541347451446,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        0,
+        2.384942320405153e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        0,
+        369.33,
+        0.32,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "id": "fixed_triple36",
+      "key_heads": 108,
+      "long_lane_reinputs": 105,
+      "new_features6": [
+        19.585492227979266,
+        36.603029999826006,
+        58.7564766839378,
+        109.80908999947803,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        369.32860928213387,
+        2.384942320405153e-10
+      ],
+      "shared_core_events": 35,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        117.49,
+        1.09,
+        54.45,
+        0,
+        0,
+        0.22,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        105,
+        0,
+        0,
+        0
+      ],
+      "id": "varied_grips_no_adjacent_return",
+      "key_heads": 105,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        7.508188731745844,
+        3.6638693497817494,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0,
+        0,
+        1.0873761854038906
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        0,
+        5.42,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "id": "slow_axis",
+      "key_heads": 17,
+      "long_lane_reinputs": 16,
+      "new_features6": [
+        0.9154966887417222,
+        0.12965058710641036,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        5.422258785829382,
+        0,
+        0
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0,
+        436.03,
+        224.99,
+        0,
+        152.44,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        257,
+        0,
+        0,
+        0
+      ],
+      "id": "fast_accompaniment",
+      "key_heads": 257,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        224.98974021082554,
+        0,
+        0
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        120.24,
+        0,
+        452.07,
+        227.35,
+        0,
+        184.78,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        274,
+        0,
+        0,
+        0
+      ],
+      "id": "slow_axis_with_accompaniment",
+      "key_heads": 274,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        1.8309933774834444,
+        1.463508716245773,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        227.35135239071852,
+        0,
+        0
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        97.81,
+        0,
+        12.84,
+        0,
+        0,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        73,
+        0,
+        0,
+        0
+      ],
+      "id": "disjoint_plus_remote_single",
+      "key_heads": 73,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        19.48010610079575,
+        14.490275649676294,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        0.00015624622128751966,
+        0,
+        1.8323927399933938e-10
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        99.27,
+        0.73,
+        17,
+        43.26,
+        0,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        72,
+        0,
+        0,
+        1
+      ],
+      "id": "axis_then_near_chords",
+      "key_heads": 76,
+      "long_lane_reinputs": 3,
+      "new_features6": [
+        6.612244897959184,
+        6.906320311905575,
+        12.91304347826087,
+        5.028574226623916,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        43.26221400489173,
+        0,
+        0.7343566744280623
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        98.82,
+        0.15,
+        16.97,
+        42.6,
+        0,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        72,
+        0,
+        0,
+        1
+      ],
+      "id": "axis_then_remote_chords",
+      "key_heads": 76,
+      "long_lane_reinputs": 3,
+      "new_features6": [
+        6.612244897959184,
+        6.906320311905575,
+        12.91304347826086,
+        5.028574226623909,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        42.595534683677606,
+        0,
+        0.15151126063512455
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        0,
+        0.08,
+        0,
+        16.46,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "id": "two_pairs_with_long_rest",
+      "key_heads": 4,
+      "long_lane_reinputs": 0,
+      "new_features6": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        16.459435558575585,
+        0,
+        0.08362376518216925
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        98.6,
+        1.24,
+        16.49,
+        75.02,
+        0,
+        0.04,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        72,
+        0,
+        0,
+        1
+      ],
+      "id": "prefix_disjoint_gap0.500000",
+      "key_heads": 76,
+      "long_lane_reinputs": 3,
+      "new_features6": [
+        6.612244897959187,
+        6.906320311905578,
+        12.913043478260876,
+        5.0285742266239115,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        75.02236243630846,
+        0,
+        1.2350804595422644
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        98.6,
+        0.13,
+        16.48,
+        66.49,
+        0,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        72,
+        0,
+        0,
+        1
+      ],
+      "id": "prefix_disjoint_gap1.500000",
+      "key_heads": 76,
+      "long_lane_reinputs": 3,
+      "new_features6": [
+        6.612244897959187,
+        6.906320311905578,
+        12.913043478260876,
+        5.0285742266239115,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        66.49246724526918,
+        0,
+        0.1345435141167725
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        98.6,
+        0.08,
+        16.48,
+        51.18,
+        0,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        72,
+        0,
+        0,
+        1
+      ],
+      "id": "prefix_disjoint_gap4.000000",
+      "key_heads": 76,
+      "long_lane_reinputs": 3,
+      "new_features6": [
+        6.612244897959187,
+        6.906320311905578,
+        12.913043478260876,
+        5.0285742266239115,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        51.17590404024656,
+        0,
+        0.08161425587294685
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    },
+    {
+      "baseline8": [
+        98.6,
+        0.08,
+        16.48,
+        42.73,
+        0,
+        0.03,
+        0,
+        0
+      ],
+      "direct_lane_runs_1_2_3_4plus": [
+        72,
+        0,
+        0,
+        1
+      ],
+      "id": "prefix_disjoint_gap16.000000",
+      "key_heads": 76,
+      "long_lane_reinputs": 3,
+      "new_features6": [
+        6.612244897959172,
+        6.906320311905565,
+        12.913043478260876,
+        5.0285742266239115,
+        0,
+        0
+      ],
+      "raw_JCT": [
+        42.73401173548786,
+        0,
+        0.08362803868634214
+      ],
+      "shared_core_events": 0,
+      "short_handoff_events": 0
+    }
+  ]
+}

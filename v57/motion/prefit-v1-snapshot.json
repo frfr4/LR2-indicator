@@ -1,0 +1,27 @@
+{
+  "schema": "v57-prefit-snapshot-1",
+  "files": {
+    "mechanics.hpp": {
+      "snapshot": "history/v1/mechanics.hpp",
+      "restore_as": "v57/motion/mechanics.hpp",
+      "sha256": "b849a41cc018724f9ef4c0cd50abec861c204c9e4e6abda04321087a48ebad2d"
+    },
+    "probe.cpp": {
+      "snapshot": "history/v1/probe.cpp",
+      "restore_as": "v57/motion/probe.cpp",
+      "sha256": "9578e708723708b3d10cd1192544f5f1896d09c36c075bef8c9ddf530e26b767"
+    },
+    "mechanisms.hpp": {
+      "snapshot": "history/v1/mechanisms.hpp",
+      "restore_as": "v57/motion/mechanisms.hpp",
+      "sha256": "92e58099491f908ae5c416d090c9a309cf27770a846ac72f25c3c80b3ecf052f"
+    },
+    "basis.hpp": {
+      "snapshot": "history/v1/model-basis.hpp",
+      "restore_as": "v57/model/basis.hpp",
+      "sha256": "9b917d5741e6c27dcd88005dd134abff63b390a0feb7848640cf72293e3ddb4f"
+    }
+  },
+  "preserved_private_run": "v57-private/motion/prefit-v1",
+  "source_replay": "Restore files into a new private directory using restore_as; compile probe.cpp against the unchanged deployed v54 include roots. Never overwrite research or product sources."
+}

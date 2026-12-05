@@ -1,0 +1,163 @@
+{
+  "audit_script_sha256": "f31f076c82870b23176e2ec1a7de138a533f2284b552b66b5239fc77857ed093",
+  "auditor_actions": {
+    "Windows_builds": 0,
+    "new_fits": 0,
+    "original_BMS_opened": false,
+    "outside808_opened": false,
+    "private_labels_or_models_opened": false,
+    "product_edits": 0
+  },
+  "authorized_joint_rounds": [
+    "R1",
+    "R2"
+  ],
+  "common_baseline_sha256": "e773c1938f786737d3f5c189b3c800ce9efeea7b03d7b84ef5206465d79f226c",
+  "common_protocol_sha256": "87ce37ab68d416ed34e5b782e2c78496c3143f0838928c4bc18a4a3534e277c9",
+  "counting_rule": "Five family OOF fits plus one full fit per round; three output axes do not multiply fit count.",
+  "decision": "Cleared for R1 and R2 research fitting after immutable round locks; not product adoption.",
+  "denominators": {
+    "clock_basis": 2835,
+    "expanded_unique_charts": 144,
+    "expanded_unique_families": 137,
+    "extra6_training_family_overlap": 0,
+    "family_folds": 5,
+    "historical_primary_regression": 97,
+    "normal_TOTAL_guard_axis_conditions": 216,
+    "normal_TOTAL_guard_conditions_per_axis": 72,
+    "physical_cases": 23,
+    "physical_conditions": 828,
+    "specialist47_training_family_overlap": 0,
+    "specialist_registration_regression": 47,
+    "speed_pairs_per_axis_device_rows": 552,
+    "training_charts": 91,
+    "training_families": 87,
+    "whole_catalogue": 2640
+  },
+  "fresh_v54_baselines": {
+    "CHORD_raw_speed_drops_device_rows": 0,
+    "JACK_absolute_no_drop_gate_waived": false,
+    "JACK_largest_raw_drop": 7.308396735239412e-05,
+    "JACK_raw_speed_drops_device_rows": 12,
+    "JACK_raw_speed_drops_native_unique_pairs": 6,
+    "TECH_raw_speed_drops_device_rows": 132,
+    "baseline_physical_passed": false,
+    "basis_native_raw_max_error": 9.094947017729282e-13,
+    "control_basis_display_mismatches": 0,
+    "control_basis_native_raw_max_error": 1.1368683772161603e-13,
+    "current91_winner": 89,
+    "historical97_winner": 95,
+    "specialist47_top1_top2_within80": [
+      26,
+      40,
+      43
+    ]
+  },
+  "independent_baseline_sha256": "2146da8331513fbe41d6f7c474da8321892d3126afcd8fd5317b7d1f2267f084",
+  "joint_fits_per_round": 6,
+  "limits": [
+    "Public manifests report zero fits and researchers confirmed no fitting; this auditor did not read the private fit ledger.",
+    "TECH has one explicit primary; fold0 training has zero TECH primary. Repeated historical data are development regression, not independent player accuracy.",
+    "All layout/device repetitions share source families. Native v54 scores are shared across devices; duplicate rows do not create independent evidence.",
+    "One of 2640 clock SCRATCH values differs from the product catalogue; it is outside all 91/97/47 role panels. The original catalogue and five protected axes remain unchanged.",
+    "STAMINA and SOF-LAN for the extra10 use archived S values; no whole-BMS reconstruction claim.",
+    "The initial828 controls contain no LN-bearing case. No unsupported LN difficulty conclusion or new LN target is permitted.",
+    "Final saved-model/OOF replay, timing/lock checks and original-v54 native integration remain post-fit requirements. A native wrapper alone is not deployment.",
+    "R1/R2 retain a known JACK raw-speed defect; improved relative-role counts cannot waive that adoption failure."
+  ],
+  "native_transitive_sources": {
+    "build.json": {
+      "adopted_header_count": 103,
+      "all_match_adopted_v54": true,
+      "all_research_inputs_match_build": true,
+      "research_source_count": 2
+    },
+    "native-build.json": {
+      "adopted_header_count": 103,
+      "all_match_adopted_v54": true,
+      "all_research_inputs_match_build": true,
+      "research_source_count": 3
+    }
+  },
+  "planned_actual_joint_fits": 12,
+  "prefit_corrections": [
+    "Unique 91/97/47 chart assertions added without changing input evidence.",
+    "Each declared axis shortfall and target-axis explicit-pair summaries connected to actual rejection gates.",
+    "Legacy strong-set subset condition remains diagnostic; an unmentioned axis is not a new negative label.",
+    "All old positive raw outputs remain diagnostic; only predeclared canonical motion positives are preserved as physical positives. A spurious singleton-induced JACK may become zero.",
+    "Baseline dictionary shadowing in new metric loops fixed before fitting; baseline-self comparison returns a dictionary and passes.",
+    "Masked-softmax derivative uses an algebraically equivalent expression avoiding nonselected exponential overflow.",
+    "Inherited JACK failure is retained. Only the assertion that the baseline must pass every new physical fixture was removed.",
+    "Native replay explicitly distinguishes 2835 stored-basis calculations from 7 decoded originals x 6 layouts x 3 rates (126 native conditions); it does not claim whole-catalogue BMS decoding."
+  ],
+  "public_baseline_sha256": {
+    "baseline-axis-gates.json": "1bf0fad764f86c7e861193f017321c4e51a6bda194bfeb18fe1aad20f88d0d57",
+    "baseline.json": "8b1cd3659071069a710c31944d6355ad7244b69af111c71b2fa5aa0c119f4650",
+    "build.json": "0037b736996e81dc8b5ef9291f810668fb56caee84eb5545561f6d2a8427a8b5",
+    "control-baseline-scope-amendment.json": "d4c4cb6a1d9233eae23e25cb12c9e35c8734f7b48360b001b961b012c4e988bf",
+    "control-baseline.json": "4dff0713c1d3ff0fadeb2fd1a75d9a2950ce91d27ecc8c283c9283685eab5647",
+    "evidence.json": "51d26b9cb624495504c89028521f271517ab18ad5dc81615e5913926c50ff99f",
+    "extraction.json": "c9b67485f1977b51db5ec0987d36376af97692a9b741a312f1446f484d0209d5",
+    "native-build.json": "9aa020fab8e7823f27eadd6ce14b0dedc59e5291f06eb68e44dc175691ce8462",
+    "protocol.md": "e99c9981e3f71ee6202573980b9bb112df9519a0afd421bb4e5916521cd6701e",
+    "secondary-evidence.json": "90e8342612b639329000035c91407108f7b60d734f427f34eaf214ebed18d2a8"
+  },
+  "required_gates_source_wired": {
+    "CHORD_TECH_no_new_or_worsened_same_pair_drop": true,
+    "JACK_absolute_raw_and_display_no_drop": true,
+    "all_source_bands_and_unknown_groups_kept": true,
+    "canonical_mechanically_justified_positive_preservation_only": true,
+    "each_declared_axis_within80_and_shortfall_mean_p90_max": true,
+    "explicit_pairs_each_target_axis_and_group": true,
+    "historical97_and_specialist47_individual_preservation": true,
+    "individual_previously_passing_roles_and_pairs": true,
+    "native_five_other_axes_exact": true,
+    "normal_TOTAL_each_chart_layout_device_rate_axis_no_increase": true,
+    "optimizer_convergence_required": true,
+    "saved_coefficients_and_same_lock_for_all_six_fits": true,
+    "substantive_tolerance_zero_numeric_epsilon_1e_minus9": true
+  },
+  "reviewed_kst": "2026-12-06T03:01:38.514970+09:00",
+  "reviewed_utc": "2026-12-05T18:01:38.514970+00:00",
+  "schema": "v57-R1-R2-public-source-review-1",
+  "source_code_gate_passed": true,
+  "source_sha256": {
+    "baseline.py": "cac6eed6ea7d51ea189bfe3cf1e192a456738b55f15e7e14d46883d7843a2e4a",
+    "basis.hpp": "9b917d5741e6c27dcd88005dd134abff63b390a0feb7848640cf72293e3ddb4f",
+    "controls.py": "9bc3ab324c865b1093416e3e2b2f65f6dca5668935d4513c7e25f7d7cf491e4d",
+    "data.py": "e4929ddfd73704ad0ec4c521e837d5a53b0b00aae7c96a7c3a87e304f271887e",
+    "evaluate.py": "fa152e03c66e0aa2220060876e261a81ffc7f5766798b2e50c9309e06561c96e",
+    "extract.cpp": "990325899d8ddbc40442aeb67194b95ff1d4858855e8157f58c668884a100edc",
+    "extract.py": "f236fb2b5e2ee3edb066363cde78a0646cb759b2fa6efa0bae6b342111080006",
+    "freeze.py": "c48b908ef8236fe5479eaccec3f5edee2b3c076aaf77097cff41109d1e6a64db",
+    "gate_baseline.py": "cfb4703a250ee4006d34060fd339e56ba081cf78a9afe4c4a43c78b0284ae5b3",
+    "metrics.py": "a6ed7d3ed2b0fbc5a84a92e8538ec779550b36b03237b63713671a429f494427",
+    "native_candidate.hpp": "170401cda45ad807e0d539af4ccbb53add7dc88af2b5a4d3049df42d61713948",
+    "native_replay.cpp": "8451cf060aac4c48269d0c4f87bebd5d5229112f99786af5e6d9952ac015407b",
+    "native_replay.py": "6f7025c363baf36d423fd31194e0a7bf57b81f316fa665b4713529dc9bf2472f",
+    "prefit-control-amendment.md": "e00775f4b8a9bebb0d1c702fc5b27c1b331e502d2bf19fd16f26217950f957bb",
+    "prefit-positive-scope.md": "650b86e0519e9e3e4044b7851124f6858522c8d79cce40ada489699834f63394",
+    "prepare.py": "cc9cb453e09c62ab9f14ba3efd1d76cfcd0cb1d389b98f39efc0f386ce478f8d",
+    "prepare_controls.py": "46523a026b09c8256eb01232e6b47325ca6bf4592b8b222de9e36a0cc5099cee",
+    "protocol.md": "e99c9981e3f71ee6202573980b9bb112df9519a0afd421bb4e5916521cd6701e",
+    "secondary_evidence.py": "08301978ad2fc3e9e8332f81e973762921ea2c887cb9d13fe25a03383f32ff9c",
+    "train.py": "cc716417fda5c828c0014bab257028dccab86b02699d5408323afd2c041cc36a",
+    "verify.py": "92fedcfea993e47ed9b0d078da5ff54b4bec943a40cb089e40f1d3dbbd65f97a"
+  },
+  "training_definition_review": {
+    "R1": "Family-weighted six-axis partial-label softmax at fixed 100-point unit.",
+    "R2": "R1 plus within-chart explicit primary-secondary pair softplus, equally weighted by active training family.",
+    "heldout_controls_expanded_panels_catalogue_in_fit": false,
+    "inherited_TOTAL_risk_explicit": true,
+    "initializer": "Deployed physical coefficients",
+    "loss_gradient_and_prior_scaling_reviewed": true,
+    "new_numeric_targets_or_new_human_labels": 0,
+    "new_six_motion_event_features_used": false,
+    "nonnegative_common_coefficients": 8,
+    "per_song_exception_or_weight": false,
+    "physical_basis": "Existing native JACK2 + CHORD2 + TECH4 terms; no completed-output feature or runtime old-score mixture.",
+    "prior": "0.5 times training-family mean squared three-axis physical function change / 100^2, averaged over the three target axes.",
+    "rms_gram_family_weights_and_labels_training_only": true,
+    "solver": "Nonnegative L-BFGS-B; fixed ftol1e-12, gtol1e-8, maxiter4000, maxls50; no regularization scan."
+  }
+}

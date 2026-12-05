@@ -1,0 +1,71 @@
+{
+  "TECH_train_zero_fold": 0,
+  "all_panel_clocks": 144,
+  "all_panel_unique_families": 137,
+  "audit_source_sha256": "421a0290bf7bd876dbb7925b3e9bf61fdb0b0bde571256f3cb1252f77536630f",
+  "checks_passed": true,
+  "fixed_training": {
+    "charts": 91,
+    "families": 87,
+    "folds": 5,
+    "source_labels_unchanged": true
+  },
+  "historical_primary_regression": {
+    "charts": 97,
+    "compound_primary": 13,
+    "extra6_overlap_with_training_families": 0,
+    "families": 93,
+    "independent_accuracy_holdout": false,
+    "newly_reconstructed_clock_rows": 6,
+    "primary_memberships": {
+      "CHORD": 18,
+      "DELAY": 18,
+      "JACK": 18,
+      "NOTES": 44,
+      "SCRATCH": 12,
+      "TECH": 1
+    }
+  },
+  "input_sha256": {
+    "v55/notes/evidence.json": "aee81711b431fcc2357959a18463d5c2093226264c8ff04ed432860bd981c6a0",
+    "v55/notes/training-lock.json": "1dc036e31c7fac5952cf4e1d90d6a5847428ee84372dd9613d8a2b9281c88086",
+    "v56/notes/R1-lock.json": "79d9013e364d6be05ba0fb970d7e79a0e032dd5feae37d659e026606e700ca46",
+    "v57/model/evidence.json": "51d26b9cb624495504c89028521f271517ab18ad5dc81615e5913926c50ff99f"
+  },
+  "new_fits": 0,
+  "outside808_opened": false,
+  "private_labels_opened": false,
+  "provenance": {
+    "old_private_input_hashes_match_frozen_public_manifests": true,
+    "prepare_source_sha256": "cc9cb453e09c62ab9f14ba3efd1d76cfcd0cb1d389b98f39efc0f386ce478f8d",
+    "private_new_inputs_sha256": "b3d63ef83a73fbf75a26c4e44d22aa417ac598a6b42c1c76af630dbeb42602b4",
+    "public_source_files_hashed_without_parsing_label_rows": [
+      "v53/review/round1.tsv",
+      "v53/returns/results/specialists.tsv",
+      "v53/fingering/results/charts-v53s.tsv.gz",
+      "v54/results/charts-v54.tsv.gz"
+    ]
+  },
+  "remaining_before_candidate_fit": [
+    "Freeze fresh native v54 basis and all97/47 regression baselines, including newly available10 rows outside the product catalogue.",
+    "Lock per-axis primary/secondary and compound preservation metrics; registration47 remains weak positive evidence.",
+    "Validate source-motion scopes before interpreting selected historical role errors as modeled physical errors."
+  ],
+  "reviewed_utc": "2026-12-05T17:43:39.946149+00:00",
+  "schema": "v57-expanded-evidence-independent-review-1",
+  "scope_limits": {
+    "full_old_BMS_panel_available": false,
+    "native_microsecond_clocks_vs_full_BMS_controls_separate": true,
+    "raw_family_membership_recomputed_by_auditor": false,
+    "researcher_source_family_set_intersections_reviewed": true
+  },
+  "specialist_regression": {
+    "charts": 47,
+    "current_catalogue_rows": 43,
+    "families": 44,
+    "interpretation": "Historical JACK registration positive-recall regression, not exclusive primary truth or new independent accuracy.",
+    "overlap_with_training_families": 0,
+    "sole_primary_targets": 0,
+    "training_label_use": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "CXX_Python_cent_mismatches": 0,
+  "CXX_Python_raw_max_abs_error": 9.094947017729282e-13,
+  "binary_sha256": "081c6af61d154b6f230188fcdbd72721c6bf672f35d71ce8519b50c83fac28b5",
+  "candidate_fits": 0,
+  "clock_coefficient_replay_charts": 2835,
+  "coefficient_checkpoint_sha256": "487d0d1ef724c2d6f3f61bd4847f76c97289d4ddafe3efaad318321cb14827e6",
+  "decoded_originals": 7,
+  "five_other_axes_copied_by_native_wrapper": true,
+  "layouts": 6,
+  "native_CXX_Python_cent_mismatches": 0,
+  "native_CXX_Python_raw_max_abs_error": 1.1368683772161603e-13,
+  "native_conditions": 126,
+  "native_five_protected_axis_mismatches": 0,
+  "native_gauge_display_mismatches": 0,
+  "passed": true,
+  "product_edits": 0,
+  "rates": [
+    0.98,
+    1.0,
+    1.02
+  ],
+  "round": "R2",
+  "schema": "v57-joint-native-replay-1",
+  "whole_catalogue_BMS_decode_replayed": false
+}

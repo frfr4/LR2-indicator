@@ -1,0 +1,193 @@
+{
+  "audit_source_sha256": "546d1bca9d91440a00d0d16d6f928d06a9ce0e9751c9f1b0c438ec762acd8663",
+  "checks_passed": true,
+  "forbidden_target_promotions": [
+    "previous three motion seeds -> exact score or error-direction truth",
+    "TOTAL/lamp reference -> neutral JACK/CHORD/TECH target",
+    "LN-dominant unknown mechanism -> modeled jack-family target",
+    "4-key Chordjack/JackSpeed or7-key MinaCalc ->7-key absolute truth",
+    "code-detected motion -> human dominant-role judgment"
+  ],
+  "historical_additional_structure": {
+    "charts_by_hits_and_reproduction": {
+      "16": {
+        "exact": 1
+      },
+      "2": {
+        "exact": 3
+      },
+      "3": {
+        "exact": 4
+      },
+      "4": {
+        "exact": 2
+      },
+      "5": {
+        "exact": 2,
+        "within_longer": 1
+      },
+      "8": {
+        "exact": 1
+      }
+    },
+    "connected_or_uncertain": 35,
+    "counted_motion_combinations": 14,
+    "disjoint_charts_at_old_review": 13,
+    "disjoint_families_at_old_review": 13,
+    "meaning": "Past post-selection structural examples; verify raw-time counted motion, not new v57 independent difficulty or primary-axis truth.",
+    "retrieved_SP7": 48
+  },
+  "historical_human_interpretation": {
+    "TECH_OOF_limitation": "Holding out its sole primary-family necessarily leaves a fold with zero explicit TECH-primary training charts; disclose this rather than claim broad TECH generalization.",
+    "TECH_primary_count": 1,
+    "compound_gate": "Every declared primary axis must be assessed, including the fixed0.8 share-of-maximum criterion and preservation of existing passing cases. One correct argmax does not validate all compound roles.",
+    "compound_primary_charts": 12,
+    "conditions": "All91 device/layout/rate/judge unknown; six-layout/two-device mechanical repeats are not twelve human truth rows.",
+    "selection_exposure": "Historical repeatedly used development evidence, not fresh independent human accuracy.",
+    "valid_evidence": "Chart-level primary/secondary relations as recorded; no new absolute score labels."
+  },
+  "historical_human_roles": {
+    "annotation_condition_unknown_counts": {
+      "device": 91,
+      "judge": 91,
+      "layout": 91,
+      "rate": 91
+    },
+    "fold_family_counts": {
+      "0": 11,
+      "1": 21,
+      "2": 18,
+      "3": 18,
+      "4": 19
+    },
+    "fold_rule": "first 8 hex SHA256(v55/notes/family/ + confirmed_family) modulo 5",
+    "multiple_primary": 12,
+    "omitted": {
+      "no_explicit_primary": 4,
+      "not_in_v54_timed_catalog": 6
+    },
+    "primary_memberships": {
+      "CHORD": 17,
+      "DELAY": 18,
+      "JACK": 18,
+      "NOTES": 39,
+      "SCRATCH": 11,
+      "TECH": 1
+    },
+    "role_regression_charts": 91,
+    "role_regression_families": 87,
+    "single_primary": 79,
+    "source_annotation_rows": 101,
+    "source_user_annotation_sha256": "037c1fc7962d1cc9f611abb66a2321dc09fd4c324dcaf708167f8cc38fce7812"
+  },
+  "historical_phrase_text": {
+    "distinct_charts_by_kind": {
+      "anchor_action_unsized": 1,
+      "anchor_unspecified": 16,
+      "jack_or_chord_table": 5,
+      "mixed_rehit_table": 144,
+      "short_explicit": 36,
+      "simultaneous_unsized": 85,
+      "vertical_table_unsized": 9,
+      "vertical_unsized": 15
+    },
+    "distinct_families_by_kind": {
+      "anchor_action_unsized": 1,
+      "anchor_unspecified": 14,
+      "jack_or_chord_table": 5,
+      "mixed_rehit_table": 128,
+      "short_explicit": 34,
+      "simultaneous_unsized": 65,
+      "vertical_table_unsized": 8,
+      "vertical_unsized": 13
+    },
+    "exact_hits_charts": {
+      "2": 4
+    },
+    "explicit_alternating_short_in_reported_panels": 0,
+    "meaning": "A short-rehit mention certifies neither lane handoff nor whole-chart TECH dominance; unsized vertical/anchor/chord words do not certify4+ or repeated common-core.",
+    "strict_training_charts": 2067,
+    "strict_training_families": 1255
+  },
+  "input_sha256": {
+    "v53/tabletransfer/radarlearn/data/summary.json": "f1ce64916e5bcb13d61d7d98dcc73c8d0a7c73997a7d0df7cdcdf6cfdb8f30c9",
+    "v53/tabletransfer/radarlearn/jackruns/sources/additional-summary.json": "23449770ed5b3d4aba822826fc6d09d6c68a8040e5fb518a60620e44fe55820a",
+    "v53/tabletransfer/radarlearn/jackruns/sources/role-summary.json": "2d7be107e71638ba69b7a8e42ac6aa51e88cf61e0ca2beda9354c47f3239cfcf",
+    "v53/tabletransfer/radarlearn/jackruns/sources/train-summary.json": "ed28ee2b1483e12d79c30b9fe36b5db6071b108572f4f63c12aa208127371c9b",
+    "v55/notes/evidence.json": "aee81711b431fcc2357959a18463d5c2093226264c8ff04ed432860bd981c6a0"
+  },
+  "learning_may_continue": "Existing relative human evidence and disclosed common mechanical hypotheses can support experiments without newly invented numeric labels or repeated user approval.",
+  "new_fits": 0,
+  "next_manifest_requirements": {
+    "old97_and_specialist47": "If available, freeze input checksum, inclusion/omission, family overlap, raw v54 baseline and provenance before candidate fits. Preserve91/87 training unless an explicit versioned protocol says otherwise.",
+    "private_input_integrity": "Researcher verifies actual private bytes; auditor compares public checksums and accounting without opening row labels.",
+    "specialist47": "Registration-recall regression only; do not manufacture sole-primary or negative-other-axis truth."
+  },
+  "outside808_opened": false,
+  "private_labels_opened": false,
+  "reviewed_utc": "2026-12-05T17:38:43.512091+00:00",
+  "schema": "v57-public-evidence-provenance-review-1",
+  "weak_evidence_inventory": {
+    "external_confirm_HARD_targets": 0,
+    "external_confirm_evidence": {
+      "context": 217,
+      "mention": 300,
+      "positive": 3
+    },
+    "external_confirm_labels": 520,
+    "limitations": [
+      "Specialist registration indicates positive presence, not exclusive or dominant axis.",
+      "JACK_OR_CHORD does not distinguish a sustained lane from a repeated grip.",
+      "SIMULTANEOUS does not certify common-key repetition; GRIP_COMPLEX does not certify TECH-primary.",
+      "Unmentioned or unregistered is unobserved, not a negative label.",
+      "Source panels use distinct historical family graphs; do not merge them without a new frozen crosswalk."
+    ],
+    "roles": {
+      "blind30": {
+        "charts": 99,
+        "declared_tech": 0,
+        "explicit_primary": 0,
+        "families": 30,
+        "labeled": 52,
+        "labels": 79,
+        "unlabeled": 47
+      },
+      "confirm": {
+        "charts": 545,
+        "declared_tech": 0,
+        "explicit_primary": 0,
+        "families": 311,
+        "labeled": 324,
+        "labels": 460,
+        "unlabeled": 221
+      },
+      "legacy_eval": {
+        "charts": 2821,
+        "declared_tech": 0,
+        "explicit_primary": 0,
+        "families": 1291,
+        "labeled": 1826,
+        "labels": 2797,
+        "unlabeled": 995
+      },
+      "select": {
+        "charts": 543,
+        "declared_tech": 0,
+        "explicit_primary": 0,
+        "families": 321,
+        "labeled": 326,
+        "labels": 496,
+        "unlabeled": 217
+      },
+      "train": {
+        "charts": 2412,
+        "declared_tech": 0,
+        "explicit_primary": 0,
+        "families": 1419,
+        "labeled": 1370,
+        "labels": 1983,
+        "unlabeled": 1042
+      }
+    }
+  }
+}

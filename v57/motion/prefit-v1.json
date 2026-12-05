@@ -1,0 +1,17 @@
+{
+  "schema": "v57-pre-fit-mechanics-diagnostic-1",
+  "source_and_private_checksums": {
+    "mechanics.hpp": "b849a41cc018724f9ef4c0cd50abec861c204c9e4e6abda04321087a48ebad2d",
+    "probe.cpp": "9578e708723708b3d10cd1192544f5f1896d09c36c075bef8c9ddf530e26b767",
+    "mechanisms.hpp": "92e58099491f908ae5c416d090c9a309cf27770a846ac72f25c3c80b3ecf052f",
+    "probe": "28e0fda90228dac9fb62b34ba3b02c49a415834ee46a09a89f7ae6a6067370db",
+    "original-matrix.jsonl": "616808c0f180a413a4262cd7db636e7edd47b1cc6fab94227a2f2de1cd4f3b0f",
+    "synthetic-matrix.jsonl": "93d8d2208527fff5cfb01ae4d1fe1a3d6bf936696e36ca1efed5a423785a6a77"
+  },
+  "native_profiles": {
+    "originals": 180,
+    "synthetic": 576
+  },
+  "candidate_fits": 0,
+  "reason_for_unfitted_revision": "Shared adjacent core costs fail to represent disjoint alternating recurrent chords. Use each original lane return clock for every multi-key grip, with the same Hand debt and throughput price. No labels or candidate predictions were used."
+}

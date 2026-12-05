@@ -1,0 +1,231 @@
+{
+  "baseline": {
+    "all_native_positive_preservation_is_diagnostic_only": true,
+    "base_originals": 23,
+    "canonical_positive_preservation": {
+      "CHORD": {
+        "baseline_positive": 108,
+        "baseline_zero_mechanism_gaps": 36,
+        "conditions": 144,
+        "lost_valid_positive": 0
+      },
+      "JACK": {
+        "baseline_positive": 144,
+        "baseline_zero_mechanism_gaps": 108,
+        "conditions": 252,
+        "lost_valid_positive": 0
+      },
+      "TECH": {
+        "baseline_positive": 84,
+        "baseline_zero_mechanism_gaps": 24,
+        "conditions": 108,
+        "lost_valid_positive": 0
+      }
+    },
+    "conditions": 828,
+    "devices": 2,
+    "failures": [
+      {
+        "failures": 12,
+        "gate": "speed_JACK"
+      }
+    ],
+    "layouts": 6,
+    "lost_native_positive_conditions": {
+      "CHORD": 0,
+      "JACK": 0,
+      "TECH": 0
+    },
+    "native_basis_cent_mismatches": 0,
+    "native_basis_raw_max_error": 1.1368683772161603e-13,
+    "neutral_guard_conditions": 72,
+    "neutral_guard_delta": {
+      "CHORD": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 72,
+        "p90": 0.0
+      },
+      "JACK": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 72,
+        "p90": 0.0
+      },
+      "TECH": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 72,
+        "p90": 0.0
+      }
+    },
+    "neutral_guard_increases": {
+      "CHORD": 0,
+      "JACK": 0,
+      "TECH": 0
+    },
+    "passed": false,
+    "rates": [
+      0.98,
+      1.0,
+      1.02
+    ],
+    "relations": [
+      {
+        "axis": "JACK",
+        "baseline_delta": {
+          "max": 129.53012212347932,
+          "mean": 125.33980497731376,
+          "min": 122.1224778323334,
+          "n": 36,
+          "p90": 129.53012212347932
+        },
+        "candidate_delta": {
+          "max": 129.53012212347932,
+          "mean": 125.33980497731376,
+          "min": 122.1224778323334,
+          "n": 36,
+          "p90": 129.53012212347932
+        },
+        "conditions": 36,
+        "kind": "positive_difference",
+        "lost_positive": 0,
+        "name": "longer_sustained_single",
+        "worsened_remote": 0
+      },
+      {
+        "axis": "CHORD",
+        "baseline_delta": {
+          "max": 276.7046071858309,
+          "mean": 263.3674757608241,
+          "min": 249.83855975838839,
+          "n": 36,
+          "p90": 276.7046071858309
+        },
+        "candidate_delta": {
+          "max": 276.7046071858309,
+          "mean": 263.3674757608241,
+          "min": 249.83855975838839,
+          "n": 36,
+          "p90": 276.7046071858309
+        },
+        "conditions": 36,
+        "kind": "positive_difference",
+        "lost_positive": 0,
+        "name": "longer_fixed_chord",
+        "worsened_remote": 0
+      },
+      {
+        "axis": "JACK",
+        "baseline_delta": {
+          "max": 0.6920813107839052,
+          "mean": 0.6698487645062343,
+          "min": 0.6508451606181325,
+          "n": 36,
+          "p90": 0.6920813107839052
+        },
+        "candidate_delta": {
+          "max": 0.6920813107839052,
+          "mean": 0.6698487645062343,
+          "min": 0.6508451606181325,
+          "n": 36,
+          "p90": 0.6920813107839052
+        },
+        "conditions": 36,
+        "kind": "positive_difference",
+        "lost_positive": 0,
+        "name": "nearby_chord_burden",
+        "worsened_remote": 0
+      },
+      {
+        "axis": "JACK",
+        "baseline_delta": {
+          "max": 7.640712798462346e-05,
+          "mean": 5.0811332052091984e-05,
+          "min": 5.6211002643635766e-06,
+          "n": 36,
+          "p90": 7.640712798462346e-05
+        },
+        "candidate_delta": {
+          "max": 7.640712799172888e-05,
+          "mean": 5.081133205682894e-05,
+          "min": 5.6211002643635766e-06,
+          "n": 36,
+          "p90": 7.640712799172888e-05
+        },
+        "conditions": 36,
+        "kind": "remote_influence",
+        "lost_positive": 0,
+        "name": "remote_chord_influence",
+        "worsened_remote": 0
+      },
+      {
+        "axis": "JACK",
+        "baseline_delta": {
+          "max": 0.00028172951461279057,
+          "mean": 0.00022243530818007466,
+          "min": 0.00015624622128751966,
+          "n": 36,
+          "p90": 0.00028172951461279057
+        },
+        "candidate_delta": {
+          "max": 0.00028172951461279057,
+          "mean": 0.00022243530818007472,
+          "min": 0.00015624622128751966,
+          "n": 36,
+          "p90": 0.00028172951461279057
+        },
+        "conditions": 36,
+        "kind": "remote_influence",
+        "lost_positive": 0,
+        "name": "remote_single_influence",
+        "worsened_remote": 0
+      }
+    ],
+    "speed": {
+      "CHORD": {
+        "baseline_display_drops": 0,
+        "baseline_largest_raw_drop": 0.0,
+        "baseline_raw_drops": 0,
+        "candidate_display_drops": 0,
+        "candidate_largest_raw_drop": 0.0,
+        "candidate_raw_drops": 0,
+        "new_or_worsened_display": 0,
+        "new_or_worsened_raw": 0,
+        "pairs": 552
+      },
+      "JACK": {
+        "baseline_display_drops": 0,
+        "baseline_largest_raw_drop": 7.308396735239412e-05,
+        "baseline_raw_drops": 12,
+        "candidate_display_drops": 0,
+        "candidate_largest_raw_drop": 7.308396735239414e-05,
+        "candidate_raw_drops": 12,
+        "new_or_worsened_display": 0,
+        "new_or_worsened_raw": 0,
+        "pairs": 552
+      },
+      "TECH": {
+        "baseline_display_drops": 0,
+        "baseline_largest_raw_drop": 0.002131148725164235,
+        "baseline_raw_drops": 132,
+        "candidate_display_drops": 0,
+        "candidate_largest_raw_drop": 0.002131148725164235,
+        "candidate_raw_drops": 132,
+        "new_or_worsened_display": 0,
+        "new_or_worsened_raw": 0,
+        "pairs": 552
+      }
+    }
+  },
+  "baseline_self_role_comparison_passed": true,
+  "candidate_fits": 0,
+  "controls_sha256": "9bc3ab324c865b1093416e3e2b2f65f6dca5668935d4513c7e25f7d7cf491e4d",
+  "metrics_sha256": "a6ed7d3ed2b0fbc5a84a92e8538ec779550b36b03237b63713671a429f494427",
+  "previous_baseline_sha256": "4dff0713c1d3ff0fadeb2fd1a75d9a2950ce91d27ecc8c283c9283685eab5647",
+  "private_inputs_sha256": "ca2f147285c2d426b4adc5556eb97dd02a6e9b244484a01a288fe2512ae8404b",
+  "schema": "v57-control-positive-scope-amendment-1"
+}

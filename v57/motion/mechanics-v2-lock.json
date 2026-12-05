@@ -1,0 +1,40 @@
+{
+  "LN_feature_or_target": false,
+  "TOTAL_and_labels_accepted_as_inputs": false,
+  "evidence_sha256": "86a159c5dcd923a548a0b9c4183df412e455fca31aed19df76f8c4d7991dee10",
+  "features": [
+    "long_return_throughput",
+    "long_return_debt",
+    "repeated_grip_throughput",
+    "repeated_grip_debt",
+    "short_handoff_throughput",
+    "short_handoff_debt"
+  ],
+  "initial_candidate_coefficients": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "known_native_boundary_defects_are_not_waived": true,
+  "locked_at_unix_ns": 1796493625023595675,
+  "locked_at_utc": "2026-12-05T18:00:25.023597+00:00",
+  "new_features_notes": "Physical peak pressure from real lane/grip returns. Source events and constants are fixed before any fit uses these six terms. Native-support candidate is separately frozen.",
+  "nonnegative_coefficients_required": true,
+  "other_axes_modified": false,
+  "peak_startup_seconds": 0.8888888888888888,
+  "priors_from_fitted_predictions": false,
+  "recovery_seconds": 0.24,
+  "schema": "v57-motion-mechanics-six-prefit-2",
+  "six_feature_candidate_fit_count_at_lock": 0,
+  "skipped_pulse_ratio": 1.75,
+  "skipped_pulse_relative_arithmetic_guard": 1e-08,
+  "source_sha256": {
+    "mechanics.hpp": "8df5f2c31b3b7beb97b32a30b1ed74ff208896ed59b17cd278ea5e75662d9174",
+    "mechanisms.hpp": "92e58099491f908ae5c416d090c9a309cf27770a846ac72f25c3c80b3ecf052f",
+    "probe.cpp": "26eb38a8f77b0b2471c750b783812f3459dcbddef3741b6e256afa7a5a025128",
+    "source-review.md": "d7d6185f3984ffa5ac424f2f4a5bd1594ae4f0d5395d88f5822adee0fbdcc351"
+  }
+}

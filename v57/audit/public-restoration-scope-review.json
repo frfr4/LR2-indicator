@@ -1,0 +1,36 @@
+{
+  "auditor_private_clock_label_fold_or_membership_files_opened": 0,
+  "auditor_verification_network_requests": 0,
+  "decision": "Public-only2640 restoration source scope verified; no private target or membership export in reviewed request construction.",
+  "provenance": {
+    "destination": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=",
+    "player_records_or_labels_sent": 0,
+    "private_clock_or_membership_files_read": 0,
+    "public_file_sha256": "3ba57f59da954858023ba4f152d6c4c40d6b23dfc51578751881a43bc54a136e",
+    "public_git_blob": "15bca41350475d178e738c8ba135ea5121ccd5d9",
+    "public_source": "https://github.com/frfr4/LR2-indicator/blob/dd675043425a10b9043dff3efd4e3afbe07598f3/v54/results/charts-v54.tsv.gz",
+    "public_tsv_sha256": "d879c5bb3bbb54cc4e1458b58b483ee4b2ba73855f8723a4bd71ad2f2a64145e",
+    "requested_public_charts": 2640
+  },
+  "reviewed_script": "v57/integration/restore_public_catalog.py",
+  "reviewed_utc": "2026-12-05T18:14:12.047591+00:00",
+  "runtime_authorization_note": "Parent reports the new restricted read-only action passed automatic approval review. This artifact reviews source/data scope and does not itself grant tool permission.",
+  "schema": "v57-public-catalogue-restoration-scope-review-1",
+  "scope_change_from_previously_rejected_proposal": "The earlier request derived a2835 identifier universe from a private clock archive. This path derives2640 identities exclusively from a pinned already-public Git catalogue. It neither retries the rejected private list nor reads or transmits its membership.",
+  "script_sha256": "8e62a4005c7c861bafe3a72e64d498082fab1f0c492773fb42da8717615814d8",
+  "source_scope_checks": {
+    "Git_blob_and_SHA256_both_checked_before_request_construction": true,
+    "MD5_format_validated_before_URL_construction": true,
+    "downloaded_bytes_must_match_public_MD5": true,
+    "exact_public_timed2640_unique_MD5s": true,
+    "failed_downloads_kept_in_full2640_denominator": true,
+    "no_original_bytes_labels_player_rows_or_folds_transmitted": true,
+    "no_private_list_or_clock_input_parameter": true,
+    "no_private_population_union_or_fallback": true,
+    "only_public_MD5_transmitted_in_GET_URL": true,
+    "original_bytes_saved_outside_repository": true,
+    "raw_tsv_matches_frozen_product_manifest": true,
+    "reuse_only_looks_up_already_public_MD5_filenames": true,
+    "single_fixed_public_release_gzip_source": true
+  }
+}
