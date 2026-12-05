@@ -1,0 +1,80 @@
+{
+  "auditor_actions": {
+    "compiles": 0,
+    "native_installs": 0,
+    "network_requests": 0,
+    "new_fits": 0,
+    "outside808_opened": false,
+    "private_originals_or_labels_opened": false,
+    "product_edits": 0
+  },
+  "decision": "Installer/cache/integration source design reviewed; final runtime model headers/patch and actual execution remain to be checked. No product adoption asserted.",
+  "installer_review": {
+    "all_three_cache_create_read_write_routes_changed": true,
+    "cache_fingerprint_covers_native_patch_mapping_and_all_declared_headers_including_coefficients": true,
+    "existing_cache_rows_not_deleted": true,
+    "idempotent_install_checks_cached_identity_and_installed_bytes": true,
+    "installer_does_not_copy_old_catalogue_under_new_name": true,
+    "legacy7key_TSV_and_fallback_not_promoted": true,
+    "native_runtime_model_patch_pending": true,
+    "new_timed_catalogue_has_new_filename": true,
+    "only_non7_rows_reused_from_parent_v54": true,
+    "original_gauge_stats_table_preserved": true,
+    "runtime_mapping_constrained_to_v57_sources_and_header_filenames": true,
+    "validation_and_patch_staging_before_target_write": true
+  },
+  "integration_runner_review": {
+    "Windows_or_game_build": false,
+    "cache_scenarios": [
+      "v54",
+      "v53sj",
+      "both",
+      "fresh",
+      "summary",
+      "timed",
+      "unreachable_easy",
+      "one_available_original"
+    ],
+    "cache_setup_and_reopen_are_separate_processes": true,
+    "compares_S_neutral_actions_basis_costs_encoding_path_unrounded_and_lamps": true,
+    "compares_all_five_non_target_axes_exact": true,
+    "fresh_measurement_and_A_B_A_state_replay": true,
+    "native_scores_and_new_cached_scores_equal": true,
+    "non7_values_and_current_cache_precedence_preserved": true,
+    "old7_sentinels_do_not_become_current_scores": true,
+    "reopen_without_chart_path": true,
+    "same_object_scoring_readonly": true,
+    "source_dependency_hashes_before_and_after_execution": true,
+    "unreachable_EASY_SQLite_NULL_preserved": true,
+    "uses_installed_model44_not_research_score_wrapper": true
+  },
+  "limits": [
+    "This is a source review. Actual installer/native/cache execution results and the final model header mapping are not yet provided.",
+    "The installer pins five changed parent files; final dependency manifests must correspond to the adopted v54 baseline for remaining headers.",
+    "Full-catalogue values must be recomputed and reconciled against actual originals before a deployment catalogue is claimed."
+  ],
+  "pinned_files_match_adopted_v54": true,
+  "pinned_installer_baseline_files_checked": 5,
+  "public_completion_helper_scope": {
+    "download_checks_public_MD5": true,
+    "full2640_inventory_must_be_retained": true,
+    "new_download_uses_atomic_rename": true,
+    "private_clock_label_or_fold_input": false,
+    "requested_public_index_tail_start": 512,
+    "same_pinned_public2640_catalogue_only": true,
+    "scope_expansion_over_original_public_alternative": 0,
+    "separate_log_preserves_execution": true,
+    "tail_is_throughput_partition_not_evaluation_denominator": true
+  },
+  "reviewed_source_sha256": {
+    "v57/install.py": "989999f12f96ebc9843014ba057bbff5e51dbe0303d4c34ee9c7c547fdc5703f",
+    "v57/integration/build.py": "94173bac9b74e406a7e162963bbe827b9384d2f2d1c8bb5e2df6e044c415514f",
+    "v57/integration/cache_probe.cpp": "6b9ef24603299ca3dc65233f282123b661b040d87d6b4eef6ca74e215197a84c",
+    "v57/integration/complete_public_catalog.py": "9043207e07e7278e3feb9ec947414e751b9a0f187ecb3439daf40692d3c90fee",
+    "v57/integration/product_probe.cpp": "1cd803f3eb8e4dbb915dd9ce65d4e906f599ead532c6b538762ef4f3731e49f2",
+    "v57/integration/restore_public_catalog.py": "8e62a4005c7c861bafe3a72e64d498082fab1f0c492773fb42da8717615814d8",
+    "v57/integration/verify.py": "93be477e59bddbdbf57e36c87822f8ae5ebfc0e20cc4421f1c4c4168c85d8bf2"
+  },
+  "reviewed_utc": "2026-12-05T18:28:38.390285+00:00",
+  "schema": "v57-installed-path-source-review-1"
+}

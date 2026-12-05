@@ -1,0 +1,29 @@
+{
+  "schema": "v57-selected-native-runtime-1",
+  "selected_round": "R5",
+  "model_checkpoint_sha256": "b63bde5f75fe1dcde00a769e24d53617d92810322229dae5e442574c26f42e90",
+  "round_lock_sha256": "d538ac5735288d6df8fd899fdf3a74933b66fd04a8d52425e3b0a4118e5c5d37",
+  "balance_protocol_sha256": "e657d61e703960f89c39207682fe4e56f17bccc71b0f3dc9e435d370a27fb780",
+  "native_patch_sha256": "b536c79a7aad2f30df4518bcb50e08ee75307c166a2602710b5a9b1b7cd1c4dc",
+  "runtime_header_sha256": {
+    "return_balance_v57.hpp": "93f8bf192f5a4299f3ccff5ffe21cb6e5e8ae40edf34d89382509ce5187e1f57",
+    "return_balance_weights_v57.hpp": "25204b7b8bcaa16a6191e1ac087bb180a47c20cf7450c88a1445940d657eed65"
+  },
+  "exported_coefficients_match_saved_model_exactly": true,
+  "feature_order": [
+    "JACK_linear",
+    "JACK_log",
+    "CHORD_linear",
+    "CHORD_log",
+    "TECH_linear",
+    "TECH_log",
+    "TECH_peak",
+    "TECH_work"
+  ],
+  "raw_interface": "chart_radar::v57::runtime::raw(const Terms&), returned JACK/CHORD/TECH",
+  "source_only_overlay_applied_first": "v57/motion/install_source.py",
+  "only_three_axes_replaced": true,
+  "new_six_terms_in_selected_runtime": false,
+  "gauge_and_five_other_axes_unchanged_by_runtime_wrapper": true,
+  "windows_builds": 0
+}

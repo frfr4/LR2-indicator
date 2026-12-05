@@ -1,0 +1,35 @@
+{
+  "version": "v57",
+  "cache_table": "radar_v57_de9d4ae87de505fc_chart",
+  "catalog_file": "charts-v57.tsv",
+  "parent_cache": "radar_v54_da2f46ca2ac806fe_chart",
+  "gauge_model": "unchanged v54/S",
+  "changed_axes": [
+    "JACK",
+    "CHORD",
+    "TECH"
+  ],
+  "old_7key_radar_cache_reused": false,
+  "non7_cache_preserved": true,
+  "catalog_policy": "separately recomputed timed rows only",
+  "windows_build_started": false,
+  "baseline_sha256": {
+    "LR2/chart_radar/tempo_q.hpp": "17989f730536b5476a91737be698e953579435a966668b93a837df26f440ceaf",
+    "LR2/chart_radar/catalog.hpp": "05d994c6636ab261f62858396de0930cc8116c9e5e1617272b93fe868c24fc18",
+    "LR2/chart_radar/sections.hpp": "5a14cab8cc0a1bab5e742c182cd91a9178fe7558cab71d1410f5f888ed028bcf",
+    "LR2/chart_radar/model44.hpp": "c9c7e2398d0776c44c5734f3b1ae3cdb3bf40f1092aa5835c04c252c6fe84196",
+    "LR2/chart_radar/tests/v47_runtime_check.cpp": "52fe5a51847601ecb19692218b484f69c93ce1f67ac6a27a4c0897f59a5a2afd"
+  },
+  "installed_sha256": {
+    "LR2/chart_radar/catalog.hpp": "419ad8165a00b599225814f74406be62254d23bd11e96d32c6f85d984e48b656",
+    "LR2/chart_radar/model44.hpp": "a7ff8f7713d3ef42ee03a81bb9db75d96a911a4d3d464fcfe17e8ec84b777040",
+    "LR2/chart_radar/return_balance_v57.hpp": "93f8bf192f5a4299f3ccff5ffe21cb6e5e8ae40edf34d89382509ce5187e1f57",
+    "LR2/chart_radar/return_balance_weights_v57.hpp": "25204b7b8bcaa16a6191e1ac087bb180a47c20cf7450c88a1445940d657eed65",
+    "LR2/chart_radar/sections.hpp": "5a14cab8cc0a1bab5e742c182cd91a9178fe7558cab71d1410f5f888ed028bcf",
+    "LR2/chart_radar/tempo_q.hpp": "db162cf425ad62df83a454705b6e9070b37c0a5e2307807e4ada5ac6f340578b",
+    "LR2/chart_radar/tests/v47_runtime_check.cpp": "23f995b806ac3ea6faca09994977938c3937bdc288a3ba6404f7ba07c696e770",
+    "LR2/chart_radar/v57_display_source.hpp": "9ca5f5fa3201ec54ad256af255553d685ee14ea28d8a9cb11c20467c507c4162",
+    "LR2/chart_radar/v57_return_support.hpp": "510010f2f5be2bf7cc57846c4a4e4306036b075721195694fe6b18141a8fc5b1"
+  },
+  "catalog_copied_or_promoted_by_installer": false
+}

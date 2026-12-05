@@ -1,0 +1,21 @@
+{
+  "audit_source_sha256": "199d3a9e026509bb973e00445dd5c9fb4ec4a0d51000a970bb001a850ee6ba19",
+  "baseline_sha256": "2146da8331513fbe41d6f7c474da8321892d3126afcd8fd5317b7d1f2267f084",
+  "branch_push_matches": [],
+  "changed": [],
+  "checked_file_counts": {
+    "historical_v53_v56": 2706,
+    "installed_native_headers": 103,
+    "installed_product": 8,
+    "released_product": 71,
+    "workflows": 45
+  },
+  "checked_utc": "2026-12-05T18:38:39.924736+00:00",
+  "new_fits": 0,
+  "outside808_opened": false,
+  "passed": true,
+  "private_targets_opened": false,
+  "schema": "v57-product-history-preservation-check-1",
+  "scope": "Public history/product and adopted native source hashes only; no private target/model replay.",
+  "uncertain_push_conditions": []
+}

@@ -1,0 +1,293 @@
+{
+  "schema": "v57-runtime-integration-1",
+  "original_charts": 7,
+  "synthetic_charts": 7,
+  "unique_charts": 14,
+  "visits_per_chart_per_runtime": 2,
+  "measurements_per_visit": 2,
+  "same_object_score_calls_per_visit": 2,
+  "fits": 0,
+  "human_play_measurements": 0,
+  "independent_human_accuracy_claim": false,
+  "gauge_fields_checked_exactly": [
+    "gauge_valid",
+    "gauge_flags",
+    "gauge_actions",
+    "gauge_basis_easy",
+    "gauge_basis_hard",
+    "gauge_cost_easy",
+    "gauge_cost_hard",
+    "gauge_encoded_easy",
+    "gauge_encoded_hard",
+    "gauge_path",
+    "gauge_unrounded",
+    "lamps"
+  ],
+  "S_gauge_inputs_and_unrounded_predictions_exact": true,
+  "same_chart_and_cross_chart_revisit_exact": true,
+  "five_unmodified_axes_exact": true,
+  "axis_changes": {
+    "NOTES": {
+      "changed": 0,
+      "minimum": 0,
+      "maximum": 0
+    },
+    "TECH": {
+      "changed": 0,
+      "minimum": 0,
+      "maximum": 0
+    },
+    "DELAY": {
+      "changed": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "JACK": {
+      "changed": 12,
+      "minimum": -4.079999999999927,
+      "maximum": 0.0
+    },
+    "CHORD": {
+      "changed": 10,
+      "minimum": -4.680000000000064,
+      "maximum": 0
+    },
+    "STAMINA": {
+      "changed": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "SCRATCH": {
+      "changed": 0,
+      "minimum": 0,
+      "maximum": 0
+    },
+    "SOF-LAN": {
+      "changed": 0,
+      "minimum": 0,
+      "maximum": 0
+    }
+  },
+  "cache_table": "radar_v57_de9d4ae87de505fc_chart",
+  "catalog_file": "charts-v57.tsv",
+  "cache_cases": [
+    {
+      "case": 0,
+      "scenario": "s",
+      "original": false,
+      "setup": {
+        "phase": "setup",
+        "scenario": "s",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    },
+    {
+      "case": 1,
+      "scenario": "sj",
+      "original": false,
+      "setup": {
+        "phase": "setup",
+        "scenario": "sj",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    },
+    {
+      "case": 2,
+      "scenario": "both",
+      "original": false,
+      "setup": {
+        "phase": "setup",
+        "scenario": "both",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    },
+    {
+      "case": 3,
+      "scenario": "fresh",
+      "original": false,
+      "setup": {
+        "phase": "setup",
+        "scenario": "fresh",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    },
+    {
+      "case": 4,
+      "scenario": "summary",
+      "original": false,
+      "setup": {
+        "phase": "setup",
+        "scenario": "summary",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    },
+    {
+      "case": 5,
+      "scenario": "timed",
+      "original": false,
+      "setup": {
+        "phase": "setup",
+        "scenario": "timed",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    },
+    {
+      "case": 6,
+      "scenario": "both",
+      "original": false,
+      "setup": {
+        "phase": "setup",
+        "scenario": "both",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    },
+    {
+      "case": 7,
+      "scenario": "both",
+      "original": true,
+      "setup": {
+        "phase": "setup",
+        "scenario": "both",
+        "old7_rejected": true,
+        "old_tsv_rejected": true,
+        "non7_preserved": true,
+        "current_non7_precedence": true,
+        "native_recalculation_matches": true,
+        "same_session_reselection": true,
+        "gauge_metadata_matches": true,
+        "summary_was_provisional": false,
+        "old_rows_unchanged": true
+      },
+      "reopen": {
+        "phase": "reopen",
+        "no_chart_path": true,
+        "native_roundtrip": true,
+        "old_rows_unchanged": true,
+        "non7_preserved": true
+      }
+    }
+  ],
+  "builds": {
+    "baseline/product_probe": {
+      "binary_sha256": "f176af0ce1ee1abb2b07d1d14851e5c7265aa5af5957bb3ed098adfe9e796c9b",
+      "dependencies": 104
+    },
+    "v57/product_probe": {
+      "binary_sha256": "c9b123b2d916c9ebc4f4b9f90b6ce347e2e2d627868548aa8a999d544b412a45",
+      "dependencies": 108
+    },
+    "v57/cache_probe": {
+      "binary_sha256": "3c2d9855d9e2cf828de19f56e093446cd909d44b875514e3d409927fa379ae46",
+      "dependencies": 115
+    }
+  },
+  "input_manifest_sha256": "bc75c0e6cbc16d8f91c00cb0e128eca4364f670326500d1e2e8ea20388dc08ce",
+  "source_evidence_unchanged_after_execution": true,
+  "integration_runner_sha256": "93be477e59bddbdbf57e36c87822f8ae5ebfc0e20cc4421f1c4c4168c85d8bf2",
+  "windows_game_or_package_build": false
+}

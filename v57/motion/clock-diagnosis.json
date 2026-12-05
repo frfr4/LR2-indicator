@@ -1,0 +1,2711 @@
+{
+  "binary_sha256": "4f5d0cf26f11f66789d22ad62766684fdee3c9d56fe1504edc43510819150ee4",
+  "candidate_fits": 0,
+  "interpretation": "Canonicalizing the original source once, before changing playback rate, preserves the normalized shape. Requantizing after speed changes perturbs shape and can switch the 1.5s block scope. Sparse TOTAL counterexample is an existing invalid gauge domain, not rounding noise.",
+  "native_only_diagnostics": [
+    {
+      "actual_pair_support_JACK": 41.80229207429358,
+      "id": "single4",
+      "kind": "clock",
+      "log_rate": -0.02020450731589927,
+      "native_JACK": 41.80229207429358,
+      "once_source_JACK": 41.802217667894446,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 41.802217667894446,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 22.017593721402143,
+          "frozen_pressure": 17.7645393300511,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 22.017693211220646,
+          "native_pressure": 17.76467320066071,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 24.672330322608353,
+          "frozen_pressure": 21.92513482352762,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 24.672439670243364,
+          "native_pressure": 21.925292093197662,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 27.403644261184194,
+          "frozen_pressure": 26.47380677553308,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 27.403761647820073,
+          "native_pressure": 26.47398868956383,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 30.13157680148482,
+          "frozen_pressure": 31.379743371399798,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 30.131696486622786,
+          "native_pressure": 31.379951222478738,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 32.805208705031454,
+          "frozen_pressure": 36.61395144721016,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 32.805465875987124,
+          "native_pressure": 36.61442169395838,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 35.40674965731653,
+          "frozen_pressure": 42.149561934713134,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 35.40688310077604,
+          "native_pressure": 42.14982571491162,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 37.93917017838731,
+          "frozen_pressure": 47.960168580528226,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 37.939441268338,
+          "native_pressure": 47.96075630565386,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 40.41531532992764,
+          "frozen_pressure": 54.02164236538396,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 40.41545183327886,
+          "native_pressure": 54.02196777043799,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 42.84966316426634,
+          "frozen_pressure": 60.309586632495,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 42.849814000638226,
+          "native_pressure": 60.30994506917858,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 45.25607101072222,
+          "frozen_pressure": 66.8014975662141,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 45.25622002310094,
+          "native_pressure": 66.80189055351201,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 9.800000000392828e-07,
+      "source_rounding_max_seconds": 4.4897959189382775e-07,
+      "speed": 0.98
+    },
+    {
+      "actual_pair_support_JACK": 42.595529062577334,
+      "id": "single4",
+      "kind": "clock",
+      "log_rate": 2.2204460492503128e-16,
+      "native_JACK": 42.595529062577334,
+      "once_source_JACK": 42.595529062577334,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 42.595529062577334,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 22.017593721402143,
+          "frozen_pressure": 17.7645393300511,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 22.017593721402143,
+          "native_pressure": 17.7645393300511,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 24.672330322608353,
+          "frozen_pressure": 21.92513482352762,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 24.672330322608353,
+          "native_pressure": 21.92513482352762,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 27.403644261184194,
+          "frozen_pressure": 26.47380677553308,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 27.403644261184194,
+          "native_pressure": 26.47380677553308,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 30.13157680148482,
+          "frozen_pressure": 31.379743371399798,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 30.13157680148482,
+          "native_pressure": 31.379743371399798,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 32.805208705031454,
+          "frozen_pressure": 36.61395144721016,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 32.805208705031454,
+          "native_pressure": 36.61395144721016,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 35.40674965731653,
+          "frozen_pressure": 42.149561934713134,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 35.40674965731653,
+          "native_pressure": 42.149561934713134,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 37.93917017838731,
+          "frozen_pressure": 47.960168580528226,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 37.93917017838731,
+          "native_pressure": 47.960168580528226,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 40.41531532992764,
+          "frozen_pressure": 54.02164236538396,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 40.41531532992764,
+          "native_pressure": 54.02164236538396,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 42.84966316426634,
+          "frozen_pressure": 60.309586632495,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 42.84966316426634,
+          "native_pressure": 60.309586632495,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 45.25607101072222,
+          "frozen_pressure": 66.8014975662141,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 45.25607101072222,
+          "native_pressure": 66.8014975662141,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 0,
+      "source_rounding_max_seconds": 5.551115123125783e-17,
+      "speed": 1
+    },
+    {
+      "actual_pair_support_JACK": 43.36116169726074,
+      "id": "single4",
+      "kind": "clock",
+      "log_rate": 0.01980482729859968,
+      "native_JACK": 43.36116169726074,
+      "once_source_JACK": 43.36123066525995,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 43.36123066525995,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 22.017593721402143,
+          "frozen_pressure": 17.7645393300511,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 22.017395274837448,
+          "native_pressure": 17.764271593519076,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 24.672330322608353,
+          "frozen_pressure": 21.92513482352762,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 24.67211118776086,
+          "native_pressure": 21.924820289704368,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 27.403644261184194,
+          "frozen_pressure": 26.47380677553308,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 27.403407990414987,
+          "native_pressure": 26.47344295392054,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 30.13157680148482,
+          "frozen_pressure": 31.379743371399798,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 30.13133020575522,
+          "native_pressure": 31.379327676736914,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 32.805208705031454,
+          "frozen_pressure": 36.61395144721016,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 32.80507488213842,
+          "native_pressure": 36.613716328169374,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 35.40674965731653,
+          "frozen_pressure": 42.149561934713134,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 35.406615842332656,
+          "native_pressure": 42.1492981578402,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 37.93917017838731,
+          "frozen_pressure": 47.960168580528226,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 37.939030674279465,
+          "native_pressure": 47.95987472368442,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 40.41531532992764,
+          "frozen_pressure": 54.02164236538396,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 40.41517769435173,
+          "native_pressure": 54.02131696468466,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 42.84966316426634,
+          "frozen_pressure": 60.309586632495,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 42.84950997098054,
+          "native_pressure": 60.30922820076776,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 45.25607101072222,
+          "frozen_pressure": 66.8014975662141,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 45.25591766492459,
+          "native_pressure": 66.80110458453835,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 1.0199999999627174e-06,
+      "source_rounding_max_seconds": 4.31372549014597e-07,
+      "speed": 1.02
+    },
+    {
+      "actual_pair_support_JACK": 126.96542556135735,
+      "id": "handoff2",
+      "kind": "clock",
+      "log_rate": -0.020204507315898818,
+      "native_JACK": 126.96542556135735,
+      "once_source_JACK": 126.96541471025583,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 126.96541471025571,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 51.813282868900856,
+          "frozen_pressure": 52.10392667773421,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 51.81339068528381,
+          "native_pressure": 52.104109984405916,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 60.95060510169141,
+          "frozen_pressure": 63.151696938238956,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 60.95087448217794,
+          "native_pressure": 63.15206006662005,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 71.72370869427883,
+          "frozen_pressure": 75.31868203757625,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 71.72401954542971,
+          "native_pressure": 75.31906221510475,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 83.27971909368478,
+          "frozen_pressure": 88.56053389268439,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 83.28003297494735,
+          "native_pressure": 88.56094948835049,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 94.52798865318289,
+          "frozen_pressure": 102.83444931434383,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 94.52858250411937,
+          "native_pressure": 102.83524064424509,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 105.03429008850718,
+          "frozen_pressure": 118.09874649883304,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 105.03453924486577,
+          "native_pressure": 118.09919309125824,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 113.95684438770724,
+          "frozen_pressure": 134.3112293751965,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 113.95705044353436,
+          "native_pressure": 134.31172469473069,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 122.2343136610906,
+          "frozen_pressure": 151.42973159843666,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 122.23462908279977,
+          "native_pressure": 151.43036609620782,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 130.0713803079547,
+          "frozen_pressure": 169.41111569412817,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 130.07155582729928,
+          "native_pressure": 169.41161783516696,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 137.60752874125916,
+          "frozen_pressure": 188.2112555135372,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 137.60774397228278,
+          "native_pressure": 188.2118060089419,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 5.880000000235697e-06,
+      "source_rounding_max_seconds": 4.897959184901879e-07,
+      "speed": 0.98
+    },
+    {
+      "actual_pair_support_JACK": 129.52902940302502,
+      "id": "handoff2",
+      "kind": "clock",
+      "log_rate": -7.771561172376099e-16,
+      "native_JACK": 129.52902940302502,
+      "once_source_JACK": 129.52902940302502,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 129.52902940302502,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 51.813282868900856,
+          "frozen_pressure": 52.10392667773421,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 51.813282868900856,
+          "native_pressure": 52.10392667773421,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 60.95060510169141,
+          "frozen_pressure": 63.151696938238956,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 60.95060510169141,
+          "native_pressure": 63.151696938238956,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 71.72370869427883,
+          "frozen_pressure": 75.31868203757625,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 71.72370869427883,
+          "native_pressure": 75.31868203757625,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 83.27971909368478,
+          "frozen_pressure": 88.56053389268439,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 83.27971909368478,
+          "native_pressure": 88.56053389268439,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 94.52798865318289,
+          "frozen_pressure": 102.83444931434383,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 94.52798865318289,
+          "native_pressure": 102.83444931434383,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 105.03429008850718,
+          "frozen_pressure": 118.09874649883304,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 105.03429008850718,
+          "native_pressure": 118.09874649883304,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 113.95684438770724,
+          "frozen_pressure": 134.3112293751965,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 113.95684438770724,
+          "native_pressure": 134.3112293751965,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 122.2343136610906,
+          "frozen_pressure": 151.42973159843666,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 122.2343136610906,
+          "native_pressure": 151.42973159843666,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 130.0713803079547,
+          "frozen_pressure": 169.41111569412817,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 130.0713803079547,
+          "native_pressure": 169.41111569412817,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 137.60752874125916,
+          "frozen_pressure": 188.2112555135372,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 137.60752874125916,
+          "native_pressure": 188.2112555135372,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 0,
+      "source_rounding_max_seconds": 4.440892098500626e-16,
+      "speed": 1
+    },
+    {
+      "actual_pair_support_JACK": 131.9585310170161,
+      "id": "handoff2",
+      "kind": "clock",
+      "log_rate": 0.0198048272985999,
+      "native_JACK": 131.9585310170161,
+      "once_source_JACK": 131.95861980949962,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 131.95861980949957,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 51.813282868900856,
+          "frozen_pressure": 52.10392667773421,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 51.8127550107298,
+          "native_pressure": 52.10327618457132,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 60.95060510169141,
+          "frozen_pressure": 63.151696938238956,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 60.9500805374351,
+          "native_pressure": 63.151130928939494,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 71.72370869427883,
+          "frozen_pressure": 75.31868203757625,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 71.72308208496065,
+          "native_pressure": 75.31800091984053,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 83.27971909368478,
+          "frozen_pressure": 88.56053389268439,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 83.27916655148977,
+          "native_pressure": 88.55986691455115,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 94.52798865318289,
+          "frozen_pressure": 102.83444931434383,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 94.52768440150933,
+          "native_pressure": 102.83397855146623,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 105.03429008850718,
+          "frozen_pressure": 118.09874649883304,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 105.03372242152459,
+          "native_pressure": 118.09797618980316,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 113.95684438770724,
+          "frozen_pressure": 134.3112293751965,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 113.9564853979136,
+          "native_pressure": 134.31059512797512,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 122.2343136610906,
+          "frozen_pressure": 151.42973159843666,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 122.23406916215097,
+          "native_pressure": 151.4290568594738,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 130.0713803079547,
+          "frozen_pressure": 169.41111569412817,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 130.0710043616642,
+          "native_pressure": 169.4102862212458,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 137.60752874125916,
+          "frozen_pressure": 188.2112555135372,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 137.60726390437512,
+          "native_pressure": 188.2105581840628,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 8.160000000145828e-06,
+      "source_rounding_max_seconds": 4.901960783953996e-07,
+      "speed": 1.02
+    },
+    {
+      "actual_pair_support_JACK": 214.4202562551558,
+      "id": "slow_axis_with_accompaniment",
+      "kind": "clock",
+      "log_rate": 1.1429404225176552,
+      "native_JACK": 214.4202562551558,
+      "once_source_JACK": 214.4212084443853,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 214.42120844438236,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.2778736092516797,
+          "frozen_pressure": 31.710349644599702,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.2778845351248242,
+          "native_pressure": 31.710819615455332,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.3789308275547938,
+          "frozen_pressure": 35.73193598184927,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.37894495954075624,
+          "native_pressure": 35.73245086699424,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.516565198688426,
+          "frozen_pressure": 40.12466740543047,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.516586571211926,
+          "native_pressure": 40.12523006186258,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.7038673210070601,
+          "frozen_pressure": 44.91423636986312,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.703894603844879,
+          "native_pressure": 44.914848935951554,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.9584676787822807,
+          "frozen_pressure": 50.12563654966226,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.9585045800047309,
+          "native_pressure": 50.12630465967655,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 1.3040180255536438,
+          "frozen_pressure": 55.78288087134885,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 1.3040644288226928,
+          "native_pressure": 55.78360159402885,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 1.772031151447804,
+          "frozen_pressure": 61.908716345782906,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 1.7721010283093503,
+          "native_pressure": 61.909496055457225,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 2.4041940991122766,
+          "frozen_pressure": 68.52582265664267,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 2.4042784413600176,
+          "native_pressure": 68.52666808481482,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 3.255032641060318,
+          "frozen_pressure": 75.65739937290525,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 3.2551619443259887,
+          "native_pressure": 75.65831156692917,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 4.395764392515094,
+          "frozen_pressure": 83.31733730085118,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 4.3959228063008355,
+          "native_pressure": 83.31831184726865,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 0.0001975660000006485,
+      "source_rounding_max_seconds": 4.897959193783663e-07,
+      "speed": 0.98
+    },
+    {
+      "actual_pair_support_JACK": 227.35135239071852,
+      "id": "slow_axis_with_accompaniment",
+      "kind": "clock",
+      "log_rate": 1.1631508098056809,
+      "native_JACK": 227.35135239071852,
+      "once_source_JACK": 227.35135239071852,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 227.35135239071852,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.2778736092516797,
+          "frozen_pressure": 31.710349644599702,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.2778736092516797,
+          "native_pressure": 31.710349644599702,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.3789308275547938,
+          "frozen_pressure": 35.73193598184927,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.3789308275547938,
+          "native_pressure": 35.73193598184927,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.516565198688426,
+          "frozen_pressure": 40.12466740543047,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.516565198688426,
+          "native_pressure": 40.12466740543047,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.7038673210070601,
+          "frozen_pressure": 44.91423636986312,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.7038673210070601,
+          "native_pressure": 44.91423636986312,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.9584676787822807,
+          "frozen_pressure": 50.12563654966226,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.9584676787822807,
+          "native_pressure": 50.12563654966226,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 1.3040180255536438,
+          "frozen_pressure": 55.78288087134885,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 1.3040180255536438,
+          "native_pressure": 55.78288087134885,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 1.772031151447804,
+          "frozen_pressure": 61.908716345782906,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 1.772031151447804,
+          "native_pressure": 61.908716345782906,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 2.4041940991122766,
+          "frozen_pressure": 68.52582265664267,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 2.4041940991122766,
+          "native_pressure": 68.52582265664267,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 3.255032641060318,
+          "frozen_pressure": 75.65739937290525,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 3.255032641060318,
+          "native_pressure": 75.65739937290525,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 4.395764392515094,
+          "frozen_pressure": 83.31733730085118,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 4.395764392515094,
+          "native_pressure": 83.31733730085118,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 0,
+      "source_rounding_max_seconds": 0,
+      "speed": 1
+    },
+    {
+      "actual_pair_support_JACK": 240.1546315337758,
+      "id": "slow_axis_with_accompaniment",
+      "kind": "clock",
+      "log_rate": 1.1829617571364712,
+      "native_JACK": 240.1546315337758,
+      "once_source_JACK": 240.15592446359796,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 240.15592446359813,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.2778736092516797,
+          "frozen_pressure": 31.710349644599702,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.2778630356148701,
+          "native_pressure": 31.709843309412552,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.3789308275547938,
+          "frozen_pressure": 35.73193598184927,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.3789152591095415,
+          "native_pressure": 35.73138244948363,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.516565198688426,
+          "frozen_pressure": 40.12466740543047,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.5165444250176796,
+          "native_pressure": 40.12406162573172,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.7038673210070601,
+          "frozen_pressure": 44.91423636986312,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.7038378672609512,
+          "native_pressure": 44.91357662369701,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 0.9584676787822807,
+          "frozen_pressure": 50.12563654966226,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 0.9584275647800579,
+          "native_pressure": 50.12492178553234,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 1.3040180255536438,
+          "frozen_pressure": 55.78288087134885,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 1.3039656700596889,
+          "native_pressure": 55.78210402021371,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 1.772031151447804,
+          "frozen_pressure": 61.908716345782906,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 1.7719643852883562,
+          "native_pressure": 61.90787506929671,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 2.4041940991122766,
+          "frozen_pressure": 68.52582265664267,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 2.404097206793922,
+          "native_pressure": 68.52491366394169,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 3.255032641060318,
+          "frozen_pressure": 75.65739937290525,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 3.254907005828793,
+          "native_pressure": 75.6564201251231,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 4.395764392515094,
+          "frozen_pressure": 83.31733730085118,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 4.395588099753761,
+          "native_pressure": 83.31628511889706,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 0.0002121620000004043,
+      "source_rounding_max_seconds": 4.90196078430094e-07,
+      "speed": 1.02
+    },
+    {
+      "actual_pair_support_JACK": 0,
+      "id": "disjoint_plus_remote_single",
+      "kind": "clock",
+      "log_rate": -0.020204507315898818,
+      "native_JACK": 0.0002293301886399138,
+      "once_source_JACK": 0.00015545906163220833,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 0.0001554590616322083,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 3.24441310972518e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 5.1610396210447706e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 2.3302557022358236e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 5.963111907189852e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 6.252561755383221e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 8.639876040775343e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 9.291936057703185e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00011232309495986652,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 4.764817902997871e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00013102949767009836,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 6.155502354962007e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00013619896364590347,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00015381607415481082,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.0002060557496715714,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00010495450901414756,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00021634373338190197,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 4.490509030321719e-09,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.0002393087755155965,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00029488334517432,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00031752025583798107,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 3.6259999998122794e-05,
+      "source_rounding_max_seconds": 4.897959184901879e-07,
+      "speed": 0.98
+    },
+    {
+      "actual_pair_support_JACK": 0,
+      "id": "disjoint_plus_remote_single",
+      "kind": "clock",
+      "log_rate": -7.771561172376099e-16,
+      "native_JACK": 0.00015624622128751966,
+      "once_source_JACK": 0.00015624622128751966,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 0.00015624622128751966,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 3.24441310972518e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 3.24441310972518e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 2.3302557022358236e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 2.3302557022358236e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 6.252561755383221e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 6.252561755383221e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 9.291936057703185e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 9.291936057703185e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 4.764817902997871e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 4.764817902997871e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 6.155502354962007e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 6.155502354962007e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00015381607415481082,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00015381607415481082,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00010495450901414756,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00010495450901414756,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 4.490509030321719e-09,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 4.490509030321719e-09,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00029488334517432,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00029488334517432,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 0,
+      "source_rounding_max_seconds": 4.440892098500626e-16,
+      "speed": 1
+    },
+    {
+      "actual_pair_support_JACK": 0,
+      "id": "disjoint_plus_remote_single",
+      "kind": "clock",
+      "log_rate": 0.0198048272985999,
+      "native_JACK": 0.00028172951461279057,
+      "once_source_JACK": 0.00015702166059593253,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 0.00015702166059593253,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 3.24441310972518e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 5.90290443476878e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 2.3302557022358236e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 7.370904807173956e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 6.252561755383221e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 9.173413253443084e-05,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 9.291936057703185e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00011744944108884986,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 4.764817902997871e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00010888418048569992,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 6.155502354962007e-05,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00017018314351525406,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00015381607415481082,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00020867078890933656,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00010495450901414756,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00023882139446862496,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 4.490509030321719e-09,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.00026473862644098815,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 0.00029488334517432,
+          "frozen_pressure": 0,
+          "frozen_supported_blocks": 0,
+          "native_blocks": 2,
+          "native_effort": 0.0003332597347851202,
+          "native_pressure": 0,
+          "native_supported_blocks": 0,
+          "pair_supported_blocks": 0,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 4.3860000001672006e-05,
+      "source_rounding_max_seconds": 4.901960783953996e-07,
+      "speed": 1.02
+    },
+    {
+      "actual_pair_support_JACK": 62.6723652114093,
+      "id": "prefix_disjoint_gap1.500000",
+      "kind": "clock",
+      "log_rate": -0.020204507315898818,
+      "native_JACK": 62.6723652114093,
+      "once_source_JACK": 62.6723942207602,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 62.67239422076001,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 28.848546573986454,
+          "frozen_pressure": 17.76440546179618,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 28.84872407565144,
+          "native_pressure": 17.76467320380295,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 32.23147115410666,
+          "frozen_pressure": 21.924998970011153,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 32.23176278240682,
+          "native_pressure": 21.92544936643475,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 35.76278649758419,
+          "frozen_pressure": 26.473806779300862,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 35.76292740672046,
+          "native_pressure": 26.47398869333172,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 39.44200227519542,
+          "frozen_pressure": 31.37971388625965,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 39.44214303880559,
+          "native_pressure": 31.379921735057476,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 43.267335019277105,
+          "frozen_pressure": 36.61395146510979,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 43.267605347872184,
+          "native_pressure": 36.61438790324469,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 47.23362766271812,
+          "frozen_pressure": 42.14956197370463,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 47.23380120329999,
+          "native_pressure": 42.14982575976563,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 51.331327743676624,
+          "frozen_pressure": 47.96016866542198,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 51.33151508475936,
+          "native_pressure": 47.96046252608034,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 55.547731099276426,
+          "frozen_pressure": 54.02136468317912,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 55.54810185265633,
+          "native_pressure": 54.02196795117847,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 67.31841646733064,
+          "frozen_pressure": 156.08170849019015,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 67.31869473157806,
+          "native_pressure": 156.08224321614026,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 71.68911830613149,
+          "frozen_pressure": 170.38660372888472,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 71.68934597616506,
+          "native_pressure": 170.38713952642757,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 9.799999999948739e-06,
+      "source_rounding_max_seconds": 4.897959184901879e-07,
+      "speed": 0.98
+    },
+    {
+      "actual_pair_support_JACK": 66.49246724526918,
+      "id": "prefix_disjoint_gap1.500000",
+      "kind": "clock",
+      "log_rate": -7.771561172376099e-16,
+      "native_JACK": 66.49246724526918,
+      "once_source_JACK": 66.49246724526918,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 66.49246724526918,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 28.848546573986454,
+          "frozen_pressure": 17.76440546179618,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 28.848546573986454,
+          "native_pressure": 17.76440546179618,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 32.23147115410666,
+          "frozen_pressure": 21.924998970011153,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 32.23147115410666,
+          "native_pressure": 21.924998970011153,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 35.76278649758419,
+          "frozen_pressure": 26.473806779300862,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 35.76278649758419,
+          "native_pressure": 26.473806779300862,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 39.44200227519542,
+          "frozen_pressure": 31.37971388625965,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 39.44200227519542,
+          "native_pressure": 31.37971388625965,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 43.267335019277105,
+          "frozen_pressure": 36.61395146510979,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 43.267335019277105,
+          "native_pressure": 36.61395146510979,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 47.23362766271812,
+          "frozen_pressure": 42.14956197370463,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 47.23362766271812,
+          "native_pressure": 42.14956197370463,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 51.331327743676624,
+          "frozen_pressure": 47.96016866542198,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 51.331327743676624,
+          "native_pressure": 47.96016866542198,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 55.547731099276426,
+          "frozen_pressure": 54.02136468317912,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 55.547731099276426,
+          "native_pressure": 54.02136468317912,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 67.31841646733064,
+          "frozen_pressure": 156.08170849019015,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 67.31841646733064,
+          "native_pressure": 156.08170849019015,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 71.68911830613149,
+          "frozen_pressure": 170.38660372888472,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 71.68911830613149,
+          "native_pressure": 170.38660372888472,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 0,
+      "source_rounding_max_seconds": 4.440892098500626e-16,
+      "speed": 1
+    },
+    {
+      "actual_pair_support_JACK": 62.7748230726188,
+      "id": "prefix_disjoint_gap1.500000",
+      "kind": "clock",
+      "log_rate": 0.0198048272985999,
+      "native_JACK": 62.7748230726188,
+      "once_source_JACK": 68.27046546786886,
+      "once_source_shape_max_seconds": 0,
+      "same_frozen_shape_JACK": 68.27046546786886,
+      "sample_diagnostics": [
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 28.848546573986454,
+          "frozen_pressure": 17.76440546179618,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 28.848598041846138,
+          "native_pressure": 17.764539330843256,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.5
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 32.23147115410666,
+          "frozen_pressure": 21.924998970011153,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 32.23151069723822,
+          "native_pressure": 21.92513482525557,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.4375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 35.76278649758419,
+          "frozen_pressure": 26.473806779300862,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 35.762685455804935,
+          "native_pressure": 26.47365022006801,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.375
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 39.44200227519542,
+          "frozen_pressure": 31.37971388625965,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 39.44201608003246,
+          "native_pressure": 31.379743379613203,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.3125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 43.267335019277105,
+          "frozen_pressure": 36.61395146510979,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 43.26731695356854,
+          "native_pressure": 36.61395146510934,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.25
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 47.23362766271812,
+          "frozen_pressure": 42.14956197370463,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 47.23361367708236,
+          "native_pressure": 42.149561973703555,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.1875
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 51.331327743676624,
+          "frozen_pressure": 47.96016866542198,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 51.33130047337791,
+          "native_pressure": 47.960168665419495,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.125
+        },
+        {
+          "frozen_blocks": 2,
+          "frozen_effort": 55.547731099276426,
+          "frozen_pressure": 54.02136468317912,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 55.54770338591456,
+          "native_pressure": 54.021364683173076,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": -0.0625
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 67.31841646733064,
+          "frozen_pressure": 156.08170849019015,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 2,
+          "native_effort": 59.86797027074999,
+          "native_pressure": 60.30958703404506,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0
+        },
+        {
+          "frozen_blocks": 1,
+          "frozen_effort": 71.68911830613149,
+          "frozen_pressure": 170.38660372888472,
+          "frozen_supported_blocks": 1,
+          "native_blocks": 1,
+          "native_effort": 71.68903307502724,
+          "native_pressure": 170.38624371892763,
+          "native_supported_blocks": 1,
+          "pair_supported_blocks": 1,
+          "u": 0.0625
+        }
+      ],
+      "shape_max_seconds": 1.1220000000200514e-05,
+      "source_rounding_max_seconds": 4.901960783953996e-07,
+      "speed": 1.02
+    },
+    {
+      "actual_TOTAL": 300,
+      "actual_gauge": [
+        0,
+        6.7378428779818815,
+        0,
+        0.58456171087514,
+        0,
+        0,
+        -1.0870833333333332,
+        0,
+        2.263418948201865,
+        2.263418948201865,
+        0,
+        4.000000000000001,
+        0,
+        4.000000000000001,
+        4.000000000000001,
+        1,
+        0,
+        100,
+        90,
+        100,
+        40,
+        100,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "actual_valid": false,
+      "changed_coordinates": [
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 0,
+          "normal": [
+            2.8390784635086144,
+            2.8390784635086144
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 1,
+          "normal": [
+            1.6094379124341003,
+            1.6094379124341003
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 2,
+          "normal": [
+            0.22190054307461274,
+            0.22190054307461274
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 3,
+          "normal": [
+            2,
+            2
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 4,
+          "normal": [
+            0.0834982688006913,
+            0.0834982688006913
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 5,
+          "normal": [
+            1.9077398259208267,
+            1.9077398259208267
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 9,
+          "normal": [
+            2.8658373187541826,
+            2.8658373187541826
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 12,
+          "normal": [
+            2.8658373187541826,
+            2.8658373187541826
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 13,
+          "normal": [
+            2.8658373187541826,
+            2.8658373187541826
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 14,
+          "normal": [
+            1.5025114357416316,
+            1.5025114357416316
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 15,
+          "normal": [
+            0.34747694054686046,
+            0.34747694054686046
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 16,
+          "normal": [
+            1.1327140895367813,
+            1.1327140895367813
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 17,
+          "normal": [
+            0.6931471805599453,
+            0.6931471805599453
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 18,
+          "normal": [
+            0.32116464541203693,
+            0.32116464541203693
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 19,
+          "normal": [
+            1.5559272804393014,
+            1.5559272804393014
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 20,
+          "normal": [
+            1.806135553117745,
+            1.806135553117745
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 21,
+          "normal": [
+            1.8783804385448037,
+            1.8783804385448037
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 22,
+          "normal": [
+            1.414925005572994,
+            1.414925005572994
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 23,
+          "normal": [
+            1.584773224506018,
+            1.584773224506018
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 24,
+          "normal": [
+            1.4210514220943904,
+            1.4210514220943904
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 25,
+          "normal": [
+            1.8964409329599707,
+            1.8964409329599707
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 26,
+          "normal": [
+            1.4627824967090064,
+            1.4627824967090064
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 27,
+          "normal": [
+            0.33144785212572664,
+            0.33144785212572664
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 28,
+          "normal": [
+            1.0746845029187346,
+            1.0746845029187346
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 30,
+          "normal": [
+            1.741666580365644,
+            1.741666580365644
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 32,
+          "normal": [
+            0.6931471805599453,
+            0.6931471805599453
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 34,
+          "normal": [
+            1.5748076839577692,
+            1.5748076839577692
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 36,
+          "normal": [
+            1.7718709266509418,
+            1.7718709266509418
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 37,
+          "normal": [
+            0.3464898802846237,
+            0.3464898802846237
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 40,
+          "normal": [
+            0.23980562271841369,
+            0.23980562271841369
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 45,
+          "normal": [
+            -1.8242415571201354,
+            -1.8242415571201354
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 46,
+          "normal": [
+            -0.16984821893302393,
+            -0.16984821893302393
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 47,
+          "normal": [
+            0.34051365252066934,
+            0.34051365252066934
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 48,
+          "normal": [
+            -0.0397289390326252,
+            -0.0397289390326252
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 49,
+          "normal": [
+            -0.01602908842113382,
+            -0.01602908842113382
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 50,
+          "normal": [
+            -0.05802958661804669,
+            -0.05802958661804669
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 52,
+          "normal": [
+            0.16685889640787477,
+            0.16685889640787477
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 55,
+          "normal": [
+            1.5511594984633188,
+            1.3508965658772032
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 56,
+          "normal": [
+            0.29740485754820584,
+            0.22433752961245731
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 57,
+          "normal": [
+            1.8317193827853964,
+            1.7097450745533218
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 58,
+          "normal": [
+            1.1597883728369462,
+            0.7858261066305595
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 59,
+          "normal": [
+            0.680837526760056,
+            0.6931471805599453
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 60,
+          "normal": [
+            2.090397111459602,
+            1.8290532188099278
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 61,
+          "normal": [
+            1.5802542564302144,
+            1.48930046632502
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 62,
+          "normal": [
+            0.30565456974538036,
+            0.2739585489755771
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 63,
+          "normal": [
+            1.8752951704214187,
+            1.7824420052142038
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 64,
+          "normal": [
+            1.1599069875711747,
+            1.1014179164096287
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 65,
+          "normal": [
+            0.6931133156182893,
+            0.6931471805599453
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 66,
+          "normal": [
+            2.1181960456569344,
+            2.018349068971118
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 67,
+          "normal": [
+            1.603524240769409,
+            1.620398498862524
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 68,
+          "normal": [
+            0.3146755939219071,
+            0.32054045694923416
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 69,
+          "normal": [
+            1.889093291055974,
+            1.9053516667242756
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 70,
+          "normal": [
+            1.2051040262140984,
+            1.2203689602730805
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 71,
+          "normal": [
+            0.6931387142170119,
+            0.6931471805599453
+          ]
+        },
+        {
+          "actual": [
+            0,
+            0
+          ],
+          "i": 72,
+          "normal": [
+            2.1482014096700386,
+            2.1671096937591603
+          ]
+        }
+      ],
+      "kind": "sparse_TOTAL",
+      "normal_TOTAL": 160,
+      "normal_gauge": [
+        1.0870833333333332,
+        6.7378428779818815,
+        0.21635676041666674,
+        0.58456171087514,
+        1.0870833333333332,
+        0,
+        0,
+        0,
+        2.263418948201865,
+        2.263418948201865,
+        0,
+        4.000000000000001,
+        0,
+        4.000000000000001,
+        4.000000000000001,
+        1,
+        0,
+        100,
+        48,
+        100,
+        40,
+        100,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "normal_valid": true
+    }
+  ],
+  "no_product_modified": true,
+  "schema": "v57-source-clock-boundary-diagnosis-1",
+  "source_sha256": {
+    "clock_diagnosis.cpp": "137b862ab379d79a7a3cb47f5d6dc98cc7258d503e177c0b6299f6741a72509e",
+    "probe.cpp": "26eb38a8f77b0b2471c750b783812f3459dcbddef3741b6e256afa7a5a025128",
+    "return_support.hpp": "510010f2f5be2bf7cc57846c4a4e4306036b075721195694fe6b18141a8fc5b1"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "Windows_builds": 0,
+  "actual_native_output_sha256": "2c2ca38ea92cf8b393a5811fc6cde91270ece2cf162af521b550cb2b22725073",
+  "actual_native_snapshot_sha256": "f786a79036429f187b9f24ab8d9aa48d8b7b3e11e81a910fa5cdc6262a2d616c",
+  "actual_originals": 1491,
+  "archived_source_clock_output_sha256": "c361318823ddf5833c87e6b8d98f8d693e1fb46d0af8924ae1298012b5e52d1f",
+  "comparison": "Same R5 runtime coefficients, exact original BMS terms versus the retained microsecond source-clock terms",
+  "different_counts": [
+    1372,
+    1372,
+    0,
+    102,
+    56,
+    0
+  ],
+  "fields": [
+    "JACK_raw",
+    "CHORD_raw",
+    "TECH_raw",
+    "JACK_display",
+    "CHORD_display",
+    "TECH_display"
+  ],
+  "interpretation": "Archive role results are not automatically exact-BMS role results. Re-evaluate available original roles separately; keep missing coverage explicit.",
+  "maximum_absolute_difference": [
+    4.551332498315787,
+    0.003909153369818341,
+    0.0,
+    4.560000000000002,
+    0.010000000000047748,
+    0.0
+  ],
+  "model_fits": 0,
+  "network_requests": 0,
+  "new_labels_opened": 0,
+  "postfit_boundary_diagnostic": {
+    "JACK_passed": true,
+    "arithmetic_tolerance": 1e-09,
+    "device_rows": 108,
+    "device_views": 2,
+    "layouts": 6,
+    "matrix_private_sha256": "fd3bb03cafe70260160418f034396644253b2e3dd3ee8f3fead542dedf0bbe6d",
+    "maximum_decrease_JCT_raw_then_display": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "new_human_teaching_targets": 0,
+    "originals": 3,
+    "rates": [
+      0.98,
+      1.0,
+      1.02
+    ],
+    "raw_and_display_decrease_counts_JCT": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "selection": "Three largest absolute JACK precision differences among the then-completed 1487 originals; computational diagnostic only",
+    "selection_private_sha256": "48fa523fcaa4617ca691af43ce17f30663e33d0ba5493894ffa272a4d51162a5",
+    "unique_native_conditions": 54,
+    "unique_native_speed_pairs_per_axis": 36
+  },
+  "private_difference_sha256": "88d0b7fc6435621e1853c6f1b6d3e251cbb184d192412add20a0a719a976e64f",
+  "public_original_denominator": 2640,
+  "runner_sha256": "9f6d5c27b36648bba34bf500ef95e5a5b886282e0af9da0ec0cadf8586bce95b",
+  "runtime_binary_sha256": "46c73ec9b30b0664f52945163be7aa2181b350adf45741d966643ade05061d3c",
+  "runtime_coefficients_sha256": "25204b7b8bcaa16a6191e1ac087bb180a47c20cf7450c88a1445940d657eed65",
+  "schema": "v57-original-precision-boundary-validation-1",
+  "unavailable_originals": 1149
+}

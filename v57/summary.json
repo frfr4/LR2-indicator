@@ -1,0 +1,154 @@
+{
+  "schema": "v57-R5-installed-checkpoint-1",
+  "recorded_kst": "2026-12-06T03:38:43.256526+09:00",
+  "state": "R5 balance selected and installed runtime validated; full original catalogue awaits external-request permission",
+  "selected_round": "R5",
+  "balance_core_passed": true,
+  "current_released_product": "v54/S",
+  "new_product_adoption_complete": false,
+  "new_Windows_builds": 0,
+  "isolated_installed_source": "/workspace/scratch/7d644b5306c4/OpenLR2-v57",
+  "cache_table": "radar_v57_de9d4ae87de505fc_chart",
+  "catalogue_file": "charts-v57.tsv",
+  "full_catalogue_created": false,
+  "joint_model_attempts": 30,
+  "successful_optimizer_attempts": 20,
+  "diagnostic_LP_calls": 18,
+  "total_optimizer_calls": 48,
+  "R5_saved_models_replayed": 6,
+  "R5_full_roles91": 89,
+  "R5_family_OOF91": 89,
+  "R5_expanded97": 95,
+  "specialist47": {
+    "baseline": {
+      "tied_top1": 26,
+      "top2": 40,
+      "within80": 43
+    },
+    "candidate": {
+      "tied_top1": 26,
+      "top2": 40,
+      "within80": 43
+    },
+    "charts": 47,
+    "lost_existing_positive": {
+      "top2": 0,
+      "within80": 0
+    },
+    "passed": true,
+    "top1_is_diagnostic_only": true
+  },
+  "directional_cases": [
+    {
+      "candidate_margin": 5.2900000000000205,
+      "corrected": false,
+      "improved": true,
+      "overstated_axis": "JACK",
+      "prior_margin": 7.220000000000027
+    },
+    {
+      "candidate_margin": 3.009999999999991,
+      "corrected": false,
+      "improved": true,
+      "overstated_axis": "CHORD",
+      "prior_margin": 7.690000000000055
+    }
+  ],
+  "archived_clock_whole2640": {
+    "absolute_radar_accuracy": "no absolute human radar targets; change distribution only",
+    "changed_axis_values": {
+      "CHORD": 2634,
+      "DELAY": 0,
+      "JACK": 2640,
+      "NOTES": 0,
+      "SCRATCH": 0,
+      "SOF-LAN": 0,
+      "STAMINA": 0,
+      "TECH": 0
+    },
+    "charts": 2640,
+    "eight_axis_winner_changes": 17,
+    "six_axis_winner_changes": 17,
+    "target_absolute_delta": {
+      "CHORD": {
+        "max": 66.05999999999949,
+        "mean": 2.246185606060605,
+        "min": 0.0,
+        "n": 2640,
+        "p90": 5.059999999999945
+      },
+      "JACK": {
+        "max": 32.809999999999945,
+        "mean": 2.1006553030303023,
+        "min": 0.00999999999999801,
+        "n": 2640,
+        "p90": 4.481000000000017
+      },
+      "TECH": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2640,
+        "p90": 0.0
+      }
+    },
+    "target_delta": {
+      "CHORD": {
+        "max": 0.0,
+        "mean": -2.246185606060605,
+        "min": -66.05999999999949,
+        "n": 2640,
+        "p90": -0.1700000000000017
+      },
+      "JACK": {
+        "max": -0.00999999999999801,
+        "mean": -2.1006553030303023,
+        "min": -32.809999999999945,
+        "n": 2640,
+        "p90": -0.20000000000001705
+      },
+      "TECH": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2640,
+        "p90": 0.0
+      }
+    }
+  },
+  "actual_original_scope": {
+    "requested": 2640,
+    "completed": 1491,
+    "unavailable": 1149,
+    "calculation_failures": 0
+  },
+  "actual_role_scope": {
+    "all_existing_roles_and_specialists": 144,
+    "actual_available": 82,
+    "unavailable": 62,
+    "current91_actual": 49,
+    "expanded97_actual": 49,
+    "specialist47_actual": 33,
+    "known_directional_cases_actual": 2
+  },
+  "installed_runtime_integration": {
+    "original_charts": 7,
+    "synthetic_charts": 7,
+    "cache_scenarios": 8,
+    "separate_cache_processes": 16,
+    "gauge_exact": true,
+    "five_other_axes_exact": true,
+    "TECH_display_exact": true
+  },
+  "external_request_permission": "requested asynchronously; no user approval received at this checkpoint",
+  "full_actual_native_regression_claimed": false,
+  "new_independent_human_accuracy_claimed": false,
+  "source_reports": {
+    "model": "v57/model/rounds/R5/results.json",
+    "model_replay": "v57/model/rounds/R5/replay.json",
+    "actual_roles": "v57/model/rounds/R5/actual-native-1491.json",
+    "source_native": "v57/motion/source-native-catalogue-partial.json",
+    "integration": "v57/integration/results/final.json",
+    "execution_ledger": "v57/model/execution-ledger.json"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "Windows_builds": 0,
+  "blocked_before_output_directory": true,
+  "code_sha256": "ca013c3d4cfb3f83bbb3b5a97902ef373c7b60f94363f25f5f5a546879da430a",
+  "command_returncode": 1,
+  "expected_reason": "Full 2640-original native validation is not complete; no catalogue may be generated",
+  "fixed_actual_originals": 1491,
+  "network_requests": 0,
+  "required_originals": 2640,
+  "schema": "v57-incomplete-catalogue-guard-1",
+  "unavailable_originals": 1149
+}

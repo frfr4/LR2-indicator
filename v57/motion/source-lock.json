@@ -1,0 +1,14 @@
+{
+  "candidate_verified_in_isolated_native_runtime": true,
+  "exact_source_scope": "Only returns_o::observe JACK/CHORD Gesture+2. Correct source normalization precedes physical-sample microsecond rounding. Actual same-lane predecessor support is determined within each sample and whole recovery block.",
+  "locked_at_unix_ns": 1796494915645619029,
+  "parameter_fit_count": 0,
+  "product_installed": false,
+  "schema": "v57-display-source-lock-1",
+  "source": {
+    "display_source.hpp": "9ca5f5fa3201ec54ad256af255553d685ee14ea28d8a9cb11c20467c507c4162",
+    "install_source.py": "a161ed294959a1fc774d548e848cf5f5e21dae9f7d31acdef16177ade5e7480f",
+    "return_support.hpp": "510010f2f5be2bf7cc57846c4a4e4306036b075721195694fe6b18141a8fc5b1"
+  },
+  "verified_report_sha256": "979d86aef202a9f13c161381cc45347ea7bf2b4a1bf6d9d556b1c26f288bac59"
+}

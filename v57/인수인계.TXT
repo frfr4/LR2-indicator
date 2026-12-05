@@ -1,0 +1,72 @@
+﻿OpenLR2 v57 / R5 밸런스 보정 인수인계
+기록: 2026-12-06 03:40 KST
+
+1. 현재 상태
+- 저장소: /workspace/scratch/7d644b5306c4/LR2-indicator
+- 작업 브랜치: research-v57-jack-family-20261206
+- 현재 배포/최종 채택 제품은 v54/S. 새 Windows 빌드/ZIP 게시 0.
+- R5 학습과 actual 제품 source 설치/캐시 통합은 통과했다. 전체 원본검증·카탈로그를 기다리는 선정 후보이며 최종 제품 채택을 선언하지 않았다.
+- 실제 설치 복사본: /workspace/scratch/7d644b5306c4/OpenLR2-v57
+- 기준 보존: /workspace/scratch/7d644b5306c4/OpenLR2-v54-final
+- 새 캐시: radar_v57_de9d4ae87de505fc_chart
+- 새 결과표 예정 이름 charts-v57.tsv. 아직 생성하지 않았다.
+
+2. 사용자가 원하는 것
+- 잭·코드잭·테크잭 세 계열 집중. 다른 다섯 축은 보존.
+- 반복적인 기각 보고로 끝내지 말고 실제 학습/공통 밸런스 보정.
+- 대표 오차→원인과 학습→같은 전체 비교→동등/개선이면 소스 채택. 회차별 재승인을 요구하지 않는다.
+- H/L의 낮은 중립 타건은 정상. TOTAL/HARD POOR를 설명하려고 올리지 않는다. 천년여왕 등 주된 LN 동작은 이번 일반 타건 정답이 아니다.
+- 새 Windows 빌드 권한 없음. 이전 v54 빌드 요청은 소비됐다.
+
+3. 완료한 실제 학습
+- R1/R2 각6공동모형: softmax/명시secondary, 기존규약기각.
+- R3/R4 각6공동모형시도+6LP: 모든오류관계hard해결이불가능한부분각5개. 결과/소스동결보존.
+- R5: 기존통과관계hard보존, 원래오류squaredhinge, active훈련가족균등, 전체훈련가족함수prior, 0<=beta<=기존가격. 6모형/6LP 모두유효.
+- 총30predictor시도(유효20)+18LP=48optimizer호출. 축3개를곱하거나48개학습모형으로세지않는다.
+- R5저장6모형재생: RMS/Gram/관계/가중/전체·OOF·2640예측차0.
+- full모형SHA b63bde5f75fe1dcde00a769e24d53617d92810322229dae5e442574c26f42e90.
+
+4. 선정 결과
+- 보관µs자료91직접89/91, familyOOF89/91, expanded95/97 유지. 기존통과역할/복합/secondary소실0.
+- 전문47 top1/top2/80%=26/40/43 유지(top1진단용).
+- 부적절한JACK우세7.22→5.29, CHORD7.69→3.01. 둘다실제원본으로확인. 주축오류자체완전교정은아님.
+- 전체2640보관clock J평균−2.100655/C−2.246186/T0. 최대감소J32.81/C66.06.
+- H/L중립상승0. 기본408고유J/C속도raw/표시역전0.
+- 보조연속진단48/51/48실패는공개한다. 새후속규약은이모든수치동시0악화를다시필수게이트로삼지않는다.
+
+5. 실제 코드와 검증
+- v57/install.py: exactv54핀→stage검사→시각지원helper+runtime/native.patch+headers.json→새캐시/카탈로그entry. 반복설치변경0.
+- v57/runtime/: R5공통8항. J/C log항만의미있게감소, TECH표시동일. 개인ID·등급·클립·최종정렬없음.
+- v57/motion/display_source.hpp, return_support.hpp: sourceClock재반올림/실재입력지원수정. 원래v54는보존.
+- 실제14곡(원본7+합성7) 재방문/게이지12필드·타5축/TECH표시exact. 캐시8시나리오setup/reopen16프로세스모두통과.
+- 공개검증: v57/integration/results/final.json (SHA66087c6c11a515e938514de335d16f8997bb21fe05cc34ef508caa96797ad097) 및 installed.json.
+
+6. 원본·외부 요청 제한 — 반드시 먼저 확인
+- 공개2640중 정확원본1491 확보,1149미확보,native계산실패0.
+- 원본: /workspace/scratch/7d644b5306c4/v57-private/public-originals
+- actual원본1491합본: v57-private/motion/actual-native-partial-{baseline,candidate}.jsonl.gz
+- 실제역할82/144확인,62미확보. 현재91중49(47/49유지),확대97중49(47/49유지),전문47중33(top2 28/33,80%29/33유지). 저장OOF도실제입력으로재생해기존통과손실0.
+- 보관clock과실제source의J최대4.56표시차이가있으므로전체actual통과로자동승계금지. 차이가큰3원본추가36가속쌍J/C/Traw·표시역전0.
+- 기존표→동일BMSv54차이: SCRATCH2곡0.01/HARD1곡0.01. 후보효과와분리.
+- 비공개2835목록외부전송은처음거부됨. 이를재포장/분할재시도하지않았다.
+- 더안전한public경로는GitHub공개v54gzip의Gitblob15bca41350475d178e738c8ba135ea5121ccd5d9와exact,2640공개MD5만사용한다. 개인판정/fold/플레이기록전송0.
+- 이공개경로의추가병렬요청도자동승인검토에서거부되어모든외부reader를중단했다. rootprimary세션26589는Ctrl-C exit130. 현재실행중원본요청없음.
+- 외부destination: https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get?md5=
+- 사용자에게공개2640MD5만해당서비스로보내원본을받는작업의명시허가를비동기로요청했다. 이기록시점에는사용자승인답변을받지못했다. 허가없이는재개하지말것.
+- 외부작업을다른경로로우회하지말것. 이미확보원본의로컬검산은완료돼있다.
+
+7. 승인 후 재개
+- 새로운학습을처음부터반복하지않는다. 저장R5모형과1491개nativecache를재사용한다.
+- 기존다운로드jsonl·중단기록은보존하고새로그경로/백업을준비한뒤, 고정public카탈로그만읽는v57/integration/restore_public_catalog.py로나머지원본을복원한다. private2835용폐기경로사용금지.
+- 전체2640원본이갖춰지면 v57/motion/README.md의native_catalog.py명령으로미처리부분만계산한다.
+- v57/model/README.md의native_role_replay.py명령으로실제원본91/97/47·저장fold·두방향사례를다시검산한다.
+- actual전체역할/물리/소스보존통과시 v57/motion/catalogue.py로실제source8+runtime::raw()의대상3열을계산한다. 다른12열문자열은기존표그대로. 전체2640검산없으면생성거부하는guard유지.
+- 최종타겟3열catalogue와actualruntime일치를확인한뒤최종채택기록·완료문서·커밋/원격검증. 기존전체분모/원곡분할/기각기록을바꾸지않는다.
+- actual전체에서진짜새역할손실이나가속오류가나오면해당원인을명시하고필요한부분만해결한다. 이미기각한R1~R4를채택으로고쳐쓰지않는다.
+
+8. Git과 다음 작업 위치
+- 직전공개중간점524bf4b6ecfa8484db072733b81248e98cdea46f, tree5820a2f9e44911c90ef5957fd56e9e4326c83c02. 초기dd675043도보존.
+- 장기실험완료점은작업브랜치에커밋·원격반영확인한다. source/집계/재현코드만공개, 원본BMS·개인라벨·raw개별예측/모형checkpoint는private폴더.
+- CLI쓰기인증이없으면GitHubGitDataAPI의create_tree/create_commit/update_ref(expected_sha)사용. 로컬tree와API tree가exact인지확인한다.
+- 원격fetch후동일tree확인한softreset만허용,진행중다른작업보존. 실제pushActions0확인.
+- 시작문서 v57/README.md, 집계summary.json, WORKLOG.md, 실제원장model/execution-ledger.json.

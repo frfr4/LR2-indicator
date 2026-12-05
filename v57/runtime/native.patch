@@ -1,0 +1,19 @@
+--- a/LR2/chart_radar/model44.hpp
++++ b/LR2/chart_radar/model44.hpp
+@@ -7,6 +7,7 @@
+ #include "clear47.hpp"
+ #include "gauge_s.hpp"
+ #include "axis_r.hpp"
++#include "return_balance_v57.hpp"
+ namespace chart_radar::v44 {
+ inline double scaled(double x,const parameters::Curve& c) {
+     int i=1;
+@@ -26,7 +27,7 @@
+         const double source=v53::returns_o::points(v53::independent::Flow,notes.reading);
+         result[detailOrder[0]]=std::round(100.*v53::balance::scaled(0,source,notes.peak,notes.work))/100.;
+     }
+-    return result;
++    return v57::runtime::apply(result,x);
+ }
+ inline double compound(const Scores& scores) {
+     return v47::physicalRating(scores);

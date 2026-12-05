@@ -1,0 +1,25 @@
+{
+  "Windows_builds": 0,
+  "artifact_sha256": {
+    "v57/README.md": "5d10094c251397d642c97b01bceefc746add4946b7e5c7b49a79e4f59a43d003",
+    "v57/audit/preservation-final.json": "3d21a9d6ea1a6dc0925071ca6635ca6e7381c3cb0734955921518ffcd373e788",
+    "v57/audit/results-audit.json": "195ac23b802010808b1886ceea082f07b3dfadfeb8319daa8aefa1e65ae0fff3",
+    "v57/summary.json": "c153e406b0d3ae8be8ac90e14534bf327274fe19d3d3cda5d08c368dcb8cf77e"
+  },
+  "checked": [
+    "30 predictor attempts, 20 optimizer successes, 18 LPs and 48 total calls are distinct",
+    "R5 core passed and runtime/cache installed; full product adoption and native catalogue remain incomplete",
+    "Original coverage 1491/2640 and actual role union 82/144; missing rows retained",
+    "Two directional margins improved but both wrong winners remain",
+    "TECH retained rather than claimed repaired; inherited raw drops are not hidden",
+    "Clock-based whole-catalogue change distribution is not exact-BMS accuracy",
+    "External helper rejection stopped original reader; no unapproved retry",
+    "Old SCRATCH/HARD catalogue differences distinguished from candidate changes"
+  ],
+  "consistent": true,
+  "network_requests": 0,
+  "new_fits": 0,
+  "private_labels_or_models_opened": false,
+  "reviewed_kst": "2026-12-06T03:41:35.069125+09:00",
+  "schema": "v57-handoff-consistency-review-1"
+}

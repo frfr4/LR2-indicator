@@ -1,0 +1,17 @@
+{
+  "schema": "v57-published-checkpoint-1",
+  "branch": "research-v57-jack-family-20261206",
+  "remote_commit": "524bf4b6ecfa8484db072733b81248e98cdea46f",
+  "tree": "5820a2f9e44911c90ef5957fd56e9e4326c83c02",
+  "parent": "dd675043425a10b9043dff3efd4e3afbe07598f3",
+  "remote_reference_verified": true,
+  "local_tree_equal_after_fetch": true,
+  "push_workflow_runs": 0,
+  "completed_rounds_in_checkpoint": ["R1", "R2"],
+  "joint_predictor_fits_in_checkpoint": 12,
+  "runtime_source_fix_validated": true,
+  "final_coefficients_adopted_at_checkpoint": false,
+  "source_only_private_clock_rows": 2835,
+  "new_Windows_builds": 0,
+  "individual_training_data_or_BMS_published": false
+}

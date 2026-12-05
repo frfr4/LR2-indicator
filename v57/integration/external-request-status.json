@@ -1,0 +1,23 @@
+{
+  "schema": "v57-external-restoration-status-1",
+  "recorded_kst": "2026-12-06T03:35:34.288997+09:00",
+  "status": "paused_pending_explicit_destination_permission",
+  "private_2835_request_retried": false,
+  "public_source_only": "v54/results/charts-v54.tsv.gz",
+  "public_git_blob": "15bca41350475d178e738c8ba135ea5121ccd5d9",
+  "public_universe": 2640,
+  "public_reader_logged_successes": 1481,
+  "exact_original_files_present": 1491,
+  "external_destination": "https://bms-score-viewer-backend.sayakaisbaka.workers.dev/bms/score/get",
+  "parallel_request_automatic_review": "rejected",
+  "review_reason_summary": "External host classified as unverified and local chart identifiers as private; explicit user destination authorization was requested.",
+  "primary_reader_stopped_after_rejection": true,
+  "primary_reader_exit_code": 130,
+  "user_permission_requested_asynchronously": true,
+  "personal_labels_or_player_records_sent": false,
+  "private_clock_list_read_by_public_scripts": false,
+  "all_2640_originals_claimed": false,
+  "full_actual_catalogue_generated": false,
+  "installed_runtime_integration_passed": true,
+  "integration_sha256": "66087c6c11a515e938514de335d16f8997bb21fe05cc34ef508caa96797ad097"
+}

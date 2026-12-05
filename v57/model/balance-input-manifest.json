@@ -1,0 +1,412 @@
+{
+  "R1_R2_fits_already_completed": 12,
+  "R3_dimensions": 8,
+  "R4_dimensions": 14,
+  "catalogue_charts": 2640,
+  "clock_charts": 2835,
+  "control_conditions": 1224,
+  "control_original_or_fixture_ids": 34,
+  "hardware_mean_used_for_runtime": true,
+  "native_terms": 8,
+  "new_balance_fits": 0,
+  "new_physical_terms": 6,
+  "new_six_prior": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "original_source_microsecond_precision_limitation_disclosed": true,
+  "prior_centre": "repaired physical source with deployed coefficients; not promoted to adopted baseline",
+  "private_input_sha256": "6415d42a6e78acb59772fa83b716a77f71687a45a1363c7cbb787287ec6af0a0",
+  "schema": "v57-balance-input-manifest-1",
+  "source_native_five_preserved_axes_and_lamps_equal": true,
+  "source_only_catalogue_delta": {
+    "1": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 2640,
+      "p90": 0.0
+    },
+    "3": {
+      "max": 0.0,
+      "mean": -0.0002878787878788087,
+      "min": -0.06999999999999318,
+      "n": 2640,
+      "p90": 0.0
+    },
+    "4": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 2640,
+      "p90": 0.0
+    }
+  },
+  "source_only_current91": {
+    "all_declared_primary_within80": 88,
+    "any_named_tied_first": 89,
+    "charts": 91,
+    "declared_axes": {
+      "CHORD": {
+        "n": 17,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.976861561658306,
+          "min": 0.6066465481912,
+          "n": 17,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.19335345180880004,
+          "mean": 0.011373732459341179,
+          "min": 0.0,
+          "n": 17,
+          "p90": 0.0
+        },
+        "within80": 16
+      },
+      "DELAY": {
+        "n": 18,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9629405563375679,
+          "min": 0.7895267984873522,
+          "n": 18,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.010473201512647856,
+          "mean": 0.0005818445284804364,
+          "min": 0.0,
+          "n": 18,
+          "p90": 0.0
+        },
+        "within80": 17
+      },
+      "JACK": {
+        "n": 18,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9923533127787363,
+          "min": 0.8623596300172546,
+          "n": 18,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 18,
+          "p90": 0.0
+        },
+        "within80": 18
+      },
+      "NOTES": {
+        "n": 39,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.986281797226526,
+          "min": 0.8572705934950262,
+          "n": 39,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 39,
+          "p90": 0.0
+        },
+        "within80": 39
+      },
+      "SCRATCH": {
+        "n": 11,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9785324751462661,
+          "min": 0.7917080594364947,
+          "n": 11,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.008291940563505351,
+          "mean": 0.0007538127785004865,
+          "min": 0.0,
+          "n": 11,
+          "p90": 0.0
+        },
+        "within80": 10
+      },
+      "TECH": {
+        "n": 1,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0,
+          "n": 1,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        },
+        "within80": 1
+      }
+    },
+    "declared_primary_shortfall": {
+      "max": 0.06445115060293334,
+      "mean": 0.0008486634671380453,
+      "min": 0.0,
+      "n": 91,
+      "p90": 0.0
+    },
+    "explicit_pair_regret": {
+      "max": 0.047462853019319615,
+      "mean": 0.0015407868630285956,
+      "min": 0.0,
+      "n": 57,
+      "p90": 0.0
+    },
+    "explicit_pairs_involving_CHORD": {
+      "correct": 21,
+      "n": 22,
+      "regret": {
+        "max": 0.01016644412421842,
+        "mean": 0.00046211109655538274,
+        "min": 0.0,
+        "n": 22,
+        "p90": 0.0
+      }
+    },
+    "explicit_pairs_involving_JACK": {
+      "correct": 10,
+      "n": 12,
+      "regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.005237207083778526,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.013845268787420425
+      }
+    },
+    "explicit_pairs_involving_TECH": {
+      "correct": 2,
+      "n": 2,
+      "regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      }
+    },
+    "explicit_primary_secondary_pairs": 57,
+    "families": 87,
+    "legacy_strong_set_within_primary_or_secondary": 56,
+    "normalized_order_regret": {
+      "max": 0.015383631986022687,
+      "mean": 0.00029367903574989776,
+      "min": 0.0,
+      "n": 91,
+      "p90": 0.0
+    },
+    "primary_above_secondary_pairs": 53,
+    "winner_agreement": 89
+  },
+  "source_only_five_preserved_catalogue_values_equal": true,
+  "source_only_historical97": {
+    "all_declared_primary_within80": 94,
+    "any_named_tied_first": 95,
+    "charts": 97,
+    "declared_axes": {
+      "CHORD": {
+        "n": 18,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9781470304550667,
+          "min": 0.6066465481912,
+          "n": 18,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.19335345180880004,
+          "mean": 0.010741858433822223,
+          "min": 0.0,
+          "n": 18,
+          "p90": 0.0
+        },
+        "within80": 17
+      },
+      "DELAY": {
+        "n": 18,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9629405563375679,
+          "min": 0.7895267984873522,
+          "n": 18,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.010473201512647856,
+          "mean": 0.0005818445284804364,
+          "min": 0.0,
+          "n": 18,
+          "p90": 0.0
+        },
+        "within80": 17
+      },
+      "JACK": {
+        "n": 18,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9923533127787363,
+          "min": 0.8623596300172546,
+          "n": 18,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 18,
+          "p90": 0.0
+        },
+        "within80": 18
+      },
+      "NOTES": {
+        "n": 44,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9841123349211653,
+          "min": 0.8359526446967599,
+          "n": 44,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 44,
+          "p90": 0.0
+        },
+        "within80": 44
+      },
+      "SCRATCH": {
+        "n": 12,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 0.9803214355507439,
+          "min": 0.7917080594364947,
+          "n": 12,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.008291940563505351,
+          "mean": 0.0006909950469587792,
+          "min": 0.0,
+          "n": 12,
+          "p90": 0.0
+        },
+        "within80": 11
+      },
+      "TECH": {
+        "n": 1,
+        "ratio_to_six_axis_peak": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0,
+          "n": 1,
+          "p90": 1.0
+        },
+        "shortfall_below80": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 1,
+          "p90": 0.0
+        },
+        "within80": 1
+      }
+    },
+    "declared_primary_shortfall": {
+      "max": 0.06445115060293334,
+      "mean": 0.0007939109853872038,
+      "min": 0.0,
+      "n": 97,
+      "p90": 0.0
+    },
+    "explicit_pair_regret": {
+      "max": 0.047462853019319615,
+      "mean": 0.001488556799875084,
+      "min": 0.0,
+      "n": 59,
+      "p90": 0.0
+    },
+    "explicit_pairs_involving_CHORD": {
+      "correct": 21,
+      "n": 22,
+      "regret": {
+        "max": 0.01016644412421842,
+        "mean": 0.00046211109655538274,
+        "min": 0.0,
+        "n": 22,
+        "p90": 0.0
+      }
+    },
+    "explicit_pairs_involving_JACK": {
+      "correct": 10,
+      "n": 12,
+      "regret": {
+        "max": 0.047462853019319615,
+        "mean": 0.005237207083778526,
+        "min": 0.0,
+        "n": 12,
+        "p90": 0.013845268787420425
+      }
+    },
+    "explicit_pairs_involving_TECH": {
+      "correct": 2,
+      "n": 2,
+      "regret": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 2,
+        "p90": 0.0
+      }
+    },
+    "explicit_primary_secondary_pairs": 59,
+    "families": 93,
+    "legacy_strong_set_within_primary_or_secondary": 62,
+    "normalized_order_regret": {
+      "max": 0.015383631986022687,
+      "mean": 0.00027473200118538824,
+      "min": 0.0,
+      "n": 97,
+      "p90": 0.0
+    },
+    "primary_above_secondary_pairs": 55,
+    "winner_agreement": 95
+  },
+  "source_only_specialists47": {
+    "tied_top1": 26,
+    "top2": 40,
+    "within80": 43
+  },
+  "source_sha256": {
+    "clock_six": "cd9eb4f12e110e29bfcae5d36eeb4588b3c427eb806bea3aee8708860ca11ffb",
+    "legacy_TOTAL_guards": "6455b3075d62915bb5be8fd9709d07ff86db1dbe184d03e3c873fd4987881a3d",
+    "legacy_original_matrix": "8575172be1c05ecc666826c9585767d64c9c95ed966f3248b0a9cbcf770a1ce0",
+    "legacy_synthetic_matrix": "d2f73c4380e021529f8c50e00793c456491148b046ce410bd6fc8685a1cbdb08",
+    "source_clock8": "c361318823ddf5833c87e6b8d98f8d693e1fb46d0af8924ae1298012b5e52d1f",
+    "source_original_matrix": "b22bddd0878dba469955a49011952e8bbf286d1a44ecf00d1aee755c86c0ad41",
+    "source_synthetic_matrix": "a5fe28c3dd614f2f3cdddbb78fea34c6df1fd1fd273c361d0583fd2fb989c82b"
+  }
+}

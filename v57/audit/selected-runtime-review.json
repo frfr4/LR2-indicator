@@ -1,0 +1,75 @@
+{
+  "auditor_actions": {
+    "Windows_builds": 0,
+    "outside808_opened": false,
+    "private_originals_labels_or_models_opened": false,
+    "product_edits": 0
+  },
+  "coefficient_audit": {
+    "coefficients_changed_beyond_tolerance": [
+      "JACK_log",
+      "CHORD_log"
+    ],
+    "maximum_increase_over_deployed_prior": 1.1102230246251565e-16,
+    "nonnegative_minimum": 0.008198778335573038,
+    "predeclared_upper_bound_numeric_tolerance": 1e-12,
+    "private_fit_checkpoint_opened": false,
+    "public_final_coefficients_read": 8,
+    "saved_model_exact_value_comparison_pending_researcher_replay": true
+  },
+  "decision": "Selected R5 public runtime source matches the reviewed eight-term estimator and checkpoint identifiers; actual integration/replay completion remains separate.",
+  "evaluation_scope": {
+    "OOF91_winner": 89,
+    "expanded97_winner": 95,
+    "full91_winner": 89,
+    "human_absolute_accuracy_claim": false,
+    "specialist47_top1_top2_within80": [
+      26,
+      40,
+      43
+    ],
+    "two_directional_cases_partial_improvement_not_corrected_winners": true,
+    "whole_clock_catalogue_TECH_display_changes": 0
+  },
+  "model_checkpoint_sha256": "b63bde5f75fe1dcde00a769e24d53617d92810322229dae5e442574c26f42e90",
+  "reviewed_utc": "2026-12-05T18:31:48.549442+00:00",
+  "round_lock_sha256": "d538ac5735288d6df8fd899fdf3a74933b66fd04a8d52425e3b0a4118e5c5d37",
+  "runtime_description": {
+    "cache_table": "radar_v57_de9d4ae87de505fc_chart",
+    "catalog_file": "charts-v57.tsv",
+    "catalog_policy": "separately recomputed timed rows only",
+    "changed_axes": [
+      "JACK",
+      "CHORD",
+      "TECH"
+    ],
+    "gauge_model": "unchanged v54/S",
+    "non7_cache_preserved": true,
+    "old_7key_radar_cache_reused": false,
+    "parent_cache": "radar_v54_da2f46ca2ac806fe_chart",
+    "version": "v57",
+    "windows_build_started": false
+  },
+  "schema": "v57-selected-R5-runtime-independent-review-1",
+  "selection_sha256": "1da937f9190b477c1d62d78812ff70eacb854d9fc657878a0418b1f4e26e5cc3",
+  "source_semantics": {
+    "Sections_patch_needed_for_selected8_model": false,
+    "actual_model44_scores_entry_calls_new_runtime": true,
+    "common_parameters_no_ID_or_chart_specific_branch": true,
+    "five_non_target_axes_copied_exactly": true,
+    "gauge_model_or_parameters_changed": false,
+    "measurements_const_and_not_mutated": true,
+    "new6_mechanics_not_in_selected_model": true,
+    "no_final_cap_floor_max_sort_or_output_gate": true,
+    "physical_basis_matches_JACK2_CHORD2_TECH4": true,
+    "positive_linear_plus_log_terms_remain_unbounded": true,
+    "target_axes_replaced_not_blended_with_finished_old_scores": true
+  },
+  "source_sha256": {
+    "headers.json": "6c69ed0acb2268157120d9cc8000f88b9bc9b20698c2986f609e2b0298430c64",
+    "native.patch": "b536c79a7aad2f30df4518bcb50e08ee75307c166a2602710b5a9b1b7cd1c4dc",
+    "return_balance_v57.hpp": "93f8bf192f5a4299f3ccff5ffe21cb6e5e8ae40edf34d89382509ce5187e1f57",
+    "return_balance_weights_v57.hpp": "25204b7b8bcaa16a6191e1ac087bb180a47c20cf7450c88a1445940d657eed65",
+    "selection.json": "1da937f9190b477c1d62d78812ff70eacb854d9fc657878a0418b1f4e26e5cc3"
+  }
+}
