@@ -1,0 +1,1856 @@
+{
+  "schema": "v56-notes-all-settings-1",
+  "settings": [
+    {
+      "round": "R1",
+      "key": "R1-ridge-0.01",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.00029367903574989776,
+          "candidate": 0.0003368489073678392
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.029305854941002008
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.00034066768146988146,
+          "candidate": 0.00039074473254669344
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.029305854941002008
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.0016281030522778892
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.029305854941002008
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0005648024513454677,
+          "candidate": 0.0016281030522778892
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.01016644412421842,
+          "candidate": 0.029305854941002008
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 2.330000000000002,
+        "maximum_change": 34.87999999999988
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 510.77358192728775
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.98697313275352,
+          "maximum_change": 45.45859495010029
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.99000000000001,
+          "maximum_change": 45.460000000000036
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 4,
+        "negative": 48,
+        "new_negative_vs_baseline": 4,
+        "baseline_negative": 44,
+        "minimum": -0.06670781479979875,
+        "maximum": 34.070749548772724,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 4
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 13.231956891719761,
+        "neutralized_maximum_change": 13.667492076113575,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R1",
+      "key": "R1-ridge-0.1",
+      "selected": true,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.018465679006192524
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.018465679006192524
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.0010258710558995847
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.018465679006192524
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0005648024513454677,
+          "candidate": 0.0010258710558995847
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.01016644412421842,
+          "candidate": 0.018465679006192524
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 1.0199999999999996,
+        "maximum_change": 53.19999999999982
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 507.1718255199736
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.674251059061362,
+          "maximum_change": 46.36916110199297
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.67999999999995,
+          "maximum_change": 46.370000000000005
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.037303455599451425,
+        "maximum": 35.12819289794101,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 6.052401045324956,
+        "neutralized_maximum_change": 6.640408911202968,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R1",
+      "key": "R1-ridge-1",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "winner_agreement",
+          "baseline": 89,
+          "candidate": 88
+        },
+        {
+          "group": "single_primary",
+          "metric": "winner_agreement",
+          "baseline": 77,
+          "candidate": 76
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 4.6378785927981294e-05
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.0008348181467036633
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "winner_agreement",
+          "baseline": 17,
+          "candidate": 16
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_p90",
+          "baseline": 0.0,
+          "candidate": 0.0002504454440110996
+        }
+      ],
+      "historical_winner_agreement": 88,
+      "family_OOF_winner_agreement": 88,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 0,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 0.22999999999999687,
+        "maximum_change": 16.31999999999971
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 499.61192676279893
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.531921875195394,
+          "maximum_change": 45.92581014654684
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.529999999999973,
+          "maximum_change": 45.92999999999995
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.018005085139746465,
+        "maximum": 34.892865464697735,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 1.3977682574829373,
+        "neutralized_maximum_change": 1.5684804649483794,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R2",
+      "key": "R2-ridge-0.01",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.0003384959152057339
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.006092926473703211
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 7,
+        "increased": 2633,
+        "same": 0,
+        "minimum_change": -29.75,
+        "maximum_change": 29.56000000000006
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 508.2144091577662
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.30538585287161,
+          "maximum_change": 44.11706746446214
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.300000000000068,
+          "maximum_change": 44.110000000000014
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.016674599423615342,
+        "maximum": 33.26754530260504,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 16.33039139883209,
+        "neutralized_maximum_change": 21.452977571454596,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R2",
+      "key": "R2-ridge-0.1",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.020870453667592857
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.020870453667592857
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.0011594696481996031
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.020870453667592857
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0005648024513454677,
+          "candidate": 0.0011594696481996031
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.01016644412421842,
+          "candidate": 0.020870453667592857
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 2.980000000000004,
+        "maximum_change": 39.25
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 511.76533232244435
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.11853906286592,
+          "maximum_change": 45.524365498590214
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.110000000000014,
+          "maximum_change": 45.51999999999998
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.01975422317070572,
+        "maximum": 34.45512705626268,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 14.43147794797406,
+        "neutralized_maximum_change": 16.735977186466215,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R2",
+      "key": "R2-ridge-1",
+      "selected": true,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.0005468543415389157
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.009843378147700484
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 1.730000000000004,
+        "maximum_change": 27.73999999999978
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 504.6580967575829
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.399566552168608,
+          "maximum_change": 45.84152073102109
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.399999999999977,
+          "maximum_change": 45.84000000000003
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.018550402985247953,
+        "maximum": 34.7846536421875,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 6.793489543889905,
+        "neutralized_maximum_change": 7.447560107302166,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R3",
+      "key": "R3-ridge-0.01",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.00010383310282384504
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.001868995850829211
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 13,
+        "increased": 2627,
+        "same": 0,
+        "minimum_change": -37.91000000000031,
+        "maximum_change": 30.610000000000014
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 502.0500494601194
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.228151216741253,
+          "maximum_change": 43.95406805294817
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.230000000000018,
+          "maximum_change": 43.960000000000036
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 36,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.013969000285451269,
+        "maximum": 33.15577314793203,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 18.74997808301589,
+        "neutralized_maximum_change": 20.757514476328737,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R3",
+      "key": "R3-ridge-0.1",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.02236565034825614
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.02236565034825614
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.0012425361304586743
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.02236565034825614
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0005648024513454677,
+          "candidate": 0.0012425361304586743
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.01016644412421842,
+          "candidate": 0.02236565034825614
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 5.16,
+        "maximum_change": 40.2199999999998
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 511.2894731347882
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.00457374903101,
+          "maximum_change": 45.37931631675963
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.010000000000105,
+          "maximum_change": 45.379999999999995
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.01839593728325618,
+        "maximum": 34.32906103883411,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 17.00542422830833,
+        "neutralized_maximum_change": 17.425341674370742,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R3",
+      "key": "R3-ridge-1",
+      "selected": true,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.019649376378384417
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.019649376378384417
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.0010916320210213565
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.019649376378384417
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0005648024513454677,
+          "candidate": 0.0010916320210213565
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.01016644412421842,
+          "candidate": 0.019649376378384417
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 2.9899999999999984,
+        "maximum_change": 45.83999999999969
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 506.93827323575454
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.304536854016874,
+          "maximum_change": 45.8250425177157
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.31000000000006,
+          "maximum_change": 45.83000000000004
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.018608804768035465,
+        "maximum": 34.72889169738997,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 10.949826638687341,
+        "neutralized_maximum_change": 11.913221571742042,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R4",
+      "key": "R4-ridge-0.01",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 7.89131581461213e-05
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.0014204368466301835
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 12,
+        "increased": 2628,
+        "same": 0,
+        "minimum_change": -40.340000000000146,
+        "maximum_change": 31.220000000000027
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 501.73930516707594
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.242573580020576,
+          "maximum_change": 43.91028000106871
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -26.25,
+          "maximum_change": 43.91000000000008
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 36,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.013856790946651286,
+        "maximum": 33.42246688390209,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 19.41788607844842,
+        "neutralized_maximum_change": 20.8382893993803,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R4",
+      "key": "R4-ridge-0.1",
+      "selected": false,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.02234073040357844
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.02234073040357844
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.001241151689087691
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.02234073040357844
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0005648024513454677,
+          "candidate": 0.001241151689087691
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.01016644412421842,
+          "candidate": 0.02234073040357844
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 5.190000000000001,
+        "maximum_change": 42.76999999999998
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 510.8627969859501
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.008304720406386,
+          "maximum_change": 45.371399018293914
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.010000000000105,
+          "maximum_change": 45.379999999999995
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 44,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.018076509794191224,
+        "maximum": 34.48437613314934,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 16.664764537557915,
+        "neutralized_maximum_change": 18.28963459301289,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    },
+    {
+      "round": "R4",
+      "key": "R4-ridge-1",
+      "selected": true,
+      "historical_gate_failures": [
+        {
+          "gate": "no_new_historical_failures",
+          "count": 1
+        },
+        {
+          "group": "all",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.024583525424573437
+        },
+        {
+          "group": "single_primary",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.015383631986022687,
+          "candidate": 0.024583525424573437
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "winner_agreement",
+          "baseline": 18,
+          "candidate": 17
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0,
+          "candidate": 0.001365751412476302
+        },
+        {
+          "group": "primary_DELAY",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.0,
+          "candidate": 0.024583525424573437
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_mean",
+          "baseline": 0.0005648024513454677,
+          "candidate": 0.001365751412476302
+        },
+        {
+          "group": "source_band_unknown",
+          "metric": "normalized_order_regret_max",
+          "baseline": 0.01016644412421842,
+          "candidate": 0.024583525424573437
+        }
+      ],
+      "historical_winner_agreement": 90,
+      "family_OOF_winner_agreement": 89,
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 0,
+        "increased": 2640,
+        "same": 0,
+        "minimum_change": 3.09,
+        "maximum_change": 61.08999999999969
+      },
+      "physical_matrix": {
+        "conditions": 1116,
+        "pure_zero": {
+          "conditions": 180,
+          "nonzero": 0,
+          "maximum_raw": 0.0
+        },
+        "canonical_positive": {
+          "conditions": 108,
+          "not_positive": 0,
+          "minimum_raw": 508.64053612834545
+        },
+        "unresolved_patterns": {
+          "conditions": 288,
+          "positive": 288,
+          "not_a_negative_label_or_accuracy_test": true
+        },
+        "scratch_only_addition": {
+          "pairs": 36,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "separate_pure_suffix": {
+          "pairs": 72,
+          "raw_changes_over_epsilon": 0,
+          "raw_maximum_absolute_change": 0.0,
+          "display_changes": 0
+        },
+        "notes_speed_raw": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.238177117017017,
+          "maximum_change": 45.86318911009471
+        },
+        "notes_speed_display": {
+          "adjacent_condition_pairs": 744,
+          "decreases": 4,
+          "new_inversions_vs_v54": 0,
+          "minimum_change": -27.24000000000001,
+          "maximum_change": 45.870000000000005
+        },
+        "measured_motion_gates_passed": true,
+        "unchanged_native_jack_speed": {
+          "unique_pairs": 372,
+          "raw_decreases": 0,
+          "display_decreases": 0,
+          "raw_minimum": 0,
+          "display_minimum": 0,
+          "scope": "v54 unchangedJACK path, no candidate product integration claim"
+        }
+      },
+      "prefix": {
+        "conditions": 288,
+        "baseline_positive": 228,
+        "lost_positive": 0,
+        "negative": 32,
+        "new_negative_vs_baseline": 0,
+        "baseline_negative": 44,
+        "minimum": -0.016804711453127785,
+        "maximum": 35.132695196035414,
+        "by_rest_seconds": {
+          "0.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "1.5": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "4.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          },
+          "16.0": {
+            "conditions": 72,
+            "lost_positive": 0
+          }
+        },
+        "native_basis_without_max_error": 2.2737367544323206e-13,
+        "native_basis_with_max_error": 2.2737367544323206e-13
+      },
+      "gauge_only_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 11.67969563105359,
+        "neutralized_maximum_change": 13.36573068017529,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "research_gates_passed": false,
+      "product_accepted": false
+    }
+  ],
+  "full2640catalogues_recomputed": 12,
+  "new_fits_during_validation": 0,
+  "selected_round_models_unchanged": true
+}

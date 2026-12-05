@@ -1,0 +1,20 @@
+{
+  "schema": "v56-notes-gauge-controls-1",
+  "originals": [
+    {
+      "md5": "adc8062565ea3b203d5953d86c637d1d",
+      "sha256": "2a6b602f6d5a6e91bb80fc4c6d01b685b89c7a565d535147674e817fa86430a4"
+    },
+    {
+      "md5": "90709c02ee7092b30907df62ed3bed40",
+      "sha256": "a1dda0531bc43ed5a0364aa379ba490aa783f79ccaff15dc144b4ed7b4e4ca69"
+    }
+  ],
+  "conditions": 48,
+  "unique_native_measurements": 24,
+  "feature_dimensions": 64,
+  "source_sha256": "22c01b169e7d2e6b85cf512189d4b09f62eae749972d0ec35d5a5008178076af",
+  "binary_sha256": "d639913ef0bb7002633437cc8c07d4c90b7d6cd102c8db388d8aa495f49fd9d8",
+  "raw_sha256": "dfbaa95c0fa78cec3cb91e75b9a00ad5efacdb2a86abc785539c6edd456524ba",
+  "fits": 0
+}

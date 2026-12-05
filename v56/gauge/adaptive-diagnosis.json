@@ -1,0 +1,291 @@
+{
+  "block_identity": [
+    {
+      "S_design_exact": true,
+      "gauge": 0,
+      "new_dimensions": 301,
+      "new_hand_squared_weight": 0.3025,
+      "old_dimensions": 163,
+      "old_hand_columns": [
+        73,
+        115
+      ],
+      "old_hand_squared_weight": 0.3025,
+      "sequence_columns": [
+        115,
+        163
+      ]
+    },
+    {
+      "S_design_exact": true,
+      "gauge": 1,
+      "new_dimensions": 301,
+      "new_hand_squared_weight": 0.3025,
+      "old_dimensions": 163,
+      "old_hand_columns": [
+        73,
+        115
+      ],
+      "old_hand_squared_weight": 0.3025,
+      "sequence_columns": [
+        115,
+        163
+      ]
+    }
+  ],
+  "initial_results": {
+    "HAND_SKEW": {
+      "causal_raises": 5,
+      "failed_metric_conditions": 136,
+      "mean_MAE": {
+        "easy": 0.9405775075987842,
+        "gap": 0.7873336745138177,
+        "hard": 0.8195189355168884
+      }
+    },
+    "MOTION_ALL": {
+      "causal_raises": 4,
+      "failed_metric_conditions": 121,
+      "mean_MAE": {
+        "easy": 0.9349544072948328,
+        "gap": 0.8058700102354145,
+        "hard": 0.8252405322415559
+      }
+    },
+    "PERSIST_RECOVERY": {
+      "causal_raises": 8,
+      "failed_metric_conditions": 139,
+      "mean_MAE": {
+        "easy": 0.9394579533941235,
+        "gap": 0.8112743091095189,
+        "hard": 0.8283520982599795
+      }
+    },
+    "RETURN_GRIP": {
+      "causal_raises": 5,
+      "failed_metric_conditions": 124,
+      "mean_MAE": {
+        "easy": 0.9424924012158056,
+        "gap": 0.7933213920163766,
+        "hard": 0.8238843398157625
+      }
+    }
+  },
+  "interpretation": "All four additions failed whole gates and causal controls. Adding a second hand group contributes81.5..88.2% of oldhand pairdistance and12.9..15.7% of entireold pairdistance on fixed training-center pairs. Correlation.543..717 is partial overlap, not exact duplicate features. This motivates testing replacement at matched group energy; it does not prove a causal explanation of every prediction error.",
+  "new_fits": 0,
+  "outside808_opened": false,
+  "schema": "v56-adaptive-hand-representation-diagnosis-1",
+  "source_reports_sha256": {
+    "HAND_SKEW_split0.json": "5e9fb38a63fbf3e2c3d891508e56f421527400a02a27f441bcfb4fe11b174710",
+    "HAND_SKEW_split1.json": "2b95213095da2509e25b99188423c82b2c80c95382f1292483811473db7e5309",
+    "MOTION_ALL_split0.json": "f31f694eb7586077fd301305b144539bdb048185b65b1a61dd8d024f663ffcf5",
+    "MOTION_ALL_split1.json": "4c37c34dc7e44a2350b67f2ae16dd32e724fe4de129d0d46027feb75f6fb9141",
+    "PERSIST_RECOVERY_split0.json": "95ca500ee855ca45144e7ef2854b990782e98bd3de6332e980e5de56933e748e",
+    "PERSIST_RECOVERY_split1.json": "3994a80e4b083f381b1033d50776f55e235e65676500a634b78ba51742a0a13e",
+    "RETURN_GRIP_split0.json": "b92b5e5370453b7e03a7ecba19d6d335493dbae87786ed93b8db89c5a1141483",
+    "RETURN_GRIP_split1.json": "228e2485394b5f85c9b54aa6bcf41fdf7109a164e0376591d3e491bd8915ffcf"
+  },
+  "training_only_geometry": [
+    {
+      "checkpoint_sha256": "fd1e84dba8d1db8bac6f1c29e5937e4031886f70ed87d441b08e3d635f35e785",
+      "extra_to_entire_existing_mean_squared_distance": 0.13632086966666754,
+      "extra_to_existing_hand_mean_squared_distance": 0.8719919542245703,
+      "fold": 0,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.5598959950776566,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "fd1e84dba8d1db8bac6f1c29e5937e4031886f70ed87d441b08e3d635f35e785",
+      "extra_to_entire_existing_mean_squared_distance": 0.15565059115288102,
+      "extra_to_existing_hand_mean_squared_distance": 0.8766504701976001,
+      "fold": 0,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.7020027789778217,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "bb0bae27e88943f3637a85e8230d5e27af779dfe742b8e54fab221cfa9b9e67b",
+      "extra_to_entire_existing_mean_squared_distance": 0.13702608211198392,
+      "extra_to_existing_hand_mean_squared_distance": 0.8611324826948671,
+      "fold": 1,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.6289783554254919,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "bb0bae27e88943f3637a85e8230d5e27af779dfe742b8e54fab221cfa9b9e67b",
+      "extra_to_entire_existing_mean_squared_distance": 0.15448808499889594,
+      "extra_to_existing_hand_mean_squared_distance": 0.8704038765254264,
+      "fold": 1,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6252935806000953,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "2a9194d6cd4bbb48ebe0fb60ea1a5f66fdc14b1391505cec964f0a4c3fca3e2a",
+      "extra_to_entire_existing_mean_squared_distance": 0.13522904174151665,
+      "extra_to_existing_hand_mean_squared_distance": 0.8555334605642629,
+      "fold": 2,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.562659045722238,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "2a9194d6cd4bbb48ebe0fb60ea1a5f66fdc14b1391505cec964f0a4c3fca3e2a",
+      "extra_to_entire_existing_mean_squared_distance": 0.1499244237820842,
+      "extra_to_existing_hand_mean_squared_distance": 0.8554720922261562,
+      "fold": 2,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6369240127326788,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "9b968cd9f55b40f6c047d6afecd5588b564a0b7ef268730172bea0e7f0e06a1c",
+      "extra_to_entire_existing_mean_squared_distance": 0.13468828052971824,
+      "extra_to_existing_hand_mean_squared_distance": 0.8541294494288149,
+      "fold": 3,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.5869296888658193,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "9b968cd9f55b40f6c047d6afecd5588b564a0b7ef268730172bea0e7f0e06a1c",
+      "extra_to_entire_existing_mean_squared_distance": 0.14767715001915852,
+      "extra_to_existing_hand_mean_squared_distance": 0.837116306796127,
+      "fold": 3,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6871054696342124,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "7ea2af7b7925ce78e922655d32eda60fdbb5bb87fbcb3e02e7fb6ebfe70e4fa1",
+      "extra_to_entire_existing_mean_squared_distance": 0.13232788167253637,
+      "extra_to_existing_hand_mean_squared_distance": 0.8429290591988869,
+      "fold": 4,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.5949815575300111,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "7ea2af7b7925ce78e922655d32eda60fdbb5bb87fbcb3e02e7fb6ebfe70e4fa1",
+      "extra_to_entire_existing_mean_squared_distance": 0.15514619787107722,
+      "extra_to_existing_hand_mean_squared_distance": 0.8818822949865349,
+      "fold": 4,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6417984734585717,
+      "split": 0,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "396f0844845ef8359ff7ed6b9bf70eea79f7607a5f80d492d9a7c64cc653c196",
+      "extra_to_entire_existing_mean_squared_distance": 0.13593701919985648,
+      "extra_to_existing_hand_mean_squared_distance": 0.8480107035285448,
+      "fold": 0,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.5685225094960257,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "396f0844845ef8359ff7ed6b9bf70eea79f7607a5f80d492d9a7c64cc653c196",
+      "extra_to_entire_existing_mean_squared_distance": 0.15334284493649508,
+      "extra_to_existing_hand_mean_squared_distance": 0.8697363932126366,
+      "fold": 0,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6199899117269844,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "f195d19c439cfcbfcf9f4759e1c041bf777e098b4c570f48ffd154de1e810402",
+      "extra_to_entire_existing_mean_squared_distance": 0.129127941971663,
+      "extra_to_existing_hand_mean_squared_distance": 0.815168935121322,
+      "fold": 1,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.6409863429797577,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "f195d19c439cfcbfcf9f4759e1c041bf777e098b4c570f48ffd154de1e810402",
+      "extra_to_entire_existing_mean_squared_distance": 0.14874314663457608,
+      "extra_to_existing_hand_mean_squared_distance": 0.8441201198920009,
+      "fold": 1,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6539229532486656,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "c7c500d8d9553f40e5fd327475cf688997538ddf7221578fa261da8385e25434",
+      "extra_to_entire_existing_mean_squared_distance": 0.13198410477450534,
+      "extra_to_existing_hand_mean_squared_distance": 0.841762577861892,
+      "fold": 2,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.6439272916291487,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "c7c500d8d9553f40e5fd327475cf688997538ddf7221578fa261da8385e25434",
+      "extra_to_entire_existing_mean_squared_distance": 0.1544094471720229,
+      "extra_to_existing_hand_mean_squared_distance": 0.856376282625149,
+      "fold": 2,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6137546899630205,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "dbc67f5047d8b9e0869b00e4bb21d63ad6537624af010a72f2ca8548e2ccdfe6",
+      "extra_to_entire_existing_mean_squared_distance": 0.1328170045178409,
+      "extra_to_existing_hand_mean_squared_distance": 0.83407665419211,
+      "fold": 3,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.5429837251385642,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "dbc67f5047d8b9e0869b00e4bb21d63ad6537624af010a72f2ca8548e2ccdfe6",
+      "extra_to_entire_existing_mean_squared_distance": 0.1519828337308789,
+      "extra_to_existing_hand_mean_squared_distance": 0.8516980472527872,
+      "fold": 3,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.7169430624534406,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "1f187e8c804f2a530e4b02cb7ca6964ea2c1b6003c2f6671783aa156fbd495ca",
+      "extra_to_entire_existing_mean_squared_distance": 0.13461979613183656,
+      "extra_to_existing_hand_mean_squared_distance": 0.8700163056272965,
+      "fold": 4,
+      "gauge": 0,
+      "hand_extra_pair_distance_correlation": 0.6792991933100283,
+      "split": 1,
+      "training_center_pairs": 1024
+    },
+    {
+      "checkpoint_sha256": "1f187e8c804f2a530e4b02cb7ca6964ea2c1b6003c2f6671783aa156fbd495ca",
+      "extra_to_entire_existing_mean_squared_distance": 0.15726602827972086,
+      "extra_to_existing_hand_mean_squared_distance": 0.8717492708956455,
+      "fold": 4,
+      "gauge": 1,
+      "hand_extra_pair_distance_correlation": 0.6386119391326966,
+      "split": 1,
+      "training_center_pairs": 1024
+    }
+  ],
+  "truth_policy": "No targets/control labels used in geometricdiagnostic or pairselection. Initial repeateddevelopment results motivate this adaptive candidate; not independent validation."
+}

@@ -1,0 +1,98 @@
+{
+  "baseline_physical": {
+    "conditions": 1116,
+    "pure_zero": {
+      "conditions": 180,
+      "nonzero": 0,
+      "maximum_raw": 0.0
+    },
+    "canonical_positive": {
+      "conditions": 108,
+      "not_positive": 0,
+      "minimum_raw": 496.8704092624161
+    },
+    "unresolved_patterns": {
+      "conditions": 288,
+      "positive": 288,
+      "not_a_negative_label_or_accuracy_test": true
+    },
+    "scratch_only_addition": {
+      "pairs": 36,
+      "raw_changes_over_epsilon": 0,
+      "raw_maximum_absolute_change": 0.0,
+      "display_changes": 0
+    },
+    "separate_pure_suffix": {
+      "pairs": 72,
+      "raw_changes_over_epsilon": 0,
+      "raw_maximum_absolute_change": 0.0,
+      "display_changes": 0
+    },
+    "notes_speed_raw": {
+      "adjacent_condition_pairs": 744,
+      "decreases": 4,
+      "new_inversions_vs_v54": 0,
+      "minimum_change": -27.42825265661679,
+      "maximum_change": 45.68847949422047
+    },
+    "notes_speed_display": {
+      "adjacent_condition_pairs": 744,
+      "decreases": 4,
+      "new_inversions_vs_v54": 0,
+      "minimum_change": -27.430000000000064,
+      "maximum_change": 45.690000000000055
+    },
+    "measured_motion_gates_passed": true,
+    "unchanged_native_jack_speed": {
+      "unique_pairs": 372,
+      "raw_decreases": 0,
+      "display_decreases": 0,
+      "raw_minimum": 0,
+      "display_minimum": 0,
+      "scope": "v54 unchangedJACK path, no candidate product integration claim"
+    }
+  },
+  "prefix": {
+    "conditions": 288,
+    "baseline_positive": 228,
+    "lost_positive": 0,
+    "negative": 44,
+    "new_negative_vs_baseline": 0,
+    "baseline_negative": 44,
+    "minimum": -0.016440883052444576,
+    "maximum": 34.727384880824765,
+    "by_rest_seconds": {
+      "0.5": {
+        "conditions": 72,
+        "lost_positive": 0
+      },
+      "1.5": {
+        "conditions": 72,
+        "lost_positive": 0
+      },
+      "4.0": {
+        "conditions": 72,
+        "lost_positive": 0
+      },
+      "16.0": {
+        "conditions": 72,
+        "lost_positive": 0
+      }
+    },
+    "native_basis_without_max_error": 2.2737367544323206e-13,
+    "native_basis_with_max_error": 2.2737367544323206e-13
+  },
+  "gauge": {
+    "originals": 2,
+    "conditions": 48,
+    "paired_total_controls": 24,
+    "new60feature_max_TOTAL_difference": 0.0,
+    "legacy4term_max_TOTAL_difference": 79.11999999999998,
+    "neutralized_physical_increases": 0,
+    "neutralized_minimum_change": 0.0,
+    "neutralized_maximum_change": 2.842170943040401e-14,
+    "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase is a diagnostic, not proven improvement. Legacy4coupling retained explicitly."
+  },
+  "gauge_pass": true,
+  "new_fits": 0
+}

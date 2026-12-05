@@ -1,0 +1,16 @@
+{
+  "candidate_fits_before_lock": 0,
+  "change": "X[:73] + RETURN_GRIP60 + HAND_SKEW48 + PERSIST_RECOVERY72 + X[115:163] =301. New180 columns share originalhand .55 squaredenergy equally across3groups. No newstrength/otherhyperparameter.",
+  "diagnosis_sha256": "d1a02b3eac062fcfef670da9a249116ab856343e4caafd1c6d9413f8c20753c3",
+  "feature_source": "v56/gauge/adaptive_features.py",
+  "feature_source_sha256": "8b5b432790ba01350ee938f72c0638eebbc972eb782cd90a614f408a1735f70e",
+  "freezer_source_sha256": "1d22a6592d9199ff5f4f60dc8f6e45542f5b9f157b2079e9b8546c7d3d654a3a",
+  "hypothesis": "New motion view may need to replace old hand projection instead of adding another hand-sensitive block to the kernel. Preserve absolute base73 and sequence48 information and original hand squaredweight. This tests representation conditioning, not a manual prediction blend.",
+  "initial_protocol_sha256": "d6aa8bbb2863d4b9bb2c924ad5541a6ddc80e42ae690f3af3903900743731834",
+  "locked_KST": "2026-12-06T02:06:42+09:00",
+  "model": "HAND_REPLACEMENT",
+  "planned_lamp_fits": 20,
+  "schema": "v56-adaptive-neutral-hand-protocol-1",
+  "source_statistics": "All fit means/scales/centers remain trainfoldonly. Feature mapping has no fitted preprocessingparameters, labelinputs, identity exceptions or density targets.",
+  "unchanged": "Full2023/1394/twofamilyOOFs, legacyconditionaltargets, R prior, frozenSfoldprices, originalS adoptionbaseline, allwhole/band/tail/strictandcausalguards, sourceTOTAL/JACK conditions."
+}

@@ -1,0 +1,83 @@
+{
+  "R1_lock_sha256": "79d9013e364d6be05ba0fb970d7e79a0e032dd5feae37d659e026606e700ca46",
+  "R1_locked_utc": "2026-12-05T17:01:36.573542+00:00",
+  "auditor_reads": {
+    "individual_predictions": false,
+    "models": false,
+    "new_fits": 0,
+    "outside808": false,
+    "private_targets": false
+  },
+  "checks": {
+    "all91_family87_samefolds": true,
+    "allfold_full_coefficients_saved": true,
+    "allstrike_pressure_updates_before_attribution": true,
+    "each24_gauge_control_nonneutral_raise_rejects": true,
+    "exact_source_locked_eachround": true,
+    "full2640_native_basis_display_reproduction": true,
+    "full_history_not_deleted_or_reconnected": true,
+    "new60_TOTAL_invariant": true,
+    "no_primary_label_imputed_to_layout_conditions": true,
+    "old4_TOTAL_coupling_reported": true,
+    "shared_nonnegative_parameter_model_no_outputblend": true,
+    "trainfold_RMS_and_loss_normalization": true,
+    "unknown18_in_groups": true
+  },
+  "decision": "code_gate_clear_for_locked_research_fits; not product adoption",
+  "evidence_sha256": {
+    "v56/notes/extraction.json": "2899e42e69d521544b32d673b55008e100f927b6b0f4078c4b189cdf8c38e8a7",
+    "v56/notes/gauge-controls-extraction.json": "9986ed5deab3f99bcc9e87916b3bbca8fca31a86f39a74b7c31a3c9ac6fea550",
+    "v56/notes/native-basis-check.json": "417014955d73fa2f9ddbd2a6d8204eb16d7653c7fcc46527936c7b586506fda3",
+    "v56/notes/prefit-physical.json": "e2b9760d338f76ab3d64c5e7692cb704cec5840fa51915831e08cd311e8e2cfc",
+    "v56/notes/recovery-extraction.json": "b71dba560cdd25850250f2f65986055317a79a6a16134d7bbccd5fbbb8d8cb21"
+  },
+  "limits": [
+    "Prefit native basis and synthetic/source controls establish implementation correspondence, not new human difficulty truth.",
+    "The four existing NOTES speed-decrease conditions and44 inherited negative prefix responses remain known limits; no new instance is permitted.",
+    "Selected candidate physical evaluation and offline copied seven-axis catalogue are not native product integration."
+  ],
+  "prefit_issues_fixed": [
+    "Copied feature pooling shape60 changed to64.",
+    "Inherited active native4 TOTAL coupling explicitly separated from new60 TOTAL-invariant channels.",
+    "Native JACK raw/display comparisons added to physical gate.",
+    "Both with-prefix and without-prefix native4 reconstructions checked before preservation claims.",
+    "Newnegative prefix responses rejected while44 inherited negatives remain explicit.",
+    "Heart/Liberte defaultTOTAL physical-increase count wired into pass condition; no per-song score changes.",
+    "Started/completed UTC and lock SHA saved for every actual solve.",
+    "Copied physical-helper docstring corrected before R1 lock; no premature completed-fit claim."
+  ],
+  "prefit_physical_baseline": {
+    "gauge_conditions": 48,
+    "inherited_NOTES_decreases": 4,
+    "inherited_prefix_negative": 44,
+    "matrix_conditions": 1116,
+    "native_jack_raw_display_drops": 0,
+    "native_jack_unique_pairs": 372,
+    "new60_TOTAL_difference": 0,
+    "notes_speed_condition_pairs": 744,
+    "prefix_conditions": 288,
+    "prefix_positive": 228
+  },
+  "recorded_at_kst": "2026-12-06T02:02:22.469062+09:00",
+  "remaining": [
+    "Recheck each actual round lock and all72+ actual fit events",
+    "Independently apply every reported whole/band/role/tail and causal inequality",
+    "Replay allsavedfold/fullcoefficients by researcher/root without morefits",
+    "Native candidate integration only if wholedevelopment/physical/causal gates pass"
+  ],
+  "review_stage": "Implementation reviewed while researcher reported zero fits; code-gate release preceded R1 freeze. This audit record is written after release, and final ledger will verify lock and execution chronology.",
+  "schema": "v56-notes-independent-prefit-source-review-1",
+  "source_sha256": {
+    "v56/notes/contracts.py": "7b5f217cc9eb523683f7b57a2e788ae424572f5a263895c17604968f22b2e5a4",
+    "v56/notes/extract.cpp": "848d777041135bae3b4f1f19ee319f5ae32c686681b9ecc43436fa4bf9347410",
+    "v56/notes/features.hpp": "64e33052eee7beb9ad856486e468b9f6184c41c047b9559793552343497695bf",
+    "v56/notes/gauge_controls.cpp": "22c01b169e7d2e6b85cf512189d4b09f62eae749972d0ec35d5a5008178076af",
+    "v56/notes/metrics.py": "76f0a3405475baa0ea8a29898bbccade715f39b4b73b16fdb8dcc16b93e6fd4c",
+    "v56/notes/physical.py": "9315f2e70b0d59def84a5cb0deeaa2992b423c59b599b3d578666544065c0fc1",
+    "v56/notes/prefit-amendment-1.json": "1d363cafd56769e64d4c16cbd339dbab8b4c20df5d254dfe68422bdee4ddc7d2",
+    "v56/notes/prefit-amendment-2.json": "57821300e17e30b83279b835867ead17cd15d0debffa1e643455d16a89909d87",
+    "v56/notes/protocol.json": "03fbde2e95528c048b25101846b6828fc858f36895996e4a6aca6e0b09ba44e3",
+    "v56/notes/recovery.cpp": "708f6149d0b3fcc9a3df1b59281060ddd74ea4d6382c6484eedef6bc2f261dc2",
+    "v56/notes/train.py": "161e19d24e07fcfbabb283e2eefa92cddc84c565491b2eb6470c9d520287b5fe"
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "LN_scope": "The three motion seeds have zero effective LN heads. No LN-specific feature/boost/target. Legacy full-cohort LN mechanics and LN accuracy remain unvalidated; no claim of LN improvement from lamp residuals.",
+  "adaptive": "Afterinitialfourcompare, freeze an additionalmechanism/conditioninghypothesis from concrete failures beforeits20fits. Keep initialsource/protocolimmutable.",
+  "candidate_fits_before_lock": 0,
+  "causal_guard": {
+    "JACK": "Gauge-only learning changes noJACK code. Fresh3original×6layouts×3speeds raw/display baseline36adjacentchecks allpass; finalproductintegration required beforeadoption.",
+    "adoption": "Finalfullfit/native comparisonvsdeployedS onthetwooriginals stillrequired ifdevelopmentpasses; do notinfer it fromOOF.",
+    "checks_per_candidate": 8,
+    "comparison": "Each control×EASY/HARD×split independently: zero-cost assembled OOF lamp value must not rise vs matched originalS OOF zero-cost value.",
+    "controls": [
+      "adc8062565ea3b203d5953d86c637d1d",
+      "90709c02ee7092b30907df62ed3bed40"
+    ],
+    "epsilon": 1e-09,
+    "model_TOTAL_invariance": "Newneutral features depend onnativeTOTAL-invariant hands; costs/rules unchanged. Source5originals×12profilepairs and neutralbasis verifiedexact beforefit.",
+    "private": "Perchartpredictionsprivate; publishcounts/maxpositivechange only. These are OOFneutraldiagnostics, not deployedproductvalidation."
+  },
+  "charts": 2023,
+  "common_protocol_sha256": "e86a637643738c62c3d711afee74b5c330ab8c6594f624f4d8243ff93bce256b",
+  "development_sha256": "4b2fd8228400830a07061e106360608ac4e2f9191d9f04d2b0079d2b604463ae",
+  "families": 1394,
+  "feature_dimensions": {
+    "FP_CONTROL": [
+      163,
+      163
+    ],
+    "HAND_SKEW": [
+      211,
+      211
+    ],
+    "MOTION_ALL": [
+      343,
+      343
+    ],
+    "PERSIST_RECOVERY": [
+      235,
+      235
+    ],
+    "RETURN_GRIP": [
+      223,
+      223
+    ],
+    "S": [
+      163,
+      163
+    ]
+  },
+  "frozen_denominators": {
+    "0": {
+      "easy": {
+        "15to23": {
+          "families": 256,
+          "mask_sha256": "b45f3cfa531ed6554035ae4a6de4f10edcce7aabd663b1f6697c4d4e332cbf3f",
+          "n": 275
+        },
+        "1to3": {
+          "families": 94,
+          "mask_sha256": "9c06857f8adea83407a0b16d638c9f8cff192f9d574aaaa75d385e75a0f40386",
+          "n": 95
+        },
+        "23to25": {
+          "families": 86,
+          "mask_sha256": "410e9dca573b3920b0034956d8b493ff6d611d647b3bc9f9e15d71924f3776dc",
+          "n": 88
+        },
+        "25to26": {
+          "families": 20,
+          "mask_sha256": "d50329bc1d4de4550de0c6233253305f5e1b7e0873f75cfab76033f6dd864dee",
+          "n": 20
+        },
+        "26to28": {
+          "families": 8,
+          "mask_sha256": "90186b13fb2b158677afb0f90ad7d47e1260ab78a3e120338ac64521b4467dce",
+          "n": 8
+        },
+        "3to5": {
+          "families": 91,
+          "mask_sha256": "d22020e10b1deeda59d6c461a0621a2ca9c027a88be9643a3f7bdea6ac6f0b7f",
+          "n": 92
+        },
+        "5to15": {
+          "families": 350,
+          "mask_sha256": "0aa1663d1faccfbc621abcc1ca7bfcfd3a5ad22676eed654adab13e8951f21ce",
+          "n": 377
+        },
+        "above28": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        },
+        "all": {
+          "families": 715,
+          "mask_sha256": "de27fb0efafe97647be181e5ab181f4dda71062018fda37e544582fa161a9e2b",
+          "n": 987
+        },
+        "baseline_exact": {
+          "families": 4,
+          "mask_sha256": "3e2463efe5a5dea22f3119c8d83a00d836645ecc557d71fc581cdaa9c8a96b4b",
+          "n": 4
+        },
+        "baseline_over": {
+          "families": 386,
+          "mask_sha256": "e7a0ae08626bc5a1ab8632685cef05a5c7c254174ffd60788b6a35ef9e3ddeaf",
+          "n": 486
+        },
+        "baseline_under": {
+          "families": 412,
+          "mask_sha256": "a0ef21ce55472cf2a4d13abf807eb931dcf67cd7ac5b894e58ba39bfcf9ee318",
+          "n": 497
+        },
+        "below1": {
+          "families": 32,
+          "mask_sha256": "4e799c4a51db12c3215dfac653e5a1f5652550efc245ec6f2eefb180f815b01a",
+          "n": 32
+        }
+      },
+      "gap": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 2,
+          "mask_sha256": "693b22f264f41aed10a3349f46b8ed6b21d22cb28c65b79fd38183a23cb29222",
+          "n": 2
+        },
+        "baseline_over": {
+          "families": 418,
+          "mask_sha256": "bbfe17be2226808cb24ff2a6d26f6fcb7ea8efc99104cbe4cccb55877ede6299",
+          "n": 520
+        },
+        "baseline_under": {
+          "families": 387,
+          "mask_sha256": "c72dabf22cc200ca67d84e6a45f985614ab2ed87d5b0ebee98d5bc586181652d",
+          "n": 455
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      },
+      "hard": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 5,
+          "mask_sha256": "a8454f10883170614b31ddb69ec14fb1d9f61c9f65881c44328a6b398eb8b32b",
+          "n": 5
+        },
+        "baseline_over": {
+          "families": 405,
+          "mask_sha256": "da07c982fbaea3cc0f7e12b6a9ccc9abd803ed464d88383b58a94cbdb470366b",
+          "n": 521
+        },
+        "baseline_under": {
+          "families": 379,
+          "mask_sha256": "d70f691d6fbfb870addb489670c49c8633cf5f78458ad0b08f1df9fe73040d5f",
+          "n": 451
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      }
+    },
+    "1": {
+      "easy": {
+        "15to23": {
+          "families": 256,
+          "mask_sha256": "b45f3cfa531ed6554035ae4a6de4f10edcce7aabd663b1f6697c4d4e332cbf3f",
+          "n": 275
+        },
+        "1to3": {
+          "families": 94,
+          "mask_sha256": "9c06857f8adea83407a0b16d638c9f8cff192f9d574aaaa75d385e75a0f40386",
+          "n": 95
+        },
+        "23to25": {
+          "families": 86,
+          "mask_sha256": "410e9dca573b3920b0034956d8b493ff6d611d647b3bc9f9e15d71924f3776dc",
+          "n": 88
+        },
+        "25to26": {
+          "families": 20,
+          "mask_sha256": "d50329bc1d4de4550de0c6233253305f5e1b7e0873f75cfab76033f6dd864dee",
+          "n": 20
+        },
+        "26to28": {
+          "families": 8,
+          "mask_sha256": "90186b13fb2b158677afb0f90ad7d47e1260ab78a3e120338ac64521b4467dce",
+          "n": 8
+        },
+        "3to5": {
+          "families": 91,
+          "mask_sha256": "d22020e10b1deeda59d6c461a0621a2ca9c027a88be9643a3f7bdea6ac6f0b7f",
+          "n": 92
+        },
+        "5to15": {
+          "families": 350,
+          "mask_sha256": "0aa1663d1faccfbc621abcc1ca7bfcfd3a5ad22676eed654adab13e8951f21ce",
+          "n": 377
+        },
+        "above28": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        },
+        "all": {
+          "families": 715,
+          "mask_sha256": "de27fb0efafe97647be181e5ab181f4dda71062018fda37e544582fa161a9e2b",
+          "n": 987
+        },
+        "baseline_exact": {
+          "families": 2,
+          "mask_sha256": "189d63fa936ce4c49e8e0f2d4106ee3138fa8da2e78fa4211d44e2a596a2a197",
+          "n": 2
+        },
+        "baseline_over": {
+          "families": 382,
+          "mask_sha256": "9b6eb9d3fa6f567882e8c130364ba1582b7834cb64927515796c688a4002bf20",
+          "n": 482
+        },
+        "baseline_under": {
+          "families": 418,
+          "mask_sha256": "8194537fec7047753f7790c68d63f5d3877488be350bba75749501d9d27ffa0a",
+          "n": 503
+        },
+        "below1": {
+          "families": 32,
+          "mask_sha256": "4e799c4a51db12c3215dfac653e5a1f5652550efc245ec6f2eefb180f815b01a",
+          "n": 32
+        }
+      },
+      "gap": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 2,
+          "mask_sha256": "6bdfd7f7a333cf660f34823739478b70d4e2c544262fb9797663a465ac552318",
+          "n": 2
+        },
+        "baseline_over": {
+          "families": 423,
+          "mask_sha256": "97c9c3cf96b28f1caba96e3eef2a58ca8e95e0cc055087341b637a681f2c317d",
+          "n": 533
+        },
+        "baseline_under": {
+          "families": 379,
+          "mask_sha256": "eb6485ce8d68f9d638b233f6600bd71f221cce6c0bf18ee9c93948db6f9bfaee",
+          "n": 442
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      },
+      "hard": {
+        "15to23": {
+          "families": 293,
+          "mask_sha256": "b35e1ebc77480f2143ea020901ad4d118ebc84d8e0a2f278a9b3c29fc7b69e5b",
+          "n": 313
+        },
+        "1to3": {
+          "families": 4,
+          "mask_sha256": "8fc167f5b0ea2c045c282c6c4f1464ab523584e7b97e6fe320962512308931dd",
+          "n": 4
+        },
+        "23to25": {
+          "families": 133,
+          "mask_sha256": "ed72193a059bdd0adfd0069df46d09e90202170a35a4b0a1a1d0c6d54dbd8a9c",
+          "n": 135
+        },
+        "25to26": {
+          "families": 58,
+          "mask_sha256": "0fc12c28c1a9a2bf1a4e09740c13c74aabb88468dd4ed6482099fc78066d1c25",
+          "n": 62
+        },
+        "26to28": {
+          "families": 40,
+          "mask_sha256": "f25811c7c72960b7499e831b9e2f4900decfb5a17d2582a8977f27a7b1b00031",
+          "n": 41
+        },
+        "3to5": {
+          "families": 49,
+          "mask_sha256": "63eb8a0eb45b29541dec4aef092f4634b67bf847bdc3c57ec383a023b14e308d",
+          "n": 49
+        },
+        "5to15": {
+          "families": 337,
+          "mask_sha256": "33522f17417dcf6439404b4322af78cc95aeacdb8d265dbc1edef6c81420db66",
+          "n": 372
+        },
+        "above28": {
+          "families": 1,
+          "mask_sha256": "01e87d2378be05eefab435adc27374614720756c8a63a074048d3a060e8495bc",
+          "n": 1
+        },
+        "all": {
+          "families": 711,
+          "mask_sha256": "328aa3444877e272222b3e1836ff712a8f2a7b800296db74ca4a7abef12943b2",
+          "n": 977
+        },
+        "baseline_exact": {
+          "families": 5,
+          "mask_sha256": "d19c4545409545dd85333977be83c4819e09b50b7d334226a4fd383b5ba48959",
+          "n": 5
+        },
+        "baseline_over": {
+          "families": 412,
+          "mask_sha256": "5cbc8f247db739d51332d7e39171f28d1fdec1963c2a15028c0107a0f416ec1f",
+          "n": 538
+        },
+        "baseline_under": {
+          "families": 371,
+          "mask_sha256": "8efad4158f0cd6e2a2d40578d9ce19dd11d7796e7c7f1f8500445d1ba6f4aba2",
+          "n": 434
+        },
+        "below1": {
+          "families": 0,
+          "mask_sha256": "4dc6d285ee666ca20d3136d1b4aa91f2124e7b39f81ea3a221f693d8b30f74ec",
+          "n": 0
+        }
+      }
+    }
+  },
+  "gap_targets": 977,
+  "gate": "Exact copied v55/evaluation.py: eachsplit all/bandMAE,p90,max, baselineunder/overMAE, strictlamp andpairedstrict hits cannotworsen. epsilon1e-9 arithmetic only. Emptybandsunverified. No averagesmaskfailures.",
+  "independence": "Repeateddevelopment/candidate-selectionmaterialonly, notindependenthumanaccuracy; outside808 remainsclosed.",
+  "initial_candidate_order": [
+    "RETURN_GRIP",
+    "HAND_SKEW",
+    "PERSIST_RECOVERY",
+    "MOTION_ALL"
+  ],
+  "labels": "Unchanged legacy CONDITIONAL lamp anchors and matching fold-only BEST auxiliary targets. They are not newly validated neutral-motion or LN truth. No seed target, new labels, per-song fitting weights, exclusions or numeric directions.",
+  "locked_KST": "2026-12-06T02:00:06+09:00",
+  "models": [
+    "S",
+    "FP_CONTROL",
+    "RETURN_GRIP",
+    "HAND_SKEW",
+    "PERSIST_RECOVERY",
+    "MOTION_ALL"
+  ],
+  "new_group_strength": 0.55,
+  "optimizer": {
+    "R_share": 0.2,
+    "S_share": 0.8,
+    "control": "FP_CONTROL has original163 inputs and frozenprices. Its refit may differ from originaljoint-priceIRLS; reportit separately. Candidate adoptionbaseline remainsoriginalS. Newfeatures are also compared withFP_CONTROL to isolate representation changes.",
+    "existing_blend": [
+      1.0,
+      0.5,
+      0.3
+    ],
+    "fixed_price": "Reproduce originalS per trainfold; keep its exact3×2/3 cost matrix, including recovery price, forFP_CONTROL and allmotioncandidates. Fit onlyneutral kernel coefficients with same4IRLS/regularization/auxiliary rules.",
+    "no_tuning": "No grid, newstrength/ridge/kernel search, extraTOTAL cost terms, linkchange, cap, outputsorting or newscoreblend. OriginalR/S assembly retained unchanged; blends are not counted asfits.",
+    "spec": {
+      "aux": 0.75,
+      "extras": 0.7,
+      "gain": 1.0,
+      "gamma": 0.13,
+      "linear": 0.75,
+      "ridge": 0.028,
+      "robust": 0.8,
+      "scale": 0.55,
+      "view": "physical"
+    }
+  },
+  "original_baseline_sources": [
+    {
+      "prediction_sha256": "055101a1a06bfec7486f650a8813ff38dc8467decde2e6a341593521db7e5db3",
+      "report_sha256": "95bbef83df0962dc23ab11a786ea86a0d71bdc581d39492512c28bb9a6737e12",
+      "split": 0
+    },
+    {
+      "prediction_sha256": "d7b18f9cce2ed7621c79fe84a8e1dd43886f09d701788fc06f4c6fab7aa95131",
+      "report_sha256": "a3985a0f4a0cb4d48d9fc5b50b335c103831c36061a6d2d277a50f17a6e76d30",
+      "split": 1
+    }
+  ],
+  "planned_lamp_fits": {
+    "R_reproduction": 20,
+    "S_reproduction": 20,
+    "adaptive_motion_candidate_minimum": 20,
+    "fixed_price_control": 20,
+    "initial_motion_candidates": 80,
+    "total_minimum": 160
+  },
+  "prefit_commit": "d38148c683d7668c98dadee6eb64376f4458a0d4",
+  "product": "v54; existing S lamps; no product adoption from development alone",
+  "reference_targets": [
+    987,
+    977
+  ],
+  "representation": "Retain existing163 neutral inputs. New groups use only existing neutral hand profiles:6layouts×2devices×6moments×10actions. Take per-device mean/std across layouts of log1p values; gauges choose original S relevant temporal moments. Phase group uses signed log contrasts toFourth. No new standalone Rate channel; Effort retains its inherited Rate/Endurance content, Skew derives hand rates. This is not a claim of density-free features.",
+  "schema": "v56-neutral-motion-fixed-price-protocol-1",
+  "seed_evidence_sha256": "45aecf30c8ebb1d29632707a1f709e3a279fdd4675acc23b73af235f1868afc5",
+  "seed_hypotheses": {
+    "HAND_SKEW": "volcanic's controller wheel concurrency and layout-dependent skew differ from keyboard while original timing/head counts stay fixed; preserve device-specific concentration.",
+    "MOTION_ALL": "Test the prespecified combination of the three observed mechanisms, with equal total feature-group energy and no result-dependent strength change.",
+    "PERSIST_RECOVERY": "volcanic and compressed eyes have similar fourth-moment Effort but very different mean/peak persistence; compressed eyes' few late heads do not repay the preceding burst under nominal-gain ending measures.",
+    "RETURN_GRIP": "Sweet has no <=100ms same-lane returns yet substantial same-count/time layout changes in finger separation and chord pressure; preserve device and layout variation beyond aggregated Effort."
+  },
+  "seeds": [
+    {
+      "md5": "87b137ad26eb67ffd0c171d7b2f5a245",
+      "sha256": "7250821df4e2a22ebbc8079812f47000712edbba76dbe140c056b7a84aa3e3d5",
+      "title": "★SweeT DiscoverY★ (AFOTHER)"
+    },
+    {
+      "md5": "5beb02468f70abc4a7ffcd8e0736bbe4",
+      "sha256": "f9bbaf4a2b70aa273dcf456cf7647d52c19025721a68c9f89a95af32ad0f6dfe",
+      "title": "volcanic"
+    },
+    {
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "sha256": "58ed7c653cabaf155296ed4a0b9fa0c913a87a0916b686d1fe66dfa544bdc8cc",
+      "title": "compressed eyes -XaaaCi-"
+    }
+  ],
+  "source_sha256": {
+    "v53/balance/fit_r.py": "c8f56e60c396ec050c0e801ec3e8137f2c5705c5d5ec176a8b2ba3b73f8b68fa",
+    "v53/fingering/fit_s.py": "d952db73344ea309d9693cd30f77e2ac93c8a91dabbd28395ed17c6bda9fbafd",
+    "v53/fingering/search.py": "42eef83563551afd3e6ac2b9daab45ad1165780a228d25ed7c513073edb6ffd0",
+    "v53/fingering/select_s.py": "65fff7cbab0a8d936ba770607104f5101db2c7acf7f530ab6ce8e7c4deb7cacc",
+    "v53/fingering/training.py": "c6d395412ae8c3041863a1c1c9c38d0280d2f9c97cd908bf87b117e670bb5a27",
+    "v53/gaugefit/train.py": "b460f8977db49bae4a56638daf20d35f22d1589563e71f901de2dc3c9f745c15",
+    "v53/tempo/fit_gauge.py": "c26618ad92b02811acbd70fdf5420b21045a9f3bfdfb45de7b62057eb153ff7e",
+    "v54/gauge/train_corrected.py": "b88965d75692cd323821610129b7364e2fe4c2c1ea17e31de30586e49495708a",
+    "v56/baseline.json": "691d2a3c9e5d27d6c23a8c673da7d1ec91f13f77061b5d138c5392f7672bc1f2",
+    "v56/gauge/evaluation.py": "c00644d5fe6d63e692935689296831df5291d70b10173dcf249cf2143c3fa214",
+    "v56/gauge/features.py": "f0e9d23a78b133da5c7f438192992d531a460337a87b52b5f5191a043a3509a3",
+    "v56/gauge/fixed_price.py": "30bdb2757f26709f4eb234150f2ff8c920dce2580abe62232355cf47ac8032d3",
+    "v56/gauge/freeze.py": "318cd3817a1d1807af9bb6c0ae8534d748f2c7ea00e8c500276b452256c011a0",
+    "v56/gauge/run.py": "9389dc5ee0506adac6c5c95eda1ba8ff8f3d760b7f66ecf796ce76e3ff616763",
+    "v56/motion/evidence.json": "45aecf30c8ebb1d29632707a1f709e3a279fdd4675acc23b73af235f1868afc5",
+    "v56/motion/run.py": "3e945fc64a0512f8da5c98761a8bd6d8de7f83ccd54f0c8f1fde1f2d8afc0a60",
+    "v56/motion/source.cpp": "dd5119a2bb41e6ed993b71e992094a4d03bac17d3acfb72059c2d6304b4ffb34",
+    "v56/protocol.md": "e86a637643738c62c3d711afee74b5c330ab8c6594f624f4d8243ff93bce256b"
+  },
+  "split_policy": "Same two fivefold family splits asv54/v55. Allvariant/layout/device/speed measurements stayinonechartrow; samefamily nevercrosses train/validation. Means/scales/centers use trainingfoldonly.",
+  "strength_provenance": "Exact active fit_s.MODEL.scale=.55, not search.Spec's .65 default. Combined splits squared input energy equally across three groups."
+}

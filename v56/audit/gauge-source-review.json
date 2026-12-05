@@ -1,0 +1,69 @@
+{
+  "auditor_reads": {
+    "individual_predictions": false,
+    "models": false,
+    "new_fits": 0,
+    "outside808": false,
+    "private_targets": false
+  },
+  "candidate_fits_reported_before_source_review": 0,
+  "causal_guard_scope": "Eight held-out zero-cost assembled lamp comparisons (two charts, two lamps, two splits), each <= originalS +1e-9. This is not final deployed-product neutral validation.",
+  "checks": {
+    "FP_CONTROL_not_adoption_baseline": true,
+    "active_S_scale_055_not_default_065": true,
+    "all2023_evaluation_rows_preserved": true,
+    "denominator_masks_equal_prior_frozen_protocol": true,
+    "evaluator_source_exact_previous_audited_version": true,
+    "fixed_prices_including_recovery_copied_exactly_from_matched_S_fold": true,
+    "no_LN_specific_new_features_or_accuracy_claim": true,
+    "no_MD5_specific_fitting_path": true,
+    "no_new_TOTAL_cost_fit": true,
+    "normalization_and_centers_trainfold_only": true,
+    "original_S_R_reproduction_separate_from_FP_CONTROL": true,
+    "original_S_whole_gate_baseline": true,
+    "per_control_lamp_split_no_raise_guard": true,
+    "same_family_fold_boundaries": true,
+    "source3_motion_evidence_precedes_fits": true
+  },
+  "decision": "code_gate_clear_for_locked_research_fits; not product adoption",
+  "feature_interpretation": "No standalone Rate added; inherited Effort includes Rate/Endurance and Skew derives hand rates. Same-count/time layout/device contrasts are evidence of mechanical distinctions, not proof of absolute difficulty or density-free features.",
+  "fit_accounting_plan": {
+    "R_reproduction": 20,
+    "S_reproduction": 20,
+    "adaptive_motion_candidate_minimum": 20,
+    "fixed_price_control": 20,
+    "initial_motion_candidates": 80,
+    "total_minimum": 160
+  },
+  "original_blend": "Existing0.2R+0.8S assembly retained, never counted as a newfit or claimed as a newly learned blend.",
+  "protocol_sha256": "d6aa8bbb2863d4b9bb2c924ad5541a6ddc80e42ae690f3af3903900743731834",
+  "recorded_at_kst": "2026-12-06T02:01:37.124567+09:00",
+  "remaining": [
+    "Actual S reproduction0drift and allsavedmodel/fit events verification",
+    "Every candidate all/band/direction/tail/strict comparisons",
+    "Adaptive exactsource/protocol frozen before itsfits",
+    "Ifpassing: fullfit/native product integration, originalcontrols and fullcatalogue"
+  ],
+  "review_stage": "Source reviewed before code-gate release to researcher; reproduction may begin after that release.",
+  "schema": "v56-gauge-independent-prefit-source-review-1",
+  "source_sha256": {
+    "v53/balance/fit_r.py": "c8f56e60c396ec050c0e801ec3e8137f2c5705c5d5ec176a8b2ba3b73f8b68fa",
+    "v53/fingering/fit_s.py": "d952db73344ea309d9693cd30f77e2ac93c8a91dabbd28395ed17c6bda9fbafd",
+    "v53/fingering/search.py": "42eef83563551afd3e6ac2b9daab45ad1165780a228d25ed7c513073edb6ffd0",
+    "v53/fingering/select_s.py": "65fff7cbab0a8d936ba770607104f5101db2c7acf7f530ab6ce8e7c4deb7cacc",
+    "v53/fingering/training.py": "c6d395412ae8c3041863a1c1c9c38d0280d2f9c97cd908bf87b117e670bb5a27",
+    "v53/gaugefit/train.py": "b460f8977db49bae4a56638daf20d35f22d1589563e71f901de2dc3c9f745c15",
+    "v53/tempo/fit_gauge.py": "c26618ad92b02811acbd70fdf5420b21045a9f3bfdfb45de7b62057eb153ff7e",
+    "v54/gauge/train_corrected.py": "b88965d75692cd323821610129b7364e2fe4c2c1ea17e31de30586e49495708a",
+    "v56/baseline.json": "691d2a3c9e5d27d6c23a8c673da7d1ec91f13f77061b5d138c5392f7672bc1f2",
+    "v56/gauge/evaluation.py": "c00644d5fe6d63e692935689296831df5291d70b10173dcf249cf2143c3fa214",
+    "v56/gauge/features.py": "f0e9d23a78b133da5c7f438192992d531a460337a87b52b5f5191a043a3509a3",
+    "v56/gauge/fixed_price.py": "30bdb2757f26709f4eb234150f2ff8c920dce2580abe62232355cf47ac8032d3",
+    "v56/gauge/freeze.py": "318cd3817a1d1807af9bb6c0ae8534d748f2c7ea00e8c500276b452256c011a0",
+    "v56/gauge/run.py": "9389dc5ee0506adac6c5c95eda1ba8ff8f3d760b7f66ecf796ce76e3ff616763",
+    "v56/motion/evidence.json": "45aecf30c8ebb1d29632707a1f709e3a279fdd4675acc23b73af235f1868afc5",
+    "v56/motion/run.py": "3e945fc64a0512f8da5c98761a8bd6d8de7f83ccd54f0c8f1fde1f2d8afc0a60",
+    "v56/motion/source.cpp": "dd5119a2bb41e6ed993b71e992094a4d03bac17d3acfb72059c2d6304b4ffb34",
+    "v56/protocol.md": "e86a637643738c62c3d711afee74b5c330ab8c6594f624f4d8243ff93bce256b"
+  }
+}

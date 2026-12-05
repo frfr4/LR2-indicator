@@ -1,0 +1,49 @@
+{
+  "schema": "v56-notes-round-lock-1",
+  "round": "R1",
+  "frozen_utc": "2026-12-05T17:01:36.573542+00:00",
+  "features": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "coefficient_prior": [
+    0.966450078929656,
+    0.022079985491430556,
+    0.01122136611206553,
+    0.004076438941864805
+  ],
+  "ridge_values": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "planned_fits": 18,
+  "new_fits_at_freeze": 0,
+  "source_sha256": {
+    "protocol.json": "03fbde2e95528c048b25101846b6828fc858f36895996e4a6aca6e0b09ba44e3",
+    "prefit-amendment-1.json": "1d363cafd56769e64d4c16cbd339dbab8b4c20df5d254dfe68422bdee4ddc7d2",
+    "prefit-amendment-2.json": "57821300e17e30b83279b835867ead17cd15d0debffa1e643455d16a89909d87",
+    "features.hpp": "64e33052eee7beb9ad856486e468b9f6184c41c047b9559793552343497695bf",
+    "extract.cpp": "848d777041135bae3b4f1f19ee319f5ae32c686681b9ecc43436fa4bf9347410",
+    "recovery.cpp": "708f6149d0b3fcc9a3df1b59281060ddd74ea4d6382c6484eedef6bc2f261dc2",
+    "gauge_controls.cpp": "22c01b169e7d2e6b85cf512189d4b09f62eae749972d0ec35d5a5008178076af",
+    "train.py": "161e19d24e07fcfbabb283e2eefa92cddc84c565491b2eb6470c9d520287b5fe",
+    "metrics.py": "76f0a3405475baa0ea8a29898bbccade715f39b4b73b16fdb8dcc16b93e6fd4c",
+    "physical.py": "9315f2e70b0d59def84a5cb0deeaa2992b423c59b599b3d578666544065c0fc1",
+    "contracts.py": "7b5f217cc9eb523683f7b57a2e788ae424572f5a263895c17604968f22b2e5a4"
+  },
+  "input_sha256": {
+    "role-regression.json": "2b946f823ba2c25bb6adccab61e61738aa42242873ae0aa82fb82971131da55f",
+    "clock-features.jsonl.gz": "8880e194e9004b8df411cd10e28a7f0c24fcab634a8bc0de85c30c27ec59cdca",
+    "matrix-features.jsonl.gz": "0a3c1bb387ad298ad47f12b578f8257e3ab3ad85c14b9c6101e1cd68cb6715bf",
+    "recovery-features.jsonl.gz": "f2cd7255f38aeb78b4432ceb50f9492beced42a6d9cc45e2310941537fe40d43",
+    "gauge-controls.jsonl.gz": "889b5818e1117f1e4263de3dc44b80154b3b5d2fd69ce542e2df1045a217e8f4"
+  },
+  "prior_round": null,
+  "prior_round_result_sha256": null,
+  "causal_diagnosis": "The v55 replacement discarded native pressure and lost16 historical matches in its first round. R1 retains complete v54 attributed motor and full keyboard history, and re-fits only four physical conversion coefficients with the deployed parameter prior. No new chart labels or targets are introduced.",
+  "loss_prior_units": "ridge * (100 / training_mean_comparison)^2 * squared distance of normalized coefficients from deployed prior",
+  "common_protocol_commit": "d38148c683d7668c98dadee6eb64376f4458a0d4"
+}

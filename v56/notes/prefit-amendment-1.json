@@ -1,0 +1,32 @@
+{
+  "schema": "v56-notes-prefit-amendment-1",
+  "reason": "Add actual/defaultTOTAL HeartToHeart/Liberte causal controls before anyfit; clarify inheritedrisk and effect-normalizedparameterpenalty",
+  "candidate_fits_at_amendment": 0,
+  "original_protocol_sha256": "03fbde2e95528c048b25101846b6828fc858f36895996e4a6aca6e0b09ba44e3",
+  "gauge_controls": {
+    "originals": 2,
+    "conditions": 48,
+    "dimensions": 64,
+    "layouts": 6,
+    "devices": 2,
+    "actual_vs_default_total": true,
+    "new60_feature_total_change_allowed": 0,
+    "first4_native_basis": "inherited nativeTOTALRisk coupling, explicitly measured; not claimedTOTAL-free",
+    "not_human_labels": true,
+    "training_effect": "none; no lampdifficulty target in NOTES loss, no MD5 exclusions or per-songweights",
+    "report": "candidate physical changes on defaultTOTAL counterparts alongside originalTOTAL values; cannot call an increase improvement without physical evidence"
+  },
+  "prior_penalty": "ridge*(100/trainingMeanComparison)^2*sum((theta-priorTheta)^2), nativefeatureRMS normalizes100score-effect; trainfoldonlyscale",
+  "round_adaptation": "R3/R4 featurecatalogue available in initialextractor, selection and mechanistic diagnosis locked onlyafterpriorrounds; not claimed allfinalhypotheses fixedinitially",
+  "native_basis_check": {
+    "charts": 2640,
+    "nonidentical_display": 0,
+    "maximum_display_difference": 0.0,
+    "role_nonidentical_display": 0,
+    "meaning": "Native4 physical terms, remeasured from same archived original clocks; coefficient prior, not old displayed-score input"
+  },
+  "source_sha256": {
+    "gauge_controls.cpp": "22c01b169e7d2e6b85cf512189d4b09f62eae749972d0ec35d5a5008178076af",
+    "features.hpp": "64e33052eee7beb9ad856486e468b9f6184c41c047b9559793552343497695bf"
+  }
+}

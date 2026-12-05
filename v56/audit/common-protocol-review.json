@@ -1,0 +1,46 @@
+{
+  "auditor": {
+    "models_or_individual_predictions_opened": false,
+    "new_fits": 0,
+    "outside808_opened": false,
+    "private_targets_opened": false
+  },
+  "candidate_status": "No candidatefits at commonfreeze per baseline record and researcher reports; source locks and completion ledgers must verify final accounting.",
+  "causal_training_resolution": {
+    "additional_guards": "Freeze Heart/Liberte neutral-not-raised criterion and newneutralfeature TOTAL invariance before candidatefits. Failure cannot be repaired with per-song exceptions.",
+    "gauge_cost_control": "OriginalS/R reproduction plus fixed-fold-S-price optimizer control stay distinct; originalS remains whole-evaluation baseline.",
+    "legacy_lamp_dataset": "Full legacy conditional lamp training population retained. Historical lamp supervision is not declared neutral-motion truth or LN validation. No newly invented any-LN mask, per-song loss weight or selected-seed numeric target.",
+    "limits": "Even a full-cohort numerical pass is not proof of new independent human or unsupported-LN accuracy."
+  },
+  "checks": {
+    "TOTAL_costs_not_new_motion_truth": true,
+    "cache_matches": true,
+    "catalogue2640": true,
+    "gauge2023_families1394": true,
+    "legacy_full_population_retained": true,
+    "native_integration_required_before_adoption": true,
+    "no_MD5_training_masks_or_seed_weights": true,
+    "no_new_windows_build": true,
+    "notes91_families87": true,
+    "pinned_public_inputs_match": true,
+    "product71_hashes_match_independent_freeze": true,
+    "starting_commit_matches": true,
+    "three_seeds_are_not_numeric_targets": true,
+    "unsupported_LN_not_new_motion_claim": true,
+    "zero_worse_full_band_tail_gate": true
+  },
+  "decision": "common protocol and causal scope accepted for implementation; no product adoption",
+  "remaining_before_fit": [
+    "Exact gauge candidate protocol/implementation and source hash",
+    "NOTES full feature/source lock and fixed input shapes",
+    "Adaptive candidate exact records before eachfit",
+    "Root sourcecheckpoint"
+  ],
+  "reviewed_at_kst": "2026-12-06T01:54:44.559892+09:00",
+  "schema": "v56-common-independent-prefit-review-1",
+  "source_sha256": {
+    "v56/audit/baseline-manifest.json": "6bd61594cb397238ecd7a1079b15a7aa2aadf99bf931bc36b43c6adc409fdcef",
+    "v56/baseline.json": "691d2a3c9e5d27d6c23a8c673da7d1ec91f13f77061b5d138c5392f7672bc1f2",
+    "v56/protocol.md": "e86a637643738c62c3d711afee74b5c330ab8c6594f624f4d8243ff93bce256b"
+  }
+}

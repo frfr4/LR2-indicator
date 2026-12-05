@@ -1,0 +1,41 @@
+{
+  "schema": "v56-notes-additional-prefix-diagnosis-1",
+  "recorded_before_measurement_utc": "2026-12-05T16:54:52.819547+00:00",
+  "reason": "Verify preserved native4 physical terms and additional all-strike antecedent event observations before new fitting",
+  "existing_fixture": "v54/notes/event_isolation.cpp source() actual-second rest generator",
+  "bpms": [
+    60,
+    133,
+    360
+  ],
+  "layouts": [
+    "1234567",
+    "7654321",
+    "1357246",
+    "6427531",
+    "1324657",
+    "7564231"
+  ],
+  "rest_seconds": [
+    0.5,
+    1.5,
+    4.0,
+    16.0
+  ],
+  "prefixes": [
+    "singles",
+    "jack"
+  ],
+  "devices": [
+    "keyboard",
+    "controller"
+  ],
+  "baseline_v54_comparisons": 144,
+  "baseline_v54_helper_evaluations": 216,
+  "feature_comparisons": 288,
+  "features_per_side": 64,
+  "new_fits": 0,
+  "frozen_features_sha256": "64e33052eee7beb9ad856486e468b9f6184c41c047b9559793552343497695bf",
+  "test_code_sha256": "708f6149d0b3fcc9a3df1b59281060ddd74ea4d6382c6484eedef6bc2f261dc2",
+  "interpretation": "Near-prior physical recovery is separate from unrelated suffix independence; unchanged source rows and timestamps on each paired body"
+}

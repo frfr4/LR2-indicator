@@ -1,0 +1,16 @@
+{
+  "schema": "v56-notes-prefit-amendment-2",
+  "candidate_fits_at_amendment": 0,
+  "reason": "Wire root commonprotocol causal preservation rule into the actual candidate gate beforeR1freeze",
+  "supersedes": "amendment1 gauge control increases diagnostic-only phrasing",
+  "causal_gate": {
+    "controls": "HeartToHeart/Liberte at defaultTOTAL counterparts, same original chart,6layouts×2devices",
+    "comparisons": 24,
+    "candidate_minus_native_baseline_max_allowed": 1e-09,
+    "any_increase": "reject candidate; not a numeric trainingtarget and not per-chartscoreexception",
+    "new60_features_actual_vs_default_TOTAL_difference_allowed": 0
+  },
+  "prefix_gate": "retain all228baselinepositive conditions; reject newly negative conditions, report44inheritednegative separately",
+  "speed_gate": "JACK all372unique comparisons0raw/displaydrops; NOTES no newinversions relative topairedv54, report4inheriteddeviceconditions separately",
+  "train_sha256": "161e19d24e07fcfbabb283e2eefa92cddc84c565491b2eb6470c9d520287b5fe"
+}
