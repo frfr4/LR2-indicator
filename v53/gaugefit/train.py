@@ -9,9 +9,11 @@ from __future__ import annotations
 
 import argparse
 import csv
+import fcntl
 from dataclasses import asdict, replace
 import hashlib
 import io
+import inspect
 import json
 import os
 from pathlib import Path
@@ -76,7 +78,9 @@ def folds(d, repeat):
 
 
 def evaluate(pred, truth, family):
-    cent = np.rint(pred * 100) - np.rint(truth * 100)
+    def cents(x):
+        return np.copysign(np.floor(np.abs(x) * 100 + .5), x)
+    cent = cents(pred) - cents(truth)
     errors = np.column_stack((cent, cent[:, 1] - cent[:, 0])) / 100
     result = {}
     for j, name in enumerate(("easy", "hard", "gap")):
@@ -106,6 +110,8 @@ def additional(path, d):
     if path is None:
         return None
     with np.load(path, allow_pickle=False) as a:
+        if len(np.unique(a["md"])) != len(a["md"]):
+            raise ValueError("New representation has duplicate chart identities")
         index = {str(key): i for i, key in enumerate(a["md"])}
         if not all(str(key) in index for key in d["md"]):
             raise ValueError("New representation is missing development charts")
@@ -115,7 +121,7 @@ def additional(path, d):
     return x
 
 
-def designs(d, extra, strength):
+def designs(d, extra, strength, kernel_mode="concat"):
     result = []
     for j in (0, 1):
         z = d["X"][j]
@@ -124,7 +130,8 @@ def designs(d, extra, strength):
             if not strength > 0:
                 raise ValueError("Extra representation needs positive strength")
             z = np.column_stack((z, extra[j]))
-            w = np.r_[w, np.full(extra[j].shape[1], strength / np.sqrt(extra[j].shape[1]))]
+            factor = strength if kernel_mode == "concat" else 1.
+            w = np.r_[w, np.full(extra[j].shape[1], factor / np.sqrt(extra[j].shape[1]))]
         result.append((z, w))
     return result
 
@@ -136,6 +143,8 @@ def auxiliary(dataset, repeat, fold, d, group):
         data = {key: a[key] for key in ("easy", "hard")}
         if "fold" in a:
             assert np.array_equal(a["fold"], group)
+        if "fold_T1" in a:
+            assert np.array_equal(a["fold_T1"], group)
     train = group != fold
     for value in data.values():
         if np.isfinite(value[~train, 0]).any():
@@ -144,24 +153,31 @@ def auxiliary(dataset, repeat, fold, d, group):
 
 
 def sources():
-    return [Path(__file__), HERE / "protocol.json",
+    return [Path(__file__), HERE / "protocol.json", HERE / "additive.py",
             *[REPO / "v53/fingering" / name for name in
               ("search.py", "select_s.py", "fit_s.py", "training.py")],
             REPO / "v53/balance/fit_r.py", REPO / "v53/tempo/fit_gauge.py"]
 
 
-def fit_fold(d, design_pair, aux, group, fold, spec):
+def fit_fold(d, design_pair, aux, group, fold, spec, record=None,
+             kernel_mode="concat", strength=0.):
     train, test = group != fold, group == fold
     assert not set(d["family"][train]) & set(d["family"][test])
     y = d["Y"].copy()
     y[~train] = np.nan
     out = []
     fitted = []
+    fitting, inference = learn, infer
+    if kernel_mode == "additive":
+        from additive import operations
+        fitting, inference = operations(strength)
     for j, name in enumerate(("easy", "hard")):
         z, w = design_pair[j]
-        model = learn(z, w, d["F"][j], j, spec, d["pop"], y[:, j], train,
+        model = fitting(z, w, d["F"][j], j, spec, d["pop"], y[:, j], train,
                       d["m"], aux[name], y[:, 1] if j == 0 else None)
-        out.append(infer(z[test], d["F"][j, test], model, spec))
+        if record is not None:
+            record(name)
+        out.append(inference(z[test], d["F"][j, test], model, spec))
         fitted.append(model)
     return test, out, fitted
 
@@ -175,6 +191,7 @@ def main():
     cli.add_argument("--extra", type=Path)
     cli.add_argument("--strength", type=float, default=0.)
     cli.add_argument("--ridge", type=float, default=MODEL.ridge)
+    cli.add_argument("--kernel", choices=("concat", "additive"), default="concat")
     cli.add_argument("--output", type=Path, default=HERE / "results")
     args = cli.parse_args()
     args.private = args.private.resolve()
@@ -186,9 +203,12 @@ def main():
     d = load_development(path)
     group = folds(d, args.split)
     extra = additional(args.extra, d)
-    x = designs(d, extra, args.strength)
+    if args.kernel == "additive" and extra is None:
+        raise ValueError("An additive candidate requires a new coordinate group")
+    x = designs(d, extra, args.strength, args.kernel)
     spec = replace(MODEL, ridge=args.ridge)
     signature = dict(model=args.name, repeat=args.split, spec=asdict(spec),
+                     kernel_mode=args.kernel,
                      strength=args.strength, features=[v[0].shape[1] for v in x],
                      data_sha256=sha(path), extra_sha256=sha(args.extra) if args.extra else None,
                      source_sha256={str(p.relative_to(REPO)): sha(p) for p in sources()},
@@ -196,30 +216,49 @@ def main():
     digest = hashlib.sha256(json.dumps(signature, sort_keys=True).encode()).hexdigest()
     root = args.private / digest
     root.mkdir(exist_ok=True, parents=True)
+    lock = (root / "run.lock").open("w")
+    fcntl.flock(lock, fcntl.LOCK_EX)
     dump(root / "specification.json", signature)
     predictions = np.full((len(d["md"]), 2), np.nan)
     counts = []
     started = time.monotonic()
     newly_fit = 0
+    fit_events = root / "fit-events.json"
+
+    def record_fit(role, fold, gauge):
+        nonlocal newly_fit
+        events = json.loads(fit_events.read_text()) if fit_events.exists() else []
+        events.append(dict(finished_ns=time.time_ns(), role=role, split=args.split,
+                           fold=fold, gauge=gauge, lamp_fits=1))
+        dump(fit_events, events)
+        newly_fit += 1
+
     for fold in range(5):
         aux_path, aux = auxiliary(args.dataset, args.split, fold, d, group)
         cache = root / f"fold_{fold}.npz"
         if not cache.exists():
             # The shared R baseline is identified independently of the candidate.
             r_signature = dict(data=sha(path), auxiliary=sha(aux_path), repeat=args.split,
-                               fold=fold, source={str(p.relative_to(REPO)): sha(p) for p in sources()[2:]})
+                               fold=fold, source={str(p.relative_to(REPO)): sha(p) for p in sources()[2:]},
+                               fit_fold_sha256=hashlib.sha256(inspect.getsource(fit_fold).encode()).hexdigest(),
+                               assembly="predict(raw, ruler, 0.65, 0.5, 0.5)")
             r_key = hashlib.sha256(json.dumps(r_signature, sort_keys=True).encode()).hexdigest()
             r_path = args.private / "prior_r" / (r_key + ".npz")
-            if not r_path.exists():
-                r_spec = Spec("none")
-                r_x = [design(d, j, r_spec) for j in (0, 1)]
-                mask, raw, _ = fit_fold(d, r_x, aux, group, fold, r_spec)
-                rp = predict(raw, d["m"], .65, .5, .5)
-                save_npz(r_path, pred=rp, mask=mask)
-                newly_fit += 2
+            r_path.parent.mkdir(exist_ok=True, parents=True)
+            with r_path.with_suffix(".lock").open("w") as r_lock:
+                fcntl.flock(r_lock, fcntl.LOCK_EX)
+                if not r_path.exists():
+                    r_spec = Spec("none")
+                    r_x = [design(d, j, r_spec) for j in (0, 1)]
+                    mask, raw, _ = fit_fold(d, r_x, aux, group, fold, r_spec,
+                                            lambda gauge: record_fit("R_reproduction", fold, gauge))
+                    rp = predict(raw, d["m"], .65, .5, .5)
+                    save_npz(r_path, pred=rp, mask=mask)
             with np.load(r_path, allow_pickle=False) as old:
                 rp, rmask = old["pred"], old["mask"]
-            mask, raw, fitted = fit_fold(d, x, aux, group, fold, spec)
+            mask, raw, fitted = fit_fold(d, x, aux, group, fold, spec,
+                                        lambda gauge: record_fit("S_reproduction" if args.name == "S" else "candidate", fold, gauge),
+                                        args.kernel, args.strength)
             assert np.array_equal(mask, rmask)
             p = .8 * predict(raw, d["m"], *BLEND) + .2 * rp
             # Preserve the existing impossible-EASY domain marker for TOTAL<50.
@@ -231,7 +270,6 @@ def main():
                 for key, value in zip(("mean", "scale", "center", "alpha", "cost"), model):
                     arrays[f"{j}_{key}"] = value
             save_npz(cache, **arrays)
-            newly_fit += 2
             print(json.dumps(dict(model=args.name, split=args.split, fold=fold,
                                   fit_complete=True, elapsed_s=round(time.monotonic()-started, 2))), flush=True)
         with np.load(cache, allow_pickle=False) as a:
@@ -248,8 +286,17 @@ def main():
     assert np.isfinite(predictions).all()
     score = evaluate(predictions, d["Y"], d["family"])
     save_npz(root / "oof.npz", md=d["md"], pred=predictions, fold=group)
+    invocation = dict(finished_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                      newly_executed_lamp_fits_including_R=newly_fit,
+                      elapsed_s=time.monotonic()-started)
+    executions = root / "executions.json"
+    history = json.loads(executions.read_text()) if executions.exists() else []
+    history.append(invocation)
+    dump(executions, history)
     result = dict(**signature, digest=digest, metrics=score, folds=counts,
                   candidate_lamp_fits=10, newly_executed_lamp_fits_including_R=newly_fit,
+                  cumulative_executed_lamp_fits_including_R=sum(v["lamp_fits"] for v in json.loads(fit_events.read_text())),
+                  executions=len(history),
                   frozen_outside_evaluations=0, elapsed_s=time.monotonic()-started,
                   prediction_sha256=sha(root / "oof.npz"), checkpoint_directory=digest)
     dump(root / "result.json", result)

@@ -1,0 +1,23 @@
+{
+  "locked_utc": "2026-12-05T10:38:12.955633+00:00",
+  "hypothesis": "Concatenated coordinates multiply the S RBF by an extra RBF, changing all existing similarities. Preserve K_S and add strength^2 times a centered new-coordinate RBF plus a new-coordinate linear term.",
+  "specification": "additive.py",
+  "first_models": [
+    {
+      "name": "AJ050",
+      "input": "joint_layout/joint.npz",
+      "strength": 0.5
+    },
+    {
+      "name": "AB050",
+      "input": "absorbing cluster-stable.npz",
+      "strength": 0.5
+    }
+  ],
+  "parameters": "All other S loss, auxiliary, actual gauge costs, gamma, linear coefficient and final blend remain fixed. Training and inference are jointly refitted, not a correction learned from in-sample S.",
+  "zero_control": "strength zero must reproduce the S solve on the same fold; positive semidefinite extra kernel and unchanged module globals/R baseline must be checked before using new fits.",
+  "followup": "Only a first-round candidate whose original-fold joint loss improves may expand to strengths .25 and .85 and its independent control. Two-split selection uses the unchanged main protocol gate.",
+  "selection": "At most three passing original-fold finalists receive T1 confirmation before any outside opening. All physical and numeric controls remain required.",
+  "outside_opened": false,
+  "actual_new_fits_at_lock": 0
+}

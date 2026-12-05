@@ -1,0 +1,50 @@
+{
+  "best_data_opened": false,
+  "checks": [
+    {
+      "centres_checked_by_lamp": [
+        6839,
+        6750
+      ],
+      "lamp_models_checked": 10,
+      "model": "S",
+      "recovery_advantage_supervised_only_by_training_paired_anchors": true,
+      "result_sha256": "c214fa9b0be4cb5cc23a1440209d09d1241fc720eb8b0f18bd191cc92a25066b",
+      "saved_fold_sha256": {
+        "0": "fe947ede2942c1984adddf6dd414a7642c45fbba83b705ddfdae34b84cc45c02",
+        "1": "019e4aa9e6927e4852c9c2fcd0d0dd1d778b94241a078f6979699f8d8ede765b",
+        "2": "a73692aee2d7fadc97008dbefa29fac6a9a8a205c553d3ef891cf7dc568401c9",
+        "3": "567c833af55f44ff8673120232b00343c964a8c1fe3e4400f74f269076b5e500",
+        "4": "f215ca9b4f5a4372eb844ada43987bbea9e9b19a6bd1a666ea0d03bc513eaf5c"
+      },
+      "split": 0,
+      "training_means_scales_centres_exact": true
+    },
+    {
+      "centres_checked_by_lamp": [
+        6839,
+        6750
+      ],
+      "lamp_models_checked": 10,
+      "model": "S",
+      "recovery_advantage_supervised_only_by_training_paired_anchors": true,
+      "result_sha256": "77e21fd4ca99a12098863dc855c009949360cfee0a0b557201be92bf978dfd47",
+      "saved_fold_sha256": {
+        "0": "2fd4a8515a0ec89969f990cab9d1e1c32230bc2d7d2feef14d370f5057ca74b6",
+        "1": "7857d3f1a7bc97da1162f512ea657cc01c430f8cf3964d90fbaf2aab9501261f",
+        "2": "152d4d6e1334b40b336057cefb87c969874a0d8139df7916238a9f07119d10ba",
+        "3": "85bdec19b6b1432833d0ff8ecf606a80cdfe07b24acf6a4dd608f81d846e6b9d",
+        "4": "6b92e7a86c8bb464bb1c9e169db43ee77e355769920517f6c48a9b9500b7ec08"
+      },
+      "split": 1,
+      "training_means_scales_centres_exact": true
+    }
+  ],
+  "development_charts": 2027,
+  "development_families": 1396,
+  "development_sha256": "1c57dacf4ad2d9741cbdba4b7f2c9035b27cd0893abb1aaca0d5f795f7fa3c54",
+  "new_model_fits": 0,
+  "outside_data_opened": false,
+  "schema": "gaugefit-training-centres-review-1",
+  "source_sha256": "cd9afcc5888862e28e575849c11e7e01d3930310a6d45a4b97e3281698d65dd6"
+}

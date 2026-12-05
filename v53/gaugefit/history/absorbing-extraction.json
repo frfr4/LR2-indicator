@@ -1,0 +1,63 @@
+{
+  "schema": "gaugefit-absorbing-2",
+  "paths": 16,
+  "ratio": 1.05,
+  "clock_sha256": "848c728013b5b0f68ad28441b5f2fd6fec9ed45def059985c06bcec74b8670a7",
+  "rank_sha256": "a7070c843800ccc8d3e1d6dc840837102b41c7861741964557c232b0eb2bf88d",
+  "extractor_sha256": "1380b3059a652eafcfa40549b8564738ae0fef86222cf6ffde6d6059d10c4628",
+  "header_sha256": "5d71bd04147fec9559b0f4ab1cb137e5ac746b8f5d2be08c829fb8d99f821772",
+  "transform_sha256": "d343412092628a5771ac3572d04af1c74462c392b708449e7b2feae51814d2cc",
+  "binary_sha256": "1124459ac6db5dc5dd8e2827043e6cf00fff021def6957e9b3d14d14f25b73c8",
+  "hand_header_sha256": "e5e628cf4ab739d849c308b9b5b8dd7427223bbee00f9b0394199278a0272c9b",
+  "ending_header_sha256": "c17d06fc98f8c1074f85bc3bc0c73929d94c32732fd6f8a09ee2bea2376c3da8",
+  "gauge_header_sha256": "d78f2e88838c195eaf15a09fd14637d254905e6f59967ed0881f6aa6e7cc7335",
+  "charts": 2835,
+  "heads": 7479431,
+  "worker_count": 4,
+  "actual_total_used": false,
+  "targets_loaded": false,
+  "actual_fits": 0,
+  "columns_per_lamp": 8,
+  "raw_columns": 144,
+  "context_rotation": true,
+  "run_fingerprint": "c49e69374136d984869ee68141ae2aba938544c84815eb2551e9ab7f444e682b",
+  "elapsed_seconds": 217.58208422899997,
+  "shards": [
+    {
+      "charts": 709,
+      "heads": 1868684,
+      "seconds": 213.8757792,
+      "path_evaluations": 30617548,
+      "coarse_hard_reentries": 90
+    },
+    {
+      "charts": 709,
+      "heads": 1841541,
+      "seconds": 212.2634275,
+      "path_evaluations": 30660836,
+      "coarse_hard_reentries": 93
+    },
+    {
+      "charts": 709,
+      "heads": 1892506,
+      "seconds": 217.2109165,
+      "path_evaluations": 30798030,
+      "coarse_hard_reentries": 109
+    },
+    {
+      "charts": 708,
+      "heads": 1876700,
+      "seconds": 215.5713408,
+      "path_evaluations": 30563110,
+      "coarse_hard_reentries": 87
+    }
+  ],
+  "joined_md_sha256": "994bcbf839d4e5b9b25fb71b8ee7b93a02f104722b273d1629f719d3b1ea010c",
+  "raw_sha256": "bb5472bfa230008612a04f655e7bf1cd5f8b429c13914bd6d198a6ab998fedd1",
+  "cluster_npz_sha256": "0fbb9f24ae90b836ce547b8b50b1e2f3d21b661315941eb3496508459eccc2ec",
+  "independent_npz_sha256": "c02f2c906e7c8a16e5fb26ed3bbce69a7f1c87ffa69f59e5adaca963ce1ad9ee",
+  "status": "feature_extraction_complete; no fitting in this workstream",
+  "primary_columns_per_lamp": 4,
+  "primary_selection": "absorbing-stable-design.json",
+  "numerical_validation": "absorbing-controls.json"
+}

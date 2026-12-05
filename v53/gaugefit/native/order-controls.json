@@ -1,0 +1,297 @@
+{
+  "current": {
+    "absorbing_header_sha256": "5d71bd04147fec9559b0f4ab1cb137e5ac746b8f5d2be08c829fb8d99f821772",
+    "binary_sha256": "1a230aa65000bc92e5ec2afab9bd7b1daa69085bb615b6ce24c2a30bb99eb19b",
+    "canonical_extractor_equality": {
+      "bit_exact": true,
+      "charts": 12,
+      "raw_values_per_chart": 144,
+      "reference_sha256": "bb5472bfa230008612a04f655e7bf1cd5f8b429c13914bd6d198a6ab998fedd1"
+    },
+    "canonical_vs_reversed_path_pairs": 4608,
+    "comparison": [
+      {
+        "changed": 46,
+        "changed_chart_features": 12,
+        "gauge": "EASY",
+        "maximum_absolute_log_feature_change": [
+          0.0032171723649567774,
+          0.004227051603481691,
+          0.03289618595404453,
+          0.03837049217419325,
+          0.002194429862393932,
+          0.003140375653245986,
+          0.0703683757138891,
+          0.02509110351688626
+        ],
+        "maximum_absolute_required_load_change": 5.293371702181304,
+        "mean_absolute_log_feature_change": [
+          0.0009617502951745719,
+          0.001205141446744884,
+          0.012565818046692897,
+          0.011323339520391579,
+          0.0006098255592554466,
+          0.0007428458854877121,
+          0.009517990970892815,
+          0.006375761423199918
+        ],
+        "mean_signed_required_load_change": 0.0018237605258819845,
+        "mode": "independent",
+        "path_pairs": 2304,
+        "raised_by_reversal": 24
+      },
+      {
+        "changed": 32,
+        "changed_chart_features": 10,
+        "gauge": "HARD",
+        "maximum_absolute_log_feature_change": [
+          0.0009721283927377478,
+          0.0008952300237696775,
+          0.01568495458443042,
+          0.03870187482132348,
+          0.000977369886369761,
+          0.0009253065872947275,
+          0.013286998024843899,
+          0.057055822235960674
+        ],
+        "maximum_absolute_required_load_change": 7.938684786214907,
+        "mean_absolute_log_feature_change": [
+          0.0002953418678468915,
+          0.0003151555703950019,
+          0.00483647840922144,
+          0.012315803412355853,
+          0.00030284396531495467,
+          0.0003449351180096298,
+          0.004251173831399123,
+          0.011852445656534932
+        ],
+        "mean_signed_required_load_change": -0.0031586183161286512,
+        "mode": "independent",
+        "path_pairs": 2304,
+        "raised_by_reversal": 15
+      },
+      {
+        "changed": 50,
+        "changed_chart_features": 11,
+        "gauge": "EASY",
+        "maximum_absolute_log_feature_change": [
+          0.00513370702749949,
+          0.00976842260527988,
+          0.037855581554018025,
+          0.035399537898319455,
+          0.0034197385075116493,
+          0.0031912251118741963,
+          0.01946705012838068,
+          0.019571707051562193
+        ],
+        "maximum_absolute_required_load_change": 5.950161913571179,
+        "mean_absolute_log_feature_change": [
+          0.0011058744255342996,
+          0.0014115226703049395,
+          0.006407755771611549,
+          0.018926421456506134,
+          0.0006101739114650062,
+          0.000744540802364894,
+          0.0030395600130270484,
+          0.0040909417380921255
+        ],
+        "mean_signed_required_load_change": -0.01698530070623318,
+        "mode": "clustered",
+        "path_pairs": 2304,
+        "raised_by_reversal": 18
+      },
+      {
+        "changed": 18,
+        "changed_chart_features": 7,
+        "gauge": "HARD",
+        "maximum_absolute_log_feature_change": [
+          0.001577294369353055,
+          0.0018298409626611445,
+          0.01073186728469211,
+          0.03860026868061994,
+          0.00048054527144314463,
+          0.00041864455583429105,
+          0.015086759626318669,
+          0.019547367847128738
+        ],
+        "maximum_absolute_required_load_change": 4.692403760435425,
+        "mean_absolute_log_feature_change": [
+          0.00030969907686047754,
+          0.00036859883613756433,
+          0.0025624399680957513,
+          0.009273812430450926,
+          0.00014896370756301014,
+          0.00010116278396802662,
+          0.001857543503284394,
+          0.0038180061163029196
+        ],
+        "mean_signed_required_load_change": -0.004461904260185939,
+        "mode": "clustered",
+        "path_pairs": 2304,
+        "raised_by_reversal": 7
+      }
+    ],
+    "fresh_BMS_vs_archived_clock_equality": {
+      "bit_exact_matched": 3,
+      "fresh_originals": 4,
+      "matched": 3,
+      "raw_values_per_chart": 144
+    },
+    "grid_ratio": 1.05,
+    "input_sha256": "8c07797f9f45edb3ea37b5efc2be507e8ceb612d5c3aca0a90ac5d0b72efee92",
+    "observed_hard_reentries": 5,
+    "order_originals": 12,
+    "outputs_sha256": {
+      "originals.jsonl": "13adab38d4db316f8388eff54f4ca23ce285b25d8154d6dac59d055231444688",
+      "simultaneous.jsonl": "4009ca64dfa05f9ce2c1c7bb598daa3f2a1edeac88a2524f036dfc5ba94eb1c1"
+    },
+    "paths_per_condition": 16,
+    "physical_hand_rows_bit_exact": 127440,
+    "physical_layout_device_conditions": 48,
+    "physical_layout_originals": 4
+  },
+  "new_model_fits": 0,
+  "outside_targets_read": false,
+  "reversal": "Reverse each simultaneous row after assigning its original per-head threshold; all demands and shocks are preserved.",
+  "schema": "gaugefit-absorption-order-controls-1",
+  "source_sha256": "091bfc99bb85150f17d1f1f9380d582399681bc152b4bfc767b40a2e73c866c6",
+  "superseded_pilot": {
+    "absorbing_header_sha256": "5429cdc6a762bf178a3ee89ef16d92a314155798543956062abde1343777acfd",
+    "binary_sha256": "8c8edc8189cc51b485274a316711e74dfd2c61755672559e3cd718286aa6929e",
+    "canonical_vs_reversed_path_pairs": 4608,
+    "comparison": [
+      {
+        "changed": 32,
+        "changed_chart_features": 10,
+        "gauge": "EASY",
+        "maximum_absolute_log_feature_change": [
+          0.0005505851044564913,
+          0.0007532624472377236,
+          0.01774509054232354,
+          0.02129737905522011,
+          0.003393808976847712,
+          0.0034037596395450898,
+          0.02134105819878873,
+          0.026959559222182905
+        ],
+        "maximum_absolute_required_load_change": 4.4443319870923546,
+        "mean_absolute_log_feature_change": [
+          0.00024858597557508855,
+          0.00025911874587762157,
+          0.004905702616785454,
+          0.006119074505794321,
+          0.0006116957351924116,
+          0.0006101755897286084,
+          0.0065980072479829245,
+          0.006995993544180554
+        ],
+        "mean_signed_required_load_change": -0.0020801495651940577,
+        "mode": "independent",
+        "path_pairs": 2304,
+        "raised_by_reversal": 16
+      },
+      {
+        "changed": 21,
+        "changed_chart_features": 10,
+        "gauge": "HARD",
+        "maximum_absolute_log_feature_change": [
+          0.0005312972914106595,
+          0.0006528852551892506,
+          0.018823197006945236,
+          0.0373846858139697,
+          0.0014669538355507328,
+          0.0014886395559963184,
+          0.01778333559056955,
+          0.02336147732232785
+        ],
+        "maximum_absolute_required_load_change": 5.910980457264699,
+        "mean_absolute_log_feature_change": [
+          0.00021750737741110804,
+          0.0002551542050432583,
+          0.004619054438932323,
+          0.006118492544455331,
+          0.00024650970983741693,
+          0.0002511010358657491,
+          0.003925851129107427,
+          0.00636800425881232
+        ],
+        "mean_signed_required_load_change": -0.0022425639212412373,
+        "mode": "independent",
+        "path_pairs": 2304,
+        "raised_by_reversal": 8
+      },
+      {
+        "changed": 26,
+        "changed_chart_features": 10,
+        "gauge": "EASY",
+        "maximum_absolute_log_feature_change": [
+          0.00329404052211002,
+          0.004573578281942936,
+          0.006609660536322726,
+          0.039379033213644,
+          0.0011570990259106573,
+          0.0018148385276641754,
+          0.014394034878589479,
+          0.014660453567658882
+        ],
+        "maximum_absolute_required_load_change": 2.889840677090927,
+        "mean_absolute_log_feature_change": [
+          0.0006131147886965967,
+          0.0007457339766714366,
+          0.0016290308646955594,
+          0.01111874361595024,
+          0.0003805700958872856,
+          0.00042468625832844015,
+          0.002675336094196059,
+          0.00470532461885551
+        ],
+        "mean_signed_required_load_change": 0.001591755373612422,
+        "mode": "clustered",
+        "path_pairs": 2304,
+        "raised_by_reversal": 14
+      },
+      {
+        "changed": 12,
+        "changed_chart_features": 7,
+        "gauge": "HARD",
+        "maximum_absolute_log_feature_change": [
+          0.0005011205051772549,
+          0.0005098888017056602,
+          0.006696500043052445,
+          0.015329849204304469,
+          0.0015121273944709301,
+          0.0016124495143894357,
+          0.021283984608446938,
+          0.02316691109598898
+        ],
+        "maximum_absolute_required_load_change": 2.151263791424128,
+        "mean_absolute_log_feature_change": [
+          0.00024278017328009197,
+          0.00023125548637907092,
+          0.001911632908116273,
+          0.0025069788369855434,
+          0.00024712837887763683,
+          0.00024852885544838593,
+          0.003513720691950837,
+          0.003563010762217126
+        ],
+        "mean_signed_required_load_change": 0.006018598916139533,
+        "mode": "clustered",
+        "path_pairs": 2304,
+        "raised_by_reversal": 10
+      }
+    ],
+    "grid_ratio": 1.05,
+    "input_sha256": "9d8371c07b8bda3f05266ff1851ecc21ee82171b18e7130afcb6bcb6308c9005",
+    "observed_hard_reentries": 4,
+    "order_originals": 12,
+    "outputs_sha256": {
+      "originals.jsonl": "64cd9bdab4529f9e91cdaf892ac9cf23502a7b9da1f163147f6259b1ed1435d2",
+      "simultaneous.jsonl": "0ac0b8bdc5d5ab10d95d5a79e4273b9554c2e2878db21be1e550544e442a012a"
+    },
+    "paths_per_condition": 16,
+    "physical_hand_rows_bit_exact": 127440,
+    "physical_layout_device_conditions": 48,
+    "physical_layout_originals": 4
+  }
+}

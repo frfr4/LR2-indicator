@@ -1,0 +1,50 @@
+{
+  "schema": "gaugefit-absorbing-mode-controls-1",
+  "charts": 12,
+  "header_sha256": "9e43a9d90018c491e67bf0c8ffb81ab7fbf21aec05aafcbf6a4523ed7389085a",
+  "extractor_sha256": "403a36b296bb8ca9c41f02d65c0b15b8c7e9eca8465610ae4196bc4b0b30320d",
+  "default_v2_reference_sha256": "ef593fab7461f7434a663416132188c3f9081810cc3da058d552c29780771e47",
+  "modes": {
+    "both": {
+      "mask": 3,
+      "computed": [
+        "independent",
+        "cluster"
+      ],
+      "computed_raw_values_exact": 1728,
+      "uncomputed_nan_values": 0,
+      "uncomputed_transform_rejected": [],
+      "uncomputed_feature_files": 0,
+      "raw_sha256": "ef593fab7461f7434a663416132188c3f9081810cc3da058d552c29780771e47"
+    },
+    "independent": {
+      "mask": 1,
+      "computed": [
+        "independent"
+      ],
+      "computed_raw_values_exact": 864,
+      "uncomputed_nan_values": 864,
+      "uncomputed_transform_rejected": [
+        "cluster"
+      ],
+      "uncomputed_feature_files": 0,
+      "raw_sha256": "6ec559494b19d25bc604aa561c53cd7583af4f09a463381188125473af53d43f"
+    },
+    "cluster": {
+      "mask": 2,
+      "computed": [
+        "cluster"
+      ],
+      "computed_raw_values_exact": 864,
+      "uncomputed_nan_values": 864,
+      "uncomputed_transform_rejected": [
+        "independent"
+      ],
+      "uncomputed_feature_files": 0,
+      "raw_sha256": "6197960bd2d20494bfd5d65d04a2fa65357ff3c0a4b3ab008183c10d285d8c20"
+    }
+  },
+  "private_path_guards": true,
+  "actual_fits": 0,
+  "passed": true
+}

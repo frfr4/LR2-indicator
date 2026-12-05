@@ -1,0 +1,10 @@
+{
+  "locked_utc": "2026-12-05T10:42:22.706963+00:00",
+  "trigger": "Only the headwise-permuted physical judgment group showed reductions of EASY/HARD/gap MAE in both partitions; clustered and joint-layout groups did not. Its concatenated kernel fails the fixed T1 HARD p90 gate.",
+  "model": "ABI050",
+  "kernel": "The already tested additive centered-PSD construction, with strength fixed at .50; all remaining S settings unchanged.",
+  "purpose": "Determine whether the observed extra information is useful when the existing S similarity remains intact. No new physical hypothesis or output blend.",
+  "selection": "Original-fold fit first; run T1 only when original joint loss is lower than S. All main-protocol gates stay unchanged. No strength grid or outside re-selection. Any apparent benefit requires the same 32/64-path numerical checks.",
+  "outside_opened": false,
+  "new_fits_at_lock": 0
+}

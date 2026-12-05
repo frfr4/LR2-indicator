@@ -1,0 +1,35 @@
+{
+  "schema": "gaugefit-absorbing-stable-design-1",
+  "kept_coordinates": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "columns_per_lamp": 4,
+  "original_columns_per_lamp": 8,
+  "meaning": [
+    "keyboard_mean",
+    "keyboard_fourth",
+    "controller_mean",
+    "controller_fourth"
+  ],
+  "reason": "16-to-64 quadrature sensitivity in within-path SD and layout-mean SD; decided before v2 accuracy evaluation",
+  "excluded_coordinate_error_basis": "numerical feature convergence only, no reference labels",
+  "original_features_preserved": true,
+  "actual_fits": 0,
+  "selection_script_sha256": "5041236f691a17c779fe48ce31f6f7d5a62c8161d147f88fec8731bca62b9f18",
+  "source_run_fingerprint": "c49e69374136d984869ee68141ae2aba938544c84815eb2551e9ab7f444e682b",
+  "outputs": {
+    "cluster": {
+      "charts": 2835,
+      "source_sha256": "0fbb9f24ae90b836ce547b8b50b1e2f3d21b661315941eb3496508459eccc2ec",
+      "stable_sha256": "3af59281ee1a881a7c71d31ec60e567754d61923a66bc8738efc14d8bfe019db"
+    },
+    "independent": {
+      "charts": 2835,
+      "source_sha256": "c02f2c906e7c8a16e5fb26ed3bbce69a7f1c87ffa69f59e5adaca963ce1ad9ee",
+      "stable_sha256": "8043c45a9c8e8bfc5c4f190ff8e93331bff9cdd4914dc8d51f6536abe6fe3965"
+    }
+  }
+}

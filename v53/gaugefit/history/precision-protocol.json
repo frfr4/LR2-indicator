@@ -1,0 +1,52 @@
+{
+  "schema": "gaugefit-absorbing-precision-protocol-1",
+  "locked_utc": "2026-12-05T10:43:19.179008+00:00",
+  "previous_primary": "BI050; original and T1 evaluated; T1 HARD p90 failed unchanged gate",
+  "model_strength": 0.5,
+  "physical_features": "independent, same keyboard/controller mean and fourth coordinates [0,1,4,5]",
+  "new_precision": [
+    {
+      "paths": 32,
+      "ratio": 1.025,
+      "mode_mask": 1,
+      "workers": 4
+    },
+    {
+      "paths": 64,
+      "ratio": 1.025,
+      "mode_mask": 1,
+      "workers": 4
+    }
+  ],
+  "final_required_paths": 64,
+  "resolution_selection": "Do not choose 32 or 64 by accuracy; both must pass the same fixed gates and show consistent effects; 64 is the prespecified final precision",
+  "unchanged": [
+    "S/R loss and family splits",
+    "physical demand and rank",
+    "neutral TOTAL and POOR10",
+    "contact/timing quadrature family",
+    "simultaneous head order",
+    "log1p transform and four selected coordinates"
+  ],
+  "outside_opened": false,
+  "actual_fits_in_extraction": 0,
+  "cpu_count": 9,
+  "affinity_count": 9,
+  "max_extractor_workers": 8,
+  "source_sha256": {
+    "absorbing.hpp": "9e43a9d90018c491e67bf0c8ffb81ab7fbf21aec05aafcbf6a4523ed7389085a",
+    "extract_absorbing.cpp": "403a36b296bb8ca9c41f02d65c0b15b8c7e9eca8465610ae4196bc4b0b30320d",
+    "prepare_absorbing.py": "c42b652f5eecb8b9b651f3b02a0ecd409d0f8b104db44c9824eee75b78aef8c1",
+    "stable_absorbing.py": "db4d4b255498a9aa0b052a657fc278ec4fdf4b0358060c080b4698db3210e33b"
+  },
+  "mode_validation": "Default mask3 must reproduce previous 12-chart raw144 exactly; mask1/2 must match corresponding computed72; uncomputed72 are NaN, transforms reject them and no uncomputed NPZ is written",
+  "source_snapshot": "v2-before-mode-mask; previous data c49e69374136d984 retained",
+  "source_before_private_guard_sha256": {
+    "absorbing.hpp": "9e43a9d90018c491e67bf0c8ffb81ab7fbf21aec05aafcbf6a4523ed7389085a",
+    "extract_absorbing.cpp": "403a36b296bb8ca9c41f02d65c0b15b8c7e9eca8465610ae4196bc4b0b30320d",
+    "prepare_absorbing.py": "1a7e41ef7cd2cc863dd8d542003fd08c889220c0a01049b3a23ba846850397b5",
+    "stable_absorbing.py": "cd3869c9901b0ee7d92d089cb99b34fd282a1aa5e61e1ee0e603e1d61d205b8a"
+  },
+  "pre_extraction_amendment": "Add repository-path rejection to preserve private raw records; no mathematical or sampling change; mode validation completed before extraction.",
+  "mode_controls_sha256": "b6995c3f373f4b4379aea8cc766bcd839b549d7438376e1d3069d4fe454ed9e0"
+}

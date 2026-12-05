@@ -1,0 +1,13 @@
+{
+  "schema": "gaugefit-absorbing-fresh-clock-1",
+  "fresh_originals": 4,
+  "matched": 3,
+  "raw_bit_exact_matched": 3,
+  "raw_max_abs": 0.0,
+  "source_sha256": "13adab38d4db316f8388eff54f4ca23ce285b25d8154d6dac59d055231444688",
+  "reference_raw_sha256": "bb5472bfa230008612a04f655e7bf1cd5f8b429c13914bd6d198a6ab998fedd1",
+  "private_comparison_sha256": "d52e1d2aba2f3d59ad55da429734d036b739820bb41cd978865cf20cf9e5eafa",
+  "new_model_fits": 0,
+  "new_native_executions": 0,
+  "targets_opened": false
+}

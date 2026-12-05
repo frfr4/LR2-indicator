@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "purpose": "A deterministic physical representation comparison while the absorbing-path input is corrected for its truncated rare-error tail.",
+  "selection_state_at_definition": "The first absorbing numerical pilot is excluded; its model metrics have not been reviewed for selection. No final absorbing or joint-layout candidate has been evaluated.",
+  "inputs": "Only development.npz and matching fold auxiliary labels. Use the predeclared 36 neutral joint-layout coordinates from specification.json.",
+  "first_round": [
+    {
+      "name": "J025",
+      "strength": 0.25
+    },
+    {
+      "name": "J050",
+      "strength": 0.5
+    },
+    {
+      "name": "J085",
+      "strength": 0.85
+    }
+  ],
+  "followup": "Refit one neighboring strength according to original-fold errors and the independent-marginals control at the selected strength. Confirm at most three leading candidates on T1. Each model refits both lamps and retains the same R component learned inside that fold.",
+  "controls": "Every original marginal hand-action distribution is held fixed in the independent-layout control. Same coordinate count, functions, pooling and transform; only within-layout dependence is removed.",
+  "decision": "Use the same quantitative development and final adoption gates in ../protocol.json. Compare any valid absorbing finalists under the same fixed gate before the single outside evaluation. Never select against outside results.",
+  "interpretation": "Moment-level overlap within a lane layout; not additional note-level simultaneity or an observed player's fingering.",
+  "new_fits_at_definition": 0,
+  "outside_opened": false,
+  "locked_utc": "2026-12-05T10:33:04.927122+00:00"
+}

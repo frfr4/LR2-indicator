@@ -1,0 +1,56 @@
+{
+  "schema": "gaugefit-original-feature-collection-1",
+  "new_model_fits": 0,
+  "originals": 1007,
+  "matrix_originals": 29,
+  "matrix_conditions": 522,
+  "native_processes_executed": 1036,
+  "native_conditions_executed": 1529,
+  "cached_processes_reused": 0,
+  "binary_sha256": "47c21a0bc22af6a629aa641c5c1aa3eedd3f8a5e6f61389807d460032e79dd6b",
+  "input_sha256": "457f1488ea06c1b23e544c1e1016d1c675555d9393c02f9f227aead308fe758a",
+  "ledger_sha256": "97d9d94d87dcd6cf68087f03b4982321f2cac48c0c927b6090f9803cfa0f2092",
+  "saved_originals_sha256": "b7baf0fcad7c4ca32ab00d61aa53165bec48b3fdb8a3e2ab7903119b7ddaa511",
+  "saved_matrix_sha256": "483f0fe9fa92e07ae3fb90e072db176d5cbd4652d92d1deba3e96535c75a0abe",
+  "elapsed_seconds": 134.51684564000004,
+  "all_prior_SJ_outputs_exact": true,
+  "matrix_identity_matches_original": 29,
+  "coordinates": {
+    "easy": 163,
+    "hard": 163,
+    "base": 73,
+    "cost": 3
+  },
+  "hands_shape": [
+    6,
+    2,
+    6,
+    10
+  ],
+  "sequence_shape": [
+    6,
+    12
+  ],
+  "new_independent_human_evaluations": 0,
+  "per_chart_outputs_are_private": true,
+  "speed_controls": {
+    "adjacent_pairs": 348,
+    "measurements_already_in_collection": true,
+    "jack": {
+      "decreases_before_rounding": 0,
+      "minimum_step_before_rounding": 1.4675780290272087
+    },
+    "chord": {
+      "decreases_before_rounding": 0,
+      "minimum_step_before_rounding": 0.04169738616507024
+    },
+    "easy": {
+      "decreases_before_rounding": 0,
+      "minimum_step_before_rounding": 0.05991461369966089
+    },
+    "hard": {
+      "decreases_before_rounding": 0,
+      "minimum_step_before_rounding": 0.038782696178177645
+    }
+  }
+}

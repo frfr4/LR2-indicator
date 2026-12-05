@@ -1,0 +1,437 @@
+{
+  "actual_fit_definition": "One completed lamp learn() solve. Multiple responses and internal IRLS steps are not multiplied; prediction-only mixtures or recombinations are not fits.",
+  "additional_zero_kernel_reproduction_lamp_fits": 4,
+  "completed_configuration_split_executions": 24,
+  "completed_lamp_fits": {
+    "R_reproduction": 50,
+    "S_reproduction": 20,
+    "candidate": 190,
+    "excluded_numerical_pilot": 30
+  },
+  "configurations": [
+    {
+      "extra_sha256": "3af59281ee1a881a7c71d31ec60e567754d61923a66bc8738efc14d8bfe019db",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "additive",
+      "model": "AB050",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.5
+    },
+    {
+      "extra_sha256": "8043c45a9c8e8bfc5c4f190ff8e93331bff9cdd4914dc8d51f6536abe6fe3965",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "additive",
+      "model": "ABI050",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.5
+    },
+    {
+      "extra_sha256": "d96bcb1b50932b9c214e0acf41e3c629ba5ca0a2fbf2a9dd21317a78d2029057",
+      "features": [
+        199,
+        199
+      ],
+      "kernel_mode": "additive",
+      "model": "AJ050",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.5
+    },
+    {
+      "extra_sha256": "3af59281ee1a881a7c71d31ec60e567754d61923a66bc8738efc14d8bfe019db",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "concat",
+      "model": "B025",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.25
+    },
+    {
+      "extra_sha256": "3af59281ee1a881a7c71d31ec60e567754d61923a66bc8738efc14d8bfe019db",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "concat",
+      "model": "B050",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.5
+    },
+    {
+      "extra_sha256": "3af59281ee1a881a7c71d31ec60e567754d61923a66bc8738efc14d8bfe019db",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "concat",
+      "model": "B065",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.65
+    },
+    {
+      "extra_sha256": "3af59281ee1a881a7c71d31ec60e567754d61923a66bc8738efc14d8bfe019db",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "concat",
+      "model": "B085",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.85
+    },
+    {
+      "extra_sha256": "8043c45a9c8e8bfc5c4f190ff8e93331bff9cdd4914dc8d51f6536abe6fe3965",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "concat",
+      "model": "BI025",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.25
+    },
+    {
+      "extra_sha256": "8043c45a9c8e8bfc5c4f190ff8e93331bff9cdd4914dc8d51f6536abe6fe3965",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "concat",
+      "model": "BI050",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.5
+    },
+    {
+      "extra_sha256": "8043c45a9c8e8bfc5c4f190ff8e93331bff9cdd4914dc8d51f6536abe6fe3965",
+      "features": [
+        167,
+        167
+      ],
+      "kernel_mode": "concat",
+      "model": "BI085",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.85
+    },
+    {
+      "extra_sha256": "d96bcb1b50932b9c214e0acf41e3c629ba5ca0a2fbf2a9dd21317a78d2029057",
+      "features": [
+        199,
+        199
+      ],
+      "kernel_mode": "concat",
+      "model": "J0125",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.125
+    },
+    {
+      "extra_sha256": "d96bcb1b50932b9c214e0acf41e3c629ba5ca0a2fbf2a9dd21317a78d2029057",
+      "features": [
+        199,
+        199
+      ],
+      "kernel_mode": "concat",
+      "model": "J025",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.25
+    },
+    {
+      "extra_sha256": "d96bcb1b50932b9c214e0acf41e3c629ba5ca0a2fbf2a9dd21317a78d2029057",
+      "features": [
+        199,
+        199
+      ],
+      "kernel_mode": "concat",
+      "model": "J050",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.5
+    },
+    {
+      "extra_sha256": "d96bcb1b50932b9c214e0acf41e3c629ba5ca0a2fbf2a9dd21317a78d2029057",
+      "features": [
+        199,
+        199
+      ],
+      "kernel_mode": "concat",
+      "model": "J085",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.85
+    },
+    {
+      "extra_sha256": "b5294e1b40580439aa0ca1f43657f13e2aa5ce0f45e3b9e942c586dbdbb02ff5",
+      "features": [
+        199,
+        199
+      ],
+      "kernel_mode": "concat",
+      "model": "JI025",
+      "role": "candidate",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.25
+    },
+    {
+      "extra_sha256": null,
+      "features": [
+        163,
+        163
+      ],
+      "kernel_mode": "concat",
+      "model": "S",
+      "role": "S_reproduction",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.0
+    },
+    {
+      "extra_sha256": "68ebd3a59d2b60f17cf3a9847754272d947e38135f938b23038084e4c613fe1e",
+      "features": [
+        171,
+        171
+      ],
+      "kernel_mode": "concat",
+      "model": "A025",
+      "role": "excluded_numerical_pilot",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.25
+    },
+    {
+      "extra_sha256": "68ebd3a59d2b60f17cf3a9847754272d947e38135f938b23038084e4c613fe1e",
+      "features": [
+        171,
+        171
+      ],
+      "kernel_mode": "concat",
+      "model": "A050",
+      "role": "excluded_numerical_pilot",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.5
+    },
+    {
+      "extra_sha256": "68ebd3a59d2b60f17cf3a9847754272d947e38135f938b23038084e4c613fe1e",
+      "features": [
+        171,
+        171
+      ],
+      "kernel_mode": "concat",
+      "model": "A085",
+      "role": "excluded_numerical_pilot",
+      "spec": {
+        "aux": 0.75,
+        "extras": 0.7,
+        "gain": 1.0,
+        "gamma": 0.13,
+        "linear": 0.75,
+        "ridge": 0.028,
+        "robust": 0.8,
+        "scale": 0.55,
+        "view": "physical"
+      },
+      "strength": 0.85
+    }
+  ],
+  "distinct_excluded_numerical_pilot_specifications": 3,
+  "distinct_valid_candidate_specifications": 15,
+  "numerical_pilot_policy": "30 initial lamp fits excluded for a rare-error-tail defect identified before error inspection; retained as actual work, never used for selection.",
+  "privacy": "No per-chart prediction/target, player record, ability or auxiliary label is included.",
+  "shared_R_policy": "Count each actual cached R solve once at its creator, including source-key-invalidated verification reproductions.",
+  "total_actual_lamp_fits": 294
+}

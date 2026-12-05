@@ -1,0 +1,20 @@
+{
+  "locked_utc": "2026-12-05T10:33:57.854573+00:00",
+  "observed_first_round": "All three original-fold joint losses were worse than S; increasing representation strength increased HARD and gap MAE. J025 was the least adverse strength.",
+  "next_models": [
+    {
+      "name": "J0125",
+      "features": "joint",
+      "strength": 0.125,
+      "reason": "Halve the least adverse initial strength to test whether the additional coordinate group is overweighted."
+    },
+    {
+      "name": "JI025",
+      "features": "independent_marginals",
+      "strength": 0.25,
+      "reason": "Same strength as J025; removes within-layout linkage while preserving every action marginal."
+    }
+  ],
+  "outside_opened": false,
+  "new_fits_at_lock": 0
+}

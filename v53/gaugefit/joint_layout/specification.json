@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "status": "Prepared comparison; no candidate fitted or evaluated",
+  "hypothesis": "H2: calculate joint action burden inside each feasible layout/device before symmetric layout pooling",
+  "read_arrays": ["md", "hand"],
+  "hand_shape": ["charts", 6, 2, 6, 10],
+  "layout_order": ["1234567", "7654321", "1357246", "6427531", "1324657", "7564231"],
+  "devices": ["keyboard", "controller"],
+  "moments": ["Mean", "Fourth", "Eighth", "Peak", "Ending", "Suffix"],
+  "channels": ["Rate", "Return", "Separate", "Pivot", "Turn", "Chord", "Skew", "Wheel", "Effort", "Endurance"],
+  "gauge_moments": {"easy": [1, 5, 4], "hard": [1, 0, 2]},
+  "grip": "hypot(Separate, Pivot, Turn, Chord)",
+  "joint_functions": [
+    {"name": "return_grip", "raw": "sqrt(Return) * sqrt(Grip)"},
+    {"name": "wheel_fingers", "raw": "sqrt(Wheel) * sqrt(Return + Grip)"},
+    {"name": "endurance_fingers_wheel", "raw": "sqrt(Endurance) * sqrt(Return + Grip + Wheel)"}
+  ],
+  "pooling": ["arithmetic mean over six layouts within device", "root mean square over six layouts within device"],
+  "transform": "log1p of each nonnegative raw pooled burden",
+  "dimensions_per_gauge": 36,
+  "column_order": ["device", "gauge-specific moment", "joint function", "pooling"],
+  "ablation": "Exact pooled first and second moments under independent uniform layout permutations of Return, Grip, Wheel and Endurance, separately within each device. Each permutation moves the full moment profile of each group. No chart ID, target, learned transform, seed or best permutation is used.",
+  "ablation_rms": "sqrt(expected over permutations of mean over layouts of joint_function squared)",
+  "sample_unit": "One original chart. Layout/device repetitions remain feature axes, never training rows.",
+  "domain": "Neutral hand measurements at default TOTAL; actual TOTAL/POOR remain in existing constrained gauge costs.",
+  "limitations": [
+    "This measures association between layout-level moment summaries, not additional same-onset or same-hand temporal co-occurrence.",
+    "The two devices are retained separately; their features do not assert the player's actual device or random-layout distribution.",
+    "Raw pooled magnitudes are homogeneous of degree one under uniform channel scaling and log1p is unbounded. Learned final gauge monotonicity still requires separate controls."
+  ]
+}

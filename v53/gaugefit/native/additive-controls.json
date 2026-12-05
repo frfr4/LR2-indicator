@@ -1,0 +1,119 @@
+{
+  "R_default_kernel_is_original": true,
+  "R_gram_before_after_bit_exact": true,
+  "S_and_zero_additive_predictions_bit_exact": true,
+  "completed_control_lamp_fits": 4,
+  "completed_control_model_specs": 2,
+  "fit_events_sha256": "d347cdc9eb667dd9980c6c162ae85d5a399bb23a33729556f2bbdcb9e4e3ac48",
+  "identity_sha256": "fbcd986e4e334cdd0bb3dfa018f2707aa8aadf172fce6c0f7c82979f34a3a6ef",
+  "kernel_checks": [
+    {
+      "extra_magnitude": 0.0001,
+      "psd_tolerance": 3.840290846087228e-09,
+      "smallest_eigenvalue": -3.6137759451549224e-14,
+      "strength": 0.0,
+      "symmetric_max_abs": 0.0
+    },
+    {
+      "extra_magnitude": 0.0001,
+      "psd_tolerance": 3.840290846098697e-09,
+      "smallest_eigenvalue": -2.557589556806406e-14,
+      "strength": 0.25,
+      "symmetric_max_abs": 0.0
+    },
+    {
+      "extra_magnitude": 0.0001,
+      "psd_tolerance": 3.840290846219836e-09,
+      "smallest_eigenvalue": -4.2292558344396485e-14,
+      "strength": 0.85,
+      "symmetric_max_abs": 0.0
+    },
+    {
+      "extra_magnitude": 1.0,
+      "psd_tolerance": 3.862770266327998e-09,
+      "smallest_eigenvalue": 8.881784186241424e-16,
+      "strength": 0.0,
+      "symmetric_max_abs": 0.0
+    },
+    {
+      "extra_magnitude": 1.0,
+      "psd_tolerance": 3.863409366928403e-09,
+      "smallest_eigenvalue": -1.3145040719054979e-13,
+      "strength": 0.25,
+      "symmetric_max_abs": 1.7763568394002505e-15
+    },
+    {
+      "extra_magnitude": 1.0,
+      "psd_tolerance": 3.873202772596114e-09,
+      "smallest_eigenvalue": -7.416983693892254e-14,
+      "strength": 0.85,
+      "symmetric_max_abs": 3.552713678800501e-15
+    },
+    {
+      "extra_magnitude": 20.0,
+      "psd_tolerance": 3.842102110192625e-09,
+      "smallest_eigenvalue": -7.990258886433979e-14,
+      "strength": 0.0,
+      "symmetric_max_abs": 0.0
+    },
+    {
+      "extra_magnitude": 20.0,
+      "psd_tolerance": 2.4074406799128067e-08,
+      "smallest_eigenvalue": -7.767313221041189e-14,
+      "strength": 0.25,
+      "symmetric_max_abs": 0.0
+    },
+    {
+      "extra_magnitude": 20.0,
+      "psd_tolerance": 2.6307828542528717e-07,
+      "smallest_eigenvalue": -1.5006785467948048e-12,
+      "strength": 0.85,
+      "symmetric_max_abs": 0.0
+    }
+  ],
+  "new_R_lamp_fits": 0,
+  "outside_targets_opened": false,
+  "schema": "gaugefit-additive-kernel-controls-1",
+  "search_globals_unchanged": true,
+  "source_family_folds": 1,
+  "source_sha256": {
+    "v53/balance/fit_r.py": "c8f56e60c396ec050c0e801ec3e8137f2c5705c5d5ec176a8b2ba3b73f8b68fa",
+    "v53/fingering/fit_s.py": "d952db73344ea309d9693cd30f77e2ac93c8a91dabbd28395ed17c6bda9fbafd",
+    "v53/fingering/search.py": "42eef83563551afd3e6ac2b9daab45ad1165780a228d25ed7c513073edb6ffd0",
+    "v53/fingering/select_s.py": "65fff7cbab0a8d936ba770607104f5101db2c7acf7f530ab6ce8e7c4deb7cacc",
+    "v53/fingering/training.py": "c6d395412ae8c3041863a1c1c9c38d0280d2f9c97cd908bf87b117e670bb5a27",
+    "v53/gaugefit/additive.py": "607097386ea117dabcacd08032408e67bd544e9bd3c41866d792252b915ccbe8",
+    "v53/gaugefit/native/check_additive.py": "a96bd3fd0ff980c811ecd06bf21591172b09926cc7f9338aed21ab410db247c7",
+    "v53/gaugefit/protocol.json": "f907c5b418d38a764eec85d85bf8966c889b2d495658be4420c48c3318827966",
+    "v53/gaugefit/train.py": "b460f8977db49bae4a56638daf20d35f22d1589563e71f901de2dc3c9f745c15",
+    "v53/tempo/fit_gauge.py": "c26618ad92b02811acbd70fdf5420b21045a9f3bfdfb45de7b62057eb153ff7e"
+  },
+  "zero_weight_equivalence": [
+    {
+      "all_exact": true,
+      "gauge": "EASY",
+      "max_raw_difference": 0.0,
+      "parts_exact": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "all_exact": true,
+      "gauge": "HARD",
+      "max_raw_difference": 0.0,
+      "parts_exact": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

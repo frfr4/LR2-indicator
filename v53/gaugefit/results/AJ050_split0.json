@@ -1,0 +1,166 @@
+{
+  "candidate_lamp_fits": 10,
+  "checkpoint_directory": "9ef3a02725488810006ab1eb48e10328466427c2ed5b7f66dab2d27e47d067be",
+  "cumulative_executed_lamp_fits_including_R": 10,
+  "data_sha256": "1c57dacf4ad2d9741cbdba4b7f2c9035b27cd0893abb1aaca0d5f795f7fa3c54",
+  "digest": "9ef3a02725488810006ab1eb48e10328466427c2ed5b7f66dab2d27e47d067be",
+  "elapsed_s": 4.539475558000049,
+  "executions": 1,
+  "extra_sha256": "d96bcb1b50932b9c214e0acf41e3c629ba5ca0a2fbf2a9dd21317a78d2029057",
+  "features": [
+    199,
+    199
+  ],
+  "folds": [
+    {
+      "auxiliary_targets": [
+        574,
+        557
+      ],
+      "fold": 0,
+      "reference_targets": [
+        808,
+        803
+      ],
+      "test_charts": 395,
+      "test_families": 271,
+      "train_charts": 1632,
+      "train_families": 1125
+    },
+    {
+      "auxiliary_targets": [
+        591,
+        582
+      ],
+      "fold": 1,
+      "reference_targets": [
+        763,
+        755
+      ],
+      "test_charts": 417,
+      "test_families": 273,
+      "train_charts": 1610,
+      "train_families": 1123
+    },
+    {
+      "auxiliary_targets": [
+        547,
+        541
+      ],
+      "fold": 2,
+      "reference_targets": [
+        791,
+        783
+      ],
+      "test_charts": 430,
+      "test_families": 304,
+      "train_charts": 1597,
+      "train_families": 1092
+    },
+    {
+      "auxiliary_targets": [
+        563,
+        552
+      ],
+      "fold": 3,
+      "reference_targets": [
+        807,
+        798
+      ],
+      "test_charts": 398,
+      "test_families": 280,
+      "train_charts": 1629,
+      "train_families": 1116
+    },
+    {
+      "auxiliary_targets": [
+        600,
+        594
+      ],
+      "fold": 4,
+      "reference_targets": [
+        795,
+        785
+      ],
+      "test_charts": 387,
+      "test_families": 268,
+      "train_charts": 1640,
+      "train_families": 1128
+    }
+  ],
+  "frozen_outside_evaluations": 0,
+  "kernel_mode": "additive",
+  "metrics": {
+    "both_strict": {
+      "hits": 104,
+      "n": 980
+    },
+    "easy": {
+      "bias": -0.007790110998990917,
+      "families": 716,
+      "mae": 0.9283350151362261,
+      "median": 0.64,
+      "n": 991,
+      "p90": 2.01,
+      "p95": 2.74,
+      "rmse": 1.350953693857239,
+      "strict": 262,
+      "strict_eligible": 991,
+      "worst": 6.65
+    },
+    "gap": {
+      "bias": 0.07030581039755353,
+      "families": 712,
+      "mae": 0.7694087665647298,
+      "median": 0.58,
+      "n": 981,
+      "p90": 1.62,
+      "p95": 2.03,
+      "rmse": 1.0956341402197571,
+      "worst": 8.14
+    },
+    "hard": {
+      "bias": 0.05910295616717635,
+      "families": 712,
+      "mae": 0.8057288481141692,
+      "median": 0.6,
+      "n": 981,
+      "p90": 1.73,
+      "p95": 2.31,
+      "rmse": 1.1495531197502016,
+      "strict": 269,
+      "strict_eligible": 980,
+      "worst": 7.55
+    },
+    "joint_loss": 2.11876824653276
+  },
+  "model": "AJ050",
+  "newly_executed_lamp_fits_including_R": 10,
+  "numpy": "2.3.5",
+  "prediction_sha256": "7d8a0c3cc17ca966c4a132b2840c7cda40eda192fd429cdfa80629b84243bfb7",
+  "repeat": 0,
+  "scipy": "1.17.0",
+  "source_sha256": {
+    "v53/balance/fit_r.py": "c8f56e60c396ec050c0e801ec3e8137f2c5705c5d5ec176a8b2ba3b73f8b68fa",
+    "v53/fingering/fit_s.py": "d952db73344ea309d9693cd30f77e2ac93c8a91dabbd28395ed17c6bda9fbafd",
+    "v53/fingering/search.py": "42eef83563551afd3e6ac2b9daab45ad1165780a228d25ed7c513073edb6ffd0",
+    "v53/fingering/select_s.py": "65fff7cbab0a8d936ba770607104f5101db2c7acf7f530ab6ce8e7c4deb7cacc",
+    "v53/fingering/training.py": "c6d395412ae8c3041863a1c1c9c38d0280d2f9c97cd908bf87b117e670bb5a27",
+    "v53/gaugefit/additive.py": "607097386ea117dabcacd08032408e67bd544e9bd3c41866d792252b915ccbe8",
+    "v53/gaugefit/protocol.json": "f907c5b418d38a764eec85d85bf8966c889b2d495658be4420c48c3318827966",
+    "v53/gaugefit/train.py": "b460f8977db49bae4a56638daf20d35f22d1589563e71f901de2dc3c9f745c15",
+    "v53/tempo/fit_gauge.py": "c26618ad92b02811acbd70fdf5420b21045a9f3bfdfb45de7b62057eb153ff7e"
+  },
+  "spec": {
+    "aux": 0.75,
+    "extras": 0.7,
+    "gain": 1.0,
+    "gamma": 0.13,
+    "linear": 0.75,
+    "ridge": 0.028,
+    "robust": 0.8,
+    "scale": 0.55,
+    "view": "physical"
+  },
+  "strength": 0.5
+}

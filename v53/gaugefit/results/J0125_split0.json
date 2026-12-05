@@ -1,0 +1,164 @@
+{
+  "candidate_lamp_fits": 10,
+  "checkpoint_directory": "7a0f0e8956dcf2d42590c364243a3465c8310a7fbd7f052af8cba4e9d3f1fbd9",
+  "cumulative_executed_lamp_fits_including_R": 10,
+  "data_sha256": "1c57dacf4ad2d9741cbdba4b7f2c9035b27cd0893abb1aaca0d5f795f7fa3c54",
+  "digest": "7a0f0e8956dcf2d42590c364243a3465c8310a7fbd7f052af8cba4e9d3f1fbd9",
+  "elapsed_s": 4.834441199999901,
+  "executions": 1,
+  "extra_sha256": "d96bcb1b50932b9c214e0acf41e3c629ba5ca0a2fbf2a9dd21317a78d2029057",
+  "features": [
+    199,
+    199
+  ],
+  "folds": [
+    {
+      "auxiliary_targets": [
+        574,
+        557
+      ],
+      "fold": 0,
+      "reference_targets": [
+        808,
+        803
+      ],
+      "test_charts": 395,
+      "test_families": 271,
+      "train_charts": 1632,
+      "train_families": 1125
+    },
+    {
+      "auxiliary_targets": [
+        591,
+        582
+      ],
+      "fold": 1,
+      "reference_targets": [
+        763,
+        755
+      ],
+      "test_charts": 417,
+      "test_families": 273,
+      "train_charts": 1610,
+      "train_families": 1123
+    },
+    {
+      "auxiliary_targets": [
+        547,
+        541
+      ],
+      "fold": 2,
+      "reference_targets": [
+        791,
+        783
+      ],
+      "test_charts": 430,
+      "test_families": 304,
+      "train_charts": 1597,
+      "train_families": 1092
+    },
+    {
+      "auxiliary_targets": [
+        563,
+        552
+      ],
+      "fold": 3,
+      "reference_targets": [
+        807,
+        798
+      ],
+      "test_charts": 398,
+      "test_families": 280,
+      "train_charts": 1629,
+      "train_families": 1116
+    },
+    {
+      "auxiliary_targets": [
+        600,
+        594
+      ],
+      "fold": 4,
+      "reference_targets": [
+        795,
+        785
+      ],
+      "test_charts": 387,
+      "test_families": 268,
+      "train_charts": 1640,
+      "train_families": 1128
+    }
+  ],
+  "frozen_outside_evaluations": 0,
+  "metrics": {
+    "both_strict": {
+      "hits": 106,
+      "n": 980
+    },
+    "easy": {
+      "bias": -0.00887991927346115,
+      "families": 716,
+      "mae": 0.9295862764883955,
+      "median": 0.64,
+      "n": 991,
+      "p90": 2.02,
+      "p95": 2.76,
+      "rmse": 1.3534162776416085,
+      "strict": 260,
+      "strict_eligible": 991,
+      "worst": 6.63
+    },
+    "gap": {
+      "bias": 0.07032619775739041,
+      "families": 712,
+      "mae": 0.7683282364933741,
+      "median": 0.58,
+      "n": 981,
+      "p90": 1.61,
+      "p95": 2.05,
+      "rmse": 1.092799013540881,
+      "worst": 8.02
+    },
+    "hard": {
+      "bias": 0.058165137614678904,
+      "families": 712,
+      "mae": 0.8054434250764526,
+      "median": 0.59,
+      "n": 981,
+      "p90": 1.77,
+      "p95": 2.29,
+      "rmse": 1.1512448609516057,
+      "strict": 280,
+      "strict_eligible": 980,
+      "worst": 7.57
+    },
+    "joint_loss": 2.119193819811535
+  },
+  "model": "J0125",
+  "newly_executed_lamp_fits_including_R": 10,
+  "numpy": "2.3.5",
+  "prediction_sha256": "46074b781877fa94b7d23e2eac08bf0ad817746c602729094d04d031b8837307",
+  "repeat": 0,
+  "scipy": "1.17.0",
+  "source_sha256": {
+    "v53/balance/fit_r.py": "c8f56e60c396ec050c0e801ec3e8137f2c5705c5d5ec176a8b2ba3b73f8b68fa",
+    "v53/fingering/fit_s.py": "d952db73344ea309d9693cd30f77e2ac93c8a91dabbd28395ed17c6bda9fbafd",
+    "v53/fingering/search.py": "42eef83563551afd3e6ac2b9daab45ad1165780a228d25ed7c513073edb6ffd0",
+    "v53/fingering/select_s.py": "65fff7cbab0a8d936ba770607104f5101db2c7acf7f530ab6ce8e7c4deb7cacc",
+    "v53/fingering/training.py": "c6d395412ae8c3041863a1c1c9c38d0280d2f9c97cd908bf87b117e670bb5a27",
+    "v53/gaugefit/protocol.json": "f907c5b418d38a764eec85d85bf8966c889b2d495658be4420c48c3318827966",
+    "v53/gaugefit/train.py": "95775b537019e347cdbed10eaa605d10ba35e1f4d1782d51c50c561cc93b1354",
+    "v53/tempo/fit_gauge.py": "c26618ad92b02811acbd70fdf5420b21045a9f3bfdfb45de7b62057eb153ff7e"
+  },
+  "spec": {
+    "aux": 0.75,
+    "extras": 0.7,
+    "gain": 1.0,
+    "gamma": 0.13,
+    "linear": 0.75,
+    "ridge": 0.028,
+    "robust": 0.8,
+    "scale": 0.55,
+    "view": "physical"
+  },
+  "strength": 0.125
+}

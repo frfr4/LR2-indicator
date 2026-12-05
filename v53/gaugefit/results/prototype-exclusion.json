@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-12-05T10:32:20.709892+00:00",
+  "numerical_input_pilot": [
+    {
+      "model": "A025",
+      "digest": "6712e8e43b8fdc0420aa8b4d266c2d68d40ff1c3028399b6c85b484de1b07a9d",
+      "candidate_lamp_fits": 10,
+      "cumulative_executed_lamp_fits_including_R": 12,
+      "prediction_sha256": "85bcbfc83c67264b2fb9887cd20e5f5ed9c7367181d4c3cd4246d6c3d47c47b4"
+    },
+    {
+      "model": "A050",
+      "digest": "07b433bb078dded66e47b70e70b21c5a1fcf6a4a0b83e241ea919c136fb84eda",
+      "candidate_lamp_fits": 10,
+      "cumulative_executed_lamp_fits_including_R": 14,
+      "prediction_sha256": "0b8c137c2a16bd1a33124d89931379cfad27c93e519c19e4b42f9d662cf532d4"
+    },
+    {
+      "model": "A085",
+      "digest": "809303e7d6538c7027e8ee0d1c85adf6e77428b36ab4b3fd2ee4e3a44be4c1dc",
+      "candidate_lamp_fits": 10,
+      "cumulative_executed_lamp_fits_including_R": 14,
+      "prediction_sha256": "856d29f1f51a670139fada7f6645592818cce6b1667d515e40f2b2a4be16e56b"
+    }
+  ],
+  "candidate_lamp_fits": 30,
+  "total_lamp_fits": 40,
+  "used_for_selection": false,
+  "outside_opened": false
+}

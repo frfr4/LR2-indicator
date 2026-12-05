@@ -1,0 +1,51 @@
+{
+  "ablation_invariance": {
+    "easy": 2.220446049250313e-15,
+    "hard": 2.220446049250313e-15
+  },
+  "accuracy_evaluations": 0,
+  "actual_changes_under_independent_group_permutation": {
+    "easy": 2835,
+    "hard": 2835
+  },
+  "analytic_vs_enumerated_pool_max_abs_delta": 3.419486915845482e-14,
+  "candidate_fits": 0,
+  "charts": 2835,
+  "device_equivariance": {
+    "easy": 0.0,
+    "hard": 0.0
+  },
+  "independent_6_to_four_combinations": 1296,
+  "layout_order_invariance": {
+    "easy": 2.6645352591003757e-15,
+    "hard": 2.6645352591003757e-15
+  },
+  "nonnegative_raw_monotonic_component_increase": true,
+  "old_S_hand_42_coordinate_max_abs_delta": [
+    8.881784197001252e-16,
+    4.440892098500626e-16
+  ],
+  "raw_channel_marginals_max_abs_delta": 0.0,
+  "read_arrays": [
+    "hand"
+  ],
+  "same_marginals_different_layout_association": {
+    "ablation_max_abs_delta": 0.0,
+    "aligned_return_grip_mean": 1.6666666666666667,
+    "separated_return_grip_mean": 0.0
+  },
+  "scales_tested": [
+    0.0,
+    0.25,
+    2.0,
+    16.0,
+    1024.0,
+    1000000.0
+  ],
+  "source_archive_sha256": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716",
+  "transform_sha256": "48cd3600f59cc839b48322f037d6c777289f46c3e3a0c0fc1654185be7cbe192",
+  "uniform_scale_homogeneity_relative_error": {
+    "independent_marginals": 5.379423693939383e-16,
+    "joint": 1.7300596131330413e-16
+  }
+}

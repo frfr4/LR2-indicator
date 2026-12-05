@@ -1,0 +1,19 @@
+{
+  "locked_utc": "2026-12-05T10:39:55.601272+00:00",
+  "reason": "The independent-judgment .50 control reduced EASY/HARD/gap MAE and increased total strict hits in both development partitions, but T1 HARD p90 rose from 1.74 to 1.78, exceeding the fixed +0.02 allowance. Keep that gate unchanged.",
+  "next_models": [
+    {
+      "name": "BI025",
+      "strength": 0.25
+    },
+    {
+      "name": "BI085",
+      "strength": 0.85
+    }
+  ],
+  "input": "c49e69374136d984/independent-stable.npz",
+  "kernels": "unchanged concatenated S kernel",
+  "sequence": "Refit original split first. Candidates with lower original joint loss may fill the remaining two T1 confirmation positions. If a candidate passes, numerical refinement is required before any final outside evaluation.",
+  "outside_opened": false,
+  "new_fits_at_lock": 0
+}

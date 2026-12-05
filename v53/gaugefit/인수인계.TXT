@@ -1,0 +1,29 @@
+2026-12-05 KST · 게이지 오차 축소 작업 중간점
+
+브랜치: research-v53-clear-error-reduction-20261205
+제품 계산: 기존 S + 제한적 JACK 압력 간섭 수정. 새 게이지 모델 채택 0.
+Windows/game 빌드, 패키징, ZIP, tag, dispatch: 0.
+
+복원된 원본 입력과 개인 자료는 저장소 밖 gaugefit-20261205 아래에 있다.
+data/README.md와restoration.json에 체크섬·준비 경로, schema.json에163좌표/비용/손720/순서72를 기록했다.
+development.npz는2,027행만 있으며 기존outside808은sealed-outside.npz로분리했다.
+선발은외부정답을열지않고진행하며기존808은새독립시험이아니다.
+
+현재확인: 기준S original/T1의분할예측을과거수치와정확재현했다.
+배치공동부담·군집판정·가산커널후보는주어진개발게이트미달.
+독립판정BI050은두분할3MAE감소·합산엄격일치증가지만T1 HARDp90악화로기각.
+BI025/BI085도p90실패,ABI050은격차MAE실패.
+protocol.json의조건을사후완화하지않았다.
+
+진행중: strength.50를고정한32/64경로·ratio1.025정밀계산.
+history/precision-protocol.json을확인하고64를최종요구정밀도로사용한다.
+새정밀NPZ가준비되면같은두개발분할에서다시적합하고native불변/속도/동시순서불확실성을검증한다.
+통과전제품설치나밖808/BEST를열지않는다.
+
+초벌16노드꼬리결함입력으로완료한30lampfit은선발제외로보존했다.
+실제적합수는results/execution.json과fit-ledger.tsv,0가중독립검산4회는native/additive-controls.json.
+단순head재조립2종은別도진단이며학습fit0으로센다.
+내부IRLS/다중응답/재표집을신규설정이나독립표본수에곱하지않는다.
+
+원래BAD소멸문제,흡수게이지의비단조재실패·동시행순서·희귀꼬리·격자해상도한계는history/absorbing.md와native/README.md에있다.
+새특징을실제플레이어단일시도성공률로부르지않는다.
