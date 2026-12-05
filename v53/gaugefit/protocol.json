@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "locked_utc": "2026-12-05T10:21:09.275430+00:00",
+  "request": "Reduce the EASY/HARD discrepancy against public recommendation difficulty observed in the coherence audit.",
+  "baseline": "Deployed S lamp model plus accepted independent JACK fix; JACK does not alter lamp inputs.",
+  "inputs": "Exact historical inputs verified by SHA256; 2027 development charts / 1396 source families.",
+  "selection_data": "Only dataset/development.npz and fold-specific development auxiliary labels. No sealed-outside targets during selection.",
+  "splits": [
+    "Original SHA256(family) modulo 5",
+    "SHA256(T1/family) modulo 5"
+  ],
+  "outside": "808 historical outside charts / 531 families; reused historical comparison, not a new untouched test.",
+  "representation": "New neutral event-order gauge distribution and absorption features from six layouts and two devices; raw physical load magnitude is retained. Actual TOTAL and POOR costs remain separately constrained.",
+  "round_1": {
+    "models": [
+      "S reproduction",
+      "new features strength 0.25",
+      "new features strength 0.50",
+      "new features strength 0.85"
+    ],
+    "all_refitted": "Both lamps in all five original family folds; R separately reconstructed within each fold."
+  },
+  "round_2": "Use round-1 errors to choose one additional weaker or stronger strength and one localized representation ablation. Refit these candidates in the original split; confirm the at-most three best candidates on T1, with freshly derived T1 auxiliary labels. No mixture-only trial is counted as a fit.",
+  "selection_gate": {
+    "mean_across_two_splits": "EASY MAE, HARD MAE, and HARD-minus-EASY MAE must each be lower than S; sum of EASY and HARD strict hits must not decrease.",
+    "per_split": "EASY MAE + HARD MAE + 0.5 * gap MAE must fall in both splits. Either lamp p90 may increase by at most 0.02 relative to S.",
+    "tie_break": "Minimum two-split mean of EASY MAE + HARD MAE + 0.5 * gap MAE.",
+    "strict": "Compare rounded cents: abs error < 0.30 below 25; < 0.20 from 25 through 28. Values above 28 stay in MAE but lack a strict threshold."
+  },
+  "frozen_evaluation": "Choose once before opening outside labels; evaluate historical outside, matched current native records, public and missing-reference BEST cohorts, and physical controls. No re-selection against outside results.",
+  "adoption": "Require outside EASY/HARD/gap MAE reductions with no decrease in total strict hits, no material BEST regression, finite native equality, no speed-only JACK drop and no newly induced lamp speed reversal in controls, correct TOTAL recovery and POOR direction. Record uncertainty and sparse extremes; no cap, clipping, output sorting, title exception or score-target rescaling.",
+  "continuation": "If the feature round fails development, do not open outside. Record failures and investigate an explicit mechanism before a separately logged next round.",
+  "fit_accounting": "Report distinct specifications, lamp fits per source-family fold, baseline reproductions, final fits, verification reruns and frozen evaluations separately.",
+  "runtime": "Linux diagnostics only; no Windows/game build, packaging, ZIP, tag or workflow dispatch."
+}

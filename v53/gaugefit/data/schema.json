@@ -1,0 +1,236 @@
+{
+  "X_columns": {
+    "0:73": "conversion::Input easy/hard coordinates",
+    "103:109": "log1p minimum Effort/Endurance, same moments",
+    "109:115": "log1p maximum Effort/Endurance, same moments",
+    "115:151": "log1p sequence: EASY phases 3,4,5; HARD phases 0,1,2",
+    "151:163": "log1p sequence phase3-phase1 for EASY; phase2-phase0 for HARD",
+    "73:103": "log1p 12-layout-device mean, three gauge-specific moments x 10 channels"
+  },
+  "auxiliary_arrays": {
+    "easy": "[N,4]: target, records, information, slope",
+    "hard": "[N,4]: target, records, information, slope"
+  },
+  "compiled_baseline_components": [
+    "easy_stars",
+    "hard_stars",
+    "easy_neutral",
+    "hard_neutral",
+    "easy_recovery_advantage"
+  ],
+  "gauge_row_arrays": {
+    "F": {
+      "dtype": "float64",
+      "shape": [
+        2,
+        "N",
+        3
+      ]
+    },
+    "X": {
+      "dtype": "float64",
+      "shape": [
+        2,
+        "N",
+        163
+      ]
+    },
+    "Z": {
+      "dtype": "float64",
+      "shape": [
+        2,
+        "N",
+        73
+      ]
+    }
+  },
+  "row_arrays": {
+    "L": {
+      "dtype": "float64",
+      "shape": [
+        297
+      ]
+    },
+    "R": {
+      "dtype": "float64",
+      "shape": [
+        2
+      ]
+    },
+    "R_archived": {
+      "dtype": "float64",
+      "shape": [
+        2
+      ]
+    },
+    "S": {
+      "dtype": "float64",
+      "shape": [
+        2
+      ]
+    },
+    "S_archived": {
+      "dtype": "float64",
+      "shape": [
+        2
+      ]
+    },
+    "S_components": {
+      "dtype": "float64",
+      "shape": [
+        5
+      ]
+    },
+    "TOTAL": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "Y": {
+      "dtype": "float64",
+      "shape": [
+        2
+      ]
+    },
+    "catalog_source": {
+      "dtype": "<U7",
+      "shape": []
+    },
+    "controller_span_pct": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "default": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "dev": {
+      "dtype": "bool",
+      "shape": []
+    },
+    "effective_keys_per_s": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "family": {
+      "dtype": "<U32",
+      "shape": []
+    },
+    "fold": {
+      "dtype": "int64",
+      "shape": []
+    },
+    "hand": {
+      "dtype": "float64",
+      "shape": [
+        6,
+        2,
+        6,
+        10
+      ]
+    },
+    "hard_poor": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "kb_span_pct": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "low_rec_pct": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "md": {
+      "dtype": "<U32",
+      "shape": []
+    },
+    "pop": {
+      "dtype": "int64",
+      "shape": []
+    },
+    "radar": {
+      "dtype": "float64",
+      "shape": [
+        8
+      ]
+    },
+    "repeat_bpm16": {
+      "dtype": "float64",
+      "shape": []
+    },
+    "sequence": {
+      "dtype": "float64",
+      "shape": [
+        6,
+        12
+      ]
+    },
+    "split": {
+      "dtype": "<U11",
+      "shape": []
+    },
+    "timed_index": {
+      "dtype": "int64",
+      "shape": []
+    },
+    "titles": {
+      "dtype": "<U173",
+      "shape": []
+    },
+    "trace": {
+      "dtype": "float64",
+      "shape": [
+        52
+      ]
+    },
+    "universe_index": {
+      "dtype": "int64",
+      "shape": []
+    }
+  },
+  "shared_arrays": {
+    "S_input_weight": {
+      "dtype": "float64",
+      "shape": [
+        2,
+        163
+      ]
+    },
+    "gauge_order": {
+      "dtype": "<U4",
+      "shape": [
+        2
+      ]
+    },
+    "hand_channels": {
+      "dtype": "<U9",
+      "shape": [
+        10
+      ]
+    },
+    "hand_devices": {
+      "dtype": "<U10",
+      "shape": [
+        2
+      ]
+    },
+    "hand_layouts": {
+      "dtype": "<U7",
+      "shape": [
+        6
+      ]
+    },
+    "hand_moments": {
+      "dtype": "<U6",
+      "shape": [
+        6
+      ]
+    },
+    "m": {
+      "dtype": "float64",
+      "shape": [
+        25
+      ]
+    }
+  }
+}

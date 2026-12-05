@@ -1,0 +1,91 @@
+{
+  "fold_assignment_sha256": "bcb4c66ac96c8765b8bad3b731f681239dc1ac61a54154b3f3b6aeacfb4ca04f",
+  "folds": {
+    "0": {
+      "auxiliary_targets": {
+        "easy": 560,
+        "hard": 553
+      },
+      "output_sha256": "b9ab9481447baab6dc70610954e2b6dc2be90c785a29a495a723aa985f9b951f",
+      "public_training_anchors": [
+        767,
+        760
+      ],
+      "test_charts": 438,
+      "test_families": 292,
+      "training_charts": 1589,
+      "training_families": 1104
+    },
+    "1": {
+      "auxiliary_targets": {
+        "easy": 586,
+        "hard": 577
+      },
+      "output_sha256": "71ac06cb9075e8b3ed1e749c35460ed91b6824a23552400beaa543a656251d88",
+      "public_training_anchors": [
+        819,
+        811
+      ],
+      "test_charts": 379,
+      "test_families": 273,
+      "training_charts": 1648,
+      "training_families": 1123
+    },
+    "2": {
+      "auxiliary_targets": {
+        "easy": 581,
+        "hard": 567
+      },
+      "output_sha256": "25a088efeff0f34b8162d5f5c514d9fbbd44acc14de7d81797532c19b7cb28c6",
+      "public_training_anchors": [
+        780,
+        771
+      ],
+      "test_charts": 412,
+      "test_families": 271,
+      "training_charts": 1615,
+      "training_families": 1125
+    },
+    "3": {
+      "auxiliary_targets": {
+        "easy": 577,
+        "hard": 571
+      },
+      "output_sha256": "d1767800994562de166efc0c2e8a99c6a609bf5aa92fcab90fdb119fb83959ac",
+      "public_training_anchors": [
+        813,
+        806
+      ],
+      "test_charts": 376,
+      "test_families": 269,
+      "training_charts": 1651,
+      "training_families": 1127
+    },
+    "4": {
+      "auxiliary_targets": {
+        "easy": 571,
+        "hard": 558
+      },
+      "output_sha256": "cea9c01487eba303005dbe13c0253d6603cf3f28852f665cf7e223355bc719df",
+      "public_training_anchors": [
+        785,
+        776
+      ],
+      "test_charts": 422,
+      "test_families": 291,
+      "training_charts": 1605,
+      "training_families": 1105
+    }
+  },
+  "gauge_candidates_fitted": 0,
+  "identity": {
+    "entries_sha256": "d351121265bb0f726811b85f6c0054cc9199f15de625436648a61a95f943fbb7",
+    "family_assignment": "int(sha256(('T1/' + family).encode()).hexdigest()[:8], 16) % 5",
+    "helper_sha256": "d9489eb9b9c490eb9c2acce92b3ba600de6466b93b4891e68056521647b3dc5b",
+    "observations_sha256": "46c151f5536f8c0e2ca2702003e229a712e81bfb3df81bd26e0a7018d08db945",
+    "player_estimation_sha256": "4dc877895ccb15b444932956b9420667b02e5f18f5bd288de298e1e65b2742b5",
+    "s_inputs_sha256": "ba4bd35b580b30417871fd60aed606863301872af4fe7fd326f828c32d95d716"
+  },
+  "outside_targets_masked": true,
+  "targets_read_for_evaluation": false
+}
