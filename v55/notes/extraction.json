@@ -1,0 +1,24 @@
+{
+  "schema": "v55-notes-extraction-1",
+  "clock_charts": 2835,
+  "clock_feature_rows": 5670,
+  "matrix_originals": 28,
+  "representatives": 8,
+  "synthetic_originals": 20,
+  "matrix_feature_conditions": 1008,
+  "native_matrix_measurements": 504,
+  "features_per_condition": 60,
+  "layouts": 6,
+  "devices": 2,
+  "rates": [
+    0.98,
+    1.0,
+    1.02
+  ],
+  "clock_features_raw_sha256": "129e69ecaf004fc6903f6c70cfd46eea97c258e014e181a3a92eb99e3a63a78b",
+  "matrix_features_raw_sha256": "e2fb2eb496d2cd727ce8935ee3b9660075f761c3334c976b91de3dd3066ba904",
+  "binary_sha256": "cdd4b946adeeb2c0757f435b88727ef567a5ff51f3fb850848cb62a27830903a",
+  "new_model_fits": 0,
+  "new_human_evaluations": 0,
+  "product_files_changed": false
+}

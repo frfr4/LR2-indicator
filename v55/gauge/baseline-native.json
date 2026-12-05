@@ -1,0 +1,31 @@
+{
+  "schema": "v55-gauge-baseline-native-check-1",
+  "originals": 10,
+  "S_vs_final_v54_gauge_fields_exact": true,
+  "fields": [
+    "gauge_valid",
+    "gauge_flags",
+    "gauge_actions",
+    "gauge_basis_easy",
+    "gauge_basis_hard",
+    "gauge_cost_easy",
+    "gauge_cost_hard",
+    "gauge_encoded_easy",
+    "gauge_encoded_hard",
+    "gauge_path",
+    "gauge_unrounded",
+    "lamps"
+  ],
+  "archived_coordinate_max_absolute_difference": {
+    "gauge_encoded_easy": 0.0006821330145401205,
+    "gauge_encoded_hard": 0.0006821330145401205,
+    "gauge_cost_easy": 1.0382265713815286e-08,
+    "gauge_cost_hard": 0.0
+  },
+  "binary_sha256": {
+    "s": "1f9899ff81f6f916f45ce5f4fa30ea4bc912ec5e39aa9f6891250daf57488b04",
+    "v54": "a152d7b835f1f33f19eebbf197370e1b9a5ac8f2fb9149b50b1453f25d21132c"
+  },
+  "new_fits": 0,
+  "outside808_opened": false
+}

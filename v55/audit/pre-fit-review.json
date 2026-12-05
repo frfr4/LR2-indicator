@@ -1,0 +1,143 @@
+{
+  "schema": "v55-independent-prefit-review-1",
+  "reviewed_at_utc": "2026-12-05T12:55:50+00:00",
+  "source_sha256": {
+    "v55/protocol.md": "ec89eba0b2a906b8505de1de765607bc3b165708c56500b688529ac80b04a4ed",
+    "v55/gauge/protocol.initial.json": "a7893e0c558df4359123ae6155037953d0a531e038ae1812affa60b3b4b39f72",
+    "v55/gauge/protocol.json": "18b3e0b74669a65d30253a5c089b111d328699feba3c82cf4f82816b3deab22e",
+    "v55/gauge/protocol-amendment-1.json": "98036eae5d6c7e32cde76514ad897fb2f9ab1597d5baadf3f667646ee6af1d8d",
+    "v55/gauge/evaluation.py": "c00644d5fe6d63e692935689296831df5291d70b10173dcf249cf2143c3fa214",
+    "v55/audit/evaluation-contract.json": "7eb47c414d297131dbb345d70aea00a7f117236a7e2222e698f517898fb76f90",
+    "v55/notes/protocol.json": "0da602cccea0776a4304d738a3bbda019c6f9db967d073202008583933bb1686",
+    "v55/notes/evidence.json": "aee81711b431fcc2357959a18463d5c2093226264c8ff04ed432860bd981c6a0",
+    "v55/notes/prepare.py": "3887886113626d95ceb3bb7e6051b86d9cc898fc35a0c81633d70fafef68ce82",
+    "v53/cadence/prepare_p.py": "0235e38dbcac9335593c8016d3a5c3787b324307d5d5c469debf9b2c953724bd",
+    "v53/balance/axis_r.py": "522558fdd62f669b45a0bc3ef645587e5808cfa92e06c39db645d99eb9d479e2",
+    "v53/fingering/radar_s.py": "7c213dcde0ba29fe75e797ef52284b61ed89ed566b318463e5d56c3052bc0df6",
+    "v53/axisroles/role_inputs.py": "f8f76e62c02f486b2975eaedcbbd0981d5ac289fd1b758dec379d70472485d49",
+    "v53/axisroles/role_report.py": "a3ede348101acf4512d4d0c57af324d2a4d249704f375895aea0c52d374ca0c9"
+  },
+  "audit_scope": {
+    "private_targets_read": false,
+    "sealed_outside_read": false,
+    "new_candidate_outputs_read": false,
+    "new_fits_run": 0,
+    "product_files_modified": false
+  },
+  "gauge": {
+    "initial_lock_utc": "2026-12-05T12:48:19.434515+00:00",
+    "amendment_utc": "2026-12-05T12:51:01.499566+00:00",
+    "candidate_fits_at_amendment": 0,
+    "candidate_results_viewed_at_amendment": 0,
+    "zero_candidate_status_basis": "Researcher pre-fit record and contemporaneous report; final completed ledger will be cross-checked",
+    "baseline_reproduction_already_started": true,
+    "original_protocol_preserved": true,
+    "all_denominators_and_candidate_definitions_identical": true,
+    "amendment_scope": "baseline_exact is diagnostic only; its rows remain in all and fixed-band gates",
+    "evaluation_contract": "Actual measure() accepted the six-row synthetic normal control and rejected NaN/Inf on unlabeled rows, missing row, and reordered rows/identities",
+    "fixed_extreme_denominators": {
+      "0": {
+        "easy": {
+          "all": 987,
+          "1to3": 95,
+          "26to28": 8,
+          "above28": 0
+        },
+        "gap": {
+          "all": 977,
+          "1to3": 4,
+          "26to28": 41,
+          "above28": 1
+        },
+        "hard": {
+          "all": 977,
+          "1to3": 4,
+          "26to28": 41,
+          "above28": 1
+        }
+      },
+      "1": {
+        "easy": {
+          "all": 987,
+          "1to3": 95,
+          "26to28": 8,
+          "above28": 0
+        },
+        "gap": {
+          "all": 977,
+          "1to3": 4,
+          "26to28": 41,
+          "above28": 1
+        },
+        "hard": {
+          "all": 977,
+          "1to3": 4,
+          "26to28": 41,
+          "above28": 1
+        }
+      }
+    },
+    "gate_scope": "Each split separately: all and nonempty bands MAE/p90/maximum; fixed baseline-under/over MAE; integer strict hits. Numerical epsilon 1e-9 only.",
+    "gap_band": "HARD reference, requiring both lamp truths",
+    "limits": [
+      "EASY above28 has no references; HARD/gap above28 have one each.",
+      "HARD/gap 1to3 each have four references.",
+      "Repeated development and representative selection are not independent validation; deployed direct S is not OOF."
+    ]
+  },
+  "notes": {
+    "candidate_fits_at_freeze": 0,
+    "candidate_predictions_at_freeze": 0,
+    "source_annotation_rows": 101,
+    "charts": 91,
+    "families": 87,
+    "single_primary": 79,
+    "multiple_primary": 12,
+    "excluded_before_candidates": {
+      "not_in_v54_timed_catalog": 6,
+      "no_explicit_primary": 4
+    },
+    "historical_deployed_agreement": {
+      "matches": 89,
+      "denominator": 91,
+      "role": "Historically exposed product-regression criterion, not independent OOF accuracy"
+    },
+    "prior_evaluation_exposure": 91,
+    "individual_past_fit_membership_unknown": 91,
+    "annotation_conditions_unknown": {
+      "device": 91,
+      "layout": 91,
+      "rate": 91,
+      "judge": 91
+    },
+    "representatives": {
+      "historical_user_primary_underrepresentation": 2,
+      "known_user_Qualia_role_concern": 1,
+      "previous_original_motion_contrasts_not_proven_errors": 5
+    },
+    "new_checksum_originals": 8,
+    "training": "One total weight per family; chart-level primary-order inequalities only. Specialist, synthetic, AI, 4-key Etterna and Qualia concern have zero training weight.",
+    "planned_solves": 72,
+    "solve_formula": "4 feature rounds x 3 ridge settings x (5 family OOF fits + 1 all-91 fit)",
+    "limits": [
+      "Fixed other-axis v54 scores are ranking coordinates; absolute numerical calibration still depends on those model coordinates.",
+      "All-91 fitted regression and family OOF must remain separate; candidate OOF cannot be claimed equal-exposure independent improvement over deployed 89/91.",
+      "The eight originals are two historical primary mismatches, one unresolved concern and five preservation controls, not eight established human errors.",
+      "No new human play judgment or exact numerical NOTES label has been introduced.",
+      "Unknown device/layout/rate/judge are not assigned to transformed observations."
+    ]
+  },
+  "historical_exposure_source_audit": {
+    "R_axis": "balance/axis_r.py fits a public-HARD-derived ruler using cadence/prepare_p.py development_set, which excludes known primary-reference families.",
+    "S_keyboard": "fingering/radar_s.py uses the same development selector and public-HARD-derived target.",
+    "later_role_study_fit": "axisroles/role_inputs.py blocks known user primary/secondary families from fitting.",
+    "later_role_study_selection": "axisroles/role_report.py still uses user winner/coverage counts as final candidate gates.",
+    "limit": "Code-level traces do not prove every historical per-row coefficient/rule-selection exposure. No private join was opened; prior-fit membership remains unknown."
+  },
+  "remaining_final_audit": [
+    "Completed actual fit manifests/ledgers versus declared counts",
+    "Every rejection metric versus frozen per-split/group gate",
+    "Protocol and evidence hashes preserved during fitting",
+    "Frozen v54 product file hashes if candidates are rejected"
+  ]
+}

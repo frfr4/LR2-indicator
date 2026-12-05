@@ -1,0 +1,48 @@
+{
+  "schema": "v55-gauge-candidate-input-check-1",
+  "charts": 2023,
+  "modes": {
+    "MARGIN": {
+      "shape": [
+        2,
+        2023,
+        4
+      ],
+      "finite": true,
+      "original_costs_preserved": true
+    },
+    "MOTION_COST": {
+      "shape": [
+        2,
+        2023,
+        21
+      ],
+      "finite": true,
+      "original_costs_preserved": true
+    },
+    "RECOVERY_LINK": {
+      "shape": [
+        2,
+        2023,
+        3
+      ],
+      "finite": true,
+      "original_costs_preserved": true
+    },
+    "MARGIN_LINK": {
+      "shape": [
+        2,
+        2023,
+        4
+      ],
+      "finite": true,
+      "original_costs_preserved": true
+    }
+  },
+  "additional_cost_zero_at_default": true,
+  "signed_base_costs_preserved": true,
+  "softplus_inverse_roundtrip": true,
+  "product_sources_changed": false,
+  "new_fits": 0,
+  "objectives_sha256": "fa84bd8b5f51dbb89380779a3083c968f0883545de9a7436805c5ee7407420eb"
+}

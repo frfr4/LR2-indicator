@@ -1,0 +1,20 @@
+{
+  "actual_fits": 72,
+  "rounds": 4,
+  "product_changed": false,
+  "selected": [
+    "R1-ridge-0.001",
+    "R2-ridge-0.001",
+    "R3-ridge-0.01",
+    "R4-ridge-0.001"
+  ],
+  "historical_gate_failures": [
+    63,
+    61,
+    62,
+    54
+  ],
+  "new_human_evaluations": 0,
+  "independent_accuracy_claim": false,
+  "new_absolute_NOTES_targets": 0
+}

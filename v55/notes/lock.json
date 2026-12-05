@@ -1,0 +1,14 @@
+{
+  "schema": "v55-notes-prefit-lock-1",
+  "locked_utc": "2026-12-05T12:53:13.785869+00:00",
+  "candidate_fits": 0,
+  "candidate_predictions": 0,
+  "files_sha256": {
+    "protocol.json": "0da602cccea0776a4304d738a3bbda019c6f9db967d073202008583933bb1686",
+    "evidence.json": "aee81711b431fcc2357959a18463d5c2093226264c8ff04ed432860bd981c6a0",
+    "representatives.json": "83c5b6b6a9644abb5b5f9386a5e7d1b4c42b80e9a0e6b1cabc61b57ce779593b",
+    "features.hpp": "91b7f3ae51006a882d4c0e304c14a9557700cd511078d6aaadd8cc3ae75d4739",
+    "extract.cpp": "3bf4caacf2e7dcd09cfe2eae2000f90b26ae357f3b1917c36ff9ab5d64b61688"
+  },
+  "private_role_annotations_published": false
+}
