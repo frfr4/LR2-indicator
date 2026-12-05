@@ -1,0 +1,35 @@
+{
+  "schema": "v56-notes-adaptive-R5-protocol-1",
+  "status": "before_R5_fit",
+  "previous_candidate_fits": 72,
+  "R5_fits_at_freeze": 0,
+  "diagnostic_LP_calls_completed": 6,
+  "diagnosis_sha256": "d374ca90c61e76d908b1babb84f617a6d356be5bdfccebc42b1ae2952c6975d8",
+  "previous_round_snapshot_sha256": "8c9c8ab029d3ad5030cfbf07cf8d942d376732a0b3d5cadc582d2d8e8ad48890",
+  "diagnosis": "The full91 and each trainingfold can satisfy uniform1% primary-order inequalities in the existing64-term nonnegative model. Repeated DELAY failure therefore is not evidence that the featurebank cannot express all observed role relations; squared-hinge/priortradeoff permits a cheap minority failure.",
+  "mechanism": "Replace soft tradeoff by the unique closest deployed physical coefficients subject to every training primary relation. Do not add chart identities, artificial numeric labels, per-chartweights or guard observations to training.",
+  "features": "same64 frozen native4 plus physical60; no new feature/score caps or finalsorting",
+  "objective": "minimize0.5*sum((theta-priorTheta)^2), theta is nonnegative coefficient in trainingRMS-normalized100score-effect units; deployed4prior andzero new60prior unchanged",
+  "constraints": "for each trainingchart: sign*(predictedNOTES/fixed_other_axis_bound-1)>=.01. Bound from same explicit primary/nonprimary comparison as R1-R4; not an absolute NOTES target. No heldout chart or gauge/synthetic control constraint.",
+  "solver": {
+    "name": "SLSQP",
+    "starting_point": "deployed parameter prior, not LP solution",
+    "maxiter": 20000,
+    "ftol": 1e-12,
+    "postsolve_max_constraint_violation": 1e-08,
+    "nonnegative_coefficients": true
+  },
+  "folds": "same5 original-family folds; normalization and inequalities from training subset only; full91 fit separate; all91 diagnosis is selection-exposed development",
+  "planned_fits": 6,
+  "parameter_configurations": 1,
+  "hyperparameter_scan": false,
+  "fit_accounting": "5OOF+1fullmodel; prior6LP feasibility calls separately listed and not claimed zero optimizerwork",
+  "evaluation": "identical91role/band/unknown18/tail/no-new-old-failure gates, full2640 catalogue,1116physical matrix,288prefix comparisons,48gauge-only actual/defaultTOTAL controls; any24neutralphysical increase remains rejection",
+  "guards_never_training_labels": true,
+  "adoption": "all research gates plus native product integration required; otherwise record only",
+  "code_sha256": {
+    "adaptive_r5.py": "1239b06460cc2d1fd8a75bdc088cb0616e7ada9bbbcdf0ef43542369b1949db1",
+    "diagnose_r5.py": "0c59021ac199b89638d156b58eac3a7c25dc47f2917bc221f2624e43530f8b64"
+  },
+  "source_code_and_models_preservation": "R1-R4 files unchanged; newR5 source/lock/results only; all6newcoefficients private"
+}

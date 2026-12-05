@@ -1,0 +1,52 @@
+{
+  "accounting": {
+    "expected_total_NOTES_optimizer_calls": 90,
+    "expected_total_candidate_fits": 84,
+    "new_candidate_fits": 6,
+    "prior_candidate_fits": 78,
+    "separate_diagnostic_LP_calls": 6
+  },
+  "auditor": {
+    "new_fits": 0,
+    "outside808_opened": false,
+    "private_inputs_opened": false
+  },
+  "checks": {
+    "Gram_and_metric_saved_privately": true,
+    "PSD_rank_tolerance_fixed_beforefits": true,
+    "RMS_Gram_family_weights_trainfold_only": true,
+    "all_development_physical_and_TOTAL_guards_unchanged": true,
+    "fixed100_point_unit_algebra_exact": true,
+    "no_MD5_exception_or_special_labelweight": true,
+    "no_gauge_or_synthetic_constraint_or_covariance_rows": true,
+    "no_oldscore_feature_or_runtimeblend": true,
+    "no_strengthscan": true,
+    "primal_nonnegative_convergence_guards": true,
+    "prior_coefficient_center_unchanged": true,
+    "same64_features_uniform1percent_constraints": true,
+    "trace_scaled_tiebreak_only_if_rank_deficient": true,
+    "uncentered_secondmoment_preserves_mean_shift_penalty": true
+  },
+  "decision": "clear_for_six_locked_R6_candidate_fits; not product adoption",
+  "numerical_tie_break": {
+    "constant_chosen_before_R6_fit": true,
+    "if_rank_below64": "add1e-10*trace(G)/64 times identity",
+    "no_strength_scan": true,
+    "numerical_PSD_gate": "mineig(G)>=-rank_tolerance",
+    "otherwise": 0,
+    "rank": "number of eigenvalues above rank_tolerance",
+    "rank_tolerance": "64*machine_epsilon*max(1,maxeig(G))"
+  },
+  "penalty_interpretation": "G is the uncentered family-weighted training second moment of x/trainingRMS. Delta(theta) uses the old physical coefficient vector as a prior; penalty equals half the weighted training mean of squared formula changes in fixed100point units. This is a function-stability parameter prior, not new human score truth.",
+  "protocol_sha256": "7f0effe196b94b57ee5a7e6ae1549a7f876b1cfa9614898b17e852d7023412f8",
+  "remaining": [
+    "SixactualUTC/model-lock events andsolverprimal checks",
+    "Verify private training Gram/rank/tiebreak by researcher replay without refit",
+    "Every role/band/tail/oldmatch/physical/causal aggregate inequality",
+    "Nativeproduct integration onlyifallgatespass"
+  ],
+  "reviewed_at_kst": "2026-12-06T02:17:12.382550+09:00",
+  "schema": "v56-notes-R6-independent-prefit-review-1",
+  "source_sha256": "ea6d76492ac64b1ea3ed7172f240b76fdce46c3c9a4ebbdba424207b1edb9a9e",
+  "stop_rule": "Ifcausalguardstillfails, retainrecord andunresolvedphysicalscale; do not tuneon orfit guardcharts."
+}

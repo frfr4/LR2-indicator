@@ -1,0 +1,53 @@
+{
+  "schema": "v56-motion-learning-completion-1",
+  "status": "all_candidates_rejected_keep_v54_S",
+  "completed_kst": "2026-12-06 02:23 KST",
+  "branch": "research-v56-motion-20261206",
+  "starting_commit": "ac7aafbd3e7a8e10bd86a8f02709d8913b919dd4",
+  "released_build_source_commit": "887dbc5cdfb09ecb27e23adefd4224066f28022e",
+  "research_checkpoint_commits": [
+    "d38148c683d7668c98dadee6eb64376f4458a0d4",
+    "117095e0eb6af628b115cff2fbe5e1f91b67ae11"
+  ],
+  "product_cache": "radar_v54_da2f46ca2ac806fe_chart",
+  "product_catalogue_rows": 2640,
+  "gauge_candidate_specifications": 5,
+  "notes_learning_rounds": 6,
+  "notes_parameter_settings": 14,
+  "actual_fits": {
+    "gauge_candidate": 100,
+    "gauge_S_reproduction": 20,
+    "gauge_R_reproduction": 20,
+    "gauge_fixed_price_control": 20,
+    "gauge_total": 160,
+    "notes_family_OOF": 70,
+    "notes_whole": 14,
+    "notes_total": 84,
+    "total_predictor_fits": 244,
+    "separate_notes_feasibility_LP_calls": 6
+  },
+  "total_optimizer_calls_including_diagnostic_LPs": 250,
+  "independent_aggregate_conditions": 2926,
+  "product_integrations": 0,
+  "product_adoptions": 0,
+  "windows_builds": 0,
+  "outside808_opened": false,
+  "new_human_accuracy_evaluations": 0,
+  "files_sha256": {
+    "AGENTS.md": "7ae7a57fd56bf7e79a27dabd3f0a4eb44300378684eb0f3d2a3087ccaaf6a1b6",
+    "WORKLOG.md": "ef7c96b083eb1025dc4657b72226ca41e5ff04c1409f238dc6eb7619722b6522",
+    "v56/README.md": "e4248f8410c09cb771f8e684e8efe85bf2b06002c68f1ff60dc209cdaa1543d4",
+    "v56/인수인계.TXT": "fc045e87c7bd665f4fb2733dd9dc697608d76d38416c97920e5e66c8a4cb5ca0",
+    "v56/summary.json": "552d031c94ba175a1b265374d9ba4957ab825de1b1a78a8ff894d583030cee1c",
+    "v56/protocol.md": "e86a637643738c62c3d711afee74b5c330ab8c6594f624f4d8243ff93bce256b",
+    "v56/baseline.json": "691d2a3c9e5d27d6c23a8c673da7d1ec91f13f77061b5d138c5392f7672bc1f2",
+    "v56/final-verification.json": "7d02eba1d43d38cf1f26f005ee6870280ab4ebd778bae868937d5a4c7e611d29",
+    "v56/gauge/completion.json": "9b49bbc5f517ac95a8ae20d9cd45260ce8a7f9f0f66d2ada006f2d94f11db77a",
+    "v56/gauge/execution.json": "9d95a9c11437cc6066a35873e84fc5d0a1e6c534c8078afb5ab322d77495882c",
+    "v56/notes/completion.json": "11c9ee02feff2b5f89af054e1be7ba1cb80ad4b01cc8e0f5e5ec5dc47ae00ccf",
+    "v56/notes/fit-ledger-final.json": "f9ab8094409e5ed1e6682bd7f97dff6f86ea79140f4b11ef063bdcd90be595d6",
+    "v56/audit/results-audit.json": "7a154928027ba4a65f0cb69a3b4790f31306c03af51a8670db233e17e6c8bd0e",
+    "v56/audit/results-audit.tsv": "88a87ea8a069905f03693ce6e14c645da55965a1fc0d95f7f078621663596ea1",
+    "v56/audit/root-doc-review.json": "f5585252e031e925ca6f842d56ed748aa52fe0a9a04c56aa7cab278fc1bacbc8"
+  }
+}

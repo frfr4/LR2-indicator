@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-12-05T17:22:42.793986+00:00",
+  "checks": {
+    "244_predictor_fits_and6_diagnostic_LP_separate": true,
+    "NOTES70OOF14full_and6rounds": true,
+    "R6_rank64_tie_break0": true,
+    "all24_neutral_controls_rise_each_round": true,
+    "every_NOTES_round_matches_audit": true,
+    "gauge_table_means_and659_failures_manual_read_consistent": true,
+    "no_native_candidate_integration_or_Windows": true,
+    "relative_links_resolve": true,
+    "selected_prefix_retention_only_nonselected4loss4negative_disclosed": true,
+    "sparse_strata_and_no_independent_human_accuracy_claim": true
+  },
+  "files_sha256": {
+    "v56/README.md": "e4248f8410c09cb771f8e684e8efe85bf2b06002c68f1ff60dc209cdaa1543d4",
+    "v56/summary.json": "552d031c94ba175a1b265374d9ba4957ab825de1b1a78a8ff894d583030cee1c",
+    "v56/인수인계.TXT": "fc045e87c7bd665f4fb2733dd9dc697608d76d38416c97920e5e66c8a4cb5ca0"
+  },
+  "final_audit_sha256": "7a154928027ba4a65f0cb69a3b4790f31306c03af51a8670db233e17e6c8bd0e",
+  "new_fits": 0,
+  "private_inputs_opened": false,
+  "schema": "v56-root-doc-consistency-review-1",
+  "scope": "Root report numbers and stated limitations reviewed against final public aggregate audit; existing private evidence not reopened."
+}

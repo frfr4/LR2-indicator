@@ -1,0 +1,37 @@
+{
+  "adaptive_protocol_sha256": "e09408c2beaa8ca67c8ee706bb55aeeb5c2f4f3247fd07cb61bf9d986e3dc366",
+  "auditor": {
+    "new_fits": 0,
+    "outside808_opened": false,
+    "private_inputs_opened": false
+  },
+  "candidate_fits_reported_before_lock": 0,
+  "checks": {
+    "base73_preserved": true,
+    "group_strength_no_retuning": true,
+    "hand_squaredweight_old_and_new03025": true,
+    "initial_four_reports_immutable_hashes_verified": true,
+    "newdimensions301": true,
+    "no_labels_or_MD5_exceptions_in_featuremap": true,
+    "oldhand42_replaced_not_added": true,
+    "same_fixedprices_and_originalS_adoptionbaseline": true,
+    "same_whole_and_causal_gates": true,
+    "sequence48_preserved": true
+  },
+  "decision": "clear_for_twenty_locked_adaptive_lamp_fits; not product adoption",
+  "diagnosis_scope": "Fixed training-center-pair geometry shows partial correlated information and increased hand contribution; does not prove this caused every error. Four failed candidate comparisons are development-exposed hypothesis-selection information.",
+  "expected_new_lamp_fits": 20,
+  "model": "HAND_REPLACEMENT",
+  "remaining": [
+    "Finished_ns after adaptive lock",
+    "Both splits every full/band/tail/direction/strict/causal condition",
+    "Samefoldprice coefficients and allsavedmodels finalreplay",
+    "Native fullfit integration if anycandidatepass"
+  ],
+  "reviewed_at_kst": "2026-12-06T02:08:30.302566+09:00",
+  "schema": "v56-gauge-adaptive-source-review-1",
+  "source_sha256": {
+    "v56/gauge/adaptive-diagnosis.json": "d1a02b3eac062fcfef670da9a249116ab856343e4caafd1c6d9413f8c20753c3",
+    "v56/gauge/adaptive_features.py": "8b5b432790ba01350ee938f72c0638eebbc972eb782cd90a614f408a1735f70e"
+  }
+}

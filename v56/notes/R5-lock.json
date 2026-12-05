@@ -1,0 +1,27 @@
+{
+  "schema": "v56-notes-adaptive-R5-lock-1",
+  "frozen_utc": "2026-12-05T17:12:11.422259+00:00",
+  "prior_candidate_fits": 72,
+  "R5_candidate_fits": 0,
+  "planned_new_fits": 6,
+  "prior_diagnostic_LP_calls": 6,
+  "files_sha256": {
+    "R5-protocol.json": "7ef54ec1118ad77342dd2de1d811d3efcd322ec89fa994f31a0e6fad654fcbec",
+    "R5-diagnosis.json": "d374ca90c61e76d908b1babb84f617a6d356be5bdfccebc42b1ae2952c6975d8",
+    "adaptive_r5.py": "1239b06460cc2d1fd8a75bdc088cb0616e7ada9bbbcdf0ef43542369b1949db1",
+    "diagnose_r5.py": "0c59021ac199b89638d156b58eac3a7c25dc47f2917bc221f2624e43530f8b64",
+    "train.py": "161e19d24e07fcfbabb283e2eefa92cddc84c565491b2eb6470c9d520287b5fe",
+    "metrics.py": "76f0a3405475baa0ea8a29898bbccade715f39b4b73b16fdb8dcc16b93e6fd4c",
+    "physical.py": "9315f2e70b0d59def84a5cb0deeaa2992b423c59b599b3d578666544065c0fc1",
+    "contracts.py": "7b5f217cc9eb523683f7b57a2e788ae424572f5a263895c17604968f22b2e5a4",
+    "features.hpp": "64e33052eee7beb9ad856486e468b9f6184c41c047b9559793552343497695bf",
+    "R1-R4-completion.json": "8c9c8ab029d3ad5030cfbf07cf8d942d376732a0b3d5cadc582d2d8e8ad48890"
+  },
+  "input_sha256": {
+    "role-regression.json": "2b946f823ba2c25bb6adccab61e61738aa42242873ae0aa82fb82971131da55f",
+    "clock-features.jsonl.gz": "8880e194e9004b8df411cd10e28a7f0c24fcab634a8bc0de85c30c27ec59cdca",
+    "matrix-features.jsonl.gz": "0a3c1bb387ad298ad47f12b578f8257e3ab3ad85c14b9c6101e1cd68cb6715bf",
+    "recovery-features.jsonl.gz": "f2cd7255f38aeb78b4432ceb50f9492beced42a6d9cc45e2310941537fe40d43",
+    "gauge-controls.jsonl.gz": "889b5818e1117f1e4263de3dc44b80154b3b5d2fd69ce542e2df1045a217e8f4"
+  }
+}

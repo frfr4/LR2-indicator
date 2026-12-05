@@ -1,0 +1,118 @@
+{
+  "Windows_builds": 0,
+  "assembled_prediction_maximum_difference": 0.0,
+  "center_maximum_difference": 0.0,
+  "family_leakage": 0,
+  "fold_model_centers_match_training_rows": true,
+  "frozen_price_matrices_exact": 120,
+  "lamp_models_replayed": 160,
+  "mean_maximum_difference": 0.0,
+  "model_split_runs": [
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "S",
+      "model_replay": true,
+      "split": 0
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "S",
+      "model_replay": true,
+      "split": 1
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "FP_CONTROL",
+      "model_replay": true,
+      "split": 0
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "FP_CONTROL",
+      "model_replay": true,
+      "split": 1
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "RETURN_GRIP",
+      "model_replay": true,
+      "split": 0
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "RETURN_GRIP",
+      "model_replay": true,
+      "split": 1
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "HAND_SKEW",
+      "model_replay": true,
+      "split": 0
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "HAND_SKEW",
+      "model_replay": true,
+      "split": 1
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "PERSIST_RECOVERY",
+      "model_replay": true,
+      "split": 0
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "PERSIST_RECOVERY",
+      "model_replay": true,
+      "split": 1
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "MOTION_ALL",
+      "model_replay": true,
+      "split": 0
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "MOTION_ALL",
+      "model_replay": true,
+      "split": 1
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "HAND_REPLACEMENT",
+      "model_replay": true,
+      "split": 0
+    },
+    {
+      "causal_guard_exact": true,
+      "metrics_exact": true,
+      "model": "HAND_REPLACEMENT",
+      "model_replay": true,
+      "split": 1
+    }
+  ],
+  "new_fits": 0,
+  "outside808_opened": false,
+  "product_integrations": 0,
+  "raw_prediction_maximum_difference": 0.0,
+  "schema": "v56-all-saved-fold-replay-1",
+  "scope": "Researcher replay of private models/data. Independent public auditor verifies the resulting aggregate and artifact fingerprints; not a new human accuracy evaluation.",
+  "source_sha256": "ce3a8974fcabc02ca5a88f1719e63f3ef8915126b02d56006fd7b6f30b1ca0f5",
+  "train_anchor_mean_exact": true
+}

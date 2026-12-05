@@ -1,0 +1,40 @@
+{
+  "schema": "v56-notes-adaptive-R6-protocol-1",
+  "status": "before_R6_fit",
+  "previous_candidate_fits": 78,
+  "R6_fits_at_freeze": 0,
+  "diagnostic_LP_calls_previously_completed": 6,
+  "diagnosis": "R5satisfies all91 historicalroles but raises all24 neutralTOTAL gauge controls20.62-23.32. Euclidean proximity of normalizedcoefficients doesnotguarantee stability of their shared physical function when features overlap.",
+  "feature_and_role_constraints": "Same64features and everytraining-only1% primary-order inequality asR5; no new targets, features or rows.",
+  "physical_prior": "Let theta=beta*trainingRMS/100, z=x/trainingRMS, center=deployedPrior*trainingRMS/100. Set w_i proportional to1/trainingfamilycount, sumw1. G=z.T diag(w) z, without mean centering. Minimize0.5*(theta-center).T G (theta-center), exactly mean_train_family[(physicalPredictionChange/100)^2]/2.",
+  "why_uncentered_second_moment": "Mean shifts of the physical function must also incur cost; centeringz would leave a uniform predictedshift unpenalized. This is a fullcovariance parameterprior on the native physical formula, not an oldscore feature, numeric truth label, outputblend, max or sorting.",
+  "fixed_score_unit": 100,
+  "per_chart_truth_or_guard_weight": false,
+  "numerical_tie_break": {
+    "rank_tolerance": "64*machine_epsilon*max(1,maxeig(G))",
+    "numerical_PSD_gate": "mineig(G)>=-rank_tolerance",
+    "rank": "number of eigenvalues above rank_tolerance",
+    "if_rank_below64": "add1e-10*trace(G)/64 times identity",
+    "otherwise": 0,
+    "constant_chosen_before_R6_fit": true,
+    "no_strength_scan": true
+  },
+  "optimizer": {
+    "method": "SLSQP",
+    "start": "same deployed parameterprior",
+    "maxiter": 20000,
+    "ftol": 1e-12,
+    "postsolve_constraint_violation_max": 1e-08,
+    "coefficients": "finite and nonnegative"
+  },
+  "folds": "same5 families; G,RMS,familycounts and constraints from training subsetonly; actual/defaultTOTAL gauge and synthetic controls remain evaluationonly",
+  "planned_new_fits": 6,
+  "planned_total_candidate_fits": 84,
+  "planned_total_optimizer_calls_including6LP": 90,
+  "parameter_configurations": 1,
+  "guards": "alloriginal91role/band/tail/no-newfail gates,2640catalogue,1116motion,288prefix,48TOTAL controls unchanged; any24neutralphysicalincrease stillrejects",
+  "recording": "Save all6coef,RMS,G,metric,rank,eigenvalues,tiebreak,trainingIDs and primalviolations private; publishaggregates andchecksums. PreserveR1-R5sources/results.",
+  "stop_rule": "Ifcausalguardstillfails, retainrecord andunresolvedphysicalscale; do not tuneon orfit guardcharts.",
+  "previous_snapshot_sha256": "2ed3fde9483dfb08f788c2afae779f8934cb5d98e1b534a6810ceed3b1c60bff",
+  "source_sha256": "ea6d76492ac64b1ea3ed7172f240b76fdce46c3c9a4ebbdba424207b1edb9a9e"
+}

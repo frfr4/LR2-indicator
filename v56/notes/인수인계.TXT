@@ -1,0 +1,21 @@
+﻿v56 NOTES 인수인계 — 2026-12-06 KST
+
+결론: 6회차/14설정 모두 기각, v54 제품 유지.
+실제 예측 적합84 = 원곡군 OOF70 + 전체14. 별도 LP 가능성 진단6, 최적화 호출전체90.
+R1-R4는 각각18실제적합, R5/R6는 각각6. 내부 optimizer 반복/재검산을 적합으로 세지 않음.
+모든84 계수/폴드/행/정규화는 /workspace/scratch/7d644b5306c4/v56-private/notes/models 에 저장.
+현재 정확한 요약 summary.json, 전체 설명 README.md, 실행대장 fit-ledger-final.json.
+R1-R4 direct90/91, OOF89/91. 기존 NOTES실패2개를 수정했으나 DELAY기존일치1개를 깨뜨림.
+R5/R6 direct91/91, OOF89/91. 역사역할/구간/꼬리게이트는 통과하지만 Heart/Liberte 중립TOTAL24조건 모두상승해기각.
+R5 상승20.6244~23.3170, R6 상승6.69627~11.34112. 이2곡을 학습타깃/제약/가중치로추가하지 않음.
+R6는 훈련원곡군 물리함수변화 최소화: 고정100점단위, familyweight, uncenteredGram, 모든폴드rank64이므로 numericaltie-break0.
+최종 R6도인과게이트실패했으므로 추가guard튜닝없이종료. 사용자요청한학습은실제실행했고 결과/실패만기록.
+3개현재동작대표 Sweet/volcanic/compressed 의 새수치정답은만들지않음. Heart/Liberte게이지대조; LN원인현재범위밖.
+원본clock2835, device행5670, native4항이catalogue2640및91역할기준표시exact재구성.
+선택6모형prefix기준양수228/288반응보존. 비선정R1.01은4양수소실/새음수4로 별도실패.
+순수NOTES180zero, canonical108positive, scratch36/suffix72불변. JACK372고유배속쌍하락0.
+v54기존NOTES HS_then_delay의1357246/6427531 .98→1배속2고유쌍하락27.42825(장비중복4조건)미해결. 새3대표문제로오인금지.
+84개모형direct/OOF raw재생차이0. R5/R6학습제약위반max2.22e-16, R6Gram/metric재생차이0.
+초기72동결: R1-R4-completion.json/train_executed_R1_R4.py. R6전78동결: R1-R5-completion.json.
+제품계수/캐시/배포catalogue수정0, native제품통합0, Windows빌드0, 새인간라벨0, outside808타깃열람0.
+후속평가는 학습제약91/91을 독립정확도로 쓰지말것. 낮은실타건값을 올려게이지조건을보상하지말것.

@@ -1,0 +1,218 @@
+{
+  "schema": "v56-notes-R5-prefit-diagnosis-1",
+  "candidate_fits_before": 72,
+  "LP_feasibility_calls": 6,
+  "new_candidate_fits": 0,
+  "all91_scope": "selection-exposed historical developmental diagnosis; not a holdout accuracy result",
+  "feature_dimensions": 64,
+  "same_uniform_role_margin": 0.01,
+  "nonnegative_coefficients": true,
+  "feasibility": [
+    {
+      "held_family_fold": -1,
+      "training_charts": 91,
+      "training_families": 87,
+      "started_utc": "2026-12-05T17:07:42.225111+00:00",
+      "elapsed_seconds": 0.00709173599989299,
+      "status": 0,
+      "feasible": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "minimum_constraint_slack": -8.881784197001252e-16,
+      "purpose": "feasibility only; optimizer work counted separately, no chosen predictor or evaluation using LP solution"
+    },
+    {
+      "held_family_fold": 0,
+      "training_charts": 79,
+      "training_families": 76,
+      "started_utc": "2026-12-05T17:07:42.234159+00:00",
+      "elapsed_seconds": 0.0025810680003814923,
+      "status": 0,
+      "feasible": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "minimum_constraint_slack": -4.440892098500626e-16,
+      "purpose": "feasibility only; optimizer work counted separately, no chosen predictor or evaluation using LP solution"
+    },
+    {
+      "held_family_fold": 1,
+      "training_charts": 70,
+      "training_families": 66,
+      "started_utc": "2026-12-05T17:07:42.238032+00:00",
+      "elapsed_seconds": 0.0022842429998490843,
+      "status": 0,
+      "feasible": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "minimum_constraint_slack": -1.5543122344752192e-15,
+      "purpose": "feasibility only; optimizer work counted separately, no chosen predictor or evaluation using LP solution"
+    },
+    {
+      "held_family_fold": 2,
+      "training_charts": 73,
+      "training_families": 69,
+      "started_utc": "2026-12-05T17:07:42.241384+00:00",
+      "elapsed_seconds": 0.0023058249998939573,
+      "status": 0,
+      "feasible": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "minimum_constraint_slack": -2.220446049250313e-16,
+      "purpose": "feasibility only; optimizer work counted separately, no chosen predictor or evaluation using LP solution"
+    },
+    {
+      "held_family_fold": 3,
+      "training_charts": 73,
+      "training_families": 69,
+      "started_utc": "2026-12-05T17:07:42.244757+00:00",
+      "elapsed_seconds": 0.002492165000148816,
+      "status": 0,
+      "feasible": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "minimum_constraint_slack": -6.661338147750939e-16,
+      "purpose": "feasibility only; optimizer work counted separately, no chosen predictor or evaluation using LP solution"
+    },
+    {
+      "held_family_fold": 4,
+      "training_charts": 69,
+      "training_families": 68,
+      "started_utc": "2026-12-05T17:07:42.248327+00:00",
+      "elapsed_seconds": 0.0021919840000919066,
+      "status": 0,
+      "feasible": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "minimum_constraint_slack": -2.220446049250313e-16,
+      "purpose": "feasibility only; optimizer work counted separately, no chosen predictor or evaluation using LP solution"
+    }
+  ],
+  "source_event_composition": {
+    "persistent_new_failures": {
+      "charts": 1,
+      "source_clock_measurements": {
+        "rows": {
+          "minimum": 1717,
+          "maximum": 1717
+        },
+        "heads": {
+          "minimum": 3740,
+          "maximum": 3740
+        },
+        "single_rows": {
+          "minimum": 718,
+          "maximum": 718
+        },
+        "two_key_rows": {
+          "minimum": 372,
+          "maximum": 372
+        },
+        "wide_rows": {
+          "minimum": 627,
+          "maximum": 627
+        },
+        "single_disjoint_transitions": {
+          "minimum": 285,
+          "maximum": 285
+        },
+        "chord_fresh_attacks": {
+          "minimum": 985,
+          "maximum": 985
+        },
+        "disjoint_chord_followers": {
+          "minimum": 428,
+          "maximum": 428
+        },
+        "same_mask_repeats": {
+          "minimum": 0,
+          "maximum": 0
+        },
+        "js_triplets": {
+          "minimum": 76,
+          "maximum": 76
+        },
+        "hs_triplets": {
+          "minimum": 209,
+          "maximum": 209
+        },
+        "mixed_width_changes": {
+          "minimum": 1298,
+          "maximum": 1298
+        },
+        "median_gap_seconds": {
+          "minimum": 0.08720900000000142,
+          "maximum": 0.08720900000000142
+        },
+        "p10_gap_seconds": {
+          "minimum": 0.029069999999997265,
+          "maximum": 0.029069999999997265
+        },
+        "duration_seconds": {
+          "minimum": 139.534884,
+          "maximum": 139.534884
+        }
+      }
+    },
+    "old_misses": {
+      "charts": 2,
+      "source_clock_measurements": {
+        "rows": {
+          "minimum": 889,
+          "maximum": 1345
+        },
+        "heads": {
+          "minimum": 1850,
+          "maximum": 4087
+        },
+        "single_rows": {
+          "minimum": 264,
+          "maximum": 265
+        },
+        "two_key_rows": {
+          "minimum": 186,
+          "maximum": 364
+        },
+        "wide_rows": {
+          "minimum": 261,
+          "maximum": 894
+        },
+        "single_disjoint_transitions": {
+          "minimum": 30,
+          "maximum": 97
+        },
+        "chord_fresh_attacks": {
+          "minimum": 616,
+          "maximum": 1005
+        },
+        "disjoint_chord_followers": {
+          "minimum": 158,
+          "maximum": 235
+        },
+        "same_mask_repeats": {
+          "minimum": 9,
+          "maximum": 52
+        },
+        "js_triplets": {
+          "minimum": 4,
+          "maximum": 64
+        },
+        "hs_triplets": {
+          "minimum": 148,
+          "maximum": 417
+        },
+        "mixed_width_changes": {
+          "minimum": 603,
+          "maximum": 984
+        },
+        "median_gap_seconds": {
+          "minimum": 0.07853400000000477,
+          "maximum": 0.10204099999999983
+        },
+        "p10_gap_seconds": {
+          "minimum": 0.05102099999999865,
+          "maximum": 0.07853399999999056
+        },
+        "duration_seconds": {
+          "minimum": 94.64285699999999,
+          "maximum": 133.115183
+        }
+      }
+    }
+  },
+  "no_individual_labels_or_predictions_published": true,
+  "source_sha256": "0c59021ac199b89638d156b58eac3a7c25dc47f2917bc221f2624e43530f8b64"
+}

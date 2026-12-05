@@ -1,0 +1,281 @@
+{
+  "schema": "v56-notes-final-summary-1",
+  "substantive_rounds": 6,
+  "candidate_fits": 84,
+  "family_OOF_fits": 70,
+  "whole_role_fits": 14,
+  "parameter_configurations": 14,
+  "diagnostic_LP_calls": 6,
+  "total_optimizer_calls": 90,
+  "adopted": 0,
+  "product": "unchanged v54",
+  "new_human_labels": 0,
+  "Windows_builds": 0,
+  "outside808_targets_opened": 0,
+  "all84model_coefficients_saved_private": true,
+  "full_catalogue_each_setting": 2640,
+  "total_full_catalogue_settings": 14,
+  "physical_matrix_conditions": 1116,
+  "prefix_comparisons": 288,
+  "gauge_only_conditions": 48,
+  "rounds": [
+    {
+      "round": "R1",
+      "actual_new_fits": 18,
+      "selected": "R1-ridge-0.1",
+      "historical_direct": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 90,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.00021224918397922443,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.018465679006192524
+      },
+      "family_OOF_development": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 89,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.00044801377682547323,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.03440198362759622
+      },
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "historical_gate_failures": 8,
+      "physical_matrix_passed": true,
+      "prefix_positive_lost": 0,
+      "gauge_neutral_increases": 24,
+      "gauge_neutral_minimum_change": 6.052401045324956,
+      "gauge_neutral_maximum_change": 6.640408911202968,
+      "catalogue": {
+        "charts": 2640,
+        "notes_decreased": 0,
+        "notes_increased": 2640,
+        "notes_same": 0,
+        "minimum_change": 1.0199999999999996,
+        "maximum_change": 53.19999999999982,
+        "other_axis_scope": "same7 offline baseline columns, not native product integration"
+      },
+      "accepted": false
+    },
+    {
+      "round": "R2",
+      "actual_new_fits": 18,
+      "selected": "R2-ridge-1",
+      "historical_direct": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 90,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.00011314227755977567,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.009843378147700484
+      },
+      "family_OOF_development": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 89,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0002328579484987437,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.013207570679192978
+      },
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "historical_gate_failures": 4,
+      "physical_matrix_passed": true,
+      "prefix_positive_lost": 0,
+      "gauge_neutral_increases": 24,
+      "gauge_neutral_minimum_change": 6.793489543889905,
+      "gauge_neutral_maximum_change": 7.447560107302166,
+      "catalogue": {
+        "charts": 2640,
+        "notes_decreased": 0,
+        "notes_increased": 2640,
+        "notes_same": 0,
+        "minimum_change": 1.730000000000004,
+        "maximum_change": 27.73999999999978,
+        "other_axis_scope": "same7 offline baseline columns, not native product integration"
+      },
+      "accepted": false
+    },
+    {
+      "round": "R3",
+      "actual_new_fits": 18,
+      "selected": "R3-ridge-1",
+      "historical_direct": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 90,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0002258549009009703,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.019649376378384417
+      },
+      "family_OOF_development": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 89,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0003444890298600993,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.02602888221588146
+      },
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "historical_gate_failures": 8,
+      "physical_matrix_passed": true,
+      "prefix_positive_lost": 0,
+      "gauge_neutral_increases": 24,
+      "gauge_neutral_minimum_change": 10.949826638687341,
+      "gauge_neutral_maximum_change": 11.913221571742042,
+      "catalogue": {
+        "charts": 2640,
+        "notes_decreased": 0,
+        "notes_increased": 2640,
+        "notes_same": 0,
+        "minimum_change": 2.9899999999999984,
+        "maximum_change": 45.83999999999969,
+        "other_axis_scope": "same7 offline baseline columns, not native product integration"
+      },
+      "accepted": false
+    },
+    {
+      "round": "R4",
+      "actual_new_fits": 18,
+      "selected": "R4-ridge-1",
+      "historical_direct": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 90,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.00028256925775371766,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.024583525424573437
+      },
+      "family_OOF_development": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 89,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0004318143142264491,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.034601343185018105
+      },
+      "new_failed_old_matches": 1,
+      "fixed_old_failures": 2,
+      "historical_gate_failures": 8,
+      "physical_matrix_passed": true,
+      "prefix_positive_lost": 0,
+      "gauge_neutral_increases": 24,
+      "gauge_neutral_minimum_change": 11.67969563105359,
+      "gauge_neutral_maximum_change": 13.36573068017529,
+      "catalogue": {
+        "charts": 2640,
+        "notes_decreased": 0,
+        "notes_increased": 2640,
+        "notes_same": 0,
+        "minimum_change": 3.09,
+        "maximum_change": 61.08999999999969,
+        "other_axis_scope": "same7 offline baseline columns, not native product integration"
+      },
+      "accepted": false
+    },
+    {
+      "round": "R5",
+      "actual_new_fits": 6,
+      "selected": "R5-closest-physical",
+      "historical_direct": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 91,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.0
+      },
+      "family_OOF_development": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 89,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0006847875105581464,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.04987726927246218
+      },
+      "new_failed_old_matches": 0,
+      "fixed_old_failures": 2,
+      "historical_gate_failures": 0,
+      "physical_matrix_passed": true,
+      "prefix_positive_lost": 0,
+      "gauge_neutral_increases": 24,
+      "gauge_neutral_minimum_change": 20.624419894382413,
+      "gauge_neutral_maximum_change": 23.316986607101285,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 91,
+        "increased": 2549,
+        "same": 0,
+        "minimum_change": -76.78999999999996,
+        "maximum_change": 42.73999999999995,
+        "otheraxes": "copied7 baseline columns; no native productintegration claim"
+      },
+      "accepted": false
+    },
+    {
+      "round": "R6",
+      "actual_new_fits": 6,
+      "selected": "R6-physical-function",
+      "historical_direct": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 91,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.0
+      },
+      "family_OOF_development": {
+        "charts": 91,
+        "families": 87,
+        "winner_agreement": 89,
+        "all_declared_primary_within80": 88,
+        "normalized_order_regret_mean": 0.0002947553112398056,
+        "normalized_order_regret_p90": 0.0,
+        "normalized_order_regret_max": 0.01397931826886249
+      },
+      "new_failed_old_matches": 0,
+      "fixed_old_failures": 2,
+      "historical_gate_failures": 0,
+      "physical_matrix_passed": true,
+      "prefix_positive_lost": 0,
+      "gauge_neutral_increases": 24,
+      "gauge_neutral_minimum_change": 6.696267217444245,
+      "gauge_neutral_maximum_change": 11.34111836498937,
+      "catalogue": {
+        "charts": 2640,
+        "decreased": 1075,
+        "increased": 1563,
+        "same": 2,
+        "minimum_change": -34.45999999999992,
+        "maximum_change": 154.26999999999998,
+        "otheraxes": "copied7 baseline columns; no native productintegration claim"
+      },
+      "accepted": false
+    }
+  ],
+  "major_findings": [
+    "Native physical/history preservation retains all228 positiveprefix cases in selectedmodels; v55 replacement did not.",
+    "Same64nonnegative featurebank is feasible for all91 training relativeprimary constraints; recurringDELAYfailure insoftloss is not proof of inadequatecapacity.",
+    "R5uniform roleconstraints attain91/91 fullfit butneitherindependentaccuracy nor correctphysicalscale follows: all24neutralgaugecontrolsdeteriorate.",
+    "R6training-family physicalfunctionprior reduces butdoesnoteliminate uncontrolledneutralphysicalshift; records-only stoprule applied."
+  ],
+  "validation": [
+    "validation.json",
+    "R5-validation.json",
+    "R6-validation.json"
+  ],
+  "scope": "Historical chart-level order data, unknown playconditions; no absolute radar/clear accuracy claim; no native candidate productintegration after causal rejection."
+}

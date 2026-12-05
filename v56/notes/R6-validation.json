@@ -1,0 +1,41 @@
+{
+  "schema": "v56-notes-R6-coefficient-audit-1",
+  "adaptive_candidate_fits": 6,
+  "initial_candidate_fits": 78,
+  "total_candidate_fits": 84,
+  "separate_diagnostic_LP_calls": 6,
+  "total_optimizer_calls": 90,
+  "all6constrained_coefficients_saved_and_replayed": true,
+  "all_first78_files_unchanged": true,
+  "training_only_normalization_max_error": 0.0,
+  "training_constraints_max_primal_violation": 2.220446049250313e-16,
+  "direct_raw_replay_max_error": 0.0,
+  "OOF_raw_replay_max_error": 0.0,
+  "catalogue_raw_replay_max_error": 0.0,
+  "training_Gram_max_replay_error": 0.0,
+  "metric_max_replay_error": 0.0,
+  "fold_Gram_ranks": [
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "fixed_tie_breaks": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "all_guard_aggregates_replayed": true,
+  "folds_disjoint": true,
+  "all_fits_after_lock": true,
+  "same91roles_and2640catalogue": true,
+  "new_model_fits_during_validation": 0,
+  "source_sha256": "2fd0f404fbdd361ebd5ea3cc22b79667d9d06487bc5eedd78f1b5180fa8fd20b",
+  "product_accepted": false,
+  "native_product_integration": false
+}

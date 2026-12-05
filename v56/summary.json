@@ -1,0 +1,227 @@
+{
+  "schema": "v56-root-summary-1",
+  "product": "v54/S unchanged",
+  "gauge": [
+    {
+      "model": "S",
+      "mean_mae": {
+        "easy": 0.9348074974670719,
+        "hard": 0.8057267144319344,
+        "gap": 0.7736335721596724
+      },
+      "failed_metric_conditions": 0,
+      "neutral_raises": 0,
+      "adopted": false
+    },
+    {
+      "model": "FP_CONTROL",
+      "mean_mae": {
+        "easy": 0.9346504559270516,
+        "hard": 0.8057318321392016,
+        "gap": 0.7735107471852609
+      },
+      "failed_metric_conditions": 12,
+      "neutral_raises": 3,
+      "adopted": false
+    },
+    {
+      "model": "RETURN_GRIP",
+      "mean_mae": {
+        "easy": 0.9424924012158056,
+        "hard": 0.8238843398157625,
+        "gap": 0.7933213920163766
+      },
+      "failed_metric_conditions": 124,
+      "neutral_raises": 5,
+      "adopted": false
+    },
+    {
+      "model": "HAND_SKEW",
+      "mean_mae": {
+        "easy": 0.9405775075987842,
+        "hard": 0.8195189355168884,
+        "gap": 0.7873336745138177
+      },
+      "failed_metric_conditions": 136,
+      "neutral_raises": 5,
+      "adopted": false
+    },
+    {
+      "model": "PERSIST_RECOVERY",
+      "mean_mae": {
+        "easy": 0.9394579533941235,
+        "hard": 0.8283520982599795,
+        "gap": 0.8112743091095189
+      },
+      "failed_metric_conditions": 139,
+      "neutral_raises": 8,
+      "adopted": false
+    },
+    {
+      "model": "MOTION_ALL",
+      "mean_mae": {
+        "easy": 0.9349544072948328,
+        "hard": 0.8252405322415559,
+        "gap": 0.8058700102354145
+      },
+      "failed_metric_conditions": 121,
+      "neutral_raises": 4,
+      "adopted": false
+    },
+    {
+      "model": "HAND_REPLACEMENT",
+      "mean_mae": {
+        "easy": 0.9401215805471124,
+        "hard": 0.8245138178096212,
+        "gap": 0.8074360286591606
+      },
+      "failed_metric_conditions": 139,
+      "neutral_raises": 6,
+      "adopted": false
+    }
+  ],
+  "notes": [
+    {
+      "round": "R1",
+      "fits": 18,
+      "direct_winner_matches": 90,
+      "family_OOF_winner_matches": 89,
+      "new_old_match_failures": 1,
+      "history_gate_failures": 8,
+      "neutral_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 6.052401045324956,
+        "neutralized_maximum_change": 6.640408911202968,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "lost_positive_prefix": 0,
+      "research_gates_passed": false
+    },
+    {
+      "round": "R2",
+      "fits": 18,
+      "direct_winner_matches": 90,
+      "family_OOF_winner_matches": 89,
+      "new_old_match_failures": 1,
+      "history_gate_failures": 4,
+      "neutral_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 6.793489543889905,
+        "neutralized_maximum_change": 7.447560107302166,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "lost_positive_prefix": 0,
+      "research_gates_passed": false
+    },
+    {
+      "round": "R3",
+      "fits": 18,
+      "direct_winner_matches": 90,
+      "family_OOF_winner_matches": 89,
+      "new_old_match_failures": 1,
+      "history_gate_failures": 8,
+      "neutral_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 10.949826638687341,
+        "neutralized_maximum_change": 11.913221571742042,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "lost_positive_prefix": 0,
+      "research_gates_passed": false
+    },
+    {
+      "round": "R4",
+      "fits": 18,
+      "direct_winner_matches": 90,
+      "family_OOF_winner_matches": 89,
+      "new_old_match_failures": 1,
+      "history_gate_failures": 8,
+      "neutral_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 11.67969563105359,
+        "neutralized_maximum_change": 13.36573068017529,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "lost_positive_prefix": 0,
+      "research_gates_passed": false
+    },
+    {
+      "round": "R5",
+      "fits": 6,
+      "direct_winner_matches": 91,
+      "family_OOF_winner_matches": 89,
+      "new_old_match_failures": 0,
+      "history_gate_failures": 0,
+      "neutral_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 20.624419894382413,
+        "neutralized_maximum_change": 23.316986607101285,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "lost_positive_prefix": 0,
+      "research_gates_passed": false
+    },
+    {
+      "round": "R6",
+      "fits": 6,
+      "direct_winner_matches": 91,
+      "family_OOF_winner_matches": 89,
+      "new_old_match_failures": 0,
+      "history_gate_failures": 0,
+      "neutral_controls": {
+        "originals": 2,
+        "conditions": 48,
+        "paired_total_controls": 24,
+        "new60feature_max_TOTAL_difference": 0.0,
+        "legacy4term_max_TOTAL_difference": 79.11999999999998,
+        "neutralized_physical_increases": 24,
+        "neutralized_minimum_change": 6.696267217444245,
+        "neutralized_maximum_change": 11.34111836498937,
+        "interpretation": "Gauge-only controls are never lampdifficulty or upward physical training targets. Any defaultTOTAL physical increase above1e-9 fails the common causal preservation gate. Legacy4coupling retained explicitly."
+      },
+      "lost_positive_prefix": 0,
+      "research_gates_passed": false
+    }
+  ],
+  "actual_fits": {
+    "gauge_candidate": 100,
+    "gauge_S_reproduction": 20,
+    "gauge_R_reproduction": 20,
+    "gauge_fixed_price_control": 20,
+    "gauge_total": 160,
+    "notes_family_OOF": 70,
+    "notes_whole": 14,
+    "notes_total": 84,
+    "total_predictor_fits": 244,
+    "separate_notes_feasibility_LP_calls": 6
+  },
+  "new_numeric_human_targets": 0,
+  "outside808_opened": false,
+  "candidate_native_product_integrations": 0,
+  "windows_builds": 0
+}

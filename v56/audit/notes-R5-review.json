@@ -1,0 +1,59 @@
+{
+  "LP_diagnosis": {
+    "actual_optimizer_calls": 6,
+    "all_six_reported_feasible": true,
+    "full91_is_selection_exposed": true,
+    "new_candidate_fits_from_LP": 0,
+    "purpose": "feasibility only; solutions not selected/evaluated as candidate predictors"
+  },
+  "auditor": {
+    "LP_calls": 0,
+    "new_fits": 0,
+    "outside808_opened": false,
+    "private_inputs_opened": false
+  },
+  "checks": {
+    "all_whole_physical_and_neutral_guards_retained": true,
+    "constraints_and_RMS_trainfoldonly": true,
+    "nearestprior_convexquadratic_objective": true,
+    "no_LPsolution_warm_start": true,
+    "no_MD5_or_seed_weights": true,
+    "no_gauge_or_synthetic_constraints": true,
+    "no_heldout_constraints": true,
+    "one_parameterconfiguration_no_duplicate_lambda_scan": true,
+    "one_uniform_1percent_role_margin": true,
+    "previous72_source_locks_unchanged": true,
+    "same64_nonnegative_physical_features": true,
+    "same_deployedprior": true,
+    "solver_success_finite_nonnegative_and_violation_checked": true
+  },
+  "decision": "clear_for_six_locked_R5_candidate_fits; not product adoption",
+  "fit_accounting": {
+    "expected_total_candidate_fits": 78,
+    "expected_total_optimizer_calls_in_notes_including_diagnostics": 84,
+    "fold_fits": 5,
+    "full_fits": 1,
+    "new_candidate_fits": 6,
+    "prior_candidate_fits": 72,
+    "separate_LP_calls": 6
+  },
+  "limits": [
+    "A feasible historical primary-order system is a capacity diagnosis, not proof of physical or independent accuracy.",
+    "A full91 constrained fit may by design satisfy the observed labels; familyOOF and the source/physical/TOTAL causal guards remain separate.",
+    "The existing other-axis coordinates provide only the already declared relative ruler, not new absolute human score labels."
+  ],
+  "numerical_tolerance": "QP constraint feasibility tolerance1e-8 in normalized1percent-margin constraints; it does not relax the separate1e-9 adoption comparisons or integer-count gates.",
+  "protocol_sha256": "7ef54ec1118ad77342dd2de1d811d3efcd322ec89fa994f31a0e6fad654fcbec",
+  "remaining": [
+    "R5lock chronology and sixsavedcoefficients",
+    "Every whole/band/unknown/tail/oldmatch and physical/causal inequality",
+    "Sourcecoef replay without refit",
+    "Native productintegration onlyifall researchgates pass"
+  ],
+  "reviewed_at_kst": "2026-12-06T02:11:20.382359+09:00",
+  "schema": "v56-notes-R5-independent-prefit-review-1",
+  "source_sha256": {
+    "adaptive_r5.py": "1239b06460cc2d1fd8a75bdc088cb0616e7ada9bbbcdf0ef43542369b1949db1",
+    "diagnose_r5.py": "0c59021ac199b89638d156b58eac3a7c25dc47f2917bc221f2624e43530f8b64"
+  }
+}

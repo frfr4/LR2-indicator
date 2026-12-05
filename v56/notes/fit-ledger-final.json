@@ -1,0 +1,15 @@
+{
+  "schema": "v56-notes-total-ledger-1",
+  "candidate_fits": 84,
+  "family_OOF": 70,
+  "full_role_fits": 14,
+  "substantive_learning_rounds": 6,
+  "parameter_configurations": 14,
+  "LP_diagnostic_calls": 6,
+  "total_optimizer_calls": 90,
+  "initial72_ledger_sha256": "7a25f4c962b253a551599403080df10976306e370b86d95567281d181285a23e",
+  "R5_6_ledger_sha256": "e05282b8d7da9d482503514004703099ee41423ad020914a9fd52ce06ea522e4",
+  "R6_6_ledger_sha256": "be85186574b330c0605dae199e1452434e50c9711b3e985691c6d45af7f0f11e",
+  "diagnostic6_ledger_sha256": "d374ca90c61e76d908b1babb84f617a6d356be5bdfccebc42b1ae2952c6975d8",
+  "validation_fits": 0
+}

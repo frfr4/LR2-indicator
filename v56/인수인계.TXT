@@ -1,0 +1,70 @@
+﻿OpenLR2 최신 인수인계 — 2026-12-06 02:20 KST
+
+현재 상태: v56 연구 완료, 모든 후보 기각, 채택 제품 v54/S 유지.
+작업 브랜치: research-v56-motion-20261206
+시작 커밋: ac7aafbd3e7a8e10bd86a8f02709d8913b919dd4
+원격 중간 체크포인트: d38148c683d7668c98dadee6eb64376f4458a0d4 / 117095e0eb6af628b115cff2fbe5e1f91b67ae11
+마지막 완료 판본은 이 파일과 v56/completion.json을 포함한 연구 브랜치 커밋이다.
+
+1. 먼저 읽기
+v56/README.md / v56/protocol.md / v56/baseline.json / v56/summary.json
+v56/audit/results-audit.json / v56/gauge/README.md / v56/notes/README.md
+대표 선정 원칙은 v55/corrections/20261206/selection/scope.json과 AGENTS.md의 최신 정정을 유지한다.
+
+2. 이번 사용자 요청과 수행
+사용자가 학습을 계속하라고 지시했다. 새 동작 근거는 SweeT DiscoverY, volcanic, compressed eyes 세 곡.
+Heart To Heart·Liberte는 낮은 타건 부담이 정상인 TOTAL 대조이며 위로 학습할 오류가 아니다.
+천년여왕의 큰 LN 부담은 현재 다루지 않는 범위다. LN 존재만으로 기존 전체 학습/평가 행을 사후 제거하지 않았다.
+이번에는 실제 연속 적합과 전체 비교를 마쳤으며 매 회차 사용자의 승인이나 재개를 요청하지 않았다.
+
+3. 실제 적합 수
+게이지160 = 새동작5후보100 + 기존S20 + R20 + 가격고정제어FP_CONTROL20.
+NOTES84 = 초기4회차/12설정72 + R5/R6 각각6. OOF70 + 전체14. 모수설정14.
+총 예측모형244 = 새후보184 + 기준/제어60. 별도 역할가능성 LP6은 학습모형 수에 넣지 않는다.
+원본 파싱·배치/장비/배속 반복·저장 모형 재계산·optimizer 내부 반복을 별도 학습으로 세지 않았다.
+모든244모형의 계수·원시예측은 Git 밖에 저장했다.
+
+4. NOTES 결과와 원인
+기존 native4물리항은 카탈로그2640과 역할91의 현재 표시를 정확히 재현한다.
+R1~R4는 직접89/91→90/91, 원곡 OOF89/91. 이전 실패2개를 고쳤지만 이전 DELAY 정답1개를 새로 틀렸다.
+현재64비음수물리항에서 전체91/각훈련폴드의 동일1%역할관계를 모두 만족하는 해가 존재했다(진단LP6).
+R5는 모든훈련관계를 만족하며 기존계수 변화 최소화: 직접91/91, OOF89/91. 기본TOTAL 두 대조곡 NOTES가24/24조건20.62~23.32 상승해기각.
+R6는 훈련가족 가중의 실제 점수함수 변화 최소화: 직접91/91, OOF89/91. 대조곡24/24조건6.70~11.34 상승해기각.
+R5/R6의91/91은 직접 학습한 과거 역할 관계의 회귀 결과이며 새 독립 정확도나 절대점수 정답이 아니다.
+두 대조곡·합성자료·검증가족을 이 두 QP의 학습제약에 넣지 않았다. 곡별 예외나 원하는 숫자를 만들지 않았다.
+R6 전체카탈로그2640에서 최대상승154.27. 점수변화 자체는 정확도 개선근거가 아니다.
+
+5. 게이지 결과와 원인
+S/R40개를 실제재현했고 기존S OOF원시예측과 최대차0.
+각후보의 해당훈련폴드 S게이지가격을고정. FP_CONTROL은별도20적합이며원래S를채택기준으로계속사용.
+후보: RETURN_GRIP/HAND_SKEW/PERSIST_RECOVERY/MOTION_ALL/HAND_REPLACEMENT.
+기준평균MAE(E/H/격차) .934807/.805727/.773634.
+모든후보가전체·구간·꼬리와특수TOTAL중립대조에서실패했다. 다섯후보중립상승28/40비교; FP제어3/8은별도.
+추가손특징이기존손거리와부분중복. 다섯번째는손42→180교체와제곱가중치.3025보존으로실제20재적합했으나실패.
+가격고정과손정보비중정리만으로중립추정의잘못된이동을해결하지못했다. 통과할때까지표본·가격·허용폭을뒤에서바꾸지않았다.
+
+6. 동작 검증과 남은 한계
+세원본여섯배치·두장비의실제구간/재입력/그립/한손쏠림/스크래치/지속회복을조사했다.
+NOTES선발6모형은순수음성180,JS/HS양성108,스크래치36쌍,독립suffix72쌍을통과했다.
+기준선행부담양성228조건을선발6모형모두보존. 비선정R1ridge.01은양성4소실/새음수4실패이므로모든설정통과라고쓰지말것.
+기준JACK372고유배속쌍raw/표시하락0. 이경로는그대로둔v54이고후보제품통합검증은아니다.
+기준NOTES의hs_then_delay1357246/6427531 .98→1.0에기존역전2고유쌍(장비중복4조건)이있다. 선발후보의새역전0이지기존문제전체해결이아니다.
+새NOTES60동작특징은TOTAL불변. 기존4항/기존레이더의TOTALrisk결합은남아있다.
+EASY26~28 n8/28초과n0, HARD·격차28초과n1 등희소구간은미검증. 0.3/0.2정확도목표미달.
+
+7. 제품·빌드
+제품v54, gaugeS, cache radar_v54_da2f46ca2ac806fe_chart, charts-v54.tsv timed2640 그대로.
+실제기존배포소스887dbc5cdfb09ecb27e23adefd4224066f28022e, 배포후checkpointadc7813da9da20f7093082669356e5b90628e61f.
+기존Release https://github.com/frfr4/LR2-indicator/releases/tag/v54-20261205
+이번제품통합/채택/Windows빌드/패키징/게시/outside808정답개봉/새사람정확도평가는0.
+연구v56을새배포제품으로부르지않는다. 새Windows빌드는명시적요청이있을때만시작한다.
+
+8. 비공개 자료와 재현
+원본/기존자료: /workspace/scratch/7d644b5306c4/gaugefit-private
+채택런타임: /workspace/scratch/7d644b5306c4/OpenLR2-v54-final
+게이지모형: /workspace/scratch/7d644b5306c4/v56-private/gauge
+NOTES모형: /workspace/scratch/7d644b5306c4/v56-private/notes
+새동작원본은기존v55-private/gauge/representatives/charts, 옛NOTES대조원본은v55-private/notes/charts를사용했다.
+개인판정원문·원본BMS·개별목표/예측·checkpoint는Git에넣지않는다.
+R1~R4실행원문은train_executed_R1_R4.py와R1-R4-completion.json, R5/R6는각자protocol/lock/source/result/validation으로보존.
+각연구경로의README 재현명령을사용하고동결파일을덮어쓰지않는다. 불리한조건을평가에서빼거나H2H/Liberte를훈련제약으로추가해이번대조를통과시키지않는다.
