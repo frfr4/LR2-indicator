@@ -1,0 +1,45 @@
+--- a/LR2/chart_radar/sections.hpp
++++ b/LR2/chart_radar/sections.hpp
+@@ -14,6 +14,7 @@
+ #include "debt_q.hpp"
+ #include "load_r.hpp"
+ #include "sequence_s.hpp"
++#include "notes_display.hpp"
+ 
+ namespace chart_radar::v44 {
+ struct Sections {
+@@ -27,6 +28,7 @@
+     v53::balance::Load actionLoad{};
+     v53::fingering::Study hands{};
+     v53::fingering::Sequence sequence{};
++    v54::notes::Display notesDisplay{};
+     int judgeRank=2;
+     std::array<double,10> mini{};
+     v47::Scratch47 scratch{};
+@@ -290,6 +292,9 @@
+     out.hands=v53::fingering::measure(onsets,out.normalTotal);
+     out.sequence=v53::fingering::sequence(onsets,out.normalTotal);
+     out.actionLoad=v53::balance::measure(v53::tempo_q::source(keyboard),onsets,out.normalTotal);
++    // Keep learned lamp inputs intact; only the displayed NOTES copy is corrected.
++    out.notesDisplay=v54::notes::measure(keyboard,out.actions[v53::independent::Flow],
++                                         out.actionLoad.peak[0],out.actionLoad.work[0]);
+     out.poor=10.*hardDamageMultiplier(int(out.heads),int(out.total));
+     out.typicalPoor=10.*hardDamageMultiplier(int(out.heads),int(out.normalTotal));
+     if(out.total<.45*out.normalTotal)out.gaugeFlags|=1;
+--- a/LR2/chart_radar/model44.hpp
++++ b/LR2/chart_radar/model44.hpp
+@@ -20,7 +20,13 @@
+     const auto movement=v53::returns_o::score(x.actions);
+     for(size_t a=0;a<movement.size();++a)
+         result[detailOrder[v53::study::primary[a]]]=movement[a];
+-    return v53::balance::convert(result,x);
++    result=v53::balance::convert(result,x);
++    if(x.notesDisplay.available) {
++        const auto& notes=x.notesDisplay;
++        const double source=v53::returns_o::points(v53::independent::Flow,notes.reading);
++        result[detailOrder[0]]=std::round(100.*v53::balance::scaled(0,source,notes.peak,notes.work))/100.;
++    }
++    return result;
+ }
+ inline double compound(const Scores& scores) {
+     return v47::physicalRating(scores);
