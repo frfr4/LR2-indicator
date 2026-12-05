@@ -1,9 +1,18 @@
-# Preparation-only template. It is intentionally stored outside .github/workflows.
-# A later explicit build request may install this file and manually dispatch it.
+# Authorized by the user's explicit build-and-publish request on 2026-12-05.
+# The scoped push trigger is removed again after this release is completed.
 # The selected workflow revision is also the exact calculator source revision.
 name: OpenLR2 v54 Windows x64
 on:
   workflow_dispatch:
+  push:
+    branches: ['build-v54-windows-20261205']
+    paths:
+      - '.github/workflows/OpenLR2-radar-v54.yml'
+      - 'v54/builds/build-request.json'
+
+concurrency:
+  group: openlr2-v54-windows-release
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -85,6 +94,8 @@ jobs:
         with:
           path: vcpkg-cache
           key: v54-windows-2022-x64-cd61e1e-${{ hashFiles('game/vcpkg*.json', 'game/CMakePresets.json') }}
+          restore-keys: |
+            v53s-windows-2022-x64-cd61e1e-
 
       - name: Initialize vcpkg
         run: |
@@ -114,13 +125,18 @@ jobs:
           if ($native.cache_table -ne $manifest.cache_table -or $native.catalog_rows -ne $manifest.catalog_rows) {
             throw 'Compiled v54 schema does not match the prepared source manifest'
           }
-          & "./$bin/OpenLR2V54Catalog.exe" $radar
+          New-Item -ItemType Directory -Force build-evidence | Out-Null
+          $schema | Set-Content -Encoding utf8 build-evidence/schema.json
+          $catalog = & "./$bin/OpenLR2V54Catalog.exe" $radar
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $catalog | Set-Content -Encoding utf8 build-evidence/catalog.json
           $fixture = "game/v54-build-fixtures/$($manifest.cache_fixture_md5).bms"
-          & "./$bin/OpenLR2V54CacheCheck.exe" setup 'v54-cache-fixture' $fixture $manifest.cache_fixture_md5 $manifest.cache_table $manifest.catalog_file both
+          $setup = & "./$bin/OpenLR2V54CacheCheck.exe" setup 'v54-cache-fixture' $fixture $manifest.cache_fixture_md5 $manifest.cache_table $manifest.catalog_file both
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          & "./$bin/OpenLR2V54CacheCheck.exe" reopen 'v54-cache-fixture' 'unused-no-chart-path' $manifest.cache_fixture_md5 $manifest.cache_table $manifest.catalog_file both
+          $setup | Set-Content -Encoding utf8 build-evidence/cache-setup.json
+          $reopen = & "./$bin/OpenLR2V54CacheCheck.exe" reopen 'v54-cache-fixture' 'unused-no-chart-path' $manifest.cache_fixture_md5 $manifest.cache_table $manifest.catalog_file both
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $reopen | Set-Content -Encoding utf8 build-evidence/cache-reopen.json
 
       - name: Complete the stage and verify unchanged assets and v54 markers
         shell: pwsh
@@ -133,10 +149,59 @@ jobs:
           python -BS game/v54_verify_stage.py stage game/v54-prepare.json --complete
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
-      - name: Playable Windows package after all native checks pass
+      - name: Package checked binaries with the final handoff and checksums
+        shell: pwsh
+        env:
+          V54_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python -BS game/v54_package.py stage game/v54-prepare.json --evidence build-evidence --output release --run-url "$env:V54_RUN_URL" --release-tag v54-20261205
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Verified Windows release files
         uses: actions/upload-artifact@v4
         with:
           name: OpenLR2_v54_Windows_x64
-          path: stage/
+          path: release/
           if-no-files-found: error
+          compression-level: 0
           retention-days: 14
+
+  publish:
+    needs: windows
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: OpenLR2_v54_Windows_x64
+          path: release
+
+      - name: Verify final archive before publishing
+        working-directory: release
+        env:
+          V54_EXPECTED_SOURCE: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          sha256sum --check OpenLR2_v54_Windows_x64.zip.sha256
+          python3 - <<'PY'
+          import json, os, pathlib, hashlib, zipfile
+          record = json.loads(pathlib.Path('build-record.json').read_text(encoding='utf-8'))
+          assert record['source_commit'] == os.environ['V54_EXPECTED_SOURCE']
+          archive = pathlib.Path('OpenLR2_v54_Windows_x64.zip')
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == record['zip_sha256']
+          with zipfile.ZipFile(archive) as package:
+              assert package.testzip() is None and len(package.namelist()) == 154
+              assert package.read('인수인계.TXT') == pathlib.Path('인수인계.TXT').read_bytes()
+          PY
+
+      - name: Publish the verified v54 release
+        working-directory: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          V54_RELEASE_SOURCE: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          gh release create v54-20261205 OpenLR2_v54_Windows_x64.zip OpenLR2_v54_Windows_x64.zip.sha256 build-record.json 인수인계.TXT --target "$V54_RELEASE_SOURCE" --title 'OpenLR2 v54 Windows x64' --notes-file release-notes.md --draft
+          gh release edit v54-20261205 --draft=false

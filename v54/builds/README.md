@@ -1,6 +1,15 @@
 # v54 Windows 빌드 준비
 
-`OpenLR2-radar-v54.yml`은 준비된 템플릿이며 `.github/workflows`에 등록하지 않았다. push/tag 트리거 없이 수동 실행만 정의한다. 현재 작업에서 Windows 빌드·워크플로 실행·태그 생성·ZIP 게시를 하지 않는다.
+2026-12-05 사용자가 "빌드 일단 먼저해서 올려줘"라고 명시적으로 지시했다.
+기존 검산된 v54 계산을 그대로 Windows x64로 빌드하고 게시한다. 새 모형 적합이나
+계산 계수 변경은 하지 않는다. `OpenLR2-radar-v54.yml`을 `.github/workflows`에 등록하고,
+이번 전용 `build-v54-windows-20261205` 브랜치의 workflow/build-request 변경으로 시작한다.
+이 요청의 게시가 끝나면 push 트리거를 제거한다. 이후 빌드는 다시 명시적 지시 범위를 따른다.
+
+Windows의 native 카탈로그·캐시 검사와 완성 stage 검산을 모두 통과한 뒤
+`package.py`가 154파일 ZIP, 최종 인수인계, SHA-256, `build-record.json`을 만든다.
+게시 job은 아카이브를 다시 검증하고 `v54-20261205` Release로 올린다.
+실제 실행·게시 완료 여부와 다운로드 지문은 후속 완료 기록을 따른다.
 
 ## 소스와 배포 입력
 

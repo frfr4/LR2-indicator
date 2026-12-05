@@ -183,7 +183,9 @@ def prepare(args) -> dict:
         for source, target in ((REPO / "v53/risk/hand_replay.cpp", "hand_replay.cpp"),
                                (HERE / "builds/catalog_check.cpp", "v54_catalog_check.cpp"),
                                (HERE / "integration/cache_probe.cpp", "v54_cache_probe.cpp"),
-                               (HERE / "builds/verify_stage.py", "v54_verify_stage.py")):
+                               (HERE / "builds/verify_stage.py", "v54_verify_stage.py"),
+                               (HERE / "builds/package.py", "v54_package.py"),
+                               (HERE / "builds/package-handoff.txt", "v54_package_handoff.txt")):
             require(not (game / target).exists(), "Unexpected existing build helper: " + target)
             shutil.copyfile(source, game / target)
         with (game / "CMakeLists.txt").open("a", encoding="utf-8") as file:

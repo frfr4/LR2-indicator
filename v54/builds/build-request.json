@@ -1,0 +1,12 @@
+{
+  "schema": "openlr2-explicit-build-request-1",
+  "requested_date_kst": "2026-12-05",
+  "request": "빌드 일단 먼저해서 올려줘.",
+  "calculator_source_commit": "751f7f93b0a07bce4b56c90eb278aa0967be0f4d",
+  "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+  "release_tag": "v54-20261205",
+  "package": "OpenLR2_v54_Windows_x64.zip",
+  "attempt": 1,
+  "new_model_fits": 0,
+  "new_mathematical_changes": false
+}
