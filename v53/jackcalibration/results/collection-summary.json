@@ -1,0 +1,88 @@
+{
+  "collector_sha256": "0530ddf14bf1b13d0634197d64d107e51c09ad074d83ba471e98162fbe1cce58",
+  "excluded_reasons": {
+    "['conditional_source']": 1
+  },
+  "limitations": [
+    "Specialist membership is positive presence/context evidence, not absolute severity or whole-song primary-axis truth.",
+    "Micro-jack membership does not specify two/three hits or prove absence of four-plus hits.",
+    "Source-relative bands do not establish player HARD/recommendation 1-3 coverage.",
+    "Other specialist controls are not JACK-negative labels.",
+    "No replacements after original download or mechanical measurement.",
+    "Current-run new originals do not imply historically unexposed families; old private splits are unavailable."
+  ],
+  "model_fits": 0,
+  "new_families_relative_to_current_873": 17,
+  "new_originals": 17,
+  "panel_sha256": "c4da15b1661688d8210da6decfbf6d24f64f434d9de6dd55fb7cf0b13771e580",
+  "planned": 30,
+  "schema": "openlr2.jackcalibration.source_panel.aggregate.v1",
+  "score_or_model_used_for_selection": false,
+  "selection_reasons": {
+    "category_context_only_no_imputed_rehit_length": 6,
+    "existing_strategy_original_at_fixed_overjoy_level": 3,
+    "explicit_four_plus_count": 8,
+    "explicit_long_or_anchor_unsized": 1,
+    "source_context_alternation_then_seeded_md5; registration_never_JACK_absence": 9,
+    "specialist_registration_unsized": 2
+  },
+  "selection_sha256": "95d6e0bb9a30504c4226cba520624fde86ca4b572e5d4714c1d444c588b7a8e2",
+  "seven_key_extension_present": 29,
+  "source_checksums": {
+    "insane": "b4501d8437aa8544e5dcbd4a8fdec4bea70d954cfe66e4d97e6d490c71cd5856",
+    "minijack": "92ccb69376f79442ac987610394d4ee76e7acb92acec85c6de714d9e38e7f60f",
+    "overjoy": "47f3c11d0b1dcd99e0282e0759c28142296b3eb93a4cf7a026ea3f09293015a9",
+    "renda2": "111663f81efcd5e957d2182ff5581fec07c0f7e8285b3a6ac662caa6514a4942",
+    "satellite": "d611a8f7002b5f9f11462f39995167d5a0a05a151ed6aa22e596011db111aa61",
+    "stella": "a43f596931424ab95edfce00bab331bc77a14d9e4e3131a265e7b766baf8c1a6",
+    "vertical": "b177414b0c71dd6c9e0300c847cb2b2d8d0ad3d682d9385e9ae1d480e66c8209"
+  },
+  "unresolved_family_charts": 3,
+  "verified_allocations": {
+    "existing/insane/high": 1,
+    "existing/insane/low": 1,
+    "existing/insane/middle": 1,
+    "existing/overjoy/2": 1,
+    "existing/overjoy/5": 1,
+    "existing/overjoy/8": 1,
+    "existing/satellite/high": 1,
+    "existing/satellite/low": 1,
+    "existing/satellite/middle": 1,
+    "existing/stella/high": 1,
+    "existing/stella/low": 1,
+    "existing/stella/middle": 1,
+    "new/minijack/微縦連/high": 1,
+    "new/minijack/微縦連/low": 1,
+    "new/minijack/微縦連/middle": 1,
+    "new/minijack/連打複合/high": 1,
+    "new/minijack/連打複合/low": 1,
+    "new/minijack/連打複合/middle": 1,
+    "new/vertical_or_renda2/high": 3,
+    "new/vertical_or_renda2/low": 4,
+    "new/vertical_or_renda2/middle": 4
+  },
+  "verified_charts": 29,
+  "verified_families": 29,
+  "original_clock_support_audit": {
+    "panel_sha256": "c4da15b1661688d8210da6decfbf6d24f64f434d9de6dd55fb7cf0b13771e580",
+    "source_reader_sha256": "095e321c8a26406c7702abcee6b042a1880da19709296d63bf6c06c6a170fd56",
+    "passed": 29,
+    "total": 29,
+    "fit_count": 0,
+    "score_or_prediction_read": false
+  },
+  "original_clock_audit_sha256": "8b4921880fcc0194dba46c7369c6b7203d2643e4ce15c5e78f65a32fd5f6e277",
+  "actual_comparison_rates": [
+    0.98,
+    1.0,
+    1.02
+  ],
+  "actual_comparison_layouts": [
+    "1234567",
+    "7654321",
+    "1357246",
+    "6427531",
+    "1324657",
+    "7564231"
+  ]
+}
