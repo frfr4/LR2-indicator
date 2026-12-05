@@ -1,0 +1,61 @@
+{
+  "schema": "v55-selection-correction-verification-1",
+  "verified_kst": "2026-12-06T01:43:27+09:00",
+  "historical_commit": "a078441d2a6d15a78d41b0441255ba369e1f0899",
+  "historic_v55_tracked_files_unchanged": true,
+  "root_historic_report_hashes_checked": 10,
+  "gauge_historic_hashes_checked": 48,
+  "product_source_hashes_checked": 71,
+  "installed_runtime_hashes_checked": 8,
+  "native_dependency_hashes_checked": 103,
+  "ui_source_hashes_checked": 13,
+  "ui_atlas_members_checked": 3,
+  "changed_existing_paths": [
+    "AGENTS.md",
+    "WORKLOG.md"
+  ],
+  "selection_gate": {
+    "inspection": {
+      "exit_code": 0,
+      "motion_inspection_seeds": 3,
+      "numeric_motion_training_rows": 0
+    },
+    "numeric_training": {
+      "exit_code": 2,
+      "motion_inspection_seeds": 3,
+      "numeric_motion_training_rows": 0
+    }
+  },
+  "native_aggregate": {
+    "all_eight_radar_exact_pairs": 3,
+    "charts": 5,
+    "conditions": 10,
+    "maximum_absolute_radar_difference": 177.25,
+    "maximum_neutral_HARD_difference": 0.0,
+    "maximum_neutral_coordinate_difference": 0,
+    "neutral_HARD_exact_pairs": 5,
+    "neutral_gauge_coordinate_exact_pairs": 5
+  },
+  "native_actual_executions_including_preliminary": {
+    "chart_executions": 7,
+    "TOTAL_conditions": 14,
+    "unique_charts": 5,
+    "unique_TOTAL_conditions": 10
+  },
+  "whole_evaluation_rows_removed": 0,
+  "new_numeric_human_targets": 0,
+  "new_fits": 0,
+  "product_adoptions": 0,
+  "windows_builds": 0,
+  "outside808_opened": false,
+  "workflow_count": 45,
+  "branch_push_matches": 0,
+  "workflow_uncertainties": 0,
+  "relative_markdown_links_checked": 23,
+  "checks_passed": true,
+  "limits": [
+    "Source/native checks, not new gameplay or independent human accuracy.",
+    "Current displayed radar is not completely TOTAL invariant.",
+    "Existing fitted candidates remain rejected; original panel improvement is not valid motion-normalization evidence."
+  ]
+}

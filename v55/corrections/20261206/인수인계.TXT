@@ -1,0 +1,64 @@
+﻿OpenLR2 현재 인수인계 — 2026-12-06 대표 선정 정정
+
+0. 먼저 읽을 파일
+현재 상태: v55/CURRENT.md
+정정 본문: v55/corrections/20261206/README.md
+선정 범위: v55/corrections/20261206/selection/scope.json
+범위 검사: v55/corrections/20261206/selection/select.py
+원본 진단: v55/corrections/20261206/hard-poor/results.json
+게임·UI 추적: v55/corrections/20261206/hard-poor-ui.json
+검증 기록: v55/corrections/20261206/verification.json
+
+1. 사용자 정정이 현재 해석에 우선
+기존 10곡 중 후속 동작 분석 대표는 SweeT DiscoverY, volcanic, compressed eyes 세 곡이다.
+Heart To Heart와 Liberte의 낮은 타건 부담을 오차로 보고 올리는 학습은 하지 않는다.
+두 곡은 특수 TOTAL의 회복·실수 손실을 확인하는 게이지 대조다.
+천년여왕은 현재 다루지 않는 다량의 LN이 핵심인 사례라 대표에서 제외한다.
+cadence, ブクレシュティの人形師, Gun to Childhead, Milly Barll은 이번 대표 선정 근거 부족으로 보류한다.
+LN 개수 >0만으로 모든 채보를 일괄 제외하거나 곡별 제품 점수 예외를 만들지 않는다.
+
+2. 직접 확인한 HARD POOR
+Heart To Heart: 게이지 노트 1668, 원본 TOTAL 66.
+Liberte: 게이지 노트 1703, 원본 TOTAL 100.
+둘 모두 화면에 HARD POOR 90.00p가 표시된다. literal '+' 기호는 없다.
+90.00p는 표준 놓친 POOR 손실 10%p에 더해지는 추가분이다.
+기본 손실은 놓친 POOR 100%p, BAD 60%p, 빈 POOR 20%p.
+실제 HP <32에서는 손실 ×0.6; HP <2에서 HARD 실패.
+게이지 100에서 놓친 POOR 1회는 즉사지만 모든 BP가 즉사인 것은 아니다.
+실제 게임 실행을 새로 측정한 것이 아니라 배포 코드·아틀라스·native 원본을 대조했다.
+
+3. TOTAL 대조와 제한
+메모리에서만 TOTAL을 기본값으로 바꿔 원본 노트·시각·순서·RANK를 보존했다.
+두 특수곡의 비교 TOTAL은 458/464다. 원본 BMS는 수정하지 않았다.
+두 곡과 대표 세 곡을 합친 5곡·10개 고유 조건에서 S의 EASY/HARD 각각 163개 중립 입력과 R/S 결합 HARD 중립값은 정확히 같았다.
+UI EASY/HARD는 실제 게이지 비용이 반영된 값이며 내부 neutral을 별도 화면 항목으로 부르지 않는다.
+현재 표시 레이더 여섯 축에는 기존 TOTAL 위험 가중이 남아 있다. 두 특수곡의 NOTES/TECH/DELAY/JACK/CHORD/SCRATCH가 달라졌다. STAMINA/SOFLAN은 같고 대표 세 곡의 여덟 축도 같았다.
+이 결과를 두 곡의 타건 난도를 위로 학습시키는 근거로 쓰지 않는다. 제품 수식 변경은 이번 정정에 포함되지 않는다.
+예비 두 곡 + 최종 다섯 곡 = 실제 native 7곡 실행·14조건, 고유 5곡·10조건. 새 적합은 0이다.
+
+4. 후속 학습 진행 기준
+잔차 순위 전에 지원 동작·원본 신원·손동작 원인과 게이지 원인을 구분한다.
+세 곡은 분석 출발점이지 확정된 숫자 정답이나 독립 검증곡이 아니다.
+selection/select.py --purpose inspection은 세 곡만 반환한다.
+--purpose numeric_training은 이 범위 목록에 없는 검증된 숫자 정답을 만들어 내지 못하도록 종료 코드 2로 막는다.
+이것이 모든 학습을 중단하라는 뜻은 아니다. 실제 구간·여섯 배치·두 장비의 동작 대조와 정성·상대 근거로 공통 수정 가설을 만들고 기존 절차대로 재학습한다. 사용자에게 매 회차 승인이나 숫자 정답을 요구하지 않는다.
+기존 전체 개발 2023차분·1394원곡군과 분할은 유지한다. 대표에서 제외한 곡을 전체 평가에서도 사후 삭제하지 않는다.
+같은 전체·구간·방향·꼬리·동작 대조에서 최소 동등 또는 개선일 때만 채택한다. 악화는 기록만 남긴다.
+
+5. 과거 기록과 제품 상태
+이번 정정 시작 커밋: a078441d2a6d15a78d41b0441255ba369e1f0899
+작업 브랜치: research-v55-representative-errors-20261205
+v55/README.md, v55/인수인계.TXT와 기존 완료 manifest는 2026-12-05의 동결 역사 기록이다.
+기존 게이지 170 lamp, NOTES 72 solve 실행 사실과 수치는 그대로다. 모두 기각, 제품 채택 0이었다.
+기존 10곡 중 8곡 개선을 타건 난도 정상화의 증거로 해석한 것은 철회했다.
+제품은 v54, gauge S, cache radar_v54_da2f46ca2ac806fe_chart, timed 카탈로그 2640행 그대로다.
+배포 source: 887dbc5cdfb09ecb27e23adefd4224066f28022e
+배포 후 checkpoint: adc7813da9da20f7093082669356e5b90628e61f
+기존 Release: https://github.com/frfr4/LR2-indicator/releases/tag/v54-20261205
+이번 정정의 새 적합/제품 채택/Windows 빌드/패키징/게시/outside808 접근은 모두 0이다.
+
+6. 비공개 자료 위치
+기존 대표 원본: /workspace/scratch/7d644b5306c4/v55-private/gauge/representatives/charts
+새 상세 출력: /workspace/scratch/7d644b5306c4/v55-private/corrections/20261206/hard-poor/native-details.jsonl
+기준 런타임: /workspace/scratch/7d644b5306c4/OpenLR2-v54-final
+원본 BMS·개인 기록·개별 목표/중간 예측·모델 체크포인트는 Git 밖에 둔다.

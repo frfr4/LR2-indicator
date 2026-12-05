@@ -1,0 +1,291 @@
+{
+  "current_panel_only": true,
+  "eligibility_order": [
+    "Verify exact original identity and preserve original timing/order/TOTAL/RANK.",
+    "Review whether the dominant mechanics are supported; LN-dominant unexplained burden is outside current scope. Do not infer exclusion solely from LN count.",
+    "Attribute any suspected error separately to hand motion, TOTAL/HARD POOR gauge cost, or unknown cause. A high lamp residual alone is insufficient.",
+    "Prioritize only supported reviewed motion specimens. This panel has three inspection seeds, not three numeric targets.",
+    "Inspect motion across six fixed layouts and keyboard/controller conditions before freezing a correction hypothesis; unknown human conditions remain unknown.",
+    "Only after scope and attribution review may residual severity prioritize further specimens. Reject unreviewed/gauge-only/out-of-scope rows as motion teaching examples.",
+    "Freeze a justified correction hypothesis, learning evidence and family-split comparison before training. Qualitative, pattern or relative evidence may support common-model experiments; do not fabricate numeric labels or add song/MD5 exceptions.",
+    "Compare baseline and candidate on the same full cohort. Diagnostic or out-of-scope representatives remain in frozen full evaluation; report unsupported scope separately rather than shrinking the denominator."
+  ],
+  "entries": [
+    {
+      "LN_heads": 0,
+      "causal_class": "error_attribution_not_established",
+      "disposition": "not_selected_no_supported_error_claim",
+      "family": "065b4491c016292247d76a9847b72b3e",
+      "historical_selection": {
+        "band": "below5",
+        "direction": "under",
+        "gauge": "easy"
+      },
+      "md5": "065b4491c016292247d76a9847b72b3e",
+      "mechanical_scope": "unreviewed",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 48518,
+        "sha256": "432f2a9ba14debf50d402c9eccc5366d4fe9e5d298050678ecbeb4edcf88b95b",
+        "status": "verified"
+      },
+      "reason": "기존 OOF 잔차 선정만으로 현재 손동작 학습 대표로 삼을 근거가 부족하여 이번 대표에서 제외한다. 새 수치 정답이나 전역 금지곡으로 취급하지 않는다.",
+      "reviewed_priority": false,
+      "title": "cadence [29Another]"
+    },
+    {
+      "LN_heads": 0,
+      "causal_class": "error_attribution_not_established",
+      "disposition": "not_selected_no_supported_error_claim",
+      "family": "0ac2ec9da6bad09ef6e3c8c349a7c1d8",
+      "historical_selection": {
+        "band": "below5",
+        "direction": "over",
+        "gauge": "hard"
+      },
+      "md5": "0ac2ec9da6bad09ef6e3c8c349a7c1d8",
+      "mechanical_scope": "unreviewed",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 29793,
+        "sha256": "dae89f6b88a74937eb8aa81b19e40470fa599c98c813d546fbcfc1aca05a07f7",
+        "status": "verified"
+      },
+      "reason": "기존 OOF 잔차 선정만으로 현재 손동작 학습 대표로 삼을 근거가 부족하여 이번 대표에서 제외한다. 새 수치 정답이나 전역 금지곡으로 취급하지 않는다.",
+      "reviewed_priority": false,
+      "title": "ブクレシュティの人形師 -GIL-"
+    },
+    {
+      "LN_heads": 0,
+      "causal_class": "motion_error_hypothesis_requires_inspection",
+      "disposition": "motion_inspection_seed",
+      "family": "87b137ad26eb67ffd0c171d7b2f5a245",
+      "historical_selection": {
+        "band": "5to15",
+        "direction": "under",
+        "gauge": "easy"
+      },
+      "md5": "87b137ad26eb67ffd0c171d7b2f5a245",
+      "mechanical_scope": "supported_motion_inspection",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 71681,
+        "sha256": "7250821df4e2a22ebbc8079812f47000712edbba76dbe140c056b7a84aa3e3d5",
+        "status": "verified"
+      },
+      "reason": "현재 선정 패널에서 손동작 검토를 이어갈 세 곡에 포함한다. 실제 구간·배치·장비를 확인한 뒤 수정 가설을 정하며, 기존 램프 잔차의 방향이나 크기를 레이더 정답으로 옮기지 않는다.",
+      "reviewed_priority": true,
+      "title": "★SweeT DiscoverY★ (AFOTHER)"
+    },
+    {
+      "LN_heads": 0,
+      "causal_class": "extreme_total_cost_not_motion_error",
+      "disposition": "gauge_rule_diagnostic_only",
+      "family": "90709c02ee7092b30907df62ed3bed40",
+      "historical_selection": {
+        "band": "5to15",
+        "direction": "over",
+        "gauge": "hard"
+      },
+      "md5": "90709c02ee7092b30907df62ed3bed40",
+      "mechanical_scope": "supported_motion_not_an_error_claim",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 53652,
+        "sha256": "a1dda0531bc43ed5a0364aa379ba490aa783f79ccaff15dc144b4ed7b4e4ca69",
+        "status": "verified"
+      },
+      "reason": "낮은 타건 난도 자체는 정상으로 취급한다. TOTAL과 HARD POOR로 생긴 실수 허용량을 확인하는 진단용이며, 램프 기준과 차이가 크다는 이유로 타건 난도를 올리는 학습 대표에서 제외한다.",
+      "reviewed_priority": false,
+      "title": "Liberte-SuperSaw Epic mix- -ANOTHER-"
+    },
+    {
+      "LN_heads": 77,
+      "causal_class": "error_attribution_not_established",
+      "disposition": "not_selected_no_supported_error_claim",
+      "family": "3e601bd3f34ac8a247045da0e442f011",
+      "historical_selection": {
+        "band": "15to23",
+        "direction": "under",
+        "gauge": "easy"
+      },
+      "md5": "b3125dad9faddd06386110933be53143",
+      "mechanical_scope": "unreviewed",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 59098,
+        "sha256": "44049dccca6ff794996b4fbba7ffdda228c9ad264381d788e500fbb31dbc51f1",
+        "status": "verified"
+      },
+      "reason": "기존 OOF 잔차 선정만으로 현재 손동작 학습 대표로 삼을 근거가 부족하여 이번 대표에서 제외한다. 새 수치 정답이나 전역 금지곡으로 취급하지 않는다. 원본에 LN 77개가 있지만 LN 개수만으로 난도 원인이나 범위 밖 여부를 자동 판정하지 않는다.",
+      "reviewed_priority": false,
+      "title": "Gun to Childhead"
+    },
+    {
+      "LN_heads": 0,
+      "causal_class": "error_attribution_not_established",
+      "disposition": "not_selected_no_supported_error_claim",
+      "family": "1b5ac0745528ef12ae03ce66b31fb6a5",
+      "historical_selection": {
+        "band": "15to23",
+        "direction": "over",
+        "gauge": "easy"
+      },
+      "md5": "ddee030a63c0bf3adefe95af3188d279",
+      "mechanical_scope": "unreviewed",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 86550,
+        "sha256": "fdab812c9ec7adf20ba1488e44bdab63d36bb0dd17e3031783c5c6e8cf2eb941",
+        "status": "verified"
+      },
+      "reason": "기존 OOF 잔차 선정만으로 현재 손동작 학습 대표로 삼을 근거가 부족하여 이번 대표에서 제외한다. 새 수치 정답이나 전역 금지곡으로 취급하지 않는다.",
+      "reviewed_priority": false,
+      "title": "Milly Barll"
+    },
+    {
+      "LN_heads": 0,
+      "causal_class": "extreme_total_cost_not_motion_error",
+      "disposition": "gauge_rule_diagnostic_only",
+      "family": "adc8062565ea3b203d5953d86c637d1d",
+      "historical_selection": {
+        "band": "23to26",
+        "direction": "under",
+        "gauge": "easy"
+      },
+      "md5": "adc8062565ea3b203d5953d86c637d1d",
+      "mechanical_scope": "supported_motion_not_an_error_claim",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 53319,
+        "sha256": "2a6b602f6d5a6e91bb80fc4c6d01b685b89c7a565d535147674e817fa86430a4",
+        "status": "verified"
+      },
+      "reason": "낮은 타건 난도 자체는 정상으로 취급한다. TOTAL과 HARD POOR로 생긴 실수 허용량을 확인하는 진단용이며, 램프 기준과 차이가 크다는 이유로 타건 난도를 올리는 학습 대표에서 제외한다.",
+      "reviewed_priority": false,
+      "title": "Heart To Heart -collect sky blue- [S-KF]"
+    },
+    {
+      "LN_heads": 0,
+      "causal_class": "motion_error_hypothesis_requires_inspection",
+      "disposition": "motion_inspection_seed",
+      "family": "0f3837b9461a613dddf26a31e82f0084",
+      "historical_selection": {
+        "band": "23to26",
+        "direction": "over",
+        "gauge": "easy"
+      },
+      "md5": "5beb02468f70abc4a7ffcd8e0736bbe4",
+      "mechanical_scope": "supported_motion_inspection",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 66189,
+        "sha256": "f9bbaf4a2b70aa273dcf456cf7647d52c19025721a68c9f89a95af32ad0f6dfe",
+        "status": "verified"
+      },
+      "reason": "현재 선정 패널에서 손동작 검토를 이어갈 세 곡에 포함한다. 실제 구간·배치·장비를 확인한 뒤 수정 가설을 정하며, 기존 램프 잔차의 방향이나 크기를 레이더 정답으로 옮기지 않는다.",
+      "reviewed_priority": true,
+      "title": "volcanic"
+    },
+    {
+      "LN_heads": 862,
+      "causal_class": "unsupported_long_note_mechanism",
+      "disposition": "out_of_scope_ln",
+      "family": "5779e87603853ae56eb37452be6668c7",
+      "historical_selection": {
+        "band": "26plus",
+        "direction": "under",
+        "gauge": "easy"
+      },
+      "md5": "ba0777ae0296b84cf35e8016dacdada5",
+      "mechanical_scope": "unsupported_ln_dominant",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 73321,
+        "sha256": "df7d5540b486e3e38f945f0ab0aead99ccb6de0f976fcc093f3c70ad5787b31f",
+        "status": "verified"
+      },
+      "reason": "LN이 난도의 핵심인데 현재 다루는 손동작 범위 밖이다. LN 862개라는 공개 원본 측정과 함께 범위 제외를 기록한다. 지원하지 않는 부담을 다른 축을 올려 메우지 않는다.",
+      "reviewed_priority": false,
+      "title": "千年女王[SHD]"
+    },
+    {
+      "LN_heads": 0,
+      "causal_class": "motion_error_hypothesis_requires_inspection",
+      "disposition": "motion_inspection_seed",
+      "family": "0629bc4e0f848082baa117a2e41bac5c",
+      "historical_selection": {
+        "band": "26plus",
+        "direction": "over",
+        "gauge": "easy"
+      },
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "mechanical_scope": "supported_motion_inspection",
+      "numeric_motion_target": null,
+      "numeric_target_validated": false,
+      "original": {
+        "bytes": 47800,
+        "sha256": "58ed7c653cabaf155296ed4a0b9fa0c913a87a0916b686d1fe66dfa544bdc8cc",
+        "status": "verified"
+      },
+      "reason": "현재 선정 패널에서 손동작 검토를 이어갈 세 곡에 포함한다. 실제 구간·배치·장비를 확인한 뒤 수정 가설을 정하며, 기존 램프 잔차의 방향이나 크기를 레이더 정답으로 옮기지 않는다.",
+      "reviewed_priority": true,
+      "title": "compressed eyes -XaaaCi-"
+    }
+  ],
+  "evaluation_policy": {
+    "empty_or_unverified_bands": "explicitly unverified; do not fill with an arbitrary residual outlier",
+    "fixed_development_charts": 2023,
+    "fixed_development_families": 1394,
+    "historical_outside808_opened": false,
+    "remove_any_existing_row": false
+  },
+  "future_learning_policy": "The numeric-training guard prevents exporting this scope-only review as validated numeric labels. It does not suspend future learning or require user-supplied numbers. Subsequent justified qualitative/pattern/relative common-model experiments remain authorized without repeated approval.",
+  "global_md5_runtime_exceptions": false,
+  "historical_commit": "a078441d2a6d15a78d41b0441255ba369e1f0899",
+  "historical_results": {
+    "actual_lamp_fits": 170,
+    "all_candidates_rejected": true,
+    "candidate_specifications": 5,
+    "meaning": "Numerical comparisons and rejected-fit history remain factual. Improvement counts on the old ten are not evidence that actual hand difficulty was corrected.",
+    "product_adoptions": 0
+  },
+  "immutable_sources": {
+    "historical_completion": {
+      "path": "v55/gauge/completion.json",
+      "sha256": "038e27dc26130753f353cbbddd7f3d07e25e0fc72de666b16015fa8f900e5679"
+    },
+    "historical_protocol": {
+      "path": "v55/gauge/protocol.json",
+      "sha256": "18b3e0b74669a65d30253a5c089b111d328699feba3c82cf4f82816b3deab22e"
+    },
+    "historical_selection": {
+      "path": "v55/gauge/representatives.json",
+      "sha256": "ddbd158e0c25e40a34de3632d0815c82b512e8377168c69fb6eaefa073221455"
+    },
+    "historical_selector": {
+      "path": "v55/gauge/representatives.py",
+      "sha256": "2ddb8b171774505754f3501f3e4c98a98143cae3d682be49fc3cd33d5183df5e"
+    },
+    "source_motion": {
+      "path": "v55/gauge/source-motion.json",
+      "sha256": "772559f833ec9d99800e4aa4192b32f634cbfd631f6d75261f9711ef765ac209"
+    }
+  },
+  "independent_validation_claim": false,
+  "new_fits": 0,
+  "numeric_targets_created": 0,
+  "review_date_kst": "2026-12-06",
+  "schema": "v55-motion-selection-correction-1",
+  "selection_failure": "Historical selection ranked same-sign lamp-reference residuals before checking supported mechanics and attributing TOTAL loss versus actual hand motion. Identity checks and BEST counts did not repair that missing eligibility step.",
+  "supersedes_for": "future representative selection and causal interpretation, not historical fit counts or frozen evaluation results"
+}

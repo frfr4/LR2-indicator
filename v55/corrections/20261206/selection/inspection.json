@@ -1,0 +1,54 @@
+{
+  "evaluation_rows_removed": 0,
+  "frozen_development_charts": 2023,
+  "future_learning_policy": "Freeze a justified hypothesis, evidence and comparison before later common-model experiments; qualitative, pattern or relative evidence may support them without repeated user approval.",
+  "manifest_sha256": "1d18bd40004b8ffc13e1c864479d53518ea4e2d9a08f5aa73be28d468e9b4c81",
+  "motion_inspection_seeds": [
+    {
+      "family": "87b137ad26eb67ffd0c171d7b2f5a245",
+      "md5": "87b137ad26eb67ffd0c171d7b2f5a245",
+      "original": {
+        "bytes": 71681,
+        "sha256": "7250821df4e2a22ebbc8079812f47000712edbba76dbe140c056b7a84aa3e3d5",
+        "status": "verified"
+      },
+      "title": "★SweeT DiscoverY★ (AFOTHER)"
+    },
+    {
+      "family": "0f3837b9461a613dddf26a31e82f0084",
+      "md5": "5beb02468f70abc4a7ffcd8e0736bbe4",
+      "original": {
+        "bytes": 66189,
+        "sha256": "f9bbaf4a2b70aa273dcf456cf7647d52c19025721a68c9f89a95af32ad0f6dfe",
+        "status": "verified"
+      },
+      "title": "volcanic"
+    },
+    {
+      "family": "0629bc4e0f848082baa117a2e41bac5c",
+      "md5": "8bd56cf7937a7d812d1f8428e40eed13",
+      "original": {
+        "bytes": 47800,
+        "sha256": "58ed7c653cabaf155296ed4a0b9fa0c913a87a0916b686d1fe66dfa544bdc8cc",
+        "status": "verified"
+      },
+      "title": "compressed eyes -XaaaCi-"
+    }
+  ],
+  "new_fits": 0,
+  "numeric_motion_training_ready": false,
+  "numeric_motion_training_rows": [],
+  "numeric_training_restriction": "This scope-only manifest cannot supply validated numeric motion labels; this is not a blanket pause on future learning.",
+  "player_rows_read": false,
+  "policy": "Inspect these three originals before defining motion corrections; lamp residuals and recommendation anchors are not neutral-motion targets.",
+  "purpose": "inspection",
+  "residuals_read": false,
+  "schema": "v55-motion-scope-gate-result-1",
+  "scope_counts": {
+    "gauge_rule_diagnostic_only": 2,
+    "motion_inspection_seed": 3,
+    "not_selected_no_supported_error_claim": 4,
+    "out_of_scope_ln": 1
+  },
+  "status": "inspection_only"
+}

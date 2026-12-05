@@ -1,0 +1,253 @@
+{
+  "schema": "openlr2.v55.correction.hard-poor-ui.v1",
+  "date_kst": "2026-12-06",
+  "source_version": "v54",
+  "cache_table": "radar_v54_da2f46ca2ac806fe_chart",
+  "gauge_model": "unchanged S",
+  "inspection": {
+    "method": "local primary source and existing atlas inspection; arithmetic evaluation of documented formulas",
+    "runtime_source_changed": false,
+    "gameplay_executed": false,
+    "new_fits": 0,
+    "windows_builds": 0,
+    "original_bms_exported": false,
+    "image_exported": false
+  },
+  "sources": [
+    {
+      "path": "LR2/chart_radar/gauge_reference.hpp",
+      "line_ranges": [
+        [
+          14,
+          31
+        ]
+      ],
+      "sha256": "d5e3a239a4583ecb7189ca679933efebaa5ecb3b306f403e4fb16f257221626c"
+    },
+    {
+      "path": "LR2/chart_radar/select_canvas.hpp",
+      "line_ranges": [
+        [
+          146,
+          158
+        ]
+      ],
+      "sha256": "29459f400cfe441655f476ebc346d8d0d9a2484bd1141f991f128a1418df7488"
+    },
+    {
+      "path": "LR2/LR2_bmsload.cpp",
+      "line_ranges": [
+        [
+          3847,
+          3862
+        ]
+      ],
+      "sha256": "edb201018ef151a77563fd7a967bf87d67dcaf232f24cf8d07fbc32d1f926e72"
+    },
+    {
+      "path": "LR2/Scene04_Play.cpp",
+      "line_ranges": [
+        [
+          161,
+          180
+        ],
+        [
+          1603,
+          1605
+        ]
+      ],
+      "sha256": "6711a11f8462b0bd8ea4ae63f05d3ba49e551b40a47c706b2fdcea48451d7ab8"
+    },
+    {
+      "path": "LR2/LR2_replay.cpp",
+      "line_ranges": [
+        [
+          360,
+          376
+        ]
+      ],
+      "sha256": "0e459d3edab9576ce08f54dea055900d9728ad494c189528eff4fb24030cfb59"
+    },
+    {
+      "path": "LR2/chart_radar/gauge47.hpp",
+      "line_ranges": [
+        [
+          25,
+          54
+        ]
+      ],
+      "sha256": "d78f2e88838c195eaf15a09fd14637d254905e6f59967ed0881f6aa6e7cc7335"
+    },
+    {
+      "path": "LR2/chart_radar/selector_native.hpp",
+      "line_ranges": [
+        [
+          105,
+          108
+        ],
+        [
+          118,
+          121
+        ]
+      ],
+      "sha256": "67b087f51953bbe74a713092a1a14fba46fe8aa1d28a42d1b4694045eb4f825e"
+    },
+    {
+      "path": "LR2/chart_radar/catalog.hpp",
+      "line_ranges": [
+        [
+          354,
+          364
+        ],
+        [
+          371,
+          374
+        ]
+      ],
+      "sha256": "05d994c6636ab261f62858396de0930cc8116c9e5e1617272b93fe868c24fc18"
+    },
+    {
+      "path": "LR2/chart_radar/clear_estimate.hpp",
+      "line_ranges": [
+        [
+          111,
+          121
+        ]
+      ],
+      "sha256": "dacbbb8898955ccec52a743e17ab84181639ea0766549e591a70379b4888e884"
+    },
+    {
+      "path": "LR2/chart_radar/model44.hpp",
+      "line_ranges": [
+        [
+          55,
+          58
+        ]
+      ],
+      "sha256": "c9c7e2398d0776c44c5734f3b1ae3cdb3bf40f1092aa5835c04c252c6fe84196"
+    },
+    {
+      "path": "LR2/chart_radar/gauge_r.hpp",
+      "line_ranges": [
+        [
+          35,
+          43
+        ],
+        [
+          78,
+          87
+        ],
+        [
+          100,
+          104
+        ]
+      ],
+      "sha256": "211513833713e42fd4cd35b5c695f2bea04ae5ed78841ddc61b44e02302cde9f"
+    },
+    {
+      "path": "LR2/chart_radar/gauge_s.hpp",
+      "line_ranges": [
+        [
+          47,
+          55
+        ],
+        [
+          57,
+          72
+        ]
+      ],
+      "sha256": "69395f127a0c185d59317cb25b91a9606e20d8eee41f8cec4dda1d25be3014c8"
+    },
+    {
+      "path": "LR2/chart_radar/v54-install.json",
+      "line_ranges": [],
+      "sha256": "c75f9ef194c9bc229be623f615729f2d50bed7fc96cd587ea4a382b48544d3f0"
+    }
+  ],
+  "ui_atlas": {
+    "repository_archive": "GaugeInk.zip",
+    "archive_sha256": "a2cbebf73ec7b88ffec7ae710ae5dbcf9d81767ccc697ddc9f5c74fc6014d68f",
+    "members_sha256": {
+      "generate.cjs": "8bb7a27c703e269281740678a08692adde3856445e2f3e37dd760855529925b3",
+      "hard-poor-ink.png": "6ce83e479c51b5e34dd4e2dba837002df275c8f3be20564d796dd1dd583b61bd",
+      "expected/poor-9000.png": "d0564a6605282b715848fc20c1a18ac6e9b5a4b7d8117c495a86e85513ec397e"
+    },
+    "generator_line_ranges": [
+      [
+        74,
+        89
+      ],
+      [
+        99,
+        104
+      ]
+    ],
+    "literal_for_9000_cents": "HARD POOR 90.00p",
+    "literal_plus_sign": false,
+    "unit": "percentage points in excess of the reference missed-POOR loss of 10 percentage points"
+  },
+  "formulas": {
+    "recovery_divisor": "max(1, (total - 80) / 16), with C++ integer division truncating toward zero",
+    "multiplier": "max(noteBase * 10, 100 / recovery_divisor) / 10",
+    "extra_poor_cents": "lround(100 * (10 * multiplier - 10))",
+    "hard_judgment_delta": "missed POOR = -10 * multiplier; BAD = -6 * multiplier; empty POOR = -2 * multiplier",
+    "low_hp_condition": "floor(HP / 2) * 2 <= 30 for nonnegative HP, equivalent to HP < 32",
+    "low_hp_loss_multiplier": 0.6,
+    "failure_condition": "single-player HARD fails when actual HP < 2"
+  },
+  "cases": [
+    {
+      "chart": "Heart To Heart -collect sky blue- [S-KF]",
+      "header_total": 66,
+      "recovery_divisor": 1,
+      "hard_damage_multiplier": 10,
+      "extra_poor_cents": 9000,
+      "hard_poor_literal": "HARD POOR 90.00p",
+      "loss_percentage_points_before_low_hp_mitigation": {
+        "missed_poor": 100,
+        "bad": 60,
+        "empty_poor": 20
+      },
+      "loss_percentage_points_below_32_hp": {
+        "missed_poor": 60,
+        "bad": 36,
+        "empty_poor": 12
+      },
+      "full_hp_after_one_missed_poor": 0,
+      "full_hp_after_one_bad": 40,
+      "full_hp_after_one_empty_poor": 80,
+      "interpretation": "A missed POOR empties a full HARD gauge. BAD and empty POOR are different judgments; do not describe every BP as instant failure."
+    },
+    {
+      "chart": "Liberte-SuperSaw Epic mix- -ANOTHER-",
+      "header_total": 100,
+      "recovery_divisor": 1,
+      "hard_damage_multiplier": 10,
+      "extra_poor_cents": 9000,
+      "hard_poor_literal": "HARD POOR 90.00p",
+      "loss_percentage_points_before_low_hp_mitigation": {
+        "missed_poor": 100,
+        "bad": 60,
+        "empty_poor": 20
+      },
+      "loss_percentage_points_below_32_hp": {
+        "missed_poor": 60,
+        "bad": 36,
+        "empty_poor": 12
+      },
+      "full_hp_after_one_missed_poor": 0,
+      "full_hp_after_one_bad": 40,
+      "full_hp_after_one_empty_poor": 80,
+      "interpretation": "A missed POOR empties a full HARD gauge. BAD and empty POOR are different judgments; do not describe every BP as instant failure."
+    }
+  ],
+  "separate_model_semantics": {
+    "ui_easy_hard": "The displayed EASY and HARD values call v44::chartLamps -> v53::player_s::predict and include the actual gauge cost path.",
+    "neutral": "Estimate.neutral is an internal value before the fitted gauge cost is added. It is not a separately displayed physical-only difficulty field and is not newly validated ground truth.",
+    "learning_interpretation": "Low underlying chart burden is not an error merely because exceptional TOTAL produces severe clear conditions. Keep this distinction when selecting motion-learning representatives."
+  },
+  "agents_scope_review": {
+    "section": "대표 선정의 범위와 TOTAL 분리 · 2026-12-06",
+    "result": "No statement calls displayed EASY/HARD a neutral physical-only output; scope separates chart burden and gauge conditions."
+  }
+}

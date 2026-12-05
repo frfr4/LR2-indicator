@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "inspection": {
+      "exit_code": 0,
+      "motion_inspection_seeds": 3,
+      "numeric_motion_training_rows": 0,
+      "status": "inspection_only",
+      "stderr": ""
+    },
+    "numeric_training": {
+      "exit_code": 2,
+      "motion_inspection_seeds": 3,
+      "numeric_motion_training_rows": 0,
+      "status": "blocked_unvalidated_targets",
+      "stderr": "This scope-only review cannot be exported as validated numeric motion targets; later evidence-based common-model learning remains permitted."
+    }
+  },
+  "historical_entries_accounted_for": 10,
+  "immutable_input_checksums_verified": 5,
+  "inspection_sha256": "2200f6e2498ddae6142bbcf53abf19cfd8134e68c230d3514597c0ec077475d9",
+  "new_fits": 0,
+  "product_changes": 0,
+  "schema": "v55-motion-scope-verification-1",
+  "scope_sha256": "1d18bd40004b8ffc13e1c864479d53518ea4e2d9a08f5aa73be28d468e9b4c81",
+  "source_sha256": "5f6d61e83a4ab6a565334aef82ceb0dab5dad10f41bd3235f695c0ec4209584e",
+  "verified_kst": "2026-12-06T01:41:10.645237+09:00"
+}
