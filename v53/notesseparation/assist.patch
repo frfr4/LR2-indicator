@@ -1,0 +1,12 @@
+diff --git a/LR2/chart_radar/exchange.hpp b/LR2/chart_radar/exchange.hpp
+--- a/LR2/chart_radar/exchange.hpp
++++ b/LR2/chart_radar/exchange.hpp
+@@ -60,7 +60,7 @@ void keys(Observations& out,const Frames& frames) {
+         const int n=countKeys(k);
+         const double known=history.strike(now,k);
+         const unsigned common=k&prev;
+-        if(!common && prev) {
++        if(!common && prev && (n>=2 || countKeys(prev)>=2)) {
+             const double pace=recover(gap,.27);
+             accumulateSquare(out[Flow][A],n*known*pace);
+             accumulateSquare(out[Flow][B],n*(1.-known)*pace);

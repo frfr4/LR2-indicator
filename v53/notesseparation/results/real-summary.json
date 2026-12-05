@@ -1,0 +1,49 @@
+{
+  "charts": 15,
+  "previously_selected_charts": 14,
+  "new_fits": 0,
+  "selection": "Qualia is the investigated example; all other charts reuse the earlier strategy cohort selected before this audit. They are not a new representative or independent validation sample.",
+  "table_levels": [
+    "insane:1",
+    "insane:12",
+    "insane:16",
+    "insane:18",
+    "insane:19",
+    "insane:20",
+    "insane:24",
+    "insane:25",
+    "insane:3",
+    "insane:5",
+    "insane:8",
+    "overjoy:2",
+    "overjoy:3",
+    "overjoy:5",
+    "overjoy:8"
+  ],
+  "timed_catalog_comparisons": 15,
+  "timed_catalog_max_axis_difference": 0.0,
+  "other_seven_axes_max_change": 0.0,
+  "gauge_max_absolute_change_if_shared_actions_were_replaced": {
+    "assist": {
+      "easy": 0.0,
+      "hard": 0.010000000000001563
+    },
+    "source_clock": {
+      "easy": 0.0,
+      "hard": 0.010000000000001563
+    }
+  },
+  "provenance": {
+    "previous_cohort_sha256": "93e6dba0fb0fc60636218d05d5bd68810e8d72a19add4ce1f5065f1c0642c588",
+    "probe_sha256": "ab8a9ebfcc510a3b47eec2dc59089aa58d2150c406d23c3d57dc7cb3a0480faf",
+    "runner_sha256": "7ce70c0f2504291a33aa33d98670911733f41e1dd555d431c3df04e36703989f",
+    "serialization_update": {
+      "change": "CSV writer now emits LF rather than CRLF; stored rows normalized without changing any cell",
+      "executed_runner_sha256": "7ce70c0f2504291a33aa33d98670911733f41e1dd555d431c3df04e36703989f",
+      "current_runner_sha256": "dc4211f9fa276a11db7b5696dee6900a9a34f2baca758a4ee41e0b6a1f5edb6b",
+      "before_sha256": "6f84491d3ab727b69523ab6a6775ab19349d1c303629a2f66bcd7650aa80a77d",
+      "after_sha256": "67eb1e8c5e5c954203bc63afb83b340a9110f098c214bd9f3ae8b21663b86317",
+      "numerical_reexecution": false
+    }
+  }
+}

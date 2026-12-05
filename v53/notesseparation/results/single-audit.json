@@ -1,0 +1,272 @@
+{
+  "schema": "openlr2-single-flow-audit-1",
+  "conditions": 3,
+  "new_fits": 0,
+  "confirmed_ab_only_single_cases": [
+    "disjoint_random_4096",
+    "disjoint_random_8192"
+  ],
+  "interpretation": "Original disjoint single-note rows, uniform original clocks, zero Flow motor, and unchanged grouped-row counts isolate A/B evidence. This is not an accuracy test on private songs or a label for near-offset chords.",
+  "provenance": {
+    "runner_sha256": "fe144236d387ed3254df11b77452bec7f56b0737822e845dda787b83430e31dc",
+    "probe_snapshot_sha256": "ab8a9ebfcc510a3b47eec2dc59089aa58d2150c406d23c3d57dc7cb3a0480faf",
+    "supplied_binary_source_relationship": "Execution is pinned to the copied binary bytes; this runner does not establish how the supplied binary was compiled."
+  },
+  "results": [
+    {
+      "case": "disjoint_random_4096",
+      "seed": 2026120501,
+      "regular": false,
+      "bpm": 150,
+      "md5": "6b9f53e90645c7815edbb93267d1ff06",
+      "sha256": "43e780a4db123b17fa6e06e653f074e4531d3537743901d7233d253fab2199f4",
+      "source_bytes": 61198,
+      "heads": 4096,
+      "keyboard_rows": 4096,
+      "row_widths": {
+        "1": 4096
+      },
+      "original_rows": 4096,
+      "grouped_rows": 4096,
+      "adjacent_same_lane_pairs": 0,
+      "scratch_heads": 0,
+      "held_heads": 0,
+      "row_interval_ms": 50.0,
+      "span_seconds": 204.75,
+      "lane_heads": [
+        586,
+        577,
+        603,
+        584,
+        580,
+        575,
+        591
+      ],
+      "scores": {
+        "s": {
+          "notes": 0.47,
+          "tech": 197.71,
+          "delay": 607.17,
+          "jack": 142.92,
+          "chord": 0,
+          "stamina": 274.86,
+          "scratch": 0,
+          "soflan": 0
+        },
+        "assist": {
+          "notes": 0,
+          "tech": 197.71,
+          "delay": 607.17,
+          "jack": 142.92,
+          "chord": 0,
+          "stamina": 274.86,
+          "scratch": 0,
+          "soflan": 0
+        },
+        "source_clock": {
+          "notes": 0,
+          "tech": 197.71,
+          "delay": 607.17,
+          "jack": 142.92,
+          "chord": 0,
+          "stamina": 274.86,
+          "scratch": 0,
+          "soflan": 0
+        }
+      },
+      "s_flow_a": 40.77226855777531,
+      "s_flow_b": 28.26882600120643,
+      "candidate_flow_a": 0,
+      "candidate_flow_b": 0,
+      "s_notes_path": {
+        "motor": 0,
+        "specific": 0,
+        "pressure": 536.9199968260066,
+        "fit": 0.30846691900760215,
+        "rate": 0,
+        "repeat": 0,
+        "intensity": 0,
+        "unit": 1,
+        "risk": 0,
+        "gesture": 0,
+        "source": 0.31,
+        "balance_main": 0.2996035910211517,
+        "balance_rate": 0.11052108995710189,
+        "balance_work": 0.06209897405207796,
+        "load_peak": 21.768640561203167,
+        "load_work": 4476.399999999949
+      },
+      "other_seven_axes_max_change": 0.0
+    },
+    {
+      "case": "disjoint_random_8192",
+      "seed": 2026120502,
+      "regular": false,
+      "bpm": 150,
+      "md5": "85aae35679541df1c17c38a18ac0fb14",
+      "sha256": "22e59f92a7477aef870f09de5705e3dd53d5a1f89bbbe9ad4f01f387de51c7bc",
+      "source_bytes": 123130,
+      "heads": 8192,
+      "keyboard_rows": 8192,
+      "row_widths": {
+        "1": 8192
+      },
+      "original_rows": 8192,
+      "grouped_rows": 8192,
+      "adjacent_same_lane_pairs": 0,
+      "scratch_heads": 0,
+      "held_heads": 0,
+      "row_interval_ms": 50.0,
+      "span_seconds": 409.55,
+      "lane_heads": [
+        1194,
+        1167,
+        1153,
+        1169,
+        1174,
+        1189,
+        1146
+      ],
+      "scores": {
+        "s": {
+          "notes": 23.49,
+          "tech": 240.36,
+          "delay": 707.84,
+          "jack": 174.28,
+          "chord": 0,
+          "stamina": 275.93,
+          "scratch": 0,
+          "soflan": 0
+        },
+        "assist": {
+          "notes": 0,
+          "tech": 240.36,
+          "delay": 707.84,
+          "jack": 174.28,
+          "chord": 0,
+          "stamina": 275.93,
+          "scratch": 0,
+          "soflan": 0
+        },
+        "source_clock": {
+          "notes": 0,
+          "tech": 240.36,
+          "delay": 707.84,
+          "jack": 174.28,
+          "chord": 0,
+          "stamina": 275.93,
+          "scratch": 0,
+          "soflan": 0
+        }
+      },
+      "s_flow_a": 57.60568687448733,
+      "s_flow_b": 40.085970397585605,
+      "candidate_flow_a": 0,
+      "candidate_flow_b": 0,
+      "s_notes_path": {
+        "motor": 0,
+        "specific": 0,
+        "pressure": 600.2164234991621,
+        "fit": 22.62277797952137,
+        "rate": 0,
+        "repeat": 0,
+        "intensity": 0,
+        "unit": 1,
+        "risk": 0,
+        "gesture": 0,
+        "source": 22.62,
+        "balance_main": 21.88230229581935,
+        "balance_rate": 0.9454248937821874,
+        "balance_work": 0.6644829454588593,
+        "load_peak": 21.81282472157337,
+        "load_work": 8952.750000001246
+      },
+      "other_seven_axes_max_change": 0.0
+    },
+    {
+      "case": "regular_single_cycle_8192",
+      "seed": 2026120502,
+      "regular": true,
+      "bpm": 150,
+      "md5": "db8944c7c74c87c3038964c335a68ad9",
+      "sha256": "f3bfeee6ba1603dc5aa55be7c8b1fb078ff122463e092ea98854108faf520641",
+      "source_bytes": 129175,
+      "heads": 8192,
+      "keyboard_rows": 8192,
+      "row_widths": {
+        "1": 8192
+      },
+      "original_rows": 8192,
+      "grouped_rows": 8192,
+      "adjacent_same_lane_pairs": 0,
+      "scratch_heads": 0,
+      "held_heads": 0,
+      "row_interval_ms": 50.0,
+      "span_seconds": 409.55,
+      "lane_heads": [
+        1171,
+        1171,
+        1170,
+        1170,
+        1170,
+        1170,
+        1170
+      ],
+      "scores": {
+        "s": {
+          "notes": 0,
+          "tech": 0,
+          "delay": 717.25,
+          "jack": 34.17,
+          "chord": 0,
+          "stamina": 275.93,
+          "scratch": 0,
+          "soflan": 0
+        },
+        "assist": {
+          "notes": 0,
+          "tech": 0,
+          "delay": 717.25,
+          "jack": 34.17,
+          "chord": 0,
+          "stamina": 275.93,
+          "scratch": 0,
+          "soflan": 0
+        },
+        "source_clock": {
+          "notes": 0,
+          "tech": 0,
+          "delay": 717.25,
+          "jack": 34.17,
+          "chord": 0,
+          "stamina": 275.93,
+          "scratch": 0,
+          "soflan": 0
+        }
+      },
+      "s_flow_a": 90.2022299839402,
+      "s_flow_b": 2.609583615285111,
+      "candidate_flow_a": 0,
+      "candidate_flow_b": 0,
+      "s_notes_path": {
+        "motor": 0,
+        "specific": 0,
+        "pressure": 229.02339668728047,
+        "fit": 3.3413769687370082e-06,
+        "rate": 0,
+        "repeat": 0,
+        "intensity": 0,
+        "unit": 1,
+        "risk": 0,
+        "gesture": 0,
+        "source": 0,
+        "balance_main": 0,
+        "balance_rate": 0,
+        "balance_work": 0,
+        "load_peak": 21.812534702005934,
+        "load_work": 8952.700000001245
+      },
+      "other_seven_axes_max_change": 0
+    }
+  ]
+}

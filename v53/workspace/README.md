@@ -1,6 +1,6 @@
 # 로컬 계산 환경 복원
 
-기준 소스는 OpenLR2 `09b666a9595d81a1f13126bcf1c1850afa83381b`, 기존 측정·후보·평가의 고정점은 이 저장소의 `baea87e8f01c636ee8ae21d02297590e844baba1`이다. Windows 실플레이판은 P, 계산 비교 기준은 S다. 설치·재현 명령은 Linux 또는 WSL의 Bash에서 실행한다.
+기준 소스는 OpenLR2 `09b666a9595d81a1f13126bcf1c1850afa83381b`, 기존 측정·후보·평가의 고정점은 이 저장소의 `baea87e8f01c636ee8ae21d02297590e844baba1`이다. Windows 실플레이판과 계산 비교 기준은 S다. 최신 이어받기 쟁점은 [Qualia의 NOTES/DELAY 감사](../notesseparation/README.md)와 [인수인계](../notesseparation/인수인계.TXT)를 따른다. 설치·재현 명령은 Linux 또는 WSL의 Bash에서 실행한다.
 
 ## 공개 저장소와 계산 소스
 

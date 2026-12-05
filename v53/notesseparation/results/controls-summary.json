@@ -1,0 +1,997 @@
+{
+  "counts": {
+    "conditions": 720,
+    "patterns": 20,
+    "bpms": [
+      60,
+      90,
+      133,
+      180,
+      240,
+      360
+    ],
+    "layouts": [
+      "1234567",
+      "7654321",
+      "1357246",
+      "6427531",
+      "1324657",
+      "7564231"
+    ],
+    "new_fits": 0,
+    "original_single_only_conditions": 324,
+    "genuine_js_hs_wide_conditions": 108
+  },
+  "original_single_only": {
+    "s": {
+      "nonzero": 180,
+      "maximum": 1179.79
+    },
+    "assist": {
+      "nonzero": 180,
+      "maximum": 1179.79
+    },
+    "source_clock": {
+      "nonzero": 0,
+      "maximum": 0
+    }
+  },
+  "single_groups": {
+    "uniform_stream_or_single_rehit": {
+      "conditions": 144,
+      "models": {
+        "s": {
+          "nonzero": 0,
+          "maximum": 0
+        },
+        "assist": {
+          "nonzero": 0,
+          "maximum": 0
+        },
+        "source_clock": {
+          "nonzero": 0,
+          "maximum": 0
+        }
+      }
+    },
+    "distinct_offsets_semantic_role_unvalidated": {
+      "conditions": 180,
+      "models": {
+        "s": {
+          "nonzero": 180,
+          "maximum": 1179.79
+        },
+        "assist": {
+          "nonzero": 180,
+          "maximum": 1179.79
+        },
+        "source_clock": {
+          "nonzero": 0,
+          "maximum": 0
+        }
+      }
+    }
+  },
+  "genuine_js_hs_wide": {
+    "s": {
+      "zero": 0,
+      "minimum": 107.2
+    },
+    "assist": {
+      "zero": 0,
+      "minimum": 107.2
+    },
+    "source_clock": {
+      "zero": 0,
+      "minimum": 107.2
+    }
+  },
+  "other_seven_axes_max_change": 0.0,
+  "gauge_max_absolute_change_if_shared_actions_were_replaced": {
+    "assist": {
+      "easy": 0.0,
+      "hard": 0.0
+    },
+    "source_clock": {
+      "easy": 3.4399999999999995,
+      "hard": 3.4800000000000004
+    }
+  },
+  "scratch_notes_max_absolute_change": {
+    "s": 0.0,
+    "assist": 0.0,
+    "source_clock": 0.0
+  },
+  "mirror_notes_max_absolute_change": {
+    "s": 0.0,
+    "assist": 0.0,
+    "source_clock": 0
+  },
+  "unrelated_suffix_notes": {
+    "s": {
+      "changed": 108,
+      "comparisons": 108,
+      "minimum_change": 50.29000000000002,
+      "maximum_change": 833.2199999999998
+    },
+    "assist": {
+      "changed": 108,
+      "comparisons": 108,
+      "minimum_change": 50.29000000000002,
+      "maximum_change": 833.2199999999998
+    },
+    "source_clock": {
+      "changed": 108,
+      "comparisons": 108,
+      "minimum_change": 50.29000000000002,
+      "maximum_change": 807.1000000000001
+    }
+  },
+  "suffix_details": [
+    {
+      "bpm": 60,
+      "order": "1234567",
+      "tail": "singles",
+      "s": 55.24000000000001,
+      "assist": 55.24000000000001,
+      "source_clock": 55.24000000000001
+    },
+    {
+      "bpm": 60,
+      "order": "1234567",
+      "tail": "delay",
+      "s": 357.09000000000003,
+      "assist": 357.09000000000003,
+      "source_clock": 55.74000000000001
+    },
+    {
+      "bpm": 60,
+      "order": "1234567",
+      "tail": "jack",
+      "s": 129.9,
+      "assist": 129.9,
+      "source_clock": 129.9
+    },
+    {
+      "bpm": 60,
+      "order": "7654321",
+      "tail": "singles",
+      "s": 55.24000000000001,
+      "assist": 55.24000000000001,
+      "source_clock": 55.24000000000001
+    },
+    {
+      "bpm": 60,
+      "order": "7654321",
+      "tail": "delay",
+      "s": 357.09000000000003,
+      "assist": 357.09000000000003,
+      "source_clock": 55.74000000000001
+    },
+    {
+      "bpm": 60,
+      "order": "7654321",
+      "tail": "jack",
+      "s": 129.9,
+      "assist": 129.9,
+      "source_clock": 129.9
+    },
+    {
+      "bpm": 60,
+      "order": "1357246",
+      "tail": "singles",
+      "s": 50.29000000000002,
+      "assist": 50.29000000000002,
+      "source_clock": 50.29000000000002
+    },
+    {
+      "bpm": 60,
+      "order": "1357246",
+      "tail": "delay",
+      "s": 345.22,
+      "assist": 345.22,
+      "source_clock": 50.75
+    },
+    {
+      "bpm": 60,
+      "order": "1357246",
+      "tail": "jack",
+      "s": 120.77000000000001,
+      "assist": 120.77000000000001,
+      "source_clock": 120.77000000000001
+    },
+    {
+      "bpm": 60,
+      "order": "6427531",
+      "tail": "singles",
+      "s": 50.29000000000002,
+      "assist": 50.29000000000002,
+      "source_clock": 50.29000000000002
+    },
+    {
+      "bpm": 60,
+      "order": "6427531",
+      "tail": "delay",
+      "s": 345.22,
+      "assist": 345.22,
+      "source_clock": 50.75
+    },
+    {
+      "bpm": 60,
+      "order": "6427531",
+      "tail": "jack",
+      "s": 120.77000000000001,
+      "assist": 120.77000000000001,
+      "source_clock": 120.77000000000001
+    },
+    {
+      "bpm": 60,
+      "order": "1324657",
+      "tail": "singles",
+      "s": 57.44,
+      "assist": 57.44,
+      "source_clock": 57.44
+    },
+    {
+      "bpm": 60,
+      "order": "1324657",
+      "tail": "delay",
+      "s": 350.74,
+      "assist": 350.74,
+      "source_clock": 57.95000000000002
+    },
+    {
+      "bpm": 60,
+      "order": "1324657",
+      "tail": "jack",
+      "s": 133.96,
+      "assist": 133.96,
+      "source_clock": 133.96
+    },
+    {
+      "bpm": 60,
+      "order": "7564231",
+      "tail": "singles",
+      "s": 57.44,
+      "assist": 57.44,
+      "source_clock": 57.44
+    },
+    {
+      "bpm": 60,
+      "order": "7564231",
+      "tail": "delay",
+      "s": 350.74,
+      "assist": 350.74,
+      "source_clock": 57.95000000000002
+    },
+    {
+      "bpm": 60,
+      "order": "7564231",
+      "tail": "jack",
+      "s": 133.96,
+      "assist": 133.96,
+      "source_clock": 133.96
+    },
+    {
+      "bpm": 90,
+      "order": "1234567",
+      "tail": "singles",
+      "s": 72.43000000000004,
+      "assist": 72.43000000000004,
+      "source_clock": 72.43000000000004
+    },
+    {
+      "bpm": 90,
+      "order": "1234567",
+      "tail": "delay",
+      "s": 484.23,
+      "assist": 484.23,
+      "source_clock": 73.66
+    },
+    {
+      "bpm": 90,
+      "order": "1234567",
+      "tail": "jack",
+      "s": 267.51,
+      "assist": 267.51,
+      "source_clock": 267.51
+    },
+    {
+      "bpm": 90,
+      "order": "7654321",
+      "tail": "singles",
+      "s": 72.43000000000004,
+      "assist": 72.43000000000004,
+      "source_clock": 72.43000000000004
+    },
+    {
+      "bpm": 90,
+      "order": "7654321",
+      "tail": "delay",
+      "s": 484.23,
+      "assist": 484.23,
+      "source_clock": 73.66
+    },
+    {
+      "bpm": 90,
+      "order": "7654321",
+      "tail": "jack",
+      "s": 267.51,
+      "assist": 267.51,
+      "source_clock": 267.51
+    },
+    {
+      "bpm": 90,
+      "order": "1357246",
+      "tail": "singles",
+      "s": 64.63999999999999,
+      "assist": 64.63999999999999,
+      "source_clock": 64.63999999999999
+    },
+    {
+      "bpm": 90,
+      "order": "1357246",
+      "tail": "delay",
+      "s": 521.5,
+      "assist": 521.5,
+      "source_clock": 67.18
+    },
+    {
+      "bpm": 90,
+      "order": "1357246",
+      "tail": "jack",
+      "s": 251.05,
+      "assist": 251.05,
+      "source_clock": 251.05
+    },
+    {
+      "bpm": 90,
+      "order": "6427531",
+      "tail": "singles",
+      "s": 64.63999999999999,
+      "assist": 64.63999999999999,
+      "source_clock": 64.63999999999999
+    },
+    {
+      "bpm": 90,
+      "order": "6427531",
+      "tail": "delay",
+      "s": 521.5,
+      "assist": 521.5,
+      "source_clock": 67.18
+    },
+    {
+      "bpm": 90,
+      "order": "6427531",
+      "tail": "jack",
+      "s": 251.05,
+      "assist": 251.05,
+      "source_clock": 251.05
+    },
+    {
+      "bpm": 90,
+      "order": "1324657",
+      "tail": "singles",
+      "s": 77.55000000000001,
+      "assist": 77.55000000000001,
+      "source_clock": 77.55000000000001
+    },
+    {
+      "bpm": 90,
+      "order": "1324657",
+      "tail": "delay",
+      "s": 504.75,
+      "assist": 504.75,
+      "source_clock": 77.85000000000002
+    },
+    {
+      "bpm": 90,
+      "order": "1324657",
+      "tail": "jack",
+      "s": 278.15000000000003,
+      "assist": 278.15000000000003,
+      "source_clock": 278.15000000000003
+    },
+    {
+      "bpm": 90,
+      "order": "7564231",
+      "tail": "singles",
+      "s": 77.55000000000001,
+      "assist": 77.55000000000001,
+      "source_clock": 77.55000000000001
+    },
+    {
+      "bpm": 90,
+      "order": "7564231",
+      "tail": "delay",
+      "s": 504.75,
+      "assist": 504.75,
+      "source_clock": 77.85000000000002
+    },
+    {
+      "bpm": 90,
+      "order": "7564231",
+      "tail": "jack",
+      "s": 278.15000000000003,
+      "assist": 278.15000000000003,
+      "source_clock": 278.15000000000003
+    },
+    {
+      "bpm": 133,
+      "order": "1234567",
+      "tail": "singles",
+      "s": 61.51999999999998,
+      "assist": 61.51999999999998,
+      "source_clock": 61.51999999999998
+    },
+    {
+      "bpm": 133,
+      "order": "1234567",
+      "tail": "delay",
+      "s": 293.5,
+      "assist": 293.5,
+      "source_clock": 61.61999999999989
+    },
+    {
+      "bpm": 133,
+      "order": "1234567",
+      "tail": "jack",
+      "s": 312.90999999999997,
+      "assist": 312.90999999999997,
+      "source_clock": 312.90999999999997
+    },
+    {
+      "bpm": 133,
+      "order": "7654321",
+      "tail": "singles",
+      "s": 61.51999999999998,
+      "assist": 61.51999999999998,
+      "source_clock": 61.51999999999998
+    },
+    {
+      "bpm": 133,
+      "order": "7654321",
+      "tail": "delay",
+      "s": 293.5,
+      "assist": 293.5,
+      "source_clock": 61.61999999999989
+    },
+    {
+      "bpm": 133,
+      "order": "7654321",
+      "tail": "jack",
+      "s": 312.90999999999997,
+      "assist": 312.90999999999997,
+      "source_clock": 312.90999999999997
+    },
+    {
+      "bpm": 133,
+      "order": "1357246",
+      "tail": "singles",
+      "s": 50.67999999999995,
+      "assist": 50.67999999999995,
+      "source_clock": 50.67999999999995
+    },
+    {
+      "bpm": 133,
+      "order": "1357246",
+      "tail": "delay",
+      "s": 273.53999999999996,
+      "assist": 273.53999999999996,
+      "source_clock": 53.370000000000005
+    },
+    {
+      "bpm": 133,
+      "order": "1357246",
+      "tail": "jack",
+      "s": 295.73,
+      "assist": 295.73,
+      "source_clock": 295.73
+    },
+    {
+      "bpm": 133,
+      "order": "6427531",
+      "tail": "singles",
+      "s": 50.67999999999995,
+      "assist": 50.67999999999995,
+      "source_clock": 50.67999999999995
+    },
+    {
+      "bpm": 133,
+      "order": "6427531",
+      "tail": "delay",
+      "s": 273.53999999999996,
+      "assist": 273.53999999999996,
+      "source_clock": 53.370000000000005
+    },
+    {
+      "bpm": 133,
+      "order": "6427531",
+      "tail": "jack",
+      "s": 295.73,
+      "assist": 295.73,
+      "source_clock": 295.73
+    },
+    {
+      "bpm": 133,
+      "order": "1324657",
+      "tail": "singles",
+      "s": 71.47000000000003,
+      "assist": 71.47000000000003,
+      "source_clock": 71.47000000000003
+    },
+    {
+      "bpm": 133,
+      "order": "1324657",
+      "tail": "delay",
+      "s": 295.4100000000001,
+      "assist": 295.4100000000001,
+      "source_clock": 71.61000000000001
+    },
+    {
+      "bpm": 133,
+      "order": "1324657",
+      "tail": "jack",
+      "s": 325.57000000000005,
+      "assist": 325.57000000000005,
+      "source_clock": 325.57000000000005
+    },
+    {
+      "bpm": 133,
+      "order": "7564231",
+      "tail": "singles",
+      "s": 71.47000000000003,
+      "assist": 71.47000000000003,
+      "source_clock": 71.47000000000003
+    },
+    {
+      "bpm": 133,
+      "order": "7564231",
+      "tail": "delay",
+      "s": 295.4100000000001,
+      "assist": 295.4100000000001,
+      "source_clock": 71.61000000000001
+    },
+    {
+      "bpm": 133,
+      "order": "7564231",
+      "tail": "jack",
+      "s": 325.57000000000005,
+      "assist": 325.57000000000005,
+      "source_clock": 325.57000000000005
+    },
+    {
+      "bpm": 180,
+      "order": "1234567",
+      "tail": "singles",
+      "s": 179.36,
+      "assist": 179.36,
+      "source_clock": 179.36
+    },
+    {
+      "bpm": 180,
+      "order": "1234567",
+      "tail": "delay",
+      "s": 417.3600000000001,
+      "assist": 417.3600000000001,
+      "source_clock": 184.85000000000002
+    },
+    {
+      "bpm": 180,
+      "order": "1234567",
+      "tail": "jack",
+      "s": 469.56999999999994,
+      "assist": 469.56999999999994,
+      "source_clock": 469.56999999999994
+    },
+    {
+      "bpm": 180,
+      "order": "7654321",
+      "tail": "singles",
+      "s": 179.36,
+      "assist": 179.36,
+      "source_clock": 179.36
+    },
+    {
+      "bpm": 180,
+      "order": "7654321",
+      "tail": "delay",
+      "s": 417.3600000000001,
+      "assist": 417.3600000000001,
+      "source_clock": 184.85000000000002
+    },
+    {
+      "bpm": 180,
+      "order": "7654321",
+      "tail": "jack",
+      "s": 469.56999999999994,
+      "assist": 469.56999999999994,
+      "source_clock": 469.56999999999994
+    },
+    {
+      "bpm": 180,
+      "order": "1357246",
+      "tail": "singles",
+      "s": 164.39999999999998,
+      "assist": 164.39999999999998,
+      "source_clock": 164.39999999999998
+    },
+    {
+      "bpm": 180,
+      "order": "1357246",
+      "tail": "delay",
+      "s": 428.0,
+      "assist": 428.0,
+      "source_clock": 169.69999999999993
+    },
+    {
+      "bpm": 180,
+      "order": "1357246",
+      "tail": "jack",
+      "s": 443.64999999999986,
+      "assist": 443.64999999999986,
+      "source_clock": 443.64999999999986
+    },
+    {
+      "bpm": 180,
+      "order": "6427531",
+      "tail": "singles",
+      "s": 164.39999999999998,
+      "assist": 164.39999999999998,
+      "source_clock": 164.39999999999998
+    },
+    {
+      "bpm": 180,
+      "order": "6427531",
+      "tail": "delay",
+      "s": 428.0,
+      "assist": 428.0,
+      "source_clock": 169.69999999999993
+    },
+    {
+      "bpm": 180,
+      "order": "6427531",
+      "tail": "jack",
+      "s": 443.64999999999986,
+      "assist": 443.64999999999986,
+      "source_clock": 443.64999999999986
+    },
+    {
+      "bpm": 180,
+      "order": "1324657",
+      "tail": "singles",
+      "s": 191.61,
+      "assist": 191.61,
+      "source_clock": 191.61
+    },
+    {
+      "bpm": 180,
+      "order": "1324657",
+      "tail": "delay",
+      "s": 424.52999999999986,
+      "assist": 424.52999999999986,
+      "source_clock": 197.28999999999996
+    },
+    {
+      "bpm": 180,
+      "order": "1324657",
+      "tail": "jack",
+      "s": 490.62,
+      "assist": 490.62,
+      "source_clock": 490.62
+    },
+    {
+      "bpm": 180,
+      "order": "7564231",
+      "tail": "singles",
+      "s": 191.61,
+      "assist": 191.61,
+      "source_clock": 191.61
+    },
+    {
+      "bpm": 180,
+      "order": "7564231",
+      "tail": "delay",
+      "s": 424.52999999999986,
+      "assist": 424.52999999999986,
+      "source_clock": 197.28999999999996
+    },
+    {
+      "bpm": 180,
+      "order": "7564231",
+      "tail": "jack",
+      "s": 490.62,
+      "assist": 490.62,
+      "source_clock": 490.62
+    },
+    {
+      "bpm": 240,
+      "order": "1234567",
+      "tail": "singles",
+      "s": 349.42999999999995,
+      "assist": 349.42999999999995,
+      "source_clock": 349.42999999999995
+    },
+    {
+      "bpm": 240,
+      "order": "1234567",
+      "tail": "delay",
+      "s": 695.0500000000001,
+      "assist": 695.0500000000001,
+      "source_clock": 354.2199999999999
+    },
+    {
+      "bpm": 240,
+      "order": "1234567",
+      "tail": "jack",
+      "s": 644.84,
+      "assist": 644.84,
+      "source_clock": 644.84
+    },
+    {
+      "bpm": 240,
+      "order": "7654321",
+      "tail": "singles",
+      "s": 349.42999999999995,
+      "assist": 349.42999999999995,
+      "source_clock": 349.42999999999995
+    },
+    {
+      "bpm": 240,
+      "order": "7654321",
+      "tail": "delay",
+      "s": 695.0500000000001,
+      "assist": 695.0500000000001,
+      "source_clock": 354.2199999999999
+    },
+    {
+      "bpm": 240,
+      "order": "7654321",
+      "tail": "jack",
+      "s": 644.84,
+      "assist": 644.84,
+      "source_clock": 644.84
+    },
+    {
+      "bpm": 240,
+      "order": "1357246",
+      "tail": "singles",
+      "s": 330.6100000000001,
+      "assist": 330.6100000000001,
+      "source_clock": 330.6100000000001
+    },
+    {
+      "bpm": 240,
+      "order": "1357246",
+      "tail": "delay",
+      "s": 670.96,
+      "assist": 670.96,
+      "source_clock": 335.23
+    },
+    {
+      "bpm": 240,
+      "order": "1357246",
+      "tail": "jack",
+      "s": 615.21,
+      "assist": 615.21,
+      "source_clock": 615.21
+    },
+    {
+      "bpm": 240,
+      "order": "6427531",
+      "tail": "singles",
+      "s": 330.6100000000001,
+      "assist": 330.6100000000001,
+      "source_clock": 330.6100000000001
+    },
+    {
+      "bpm": 240,
+      "order": "6427531",
+      "tail": "delay",
+      "s": 670.96,
+      "assist": 670.96,
+      "source_clock": 335.23
+    },
+    {
+      "bpm": 240,
+      "order": "6427531",
+      "tail": "jack",
+      "s": 615.21,
+      "assist": 615.21,
+      "source_clock": 615.21
+    },
+    {
+      "bpm": 240,
+      "order": "1324657",
+      "tail": "singles",
+      "s": 365.11,
+      "assist": 365.11,
+      "source_clock": 365.11
+    },
+    {
+      "bpm": 240,
+      "order": "1324657",
+      "tail": "delay",
+      "s": 685.87,
+      "assist": 685.87,
+      "source_clock": 370.03999999999985
+    },
+    {
+      "bpm": 240,
+      "order": "1324657",
+      "tail": "jack",
+      "s": 669.2299999999999,
+      "assist": 669.2299999999999,
+      "source_clock": 669.2299999999999
+    },
+    {
+      "bpm": 240,
+      "order": "7564231",
+      "tail": "singles",
+      "s": 365.11,
+      "assist": 365.11,
+      "source_clock": 365.11
+    },
+    {
+      "bpm": 240,
+      "order": "7564231",
+      "tail": "delay",
+      "s": 685.87,
+      "assist": 685.87,
+      "source_clock": 370.03999999999985
+    },
+    {
+      "bpm": 240,
+      "order": "7564231",
+      "tail": "jack",
+      "s": 669.2299999999999,
+      "assist": 669.2299999999999,
+      "source_clock": 669.2299999999999
+    },
+    {
+      "bpm": 360,
+      "order": "1234567",
+      "tail": "singles",
+      "s": 516.6399999999999,
+      "assist": 516.6399999999999,
+      "source_clock": 516.6399999999999
+    },
+    {
+      "bpm": 360,
+      "order": "1234567",
+      "tail": "delay",
+      "s": 833.2199999999998,
+      "assist": 833.2199999999998,
+      "source_clock": 520.02
+    },
+    {
+      "bpm": 360,
+      "order": "1234567",
+      "tail": "jack",
+      "s": 784.27,
+      "assist": 784.27,
+      "source_clock": 784.27
+    },
+    {
+      "bpm": 360,
+      "order": "7654321",
+      "tail": "singles",
+      "s": 516.6399999999999,
+      "assist": 516.6399999999999,
+      "source_clock": 516.6399999999999
+    },
+    {
+      "bpm": 360,
+      "order": "7654321",
+      "tail": "delay",
+      "s": 833.2199999999998,
+      "assist": 833.2199999999998,
+      "source_clock": 520.02
+    },
+    {
+      "bpm": 360,
+      "order": "7654321",
+      "tail": "jack",
+      "s": 784.27,
+      "assist": 784.27,
+      "source_clock": 784.27
+    },
+    {
+      "bpm": 360,
+      "order": "1357246",
+      "tail": "singles",
+      "s": 497.99,
+      "assist": 497.99,
+      "source_clock": 497.99
+    },
+    {
+      "bpm": 360,
+      "order": "1357246",
+      "tail": "delay",
+      "s": 813.1299999999999,
+      "assist": 813.1299999999999,
+      "source_clock": 501.25
+    },
+    {
+      "bpm": 360,
+      "order": "1357246",
+      "tail": "jack",
+      "s": 755.7299999999998,
+      "assist": 755.7299999999998,
+      "source_clock": 755.7299999999998
+    },
+    {
+      "bpm": 360,
+      "order": "6427531",
+      "tail": "singles",
+      "s": 497.99,
+      "assist": 497.99,
+      "source_clock": 497.99
+    },
+    {
+      "bpm": 360,
+      "order": "6427531",
+      "tail": "delay",
+      "s": 813.1299999999999,
+      "assist": 813.1299999999999,
+      "source_clock": 501.25
+    },
+    {
+      "bpm": 360,
+      "order": "6427531",
+      "tail": "jack",
+      "s": 755.7299999999998,
+      "assist": 755.7299999999998,
+      "source_clock": 755.7299999999998
+    },
+    {
+      "bpm": 360,
+      "order": "1324657",
+      "tail": "singles",
+      "s": 531.55,
+      "assist": 531.55,
+      "source_clock": 531.55
+    },
+    {
+      "bpm": 360,
+      "order": "1324657",
+      "tail": "delay",
+      "s": 818.8799999999999,
+      "assist": 818.8799999999999,
+      "source_clock": 535.03
+    },
+    {
+      "bpm": 360,
+      "order": "1324657",
+      "tail": "jack",
+      "s": 807.1000000000001,
+      "assist": 807.1000000000001,
+      "source_clock": 807.1000000000001
+    },
+    {
+      "bpm": 360,
+      "order": "7564231",
+      "tail": "singles",
+      "s": 531.55,
+      "assist": 531.55,
+      "source_clock": 531.55
+    },
+    {
+      "bpm": 360,
+      "order": "7564231",
+      "tail": "delay",
+      "s": 818.8799999999999,
+      "assist": 818.8799999999999,
+      "source_clock": 535.03
+    },
+    {
+      "bpm": 360,
+      "order": "7564231",
+      "tail": "jack",
+      "s": 807.1000000000001,
+      "assist": 807.1000000000001,
+      "source_clock": 807.1000000000001
+    }
+  ],
+  "interpretation": "A zero-evidence input correction is a candidate, not a calibrated replacement for S or a solution to Qualia's role classification. Near-offset human play equivalence remains a separate validation requirement."
+}

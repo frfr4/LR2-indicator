@@ -1,0 +1,1921 @@
+{
+  "md5": "3544024ea5deff997deb4ce2ce5dbfc2",
+  "sha256": "461aec21034e4cf0d96bd69fe62b092aeb61af2c0d78fa8aab1c643104ee38d4",
+  "source_bytes": 53269,
+  "decoder_binary_sha256": "095e321c8a26406c7702abcee6b042a1880da19709296d63bf6c06c6a170fd56",
+  "native_dump_sha256": "ac0cc48721a964904cf55b2d147038d1536841c2f6985ffd3cbc4bfecd2e36af",
+  "metadata": {
+    "rank": 3,
+    "TOTAL": 750,
+    "judged_heads": 2900
+  },
+  "bpms": [
+    {
+      "beat": "0",
+      "bpm": 133.0
+    }
+  ],
+  "stops": [],
+  "selection_density": {
+    "occupied_quarter_beats": 291,
+    "active_seconds": 131.27819548872196,
+    "peak_window_seconds": 3.32706766917295,
+    "peak_heads_in_window": 125,
+    "average": 22.090492554410055,
+    "maximum": 37.570621468926355,
+    "method": "v41::measure: occupied quarter beats and 2.5 percent first-to-last span"
+  },
+  "key_heads": 2806,
+  "scratch_heads": 94,
+  "held_heads": 0,
+  "first_head_s": 3.609022556391,
+  "last_head_s": 136.691729323309,
+  "key_rows": 1596,
+  "key_row_widths": {
+    "1": 455,
+    "2": 1081,
+    "3": 51,
+    "4": 9
+  },
+  "adjacent_key_row_pairs": 1595,
+  "dominant_beat_gap": "1/8",
+  "intervals": [
+    {
+      "beat_delta": "1/24",
+      "pairs": 2,
+      "minimum_ms": 18.79699248098632,
+      "mean_ms": 18.79699248098632,
+      "maximum_ms": 18.79699248098632,
+      "disjoint_pairs": 2,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "1->1": 1,
+        "1->2": 1
+      }
+    },
+    {
+      "beat_delta": "1/12",
+      "pairs": 2,
+      "minimum_ms": 37.59398496200106,
+      "mean_ms": 37.59398496200106,
+      "maximum_ms": 37.59398496200106,
+      "disjoint_pairs": 2,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "2->1": 2
+      }
+    },
+    {
+      "beat_delta": "1/8",
+      "pairs": 1357,
+      "minimum_ms": 56.39097744298738,
+      "mean_ms": 56.390977443611675,
+      "maximum_ms": 56.39097744401056,
+      "disjoint_pairs": 1357,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "1->1": 190,
+        "1->2": 65,
+        "1->3": 34,
+        "1->4": 5,
+        "2->1": 63,
+        "2->2": 956,
+        "2->3": 1,
+        "3->1": 34,
+        "3->2": 2,
+        "4->1": 7
+      }
+    },
+    {
+      "beat_delta": "1/4",
+      "pairs": 78,
+      "minimum_ms": 112.78195488699794,
+      "mean_ms": 112.78195488723053,
+      "maximum_ms": 112.78195488800691,
+      "disjoint_pairs": 69,
+      "shared_key_heads": 13,
+      "width_transitions": {
+        "1->1": 49,
+        "1->2": 13,
+        "1->3": 3,
+        "1->4": 1,
+        "2->1": 7,
+        "2->2": 1,
+        "2->4": 1,
+        "3->1": 2,
+        "4->4": 1
+      }
+    },
+    {
+      "beat_delta": "1/3",
+      "pairs": 3,
+      "minimum_ms": 150.375939848999,
+      "mean_ms": 150.3759398496669,
+      "maximum_ms": 150.37593985000797,
+      "disjoint_pairs": 0,
+      "shared_key_heads": 9,
+      "width_transitions": {
+        "3->3": 3
+      }
+    },
+    {
+      "beat_delta": "3/8",
+      "pairs": 1,
+      "minimum_ms": 169.1729323310085,
+      "mean_ms": 169.1729323310085,
+      "maximum_ms": 169.1729323310085,
+      "disjoint_pairs": 1,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "1->1": 1
+      }
+    },
+    {
+      "beat_delta": "1/2",
+      "pairs": 118,
+      "minimum_ms": 225.56390977399587,
+      "mean_ms": 225.5639097744152,
+      "maximum_ms": 225.56390977500484,
+      "disjoint_pairs": 102,
+      "shared_key_heads": 21,
+      "width_transitions": {
+        "1->1": 62,
+        "1->2": 9,
+        "2->1": 14,
+        "2->2": 17,
+        "2->3": 7,
+        "3->2": 8,
+        "4->4": 1
+      }
+    },
+    {
+      "beat_delta": "3/4",
+      "pairs": 2,
+      "minimum_ms": 338.3458646609938,
+      "mean_ms": 338.3458646614912,
+      "maximum_ms": 338.34586466198857,
+      "disjoint_pairs": 0,
+      "shared_key_heads": 3,
+      "width_transitions": {
+        "1->2": 1,
+        "2->2": 1
+      }
+    },
+    {
+      "beat_delta": "1",
+      "pairs": 21,
+      "minimum_ms": 451.12781954799885,
+      "mean_ms": 451.1278195489052,
+      "maximum_ms": 451.1278195490007,
+      "disjoint_pairs": 9,
+      "shared_key_heads": 13,
+      "width_transitions": {
+        "1->1": 8,
+        "1->2": 3,
+        "1->3": 1,
+        "2->1": 4,
+        "2->2": 3,
+        "2->3": 1,
+        "3->1": 1
+      }
+    },
+    {
+      "beat_delta": "5/4",
+      "pairs": 1,
+      "minimum_ms": 563.9097744359987,
+      "mean_ms": 563.9097744359987,
+      "maximum_ms": 563.9097744359987,
+      "disjoint_pairs": 1,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "1->3": 1
+      }
+    },
+    {
+      "beat_delta": "3/2",
+      "pairs": 3,
+      "minimum_ms": 676.6917293230001,
+      "mean_ms": 676.6917293233353,
+      "maximum_ms": 676.6917293240056,
+      "disjoint_pairs": 3,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "2->1": 3
+      }
+    },
+    {
+      "beat_delta": "2",
+      "pairs": 6,
+      "minimum_ms": 902.2556390969996,
+      "mean_ms": 902.2556390976675,
+      "maximum_ms": 902.2556390980014,
+      "disjoint_pairs": 6,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "1->1": 6
+      }
+    },
+    {
+      "beat_delta": "5",
+      "pairs": 1,
+      "minimum_ms": 2255.6390977439946,
+      "mean_ms": 2255.6390977439946,
+      "maximum_ms": 2255.6390977439946,
+      "disjoint_pairs": 1,
+      "shared_key_heads": 0,
+      "width_transitions": {
+        "1->1": 1
+      }
+    }
+  ],
+  "grid_offset_is_not_a_delay_label": true,
+  "same_lane_minimum_ms": 112.78195488699794,
+  "partitions": {
+    "1234567/3+4": {
+      "left_original_lanes": [
+        1,
+        2,
+        3
+      ],
+      "right_original_lanes": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 248,
+        "0+2": 275,
+        "0+3": 13,
+        "0+4": 4,
+        "1+0": 207,
+        "1+1": 665,
+        "1+2": 28,
+        "1+3": 1,
+        "2+0": 141,
+        "2+1": 10,
+        "2+2": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1056,
+          "grip_widths": {
+            "1": 901,
+            "2": 155
+          },
+          "dominant_gap_pairs": 572,
+          "dominant_gap_grip_transitions": {
+            "1->1": 474,
+            "1->2": 50,
+            "2->1": 48
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1248,
+          "grip_widths": {
+            "1": 923,
+            "2": 307,
+            "3": 14,
+            "4": 4
+          },
+          "dominant_gap_pairs": 871,
+          "dominant_gap_grip_transitions": {
+            "1->1": 485,
+            "1->2": 172,
+            "1->3": 2,
+            "2->1": 179,
+            "2->2": 28,
+            "3->1": 5
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "1234567/4+3": {
+      "left_original_lanes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "right_original_lanes": [
+        5,
+        6,
+        7
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 189,
+        "0+2": 119,
+        "0+3": 8,
+        "1+0": 266,
+        "1+1": 678,
+        "1+2": 17,
+        "1+3": 4,
+        "2+0": 284,
+        "2+1": 24,
+        "2+2": 5,
+        "3+0": 2
+      },
+      "hands": {
+        "left": {
+          "actions": 1280,
+          "grip_widths": {
+            "1": 965,
+            "2": 313,
+            "3": 2
+          },
+          "dominant_gap_pairs": 913,
+          "dominant_gap_grip_transitions": {
+            "1->1": 528,
+            "1->2": 184,
+            "2->1": 178,
+            "2->2": 23
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1044,
+          "grip_widths": {
+            "1": 891,
+            "2": 141,
+            "3": 12
+          },
+          "dominant_gap_pairs": 589,
+          "dominant_gap_grip_transitions": {
+            "1->1": 473,
+            "1->2": 48,
+            "2->1": 68
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "7654321/3+4": {
+      "left_original_lanes": [
+        5,
+        6,
+        7
+      ],
+      "right_original_lanes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 266,
+        "0+2": 284,
+        "0+3": 2,
+        "1+0": 189,
+        "1+1": 678,
+        "1+2": 24,
+        "2+0": 119,
+        "2+1": 17,
+        "2+2": 5,
+        "3+0": 8,
+        "3+1": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1044,
+          "grip_widths": {
+            "1": 891,
+            "2": 141,
+            "3": 12
+          },
+          "dominant_gap_pairs": 589,
+          "dominant_gap_grip_transitions": {
+            "1->1": 473,
+            "1->2": 48,
+            "2->1": 68
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1280,
+          "grip_widths": {
+            "1": 965,
+            "2": 313,
+            "3": 2
+          },
+          "dominant_gap_pairs": 913,
+          "dominant_gap_grip_transitions": {
+            "1->1": 528,
+            "1->2": 184,
+            "2->1": 178,
+            "2->2": 23
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "7654321/4+3": {
+      "left_original_lanes": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "right_original_lanes": [
+        1,
+        2,
+        3
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 207,
+        "0+2": 141,
+        "1+0": 248,
+        "1+1": 665,
+        "1+2": 10,
+        "2+0": 275,
+        "2+1": 28,
+        "2+2": 4,
+        "3+0": 13,
+        "3+1": 1,
+        "4+0": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1248,
+          "grip_widths": {
+            "1": 923,
+            "2": 307,
+            "3": 14,
+            "4": 4
+          },
+          "dominant_gap_pairs": 871,
+          "dominant_gap_grip_transitions": {
+            "1->1": 485,
+            "1->2": 172,
+            "1->3": 2,
+            "2->1": 179,
+            "2->2": 28,
+            "3->1": 5
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1056,
+          "grip_widths": {
+            "1": 901,
+            "2": 155
+          },
+          "dominant_gap_pairs": 572,
+          "dominant_gap_grip_transitions": {
+            "1->1": 474,
+            "1->2": 50,
+            "2->1": 48
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "1357246/3+4": {
+      "left_original_lanes": [
+        1,
+        3,
+        5
+      ],
+      "right_original_lanes": [
+        2,
+        4,
+        6,
+        7
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 254,
+        "0+2": 327,
+        "0+3": 5,
+        "1+0": 201,
+        "1+1": 565,
+        "1+2": 35,
+        "1+3": 5,
+        "2+0": 189,
+        "2+1": 8,
+        "3+0": 3,
+        "3+1": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1010,
+          "grip_widths": {
+            "1": 806,
+            "2": 197,
+            "3": 7
+          },
+          "dominant_gap_pairs": 498,
+          "dominant_gap_grip_transitions": {
+            "1->1": 363,
+            "1->2": 68,
+            "2->1": 67
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1203,
+          "grip_widths": {
+            "1": 831,
+            "2": 362,
+            "3": 10
+          },
+          "dominant_gap_pairs": 770,
+          "dominant_gap_grip_transitions": {
+            "1->1": 351,
+            "1->2": 187,
+            "1->3": 2,
+            "2->1": 187,
+            "2->2": 40,
+            "3->1": 3
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "1357246/4+3": {
+      "left_original_lanes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "right_original_lanes": [
+        2,
+        4,
+        6
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 218,
+        "0+2": 191,
+        "1+0": 237,
+        "1+1": 536,
+        "1+2": 11,
+        "2+0": 354,
+        "2+1": 33,
+        "2+2": 5,
+        "3+0": 7,
+        "4+0": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1187,
+          "grip_widths": {
+            "1": 784,
+            "2": 392,
+            "3": 7,
+            "4": 4
+          },
+          "dominant_gap_pairs": 755,
+          "dominant_gap_grip_transitions": {
+            "1->1": 366,
+            "1->2": 173,
+            "1->3": 1,
+            "2->1": 172,
+            "2->2": 43
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 994,
+          "grip_widths": {
+            "1": 787,
+            "2": 207
+          },
+          "dominant_gap_pairs": 502,
+          "dominant_gap_grip_transitions": {
+            "1->1": 340,
+            "1->2": 83,
+            "2->1": 79
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "6427531/3+4": {
+      "left_original_lanes": [
+        2,
+        4,
+        6
+      ],
+      "right_original_lanes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 237,
+        "0+2": 354,
+        "0+3": 7,
+        "0+4": 4,
+        "1+0": 218,
+        "1+1": 536,
+        "1+2": 33,
+        "2+0": 191,
+        "2+1": 11,
+        "2+2": 5
+      },
+      "hands": {
+        "left": {
+          "actions": 994,
+          "grip_widths": {
+            "1": 787,
+            "2": 207
+          },
+          "dominant_gap_pairs": 502,
+          "dominant_gap_grip_transitions": {
+            "1->1": 340,
+            "1->2": 83,
+            "2->1": 79
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1187,
+          "grip_widths": {
+            "1": 784,
+            "2": 392,
+            "3": 7,
+            "4": 4
+          },
+          "dominant_gap_pairs": 755,
+          "dominant_gap_grip_transitions": {
+            "1->1": 366,
+            "1->2": 173,
+            "1->3": 1,
+            "2->1": 172,
+            "2->2": 43
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "6427531/4+3": {
+      "left_original_lanes": [
+        2,
+        4,
+        6,
+        7
+      ],
+      "right_original_lanes": [
+        1,
+        3,
+        5
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 201,
+        "0+2": 189,
+        "0+3": 3,
+        "1+0": 254,
+        "1+1": 565,
+        "1+2": 8,
+        "1+3": 4,
+        "2+0": 327,
+        "2+1": 35,
+        "3+0": 5,
+        "3+1": 5
+      },
+      "hands": {
+        "left": {
+          "actions": 1203,
+          "grip_widths": {
+            "1": 831,
+            "2": 362,
+            "3": 10
+          },
+          "dominant_gap_pairs": 770,
+          "dominant_gap_grip_transitions": {
+            "1->1": 351,
+            "1->2": 187,
+            "1->3": 2,
+            "2->1": 187,
+            "2->2": 40,
+            "3->1": 3
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1010,
+          "grip_widths": {
+            "1": 806,
+            "2": 197,
+            "3": 7
+          },
+          "dominant_gap_pairs": 498,
+          "dominant_gap_grip_transitions": {
+            "1->1": 363,
+            "1->2": 68,
+            "2->1": 67
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "1324657/3+4": {
+      "left_original_lanes": [
+        1,
+        2,
+        3
+      ],
+      "right_original_lanes": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 248,
+        "0+2": 275,
+        "0+3": 13,
+        "0+4": 4,
+        "1+0": 207,
+        "1+1": 665,
+        "1+2": 28,
+        "1+3": 1,
+        "2+0": 141,
+        "2+1": 10,
+        "2+2": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1056,
+          "grip_widths": {
+            "1": 901,
+            "2": 155
+          },
+          "dominant_gap_pairs": 572,
+          "dominant_gap_grip_transitions": {
+            "1->1": 474,
+            "1->2": 50,
+            "2->1": 48
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1248,
+          "grip_widths": {
+            "1": 923,
+            "2": 307,
+            "3": 14,
+            "4": 4
+          },
+          "dominant_gap_pairs": 871,
+          "dominant_gap_grip_transitions": {
+            "1->1": 485,
+            "1->2": 172,
+            "1->3": 2,
+            "2->1": 179,
+            "2->2": 28,
+            "3->1": 5
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "1324657/4+3": {
+      "left_original_lanes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "right_original_lanes": [
+        5,
+        6,
+        7
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 189,
+        "0+2": 119,
+        "0+3": 8,
+        "1+0": 266,
+        "1+1": 678,
+        "1+2": 17,
+        "1+3": 4,
+        "2+0": 284,
+        "2+1": 24,
+        "2+2": 5,
+        "3+0": 2
+      },
+      "hands": {
+        "left": {
+          "actions": 1280,
+          "grip_widths": {
+            "1": 965,
+            "2": 313,
+            "3": 2
+          },
+          "dominant_gap_pairs": 913,
+          "dominant_gap_grip_transitions": {
+            "1->1": 528,
+            "1->2": 184,
+            "2->1": 178,
+            "2->2": 23
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1044,
+          "grip_widths": {
+            "1": 891,
+            "2": 141,
+            "3": 12
+          },
+          "dominant_gap_pairs": 589,
+          "dominant_gap_grip_transitions": {
+            "1->1": 473,
+            "1->2": 48,
+            "2->1": 68
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "7564231/3+4": {
+      "left_original_lanes": [
+        5,
+        6,
+        7
+      ],
+      "right_original_lanes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 266,
+        "0+2": 284,
+        "0+3": 2,
+        "1+0": 189,
+        "1+1": 678,
+        "1+2": 24,
+        "2+0": 119,
+        "2+1": 17,
+        "2+2": 5,
+        "3+0": 8,
+        "3+1": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1044,
+          "grip_widths": {
+            "1": 891,
+            "2": 141,
+            "3": 12
+          },
+          "dominant_gap_pairs": 589,
+          "dominant_gap_grip_transitions": {
+            "1->1": 473,
+            "1->2": 48,
+            "2->1": 68
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1280,
+          "grip_widths": {
+            "1": 965,
+            "2": 313,
+            "3": 2
+          },
+          "dominant_gap_pairs": 913,
+          "dominant_gap_grip_transitions": {
+            "1->1": 528,
+            "1->2": 184,
+            "2->1": 178,
+            "2->2": 23
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    },
+    "7564231/4+3": {
+      "left_original_lanes": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "right_original_lanes": [
+        1,
+        2,
+        3
+      ],
+      "simultaneous_hand_widths": {
+        "0+1": 207,
+        "0+2": 141,
+        "1+0": 248,
+        "1+1": 665,
+        "1+2": 10,
+        "2+0": 275,
+        "2+1": 28,
+        "2+2": 4,
+        "3+0": 13,
+        "3+1": 1,
+        "4+0": 4
+      },
+      "hands": {
+        "left": {
+          "actions": 1248,
+          "grip_widths": {
+            "1": 923,
+            "2": 307,
+            "3": 14,
+            "4": 4
+          },
+          "dominant_gap_pairs": 871,
+          "dominant_gap_grip_transitions": {
+            "1->1": 485,
+            "1->2": 172,
+            "1->3": 2,
+            "2->1": 179,
+            "2->2": 28,
+            "3->1": 5
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        },
+        "right": {
+          "actions": 1056,
+          "grip_widths": {
+            "1": 901,
+            "2": 155
+          },
+          "dominant_gap_pairs": 572,
+          "dominant_gap_grip_transitions": {
+            "1->1": 474,
+            "1->2": 50,
+            "2->1": 48
+          },
+          "dominant_gap_same_lane_reinputs": 0
+        }
+      }
+    }
+  },
+  "partition_scope": "key-only fixed hand boundaries, not inferred player fingering",
+  "fit_count": 0,
+  "s_hand_model": [
+    {
+      "order": "1234567",
+      "device": "keys",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.732748470537217",
+      "rate_fourth": "23.70019094048433",
+      "rate_peak": "28.927625958305903",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.8608415770448117",
+      "separate_fourth": "5.8630547912876647",
+      "separate_peak": "16.486544180906503",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.951140795204872",
+      "chord_fourth": "7.9377058742146396",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.6668779382468397",
+      "skew_fourth": "6.205523364131472",
+      "skew_peak": "12.971864473241965",
+      "wheel_mean": "1.1520991256068853",
+      "wheel_fourth": "8.9906551601712916",
+      "wheel_peak": "28.899268922583595",
+      "effort_mean": "38.036869781251667",
+      "effort_fourth": "41.888780985724665",
+      "effort_peak": "61.893727235566956",
+      "endurance_mean": "19.740487485591075",
+      "endurance_fourth": "22.320978515816577",
+      "endurance_peak": "26.244118206613674"
+    },
+    {
+      "order": "1234567",
+      "device": "keys",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.732748470537217",
+      "rate_fourth": "23.70019094048433",
+      "rate_peak": "28.927625958305903",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.8608415770448117",
+      "separate_fourth": "5.8630547912876647",
+      "separate_peak": "16.486544180906503",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.951140795204872",
+      "chord_fourth": "7.9377058742146396",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.6668779382468397",
+      "skew_fourth": "6.205523364131472",
+      "skew_peak": "12.971864473241965",
+      "wheel_mean": "1.1520991256068853",
+      "wheel_fourth": "8.9906551601712916",
+      "wheel_peak": "28.899268922583595",
+      "effort_mean": "38.036869781251667",
+      "effort_fourth": "41.888780985724665",
+      "effort_peak": "61.893727235566956",
+      "endurance_mean": "19.740487485591075",
+      "endurance_fourth": "22.320978515816577",
+      "endurance_peak": "26.244118206613674"
+    },
+    {
+      "order": "1234567",
+      "device": "pad",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.990457910023061",
+      "rate_fourth": "23.850958581814439",
+      "rate_peak": "31.406187668928681",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.1551738604774098",
+      "separate_fourth": "4.8485967778924346",
+      "separate_peak": "13.607501003179117",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.9101229816563441",
+      "chord_fourth": "7.9410267480319447",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.763977329175634",
+      "skew_fourth": "6.3333870722127461",
+      "skew_peak": "13.338607208562868",
+      "wheel_mean": "1.9901836370744386",
+      "wheel_fourth": "15.457077934381427",
+      "wheel_peak": "49.730401258437468",
+      "effort_mean": "38.284025177344567",
+      "effort_fourth": "42.108129856218945",
+      "effort_peak": "72.109389731260535",
+      "endurance_mean": "19.986438219506969",
+      "endurance_fourth": "22.437159253907719",
+      "endurance_peak": "26.836471539967079"
+    },
+    {
+      "order": "1234567",
+      "device": "pad",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.990457910023061",
+      "rate_fourth": "23.850958581814439",
+      "rate_peak": "31.406187668928681",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.1551738604774098",
+      "separate_fourth": "4.8485967778924346",
+      "separate_peak": "13.607501003179117",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.9101229816563441",
+      "chord_fourth": "7.9410267480319447",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.763977329175634",
+      "skew_fourth": "6.3333870722127461",
+      "skew_peak": "13.338607208562868",
+      "wheel_mean": "1.9901836370744386",
+      "wheel_fourth": "15.457077934381427",
+      "wheel_peak": "49.730401258437468",
+      "effort_mean": "38.284025177344567",
+      "effort_fourth": "42.108129856218945",
+      "effort_peak": "72.109389731260535",
+      "endurance_mean": "19.986438219506969",
+      "endurance_fourth": "22.437159253907719",
+      "endurance_peak": "26.836471539967079"
+    },
+    {
+      "order": "7654321",
+      "device": "keys",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.69204040860448",
+      "rate_fourth": "23.649656375715072",
+      "rate_peak": "29.007300389462895",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.8126071117306117",
+      "separate_fourth": "6.0042166492344489",
+      "separate_peak": "16.486544180906503",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7849053768258627",
+      "chord_fourth": "5.1428430035184736",
+      "chord_peak": "13.958333333333334",
+      "skew_mean": "4.2344895396588846",
+      "skew_fourth": "5.8685797657131547",
+      "skew_peak": "13.28593541242434",
+      "wheel_mean": "1.1317943081646022",
+      "wheel_fourth": "9.038110032870593",
+      "wheel_peak": "29.686618600124412",
+      "effort_mean": "37.838918045981771",
+      "effort_fourth": "41.675140872886857",
+      "effort_peak": "62.064074631826458",
+      "endurance_mean": "19.695276814385714",
+      "endurance_fourth": "22.269153144411135",
+      "endurance_peak": "26.232360105276634"
+    },
+    {
+      "order": "7654321",
+      "device": "keys",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.69204040860448",
+      "rate_fourth": "23.649656375715072",
+      "rate_peak": "29.007300389462895",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.8126071117306117",
+      "separate_fourth": "6.0042166492344489",
+      "separate_peak": "16.486544180906503",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7849053768258627",
+      "chord_fourth": "5.1428430035184736",
+      "chord_peak": "13.958333333333334",
+      "skew_mean": "4.2344895396588846",
+      "skew_fourth": "5.8685797657131547",
+      "skew_peak": "13.28593541242434",
+      "wheel_mean": "1.1317943081646022",
+      "wheel_fourth": "9.038110032870593",
+      "wheel_peak": "29.686618600124412",
+      "effort_mean": "37.838918045981771",
+      "effort_fourth": "41.675140872886857",
+      "effort_peak": "62.064074631826458",
+      "endurance_mean": "19.695276814385714",
+      "endurance_fourth": "22.269153144411135",
+      "endurance_peak": "26.232360105276634"
+    },
+    {
+      "order": "7654321",
+      "device": "pad",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.950868266347587",
+      "rate_fourth": "23.804797215496567",
+      "rate_peak": "31.559831534626511",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.0564024408653863",
+      "separate_fourth": "4.575379773322827",
+      "separate_peak": "14.119158192777169",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7322874621309232",
+      "chord_fourth": "4.8980262403722055",
+      "chord_peak": "13.302083333333334",
+      "skew_mean": "4.3650024953978539",
+      "skew_fourth": "6.0424693485952758",
+      "skew_peak": "13.285493063490884",
+      "wheel_mean": "1.9573091707393115",
+      "wheel_fourth": "15.501670483204348",
+      "wheel_peak": "51.005157879217833",
+      "effort_mean": "38.04938913857697",
+      "effort_fourth": "41.833706507608206",
+      "effort_peak": "72.515819418553917",
+      "endurance_mean": "19.938305102107297",
+      "endurance_fourth": "22.388974650547002",
+      "endurance_peak": "26.82799602919804"
+    },
+    {
+      "order": "7654321",
+      "device": "pad",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.950868266347587",
+      "rate_fourth": "23.804797215496567",
+      "rate_peak": "31.559831534626511",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.0564024408653863",
+      "separate_fourth": "4.575379773322827",
+      "separate_peak": "14.119158192777169",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7322874621309232",
+      "chord_fourth": "4.8980262403722055",
+      "chord_peak": "13.302083333333334",
+      "skew_mean": "4.3650024953978539",
+      "skew_fourth": "6.0424693485952758",
+      "skew_peak": "13.285493063490884",
+      "wheel_mean": "1.9573091707393115",
+      "wheel_fourth": "15.501670483204348",
+      "wheel_peak": "51.005157879217833",
+      "effort_mean": "38.04938913857697",
+      "effort_fourth": "41.833706507608206",
+      "effort_peak": "72.515819418553917",
+      "endurance_mean": "19.938305102107297",
+      "endurance_fourth": "22.388974650547002",
+      "endurance_peak": "26.82799602919804"
+    },
+    {
+      "order": "1357246",
+      "device": "keys",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.781107404670845",
+      "rate_fourth": "23.722515200802956",
+      "rate_peak": "28.893725748395845",
+      "return_mean": "5.1817989768898158",
+      "return_fourth": "6.0803375038947172",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "3.0872508443359621",
+      "separate_fourth": "6.4434841481333303",
+      "separate_peak": "17.129265611293469",
+      "pivot_mean": "0.077569736410922588",
+      "pivot_fourth": "1.1749889511246501",
+      "pivot_peak": "2.9540827048824982",
+      "turn_mean": "0.98610125118873293",
+      "turn_fourth": "1.7419525125835136",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.1430675287356205",
+      "chord_fourth": "5.5532832559719036",
+      "chord_peak": "13.958333333333334",
+      "skew_mean": "4.8800517961263594",
+      "skew_fourth": "6.5774191391665067",
+      "skew_peak": "14.704017804871519",
+      "wheel_mean": "1.2679047146473916",
+      "wheel_fourth": "10.904893506027403",
+      "wheel_peak": "38.525181428553751",
+      "effort_mean": "38.215615092947488",
+      "effort_fourth": "42.133398528053107",
+      "effort_peak": "68.917339800085486",
+      "endurance_mean": "19.737630949816367",
+      "endurance_fourth": "22.316284051054897",
+      "endurance_peak": "26.312163919929404"
+    },
+    {
+      "order": "1357246",
+      "device": "keys",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.781107404670845",
+      "rate_fourth": "23.722515200802956",
+      "rate_peak": "28.893725748395845",
+      "return_mean": "5.1817989768898158",
+      "return_fourth": "6.0803375038947172",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "3.0872508443359621",
+      "separate_fourth": "6.4434841481333303",
+      "separate_peak": "17.129265611293469",
+      "pivot_mean": "0.077569736410922588",
+      "pivot_fourth": "1.1749889511246501",
+      "pivot_peak": "2.9540827048824982",
+      "turn_mean": "0.98610125118873293",
+      "turn_fourth": "1.7419525125835136",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.1430675287356205",
+      "chord_fourth": "5.5532832559719036",
+      "chord_peak": "13.958333333333334",
+      "skew_mean": "4.8800517961263594",
+      "skew_fourth": "6.5774191391665067",
+      "skew_peak": "14.704017804871519",
+      "wheel_mean": "1.2679047146473916",
+      "wheel_fourth": "10.904893506027403",
+      "wheel_peak": "38.525181428553751",
+      "effort_mean": "38.215615092947488",
+      "effort_fourth": "42.133398528053107",
+      "effort_peak": "68.917339800085486",
+      "endurance_mean": "19.737630949816367",
+      "endurance_fourth": "22.316284051054897",
+      "endurance_peak": "26.312163919929404"
+    },
+    {
+      "order": "1357246",
+      "device": "pad",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "22.047789878441801",
+      "rate_fourth": "23.883692770392134",
+      "rate_peak": "31.354024568439684",
+      "return_mean": "5.1817989768898158",
+      "return_fourth": "6.0803375038947172",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "2.097383756935828",
+      "separate_fourth": "4.9208972635109509",
+      "separate_peak": "17.129265611293469",
+      "pivot_mean": "0.077569736410922588",
+      "pivot_fourth": "1.1749889511246501",
+      "pivot_peak": "2.9540827048824982",
+      "turn_mean": "0.98610125118873293",
+      "turn_fourth": "1.7419525125835136",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.0928556034482626",
+      "chord_fourth": "5.3168177716822491",
+      "chord_peak": "13.302083333333334",
+      "skew_mean": "5.0305193762327187",
+      "skew_fourth": "6.8581902830169064",
+      "skew_peak": "16.529147726086556",
+      "wheel_mean": "2.1776784002828764",
+      "wheel_fourth": "18.497326870578569",
+      "wheel_peak": "65.315211982389144",
+      "effort_mean": "38.356727108116935",
+      "effort_fourth": "42.275513739534524",
+      "effort_peak": "81.433986102110538",
+      "endurance_mean": "19.985864220447112",
+      "endurance_fourth": "22.435979850607804",
+      "endurance_peak": "26.887858845794174"
+    },
+    {
+      "order": "1357246",
+      "device": "pad",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "22.047789878441801",
+      "rate_fourth": "23.883692770392134",
+      "rate_peak": "31.354024568439684",
+      "return_mean": "5.1817989768898158",
+      "return_fourth": "6.0803375038947172",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "2.097383756935828",
+      "separate_fourth": "4.9208972635109509",
+      "separate_peak": "17.129265611293469",
+      "pivot_mean": "0.077569736410922588",
+      "pivot_fourth": "1.1749889511246501",
+      "pivot_peak": "2.9540827048824982",
+      "turn_mean": "0.98610125118873293",
+      "turn_fourth": "1.7419525125835136",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.0928556034482626",
+      "chord_fourth": "5.3168177716822491",
+      "chord_peak": "13.302083333333334",
+      "skew_mean": "5.0305193762327187",
+      "skew_fourth": "6.8581902830169064",
+      "skew_peak": "16.529147726086556",
+      "wheel_mean": "2.1776784002828764",
+      "wheel_fourth": "18.497326870578569",
+      "wheel_peak": "65.315211982389144",
+      "effort_mean": "38.356727108116935",
+      "effort_fourth": "42.275513739534524",
+      "effort_peak": "81.433986102110538",
+      "endurance_mean": "19.985864220447112",
+      "endurance_fourth": "22.435979850607804",
+      "endurance_peak": "26.887858845794174"
+    },
+    {
+      "order": "6427531",
+      "device": "keys",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.739084761108707",
+      "rate_fourth": "23.667467600261702",
+      "rate_peak": "29.158424027220075",
+      "return_mean": "5.1512129322100471",
+      "return_fourth": "6.0436866707484116",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "3.070347772815508",
+      "separate_fourth": "6.349383768423972",
+      "separate_peak": "17.129265611294461",
+      "pivot_mean": "0.088098112723465655",
+      "pivot_fourth": "1.2324739299106988",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.98728630648816718",
+      "turn_fourth": "1.7795456911916907",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.3042626140352569",
+      "chord_fourth": "8.1213189034637399",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.2333695917464143",
+      "skew_fourth": "6.7727343240282423",
+      "skew_peak": "17.946406651161539",
+      "wheel_mean": "0.88345788618891685",
+      "wheel_fourth": "7.0856756519043254",
+      "wheel_peak": "22.211775150543044",
+      "effort_mean": "37.916927243281009",
+      "effort_fourth": "41.764771675475501",
+      "effort_peak": "63.309257162919508",
+      "endurance_mean": "19.680909820643507",
+      "endurance_fourth": "22.250030623896354",
+      "endurance_peak": "26.179789300208892"
+    },
+    {
+      "order": "6427531",
+      "device": "keys",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.739084761108707",
+      "rate_fourth": "23.667467600261702",
+      "rate_peak": "29.158424027220075",
+      "return_mean": "5.1512129322100471",
+      "return_fourth": "6.0436866707484116",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "3.070347772815508",
+      "separate_fourth": "6.349383768423972",
+      "separate_peak": "17.129265611294461",
+      "pivot_mean": "0.088098112723465655",
+      "pivot_fourth": "1.2324739299106988",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.98728630648816718",
+      "turn_fourth": "1.7795456911916907",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.3042626140352569",
+      "chord_fourth": "8.1213189034637399",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.2333695917464143",
+      "skew_fourth": "6.7727343240282423",
+      "skew_peak": "17.946406651161539",
+      "wheel_mean": "0.88345788618891685",
+      "wheel_fourth": "7.0856756519043254",
+      "wheel_peak": "22.211775150543044",
+      "effort_mean": "37.916927243281009",
+      "effort_fourth": "41.764771675475501",
+      "effort_peak": "63.309257162919508",
+      "endurance_mean": "19.680909820643507",
+      "endurance_fourth": "22.250030623896354",
+      "endurance_peak": "26.179789300208892"
+    },
+    {
+      "order": "6427531",
+      "device": "pad",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.976198330720418",
+      "rate_fourth": "23.810228781051819",
+      "rate_peak": "31.219744952345106",
+      "return_mean": "5.1512129322100471",
+      "return_fourth": "6.0436866707484116",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "2.2417420000561155",
+      "separate_fourth": "5.3330831759338437",
+      "separate_peak": "17.129265611293469",
+      "pivot_mean": "0.088098112723465655",
+      "pivot_fourth": "1.2324739299106988",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.98728630648816718",
+      "turn_fourth": "1.7795456911916907",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.262087800245165",
+      "chord_fourth": "8.1193612671728932",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.243569301331819",
+      "skew_fourth": "6.6785024616490158",
+      "skew_peak": "17.815631686513257",
+      "wheel_mean": "1.5552406780167753",
+      "wheel_fourth": "12.163236366716932",
+      "wheel_peak": "37.367207765419806",
+      "effort_mean": "37.986993684049885",
+      "effort_fourth": "41.7295406334418",
+      "effort_peak": "67.581028558188038",
+      "endurance_mean": "19.914735162311338",
+      "endurance_fourth": "22.366107758627596",
+      "endurance_peak": "26.792691246706248"
+    },
+    {
+      "order": "6427531",
+      "device": "pad",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.976198330720418",
+      "rate_fourth": "23.810228781051819",
+      "rate_peak": "31.219744952345106",
+      "return_mean": "5.1512129322100471",
+      "return_fourth": "6.0436866707484116",
+      "return_peak": "9.9852367495787551",
+      "separate_mean": "2.2417420000561155",
+      "separate_fourth": "5.3330831759338437",
+      "separate_peak": "17.129265611293469",
+      "pivot_mean": "0.088098112723465655",
+      "pivot_fourth": "1.2324739299106988",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.98728630648816718",
+      "turn_fourth": "1.7795456911916907",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "2.262087800245165",
+      "chord_fourth": "8.1193612671728932",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.243569301331819",
+      "skew_fourth": "6.6785024616490158",
+      "skew_peak": "17.815631686513257",
+      "wheel_mean": "1.5552406780167753",
+      "wheel_fourth": "12.163236366716932",
+      "wheel_peak": "37.367207765419806",
+      "effort_mean": "37.986993684049885",
+      "effort_fourth": "41.7295406334418",
+      "effort_peak": "67.581028558188038",
+      "endurance_mean": "19.914735162311338",
+      "endurance_fourth": "22.366107758627596",
+      "endurance_peak": "26.792691246706248"
+    },
+    {
+      "order": "1324657",
+      "device": "keys",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.732748470537217",
+      "rate_fourth": "23.70019094048433",
+      "rate_peak": "28.927625958305903",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.629765743132475",
+      "separate_fourth": "5.4155638693496879",
+      "separate_peak": "16.486544180906211",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.9308717977693319",
+      "chord_fourth": "7.9437445724559881",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.6668779382468397",
+      "skew_fourth": "6.205523364131472",
+      "skew_peak": "12.971864473241965",
+      "wheel_mean": "1.1520991256068853",
+      "wheel_fourth": "8.9906551601712916",
+      "wheel_peak": "28.899268922583595",
+      "effort_mean": "37.886143714689325",
+      "effort_fourth": "41.709629932992627",
+      "effort_peak": "61.417315952604646",
+      "endurance_mean": "19.740487485591075",
+      "endurance_fourth": "22.320978515816577",
+      "endurance_peak": "26.244118206613674"
+    },
+    {
+      "order": "1324657",
+      "device": "keys",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.732748470537217",
+      "rate_fourth": "23.70019094048433",
+      "rate_peak": "28.927625958305903",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.629765743132475",
+      "separate_fourth": "5.4155638693496879",
+      "separate_peak": "16.486544180906211",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.9308717977693319",
+      "chord_fourth": "7.9437445724559881",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.6668779382468397",
+      "skew_fourth": "6.205523364131472",
+      "skew_peak": "12.971864473241965",
+      "wheel_mean": "1.1520991256068853",
+      "wheel_fourth": "8.9906551601712916",
+      "wheel_peak": "28.899268922583595",
+      "effort_mean": "37.886143714689325",
+      "effort_fourth": "41.709629932992627",
+      "effort_peak": "61.417315952604646",
+      "endurance_mean": "19.740487485591075",
+      "endurance_fourth": "22.320978515816577",
+      "endurance_peak": "26.244118206613674"
+    },
+    {
+      "order": "1324657",
+      "device": "pad",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.990457910023061",
+      "rate_fourth": "23.850958581814439",
+      "rate_peak": "31.406187668928681",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.1847402789317396",
+      "separate_fourth": "4.8459218876385011",
+      "separate_peak": "13.607501003179117",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.8889069989187568",
+      "chord_fourth": "7.9549104887455053",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.763977329175634",
+      "skew_fourth": "6.3333870722127461",
+      "skew_peak": "13.338607208562868",
+      "wheel_mean": "1.9901836370744386",
+      "wheel_fourth": "15.457077934381427",
+      "wheel_peak": "49.730401258437468",
+      "effort_mean": "38.28425798468362",
+      "effort_fourth": "42.073072971074964",
+      "effort_peak": "71.693123265483621",
+      "endurance_mean": "19.986438219506969",
+      "endurance_fourth": "22.437159253907719",
+      "endurance_peak": "26.836471539967079"
+    },
+    {
+      "order": "1324657",
+      "device": "pad",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.990457910023061",
+      "rate_fourth": "23.850958581814439",
+      "rate_peak": "31.406187668928681",
+      "return_mean": "5.2748375755483909",
+      "return_fourth": "6.2193869565365594",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.1847402789317396",
+      "separate_fourth": "4.8459218876385011",
+      "separate_peak": "13.607501003179117",
+      "pivot_mean": "0.05477931949304498",
+      "pivot_fourth": "1.1086698424231718",
+      "pivot_peak": "3.7186304287345706",
+      "turn_mean": "0.90280744617795372",
+      "turn_fourth": "1.6965601170857463",
+      "turn_peak": "4.1396564116307397",
+      "chord_mean": "1.8889069989187568",
+      "chord_fourth": "7.9549104887455053",
+      "chord_peak": "27.260416666666668",
+      "skew_mean": "4.763977329175634",
+      "skew_fourth": "6.3333870722127461",
+      "skew_peak": "13.338607208562868",
+      "wheel_mean": "1.9901836370744386",
+      "wheel_fourth": "15.457077934381427",
+      "wheel_peak": "49.730401258437468",
+      "effort_mean": "38.28425798468362",
+      "effort_fourth": "42.073072971074964",
+      "effort_peak": "71.693123265483621",
+      "endurance_mean": "19.986438219506969",
+      "endurance_fourth": "22.437159253907719",
+      "endurance_peak": "26.836471539967079"
+    },
+    {
+      "order": "7564231",
+      "device": "keys",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.69204040860448",
+      "rate_fourth": "23.649656375715072",
+      "rate_peak": "29.007300389462895",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.5330573086404025",
+      "separate_fourth": "5.5976259810950566",
+      "separate_peak": "16.486544180906211",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7641244211915097",
+      "chord_fourth": "5.1373837402614937",
+      "chord_peak": "14.760416666666668",
+      "skew_mean": "4.2344895396588846",
+      "skew_fourth": "5.8685797657131547",
+      "skew_peak": "13.28593541242434",
+      "wheel_mean": "1.1317943081646022",
+      "wheel_fourth": "9.038110032870593",
+      "wheel_peak": "29.686618600124412",
+      "effort_mean": "37.673576957308732",
+      "effort_fourth": "41.481383611223791",
+      "effort_peak": "61.587912728218029",
+      "endurance_mean": "19.695276814385714",
+      "endurance_fourth": "22.269153144411135",
+      "endurance_peak": "26.232360105276634"
+    },
+    {
+      "order": "7564231",
+      "device": "keys",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.69204040860448",
+      "rate_fourth": "23.649656375715072",
+      "rate_peak": "29.007300389462895",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.5330573086404025",
+      "separate_fourth": "5.5976259810950566",
+      "separate_peak": "16.486544180906211",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7641244211915097",
+      "chord_fourth": "5.1373837402614937",
+      "chord_peak": "14.760416666666668",
+      "skew_mean": "4.2344895396588846",
+      "skew_fourth": "5.8685797657131547",
+      "skew_peak": "13.28593541242434",
+      "wheel_mean": "1.1317943081646022",
+      "wheel_fourth": "9.038110032870593",
+      "wheel_peak": "29.686618600124412",
+      "effort_mean": "37.673576957308732",
+      "effort_fourth": "41.481383611223791",
+      "effort_peak": "61.587912728218029",
+      "endurance_mean": "19.695276814385714",
+      "endurance_fourth": "22.269153144411135",
+      "endurance_peak": "26.232360105276634"
+    },
+    {
+      "order": "7564231",
+      "device": "pad",
+      "reflected": "0",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.950868266347587",
+      "rate_fourth": "23.804797215496567",
+      "rate_peak": "31.559831534626511",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.1164823874589946",
+      "separate_fourth": "4.656885574629551",
+      "separate_peak": "13.005062973993121",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7155973414623027",
+      "chord_fourth": "4.9052496927205098",
+      "chord_peak": "14.760416666666668",
+      "skew_mean": "4.3650024953978539",
+      "skew_fourth": "6.0424693485952758",
+      "skew_peak": "13.285493063490884",
+      "wheel_mean": "1.9573091707393115",
+      "wheel_fourth": "15.501670483204348",
+      "wheel_peak": "51.005157879217833",
+      "effort_mean": "38.068533660798508",
+      "effort_fourth": "41.906575908943658",
+      "effort_peak": "72.115035479434525",
+      "endurance_mean": "19.938305102107297",
+      "endurance_fourth": "22.388974650547002",
+      "endurance_peak": "26.82799602919804"
+    },
+    {
+      "order": "7564231",
+      "device": "pad",
+      "reflected": "1",
+      "actions": "1619",
+      "key_presses": "2806",
+      "scratches": "94",
+      "min_same_key_ms": "112.78195488699794",
+      "max_grip": "4",
+      "rate_mean": "21.950868266347587",
+      "rate_fourth": "23.804797215496567",
+      "rate_peak": "31.559831534626511",
+      "return_mean": "5.3091829769928074",
+      "return_fourth": "6.2564369467568355",
+      "return_peak": "10.293228044297463",
+      "separate_mean": "2.1164823874589946",
+      "separate_fourth": "4.656885574629551",
+      "separate_peak": "13.005062973993121",
+      "pivot_mean": "0.045457389252931364",
+      "pivot_fourth": "1.1058462843458934",
+      "pivot_peak": "4.5543735461933705",
+      "turn_mean": "0.84148912874316439",
+      "turn_fourth": "1.7538231390531864",
+      "turn_peak": "5.4731830862741377",
+      "chord_mean": "1.7155973414623027",
+      "chord_fourth": "4.9052496927205098",
+      "chord_peak": "14.760416666666668",
+      "skew_mean": "4.3650024953978539",
+      "skew_fourth": "6.0424693485952758",
+      "skew_peak": "13.285493063490884",
+      "wheel_mean": "1.9573091707393115",
+      "wheel_fourth": "15.501670483204348",
+      "wheel_peak": "51.005157879217833",
+      "effort_mean": "38.068533660798508",
+      "effort_fourth": "41.906575908943658",
+      "effort_peak": "72.115035479434525",
+      "endurance_mean": "19.938305102107297",
+      "endurance_fourth": "22.388974650547002",
+      "endurance_peak": "26.82799602919804"
+    }
+  ],
+  "hand_binary_sha256": "af5b420009449e7d36e2ffee50c86fd44615261cdb081ead2eb53c107ab02d58",
+  "shorter_than_dominant_gap_count": 4
+}
