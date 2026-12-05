@@ -3,13 +3,20 @@
 2026-12-05 사용자가 "빌드 일단 먼저해서 올려줘"라고 명시적으로 지시했다.
 기존 검산된 v54 계산을 그대로 Windows x64로 빌드하고 게시한다. 새 모형 적합이나
 계산 계수 변경은 하지 않는다. `OpenLR2-radar-v54.yml`을 `.github/workflows`에 등록하고,
-이번 전용 `build-v54-windows-20261205` 브랜치의 workflow/build-request 변경으로 시작한다.
-이 요청의 게시가 끝나면 push 트리거를 제거한다. 이후 빌드는 다시 명시적 지시 범위를 따른다.
+이번 전용 `build-v54-windows-20261205` 브랜치의 workflow/build-request 변경으로 시작했다.
+빌드·검산·게시를 완료하고 빌드의 push 트리거를 제거했다. 이후 빌드는 다시 명시적 지시 범위를 따른다.
 
 Windows의 native 카탈로그·캐시 검사와 완성 stage 검산을 모두 통과한 뒤
 `package.py`가 154파일 ZIP, 최종 인수인계, SHA-256, `build-record.json`을 만든다.
 게시 job은 아카이브를 다시 검증하고 `v54-20261205` Release로 올린다.
-실제 실행·게시 완료 여부와 다운로드 지문은 후속 완료 기록을 따른다.
+실제 실행은 [47518590031](https://github.com/frfr4/LR2-indicator/actions/runs/47518590031),
+빌드 커밋은 `887dbc5cdfb09ecb27e23adefd4224066f28022e`다.
+[Release](https://github.com/frfr4/LR2-indicator/releases/tag/v54-20261205)에 ZIP을 게시했다.
+최종 ZIP은 13,313,402 bytes이며 SHA-256은
+`2051a5bca283f485e051c820b81454395e920abc0a05671c72ce6fc096c94b6f`다.
+[실제 Windows 검산 기록](results/windows-release.json)에는 native 증거·EXE SHA와
+154파일의 개별 SHA를 보존했다. 공개 ZIP을 다시 내려받아 모두 대조했다.
+게임 UI 실행·실제 플레이는 검증하지 않았다.
 
 ## 소스와 배포 입력
 

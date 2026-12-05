@@ -3,8 +3,17 @@
 o8(2)의 마지막 요청인 실제 게임 계산 반영을 이어가, 검산한 NOTES·JACK 수정을
 게임의 `v44::measure → v44::scores`에 설치하고 새 캐시와 카탈로그를 연결했다.
 출발점은 `research-v53-clear-error-reduction-20261205@35a24fc33726d41dfac6d0fe5e9526921b04ab93`,
-작업 브랜치는 `radar-v54-runtime-20261205`다. Windows 실행 파일·플레이 ZIP은 이번에
-새로 만들지 않았으며 마지막 배포 파일은 S다.
+작업 브랜치는 `radar-v54-runtime-20261205`다. 사용자의 후속 명시적 요청에 따라
+2026-12-05 Windows x64 실행 파일과 플레이 ZIP을 빌드·검산·게시했다.
+[v54 ZIP 다운로드](https://github.com/frfr4/LR2-indicator/releases/download/v54-20261205/OpenLR2_v54_Windows_x64.zip) ·
+[Release](https://github.com/frfr4/LR2-indicator/releases/tag/v54-20261205)
+
+빌드 소스는 `887dbc5cdfb09ecb27e23adefd4224066f28022e`, 실제 Windows 실행은
+[47518590031](https://github.com/frfr4/LR2-indicator/actions/runs/47518590031)이다.
+ZIP은 13,313,402 bytes / 154파일이며 SHA-256은
+`2051a5bca283f485e051c820b81454395e920abc0a05671c72ce6fc096c94b6f`다.
+게시된 파일을 다시 내려받아 전체 SHA·CRC·154개 파일 SHA와 인수인계 일치를 확인했다.
+게임 UI와 실제 플레이는 실행하지 않았다. [Windows 검산 기록](builds/results/windows-release.json)
 
 ## 반영 범위
 
@@ -81,9 +90,13 @@ S와 v54 각각 6배치×3배속의 공개 행렬 216조건을 검사했다. 우
 전체 표의 재생은 `v54/catalog.py`, 설치/캐시 검산은 `v54/integration/verify.py`를 쓴다.
 각 입력의 정확한 SHA와 실행 명령은 연결된 검산 문서에 있다.
 
-Windows 빌드 준비는 [prepare.py](prepare.py)와
-[수동 워크플로 템플릿](builds/OpenLR2-radar-v54.yml)에 연결했다. 템플릿은 현재 소스
-커밋을 checkout하고 S 복원 뒤 v54 설치기를 반드시 실행한다. 예전 S의 고정 소스를
-checkout하지 않는다. `.github/workflows`에는 설치하지 않았고 기존 44개 workflow의
-새 작업 브랜치 push 자동실행도 0개다. `AGENTS.md`의 명시적 빌드 요청 규칙에 따라
-이번 Windows 빌드·패키징·ZIP·tag·dispatch는 0회다. [최신 인수인계](인수인계.TXT)
+Windows 빌드는 [prepare.py](prepare.py)와 [워크플로](builds/OpenLR2-radar-v54.yml)를
+사용했다. 선택한 정확한 소스 커밋을 checkout하고 S 복원 뒤 v54 설치기를 실행했다.
+Windows에서 새 schema·카탈로그 2,640행·S/SJ 캐시 거부·별도 프로세스 재열기와
+공통 자산 150개 보존을 통과한 뒤 게시했다. 완료된 빌드의 push 트리거는 제거했으며,
+후속 Windows 빌드·패키징·게시는 새 명시적 지시 범위를 따른다.
+
+앞으로의 학습은 대표적인 심한 저평가·고평가 곡에서 원인을 고친 뒤 같은 전체
+표본을 다시 비교하고 최소 동등·개선인 후보만 제품에 채택한다. 악화된 후보는
+제품에 반영하지 않고 실패 기록을 보존한다. [후속 작업 방식](후속작업방식.md) ·
+[최신 인수인계](인수인계.TXT)

@@ -1462,3 +1462,13 @@ Windows 입력 준비 경로는 현재 소스 커밋을 checkout하고 S 복원 
 전용 workflow를 등록하고 이번 브랜치의 workflow/build-request 변경에만 push 실행을 허용한다. 완료 뒤 이 자동 시작 경로를 제거할 계획이다. Windows에서 실제 캐시 schema·새 카탈로그·S/SJ 거부·별도 프로세스 재열기를 검사하고 x64 EXE·150개 기존 자산·154파일 구성을 검산한 후 ZIP을 만든다. 게시 단계는 ZIP을 다시 확인하고 checksum·실행 기록·최신 인수인계를 함께 영구 Release에 올리도록 준비했다. 이 항목은 착수 기록이며 실제 빌드/게시 성공 여부와 지문은 완료 후 별도로 남긴다. [빌드 요청](v54/builds/build-request.json) · [빌드 경로](v54/builds/README.md)
 
 사용자가 이후 작업 방식을 심한 저평가·고평가 대표곡 선정 → 정상적인 레이더·클리어 근거에 맞게 학습 → 전체 난도 재비교 → 최소 동등·개선이면 채택 커밋, 악화면 기록만 보존으로 바꾸라고 했다. 이 순서를 AGENTS.md와 [후속작업방식](v54/후속작업방식.md)에 명문화했다. 대표곡만 맞추는 예외나 캡을 만들지 않고 원본·실제 기록 근거, 동일 전체 평가표본, 원곡 분리·여섯 배치·두 장비와 구간/꼬리/동작 조건을 유지한다. 평균 개선으로 필수 범위 악화를 덮지 않으며, 실패 연구기록 커밋과 제품 채택 커밋을 구별한다. 회차별 추가 승인을 요구하지 않고 반복한다. 이번 단계의 새 학습은 0회다.
+
+### 2026-12-05 21:26 KST · v54 Windows 빌드·검산·ZIP 게시 및 공개 다운로드 대조 완료
+
+사용자의 빌드 우선 지시에 따라 소스 `887dbc5cdfb09ecb27e23adefd4224066f28022e`로 [Actions 47518590031](https://github.com/frfr4/LR2-indicator/actions/runs/47518590031)의 prepare/windows/publish 세 job을 완료했다. Windows 게임·검산 도구 빌드는 1회이며 실패 재빌드는 없었다. 새 수학 변경·모형 적합·게이지 계수 설치는 0회다. `v54-20261205` [Release](https://github.com/frfr4/LR2-indicator/releases/tag/v54-20261205)를 게시했으며 실제 배포판은 이제 v54다.
+
+컴파일된 Windows runtime의 schema는 `radar_v54_da2f46ca2ac806fe_chart`, 카탈로그는 timed 2,640/provisional 0행이었다. S/SJ 동시 존재 조건의 옛 7키/TSV 거부·non7/옛행 보존·native 재계산·재선택 및 별도 프로세스 재열기를 통과했다. 공통 자산 150개는 S와 바이트가 같고 최종 ZIP은 154파일이다. `OpenLR2_indicator Patched.exe`는 x64 PE 17,821,696 bytes, SHA `bd3a6352fb0c5e7ad011c6a7da11a66bb1aec64144091618f16a2a3610838c39`다. 게임 UI 실행과 실제 플레이는 하지 않았으며 native 검산과 구분한다. [Windows 결과 원문](v54/builds/results/windows-release.json)
+
+공개 `OpenLR2_v54_Windows_x64.zip`은 13,313,402 bytes, SHA `2051a5bca283f485e051c820b81454395e920abc0a05671c72ce6fc096c94b6f`다. Release에서 ZIP·checksum·build-record·인수인계를 다시 내려받아 GitHub asset digest와 맞췄고 ZIP CRC·154개 개별 SHA·한글 인수인계 경로 및 별첨과의 바이트 일치도 확인했다. 원래 빌드 전 인수인계 SHA와 최종 패키지 인수인계 SHA는 모두 build-record에 보존했다. ZIP 안에는 사용자가 정한 새 학습 방식과 Qualia/정확도 미해결 항목도 포함한다.
+
+완료한 빌드의 push 트리거를 제거한다. GitHub가 별첨 한글 asset 이름을 `default.TXT`로 정규화한 것은 확인했으며, 해당 asset의 ID·source·size·SHA를 고정해 `handoff-v54.txt`로 이름만 정리하는 별도 metadata 작업을 준비했다. ZIP 내부 `인수인계.TXT` 이름과 내용은 이미 정확하며 ZIP·게임 바이너리는 바꾸지 않는다. 이 metadata 작업도 완료 후 자동 실행 경로를 제거하고 최종 지문을 남긴다.

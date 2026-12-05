@@ -1,14 +1,9 @@
-# Authorized by the user's explicit build-and-publish request on 2026-12-05.
-# The scoped push trigger is removed again after this release is completed.
+# Completed release workflow. No push/tag trigger remains.
+# A new build and publication requires a new explicit user request.
 # The selected workflow revision is also the exact calculator source revision.
 name: OpenLR2 v54 Windows x64
 on:
   workflow_dispatch:
-  push:
-    branches: ['build-v54-windows-20261205']
-    paths:
-      - '.github/workflows/OpenLR2-radar-v54.yml'
-      - 'v54/builds/build-request.json'
 
 concurrency:
   group: openlr2-v54-windows-release
@@ -203,5 +198,6 @@ jobs:
           V54_RELEASE_SOURCE: ${{ github.sha }}
         run: |
           set -euo pipefail
-          gh release create v54-20261205 OpenLR2_v54_Windows_x64.zip OpenLR2_v54_Windows_x64.zip.sha256 build-record.json 인수인계.TXT --target "$V54_RELEASE_SOURCE" --title 'OpenLR2 v54 Windows x64' --notes-file release-notes.md --draft
+          cp 인수인계.TXT handoff-v54.txt
+          gh release create v54-20261205 OpenLR2_v54_Windows_x64.zip OpenLR2_v54_Windows_x64.zip.sha256 build-record.json handoff-v54.txt --target "$V54_RELEASE_SOURCE" --title 'OpenLR2 v54 Windows x64' --notes-file release-notes.md --draft
           gh release edit v54-20261205 --draft=false
