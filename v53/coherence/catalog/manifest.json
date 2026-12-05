@@ -1,0 +1,23 @@
+{
+  "actual_fits": 0,
+  "catalog_aggregation_runs": 1,
+  "date_kst": "2026-12-05",
+  "execution_note": "Second native-archive aggregation adds an explicit native-S-before-JACK-fix comparison label. No native executions, fits, input changes or numerical result changes.",
+  "metadata_only_regenerations": 1,
+  "method": "Reaggregation of archived product outputs and prior original-chart runs; historical reference use is explicitly retained.",
+  "native_archive_join_runs": 2,
+  "native_executions": 0,
+  "numpy": "2.3.5",
+  "privacy_check": "passed; no raw MD5, per-chart reference targets or workspace paths in public JSON",
+  "reference_sha256": {
+    "README.md": "68e294ac9f3b0748021f0fa528182f9b68a16cfbb71fc6fc9741136dbd62978c",
+    "aggregate.json": "c60c4d64cb09c4cc34a6a65b9282f9006c31a7486c8e46ae7b734860929ce82e",
+    "audit.py": "6f2e0f4be1004fee68d1213b286302ac348c15d1bc6836ecc6d6d4844d713f78",
+    "fresh_join.py": "f067975439df8260d73de247e3347f81f807eade361225560a2878488c58677b",
+    "native-archive-join.json": "f83e3ec16f1521fab2b71792be7d93321ee4497556bf761ab6785c890a064c03",
+    "plot-data.json": "b795b3b7beb18d463b4d2961889929b429f17650bfb94c9352cc8700728ac7e4",
+    "protocol.md": "da9704c0e90e99880af847c0f8ee4367c005d36545dc33afc5f6c51ab1049334"
+  },
+  "schema": "openlr2.coherence.catalog.execution.v1",
+  "scipy": "1.17.0"
+}

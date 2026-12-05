@@ -1,0 +1,105 @@
+{
+  "actual_fits": 0,
+  "archive_catalog_rows": 6238,
+  "archived_timed_index_sha256": "e6076413ea8cb18673937b37e40a62601c9ad8379bdabf28cff9f5e674545301",
+  "by_archive_state": {
+    "confirmed_timed": {
+      "EASY_different": 0,
+      "EASY_max_abs_points": 0.0,
+      "HARD_different": 0,
+      "HARD_max_abs_points": 0.0,
+      "any_lamp_different": 0,
+      "any_radar_different": 0,
+      "axis_different": {
+        "CHORD": 0,
+        "DELAY": 0,
+        "JACK": 0,
+        "NOTES": 0,
+        "SCRATCH": 0,
+        "SOF-LAN": 0,
+        "STAMINA": 0,
+        "TECH": 0
+      },
+      "n": 585,
+      "new_JACK_fix_lamp_changed": 0,
+      "new_JACK_fix_lamp_max_raw_delta": 0.0,
+      "radar_max_abs_points": 0.0
+    },
+    "provisional_with_original_time": {
+      "EASY_different": 29,
+      "EASY_max_abs_points": 0.13,
+      "HARD_different": 32,
+      "HARD_max_abs_points": 0.13,
+      "any_lamp_different": 36,
+      "any_radar_different": 44,
+      "axis_different": {
+        "CHORD": 0,
+        "DELAY": 0,
+        "JACK": 0,
+        "NOTES": 0,
+        "SCRATCH": 44,
+        "SOF-LAN": 0,
+        "STAMINA": 0,
+        "TECH": 0
+      },
+      "n": 44,
+      "new_JACK_fix_lamp_changed": 0,
+      "new_JACK_fix_lamp_max_raw_delta": 0.0,
+      "radar_max_abs_points": 91.08
+    },
+    "summary_no_archived_time": {
+      "EASY_different": 288,
+      "EASY_max_abs_points": 4.38,
+      "HARD_different": 289,
+      "HARD_max_abs_points": 4.97,
+      "any_lamp_different": 291,
+      "any_radar_different": 291,
+      "axis_different": {
+        "CHORD": 290,
+        "DELAY": 291,
+        "JACK": 291,
+        "NOTES": 291,
+        "SCRATCH": 285,
+        "SOF-LAN": 28,
+        "STAMINA": 291,
+        "TECH": 291
+      },
+      "n": 291,
+      "new_JACK_fix_lamp_changed": 0,
+      "new_JACK_fix_lamp_max_raw_delta": 0.0,
+      "radar_max_abs_points": 405.23
+    }
+  },
+  "catalog_sha256": "f1c36369f1117103ab6ef5fc759424a670afb4b4ad3255b5714ab2c2a1d819f7",
+  "exact_key_joined": 920,
+  "meaning": "Reaggregation of native original-chart results already run in this session; not independent new validation.",
+  "native_input_sha256": "d76e6e97a91e1dd4580d16977b4254dee1ddbb238bb391cbf42e6302cb541de9",
+  "native_unique_originals": 1007,
+  "new_native_executions": 0,
+  "not_in_archive": 87,
+  "overall": {
+    "EASY_different": 317,
+    "EASY_max_abs_points": 4.38,
+    "HARD_different": 321,
+    "HARD_max_abs_points": 4.97,
+    "any_lamp_different": 327,
+    "any_radar_different": 335,
+    "axis_different": {
+      "CHORD": 290,
+      "DELAY": 291,
+      "JACK": 291,
+      "NOTES": 291,
+      "SCRATCH": 329,
+      "SOF-LAN": 28,
+      "STAMINA": 291,
+      "TECH": 291
+    },
+    "n": 920,
+    "new_JACK_fix_lamp_changed": 0,
+    "new_JACK_fix_lamp_max_raw_delta": 0.0,
+    "radar_max_abs_points": 405.23
+  },
+  "private_join_sha256": "b4e7032325efbc52da533785573cd13446dcc9c946232d4950ff30b8e955e259",
+  "radar_comparison": "native_S_before_JACK_fix_vs_archived_S",
+  "schema": "openlr2.coherence.catalog_native_join.v1"
+}

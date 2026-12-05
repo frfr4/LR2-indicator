@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "catalog/plot-data.json": "b795b3b7beb18d463b4d2961889929b429f17650bfb94c9352cc8700728ac7e4",
+    "evidence/summary.json": "52f761bd80e9a610c0aea8719d0dfe1c64a55c955f988e26d9af78d7b1b6792d",
+    "plot.py": "7615d80d49750b692149a9e27312a9a74d562c76f84a45b389a70bf7934589a5"
+  },
+  "output": "radar-clear-audit.png",
+  "output_sha256": "e65f62d3308637b4eb8c0ef4f485411bab2ef7f72a037d10e12f96cb526dd632",
+  "individual_rows_published": false,
+  "new_fits": 0
+}
